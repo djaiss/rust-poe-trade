@@ -52,7 +52,10 @@ fn main() -> Result<(), iced_layershell::Error> {
                 layer: Layer::Overlay,
                 exclusive_zone: -1,
                 keyboard_interactivity: KeyboardInteractivity::None,
-                start_mode: StartMode::Active,
+                // optional screen name (e.g. HDMI-A-1): the real app targets the game's monitor
+                start_mode: std::env::args()
+                    .nth(1)
+                    .map_or(StartMode::Active, StartMode::TargetScreen),
                 ..Default::default()
             },
             ..Default::default()
