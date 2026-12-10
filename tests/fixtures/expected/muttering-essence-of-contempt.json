@@ -1,0 +1,84 @@
+{
+  "parsed": {
+    "ok": {
+      "category": "Currency",
+      "name": "Muttering Essence of Contempt",
+      "isUnidentified": false,
+      "newMods": [],
+      "statsByType": [],
+      "unknownModifiers": [],
+      "influences": [],
+      "info": {
+        "name": "Muttering Essence of Contempt",
+        "refName": "Muttering Essence of Contempt",
+        "namespace": "ITEM",
+        "tradeTag": "muttering-essence-of-contempt",
+        "exchangeable": true,
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXNzZW5jZS9Db250ZW1wdDIiLCJzY2FsZSI6MX1d/13a5416e7b/Contempt2.png"
+      },
+      "infoVariants": [
+        {
+          "name": "Muttering Essence of Contempt",
+          "refName": "Muttering Essence of Contempt",
+          "namespace": "ITEM",
+          "tradeTag": "muttering-essence-of-contempt",
+          "exchangeable": true,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXNzZW5jZS9Db250ZW1wdDIiLCJzY2FsZSI6MX1d/13a5416e7b/Contempt2.png"
+        }
+      ],
+      "rawText": "Item Class: Stackable Currency\nRarity: Currency\nMuttering Essence of Contempt\n--------\nStack Size: 1/10\n--------\nUpgrades a normal item to rare with one guaranteed property\nProperties restricted to level 45 and below\n\nQuiver: Adds (2-3) to (4-5) Physical Damage to Attacks\nOne Handed Weapon: Adds (4-5) to (8-9) Physical Damage\nTwo Handed Weapon: Adds (6-8) to (12-15) Physical Damage\n\nGloves: Adds (2-3) to (4-5) Physical Damage to Attacks\nOther Armour: Reflects (5-10) Physical Damage to Melee Attackers\n\nBelt: Reflects (5-10) Physical Damage to Melee Attackers\nOther Jewellery: Adds (2-3) to (4-5) Physical Damage to Attacks\n--------\nRight click this item then left click a normal item to apply it.\n",
+      "stackSize": {
+        "value": 1,
+        "max": 10
+      }
+    }
+  },
+  "presets": {
+    "active": "filters.preset_exact",
+    "presets": [
+      {
+        "id": "filters.preset_exact",
+        "filters": {
+          "searchExact": {
+            "baseType": "Muttering Essence of Contempt",
+            "baseTypeTrade": "Muttering Essence of Contempt"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": "chaos_divine",
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": true
+          },
+          "stackSize": {
+            "value": 1,
+            "disabled": true
+          }
+        },
+        "stats": []
+      }
+    ]
+  },
+  "tradeMode": "bulk",
+  "tradeQuery": {
+    "engine": "new",
+    "query": {
+      "have": [
+        "divine",
+        "chaos"
+      ],
+      "want": [
+        "muttering-essence-of-contempt"
+      ],
+      "status": {
+        "option": "online"
+      }
+    },
+    "sort": {
+      "have": "asc"
+    }
+  }
+}

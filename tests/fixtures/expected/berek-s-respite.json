@@ -1,0 +1,1775 @@
+{
+  "parsed": {
+    "ok": {
+      "rarity": "Unique",
+      "category": "Ring",
+      "name": "Berek's Respite",
+      "baseType": "Two-Stone Ring",
+      "isUnidentified": false,
+      "newMods": [
+        {
+          "info": {
+            "type": "implicit",
+            "tags": [
+              "Elemental",
+              "Fire",
+              "Lightning",
+              "Resistance"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "+#% to Fire and Lightning Resistances",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% to Fire and Lightning Resistances"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_3441501978"
+                    ],
+                    "implicit": [
+                      "implicit.stat_3441501978"
+                    ],
+                    "fractured": [
+                      "fractured.stat_3441501978"
+                    ],
+                    "crafted": [
+                      "crafted.stat_3441501978"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% to Fire and Lightning Resistances"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 13,
+                "min": 12,
+                "max": 16
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": [
+              "Elemental",
+              "Lightning",
+              "Ailment"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "When you Kill a Shocked Enemy, inflict an equivalent Shock on each Enemy within 2 metres",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "When you Kill a Shocked Enemy, inflict an equivalent Shock on each Enemy within 2 metres"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_3462132936"
+                    ],
+                    "enchant": [
+                      "enchant.stat_3462132936"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "When you Kill a Shocked Enemy, inflict an equivalent Shock on each Enemy within 2 metres"
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": [
+              "Elemental",
+              "Fire",
+              "Ailment"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "When you Kill an Ignited Enemy, inflict an equivalent Ignite on each Enemy within 2 metres",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "When you Kill an Ignited Enemy, inflict an equivalent Ignite on each Enemy within 2 metres"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_2638352064"
+                    ],
+                    "enchant": [
+                      "enchant.stat_2638352064"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "When you Kill an Ignited Enemy, inflict an equivalent Ignite on each Enemy within 2 metres"
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": [
+              "Damage",
+              "Elemental",
+              "Fire",
+              "Attack",
+              "Caster"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Adds # to # Fire Damage to Spells and Attacks",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "Adds # to # Fire Damage to Spells and Attacks"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_3964634628"
+                    ],
+                    "implicit": [
+                      "implicit.stat_3964634628"
+                    ],
+                    "fractured": [
+                      "fractured.stat_3964634628"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Adds # to # Fire Damage to Spells and Attacks"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 25,
+                "min": 25,
+                "max": 37.5
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": [
+              "Damage",
+              "Elemental",
+              "Lightning"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% increased Lightning Damage",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% increased Lightning Damage"
+                  },
+                  {
+                    "string": "#% reduced Lightning Damage",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "pseudo": [
+                      "pseudo.pseudo_increased_lightning_damage"
+                    ],
+                    "explicit": [
+                      "explicit.stat_2231156303"
+                    ],
+                    "implicit": [
+                      "implicit.stat_2231156303"
+                    ],
+                    "fractured": [
+                      "fractured.stat_2231156303"
+                    ],
+                    "enchant": [
+                      "enchant.stat_2231156303"
+                    ],
+                    "crafted": [
+                      "crafted.stat_2231156303"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% increased Lightning Damage"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 28,
+                "min": 25,
+                "max": 30
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": [
+              "Mana"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "+# to maximum Mana",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "# to maximum Mana"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_1050105434"
+                    ],
+                    "implicit": [
+                      "implicit.stat_1050105434"
+                    ],
+                    "fractured": [
+                      "fractured.stat_1050105434"
+                    ],
+                    "crafted": [
+                      "crafted.stat_1050105434"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "# to maximum Mana"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 37,
+                "min": 30,
+                "max": 40
+              }
+            }
+          ]
+        }
+      ],
+      "statsByType": [
+        {
+          "stat": {
+            "ref": "+#% to Fire and Lightning Resistances",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% to Fire and Lightning Resistances"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_3441501978"
+                ],
+                "implicit": [
+                  "implicit.stat_3441501978"
+                ],
+                "fractured": [
+                  "fractured.stat_3441501978"
+                ],
+                "crafted": [
+                  "crafted.stat_3441501978"
+                ]
+              }
+            }
+          },
+          "type": "implicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "implicit",
+                  "tags": [
+                    "Elemental",
+                    "Fire",
+                    "Lightning",
+                    "Resistance"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "+#% to Fire and Lightning Resistances",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% to Fire and Lightning Resistances"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_3441501978"
+                          ],
+                          "implicit": [
+                            "implicit.stat_3441501978"
+                          ],
+                          "fractured": [
+                            "fractured.stat_3441501978"
+                          ],
+                          "crafted": [
+                            "crafted.stat_3441501978"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% to Fire and Lightning Resistances"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 13,
+                      "min": 12,
+                      "max": 16
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "+#% to Fire and Lightning Resistances",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% to Fire and Lightning Resistances"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_3441501978"
+                      ],
+                      "implicit": [
+                        "implicit.stat_3441501978"
+                      ],
+                      "fractured": [
+                        "fractured.stat_3441501978"
+                      ],
+                      "crafted": [
+                        "crafted.stat_3441501978"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% to Fire and Lightning Resistances"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 13,
+                  "min": 12,
+                  "max": 16
+                }
+              },
+              "contributes": {
+                "value": 13,
+                "min": 12,
+                "max": 16
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "When you Kill a Shocked Enemy, inflict an equivalent Shock on each Enemy within 2 metres",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "When you Kill a Shocked Enemy, inflict an equivalent Shock on each Enemy within 2 metres"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_3462132936"
+                ],
+                "enchant": [
+                  "enchant.stat_3462132936"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": [
+                    "Elemental",
+                    "Lightning",
+                    "Ailment"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "When you Kill a Shocked Enemy, inflict an equivalent Shock on each Enemy within 2 metres",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "When you Kill a Shocked Enemy, inflict an equivalent Shock on each Enemy within 2 metres"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_3462132936"
+                          ],
+                          "enchant": [
+                            "enchant.stat_3462132936"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "When you Kill a Shocked Enemy, inflict an equivalent Shock on each Enemy within 2 metres"
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "When you Kill a Shocked Enemy, inflict an equivalent Shock on each Enemy within 2 metres",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "When you Kill a Shocked Enemy, inflict an equivalent Shock on each Enemy within 2 metres"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_3462132936"
+                      ],
+                      "enchant": [
+                        "enchant.stat_3462132936"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "When you Kill a Shocked Enemy, inflict an equivalent Shock on each Enemy within 2 metres"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "When you Kill an Ignited Enemy, inflict an equivalent Ignite on each Enemy within 2 metres",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "When you Kill an Ignited Enemy, inflict an equivalent Ignite on each Enemy within 2 metres"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_2638352064"
+                ],
+                "enchant": [
+                  "enchant.stat_2638352064"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": [
+                    "Elemental",
+                    "Fire",
+                    "Ailment"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "When you Kill an Ignited Enemy, inflict an equivalent Ignite on each Enemy within 2 metres",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "When you Kill an Ignited Enemy, inflict an equivalent Ignite on each Enemy within 2 metres"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_2638352064"
+                          ],
+                          "enchant": [
+                            "enchant.stat_2638352064"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "When you Kill an Ignited Enemy, inflict an equivalent Ignite on each Enemy within 2 metres"
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "When you Kill an Ignited Enemy, inflict an equivalent Ignite on each Enemy within 2 metres",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "When you Kill an Ignited Enemy, inflict an equivalent Ignite on each Enemy within 2 metres"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_2638352064"
+                      ],
+                      "enchant": [
+                        "enchant.stat_2638352064"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "When you Kill an Ignited Enemy, inflict an equivalent Ignite on each Enemy within 2 metres"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Adds # to # Fire Damage to Spells and Attacks",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "Adds # to # Fire Damage to Spells and Attacks"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_3964634628"
+                ],
+                "implicit": [
+                  "implicit.stat_3964634628"
+                ],
+                "fractured": [
+                  "fractured.stat_3964634628"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": [
+                    "Damage",
+                    "Elemental",
+                    "Fire",
+                    "Attack",
+                    "Caster"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Adds # to # Fire Damage to Spells and Attacks",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "Adds # to # Fire Damage to Spells and Attacks"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_3964634628"
+                          ],
+                          "implicit": [
+                            "implicit.stat_3964634628"
+                          ],
+                          "fractured": [
+                            "fractured.stat_3964634628"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Adds # to # Fire Damage to Spells and Attacks"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 25,
+                      "min": 25,
+                      "max": 37.5
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Adds # to # Fire Damage to Spells and Attacks",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "Adds # to # Fire Damage to Spells and Attacks"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_3964634628"
+                      ],
+                      "implicit": [
+                        "implicit.stat_3964634628"
+                      ],
+                      "fractured": [
+                        "fractured.stat_3964634628"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Adds # to # Fire Damage to Spells and Attacks"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 25,
+                  "min": 25,
+                  "max": 37.5
+                }
+              },
+              "contributes": {
+                "value": 25,
+                "min": 25,
+                "max": 37.5
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "#% increased Lightning Damage",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% increased Lightning Damage"
+              },
+              {
+                "string": "#% reduced Lightning Damage",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "pseudo": [
+                  "pseudo.pseudo_increased_lightning_damage"
+                ],
+                "explicit": [
+                  "explicit.stat_2231156303"
+                ],
+                "implicit": [
+                  "implicit.stat_2231156303"
+                ],
+                "fractured": [
+                  "fractured.stat_2231156303"
+                ],
+                "enchant": [
+                  "enchant.stat_2231156303"
+                ],
+                "crafted": [
+                  "crafted.stat_2231156303"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": [
+                    "Damage",
+                    "Elemental",
+                    "Lightning"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% increased Lightning Damage",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Lightning Damage"
+                        },
+                        {
+                          "string": "#% reduced Lightning Damage",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "pseudo": [
+                            "pseudo.pseudo_increased_lightning_damage"
+                          ],
+                          "explicit": [
+                            "explicit.stat_2231156303"
+                          ],
+                          "implicit": [
+                            "implicit.stat_2231156303"
+                          ],
+                          "fractured": [
+                            "fractured.stat_2231156303"
+                          ],
+                          "enchant": [
+                            "enchant.stat_2231156303"
+                          ],
+                          "crafted": [
+                            "crafted.stat_2231156303"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased Lightning Damage"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 28,
+                      "min": 25,
+                      "max": 30
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% increased Lightning Damage",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% increased Lightning Damage"
+                    },
+                    {
+                      "string": "#% reduced Lightning Damage",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "pseudo": [
+                        "pseudo.pseudo_increased_lightning_damage"
+                      ],
+                      "explicit": [
+                        "explicit.stat_2231156303"
+                      ],
+                      "implicit": [
+                        "implicit.stat_2231156303"
+                      ],
+                      "fractured": [
+                        "fractured.stat_2231156303"
+                      ],
+                      "enchant": [
+                        "enchant.stat_2231156303"
+                      ],
+                      "crafted": [
+                        "crafted.stat_2231156303"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% increased Lightning Damage"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 28,
+                  "min": 25,
+                  "max": 30
+                }
+              },
+              "contributes": {
+                "value": 28,
+                "min": 25,
+                "max": 30
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "+# to maximum Mana",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "# to maximum Mana"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_1050105434"
+                ],
+                "implicit": [
+                  "implicit.stat_1050105434"
+                ],
+                "fractured": [
+                  "fractured.stat_1050105434"
+                ],
+                "crafted": [
+                  "crafted.stat_1050105434"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": [
+                    "Mana"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "+# to maximum Mana",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "# to maximum Mana"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_1050105434"
+                          ],
+                          "implicit": [
+                            "implicit.stat_1050105434"
+                          ],
+                          "fractured": [
+                            "fractured.stat_1050105434"
+                          ],
+                          "crafted": [
+                            "crafted.stat_1050105434"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "# to maximum Mana"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 37,
+                      "min": 30,
+                      "max": 40
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "+# to maximum Mana",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "# to maximum Mana"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_1050105434"
+                      ],
+                      "implicit": [
+                        "implicit.stat_1050105434"
+                      ],
+                      "fractured": [
+                        "fractured.stat_1050105434"
+                      ],
+                      "crafted": [
+                        "crafted.stat_1050105434"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "# to maximum Mana"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 37,
+                  "min": 30,
+                  "max": 40
+                }
+              },
+              "contributes": {
+                "value": 37,
+                "min": 30,
+                "max": 40
+              }
+            }
+          ]
+        }
+      ],
+      "unknownModifiers": [],
+      "influences": [],
+      "info": {
+        "name": "Berek's Respite",
+        "refName": "Berek's Respite",
+        "namespace": "UNIQUE",
+        "unique": {
+          "base": "Two-Stone Ring",
+          "disenchantValue": 3.51
+        },
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvQmVyZWtzUmVzcGl0ZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/82b228798a/BereksRespite.png"
+      },
+      "infoVariants": [
+        {
+          "name": "Berek's Respite",
+          "refName": "Berek's Respite",
+          "namespace": "UNIQUE",
+          "unique": {
+            "base": "Two-Stone Ring",
+            "disenchantValue": 3.51
+          },
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvQmVyZWtzUmVzcGl0ZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/82b228798a/BereksRespite.png"
+        }
+      ],
+      "rawText": "Item Class: Rings\nRarity: Unique\nBerek's Respite\nTwo-Stone Ring\n--------\nRequirements:\nLevel: 20\n--------\nItem Level: 79\n--------\n{ Implicit Modifier — Elemental, Fire, Lightning, Resistance }\n+13(12-16)% to Fire and Lightning Resistances\n--------\n{ Unique Modifier — Elemental, Lightning, Ailment }\nWhen you Kill a Shocked Enemy, inflict an equivalent Shock on each Enemy within 2 metres — Unscalable Value\n(Shock increases Damage taken by 15%, for 2 seconds)\n{ Unique Modifier — Elemental, Fire, Ailment }\nWhen you Kill an Ignited Enemy, inflict an equivalent Ignite on each Enemy within 2 metres — Unscalable Value\n(Ignite deals Fire Damage over time)\n{ Unique Modifier — Damage, Elemental, Fire, Attack, Caster }\nAdds 20(20-25) to 30(30-50) Fire Damage to Spells and Attacks\n{ Unique Modifier — Damage, Elemental, Lightning }\n28(25-30)% increased Lightning Damage\n{ Unique Modifier — Mana }\n+37(30-40) to maximum Mana\n--------\n\"With Flame licking at his heels\nBerek berated the clouds\nUntil vengeful Storm spewed forth his rains\nAnd Berek held on tight\nAs Fire screamed and steamed\nAnd fled.\"\n- Berek and the Untamed\n",
+      "itemLevel": 79,
+      "uniqueBase": {
+        "name": "Two-Stone Ring",
+        "refName": "Two-Stone Ring",
+        "namespace": "ITEM",
+        "craftable": {
+          "category": "Ring"
+        },
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvVG9wYXpSdWJ5IiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/8878077651/TopazRuby.png",
+        "disc": {
+          "hasImplicit": {
+            "ref": "+#% to Fire and Lightning Resistances"
+          }
+        }
+      },
+      "dustEquivalent": 6581
+    }
+  },
+  "presets": {
+    "active": "filters.preset_pseudo",
+    "presets": [
+      {
+        "id": "filters.preset_pseudo",
+        "filters": {
+          "searchExact": {
+            "name": "Berek's Respite",
+            "nameTrade": "Berek's Respite",
+            "baseTypeTrade": "Two-Stone Ring"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": null,
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": false
+          },
+          "notCatalysed": {
+            "disabled": false
+          },
+          "corrupted": {
+            "value": false,
+            "twice": false,
+            "exact": false
+          },
+          "foulborn": {
+            "value": false
+          },
+          "vestigial": {
+            "value": false
+          }
+        },
+        "stats": [
+          {
+            "tradeId": [
+              "implicit.stat_3441501978"
+            ],
+            "statRef": "+#% to Fire and Lightning Resistances",
+            "text": "#% to Fire and Lightning Resistances",
+            "tag": "implicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "implicit",
+                    "tags": [
+                      "Elemental",
+                      "Fire",
+                      "Lightning",
+                      "Resistance"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "+#% to Fire and Lightning Resistances",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% to Fire and Lightning Resistances"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_3441501978"
+                            ],
+                            "implicit": [
+                              "implicit.stat_3441501978"
+                            ],
+                            "fractured": [
+                              "fractured.stat_3441501978"
+                            ],
+                            "crafted": [
+                              "crafted.stat_3441501978"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% to Fire and Lightning Resistances"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 13,
+                        "min": 12,
+                        "max": 16
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "+#% to Fire and Lightning Resistances",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% to Fire and Lightning Resistances"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_3441501978"
+                        ],
+                        "implicit": [
+                          "implicit.stat_3441501978"
+                        ],
+                        "fractured": [
+                          "fractured.stat_3441501978"
+                        ],
+                        "crafted": [
+                          "crafted.stat_3441501978"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% to Fire and Lightning Resistances"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 13,
+                    "min": 12,
+                    "max": 16
+                  }
+                },
+                "contributes": {
+                  "value": 13,
+                  "min": 12,
+                  "max": 16
+                }
+              }
+            ],
+            "roll": {
+              "value": 13,
+              "min": 12,
+              "default": {
+                "min": 12,
+                "max": 14
+              },
+              "bounds": {
+                "min": 12,
+                "max": 16
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.25
+            },
+            "disabled": true,
+            "hidden": "hide_unique_base_implicit"
+          },
+          {
+            "tradeId": [
+              "explicit.stat_3462132936"
+            ],
+            "statRef": "When you Kill a Shocked Enemy, inflict an equivalent Shock on each Enemy within 2 metres",
+            "text": "When you Kill a Shocked Enemy, inflict an equivalent Shock on each Enemy within 2 metres",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": [
+                      "Elemental",
+                      "Lightning",
+                      "Ailment"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "When you Kill a Shocked Enemy, inflict an equivalent Shock on each Enemy within 2 metres",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "When you Kill a Shocked Enemy, inflict an equivalent Shock on each Enemy within 2 metres"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_3462132936"
+                            ],
+                            "enchant": [
+                              "enchant.stat_3462132936"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "When you Kill a Shocked Enemy, inflict an equivalent Shock on each Enemy within 2 metres"
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "When you Kill a Shocked Enemy, inflict an equivalent Shock on each Enemy within 2 metres",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "When you Kill a Shocked Enemy, inflict an equivalent Shock on each Enemy within 2 metres"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_3462132936"
+                        ],
+                        "enchant": [
+                          "enchant.stat_3462132936"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "When you Kill a Shocked Enemy, inflict an equivalent Shock on each Enemy within 2 metres"
+                  }
+                }
+              }
+            ],
+            "disabled": true,
+            "hidden": "filters.hide_const_roll"
+          },
+          {
+            "tradeId": [
+              "explicit.stat_2638352064"
+            ],
+            "statRef": "When you Kill an Ignited Enemy, inflict an equivalent Ignite on each Enemy within 2 metres",
+            "text": "When you Kill an Ignited Enemy, inflict an equivalent Ignite on each Enemy within 2 metres",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": [
+                      "Elemental",
+                      "Fire",
+                      "Ailment"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "When you Kill an Ignited Enemy, inflict an equivalent Ignite on each Enemy within 2 metres",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "When you Kill an Ignited Enemy, inflict an equivalent Ignite on each Enemy within 2 metres"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_2638352064"
+                            ],
+                            "enchant": [
+                              "enchant.stat_2638352064"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "When you Kill an Ignited Enemy, inflict an equivalent Ignite on each Enemy within 2 metres"
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "When you Kill an Ignited Enemy, inflict an equivalent Ignite on each Enemy within 2 metres",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "When you Kill an Ignited Enemy, inflict an equivalent Ignite on each Enemy within 2 metres"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_2638352064"
+                        ],
+                        "enchant": [
+                          "enchant.stat_2638352064"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "When you Kill an Ignited Enemy, inflict an equivalent Ignite on each Enemy within 2 metres"
+                  }
+                }
+              }
+            ],
+            "disabled": true,
+            "hidden": "filters.hide_const_roll"
+          },
+          {
+            "tradeId": [
+              "explicit.stat_3964634628"
+            ],
+            "statRef": "Adds # to # Fire Damage to Spells and Attacks",
+            "text": "Adds # to # Fire Damage to Spells and Attacks",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": [
+                      "Damage",
+                      "Elemental",
+                      "Fire",
+                      "Attack",
+                      "Caster"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Adds # to # Fire Damage to Spells and Attacks",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "Adds # to # Fire Damage to Spells and Attacks"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_3964634628"
+                            ],
+                            "implicit": [
+                              "implicit.stat_3964634628"
+                            ],
+                            "fractured": [
+                              "fractured.stat_3964634628"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Adds # to # Fire Damage to Spells and Attacks"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 25,
+                        "min": 25,
+                        "max": 37.5
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Adds # to # Fire Damage to Spells and Attacks",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "Adds # to # Fire Damage to Spells and Attacks"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_3964634628"
+                        ],
+                        "implicit": [
+                          "implicit.stat_3964634628"
+                        ],
+                        "fractured": [
+                          "fractured.stat_3964634628"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Adds # to # Fire Damage to Spells and Attacks"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 25,
+                    "min": 25,
+                    "max": 37.5
+                  }
+                },
+                "contributes": {
+                  "value": 25,
+                  "min": 25,
+                  "max": 37.5
+                }
+              }
+            ],
+            "roll": {
+              "value": 25,
+              "min": 25,
+              "default": {
+                "min": 25,
+                "max": 27
+              },
+              "bounds": {
+                "min": 25,
+                "max": 38
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0
+            },
+            "disabled": false
+          },
+          {
+            "tradeId": [
+              "explicit.stat_2231156303"
+            ],
+            "statRef": "#% increased Lightning Damage",
+            "text": "#% increased Lightning Damage",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": [
+                      "Damage",
+                      "Elemental",
+                      "Lightning"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% increased Lightning Damage",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Lightning Damage"
+                          },
+                          {
+                            "string": "#% reduced Lightning Damage",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "pseudo": [
+                              "pseudo.pseudo_increased_lightning_damage"
+                            ],
+                            "explicit": [
+                              "explicit.stat_2231156303"
+                            ],
+                            "implicit": [
+                              "implicit.stat_2231156303"
+                            ],
+                            "fractured": [
+                              "fractured.stat_2231156303"
+                            ],
+                            "enchant": [
+                              "enchant.stat_2231156303"
+                            ],
+                            "crafted": [
+                              "crafted.stat_2231156303"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Lightning Damage"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 28,
+                        "min": 25,
+                        "max": 30
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% increased Lightning Damage",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% increased Lightning Damage"
+                      },
+                      {
+                        "string": "#% reduced Lightning Damage",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "pseudo": [
+                          "pseudo.pseudo_increased_lightning_damage"
+                        ],
+                        "explicit": [
+                          "explicit.stat_2231156303"
+                        ],
+                        "implicit": [
+                          "implicit.stat_2231156303"
+                        ],
+                        "fractured": [
+                          "fractured.stat_2231156303"
+                        ],
+                        "enchant": [
+                          "enchant.stat_2231156303"
+                        ],
+                        "crafted": [
+                          "crafted.stat_2231156303"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% increased Lightning Damage"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 28,
+                    "min": 25,
+                    "max": 30
+                  }
+                },
+                "contributes": {
+                  "value": 28,
+                  "min": 25,
+                  "max": 30
+                }
+              }
+            ],
+            "roll": {
+              "value": 28,
+              "min": 27,
+              "default": {
+                "min": 27,
+                "max": 29
+              },
+              "bounds": {
+                "min": 25,
+                "max": 30
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.6
+            },
+            "disabled": false
+          },
+          {
+            "tradeId": [
+              "explicit.stat_1050105434"
+            ],
+            "statRef": "+# to maximum Mana",
+            "text": "# to maximum Mana",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": [
+                      "Mana"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "+# to maximum Mana",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "# to maximum Mana"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_1050105434"
+                            ],
+                            "implicit": [
+                              "implicit.stat_1050105434"
+                            ],
+                            "fractured": [
+                              "fractured.stat_1050105434"
+                            ],
+                            "crafted": [
+                              "crafted.stat_1050105434"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "# to maximum Mana"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 37,
+                        "min": 30,
+                        "max": 40
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "+# to maximum Mana",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "# to maximum Mana"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_1050105434"
+                        ],
+                        "implicit": [
+                          "implicit.stat_1050105434"
+                        ],
+                        "fractured": [
+                          "fractured.stat_1050105434"
+                        ],
+                        "crafted": [
+                          "crafted.stat_1050105434"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "# to maximum Mana"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 37,
+                    "min": 30,
+                    "max": 40
+                  }
+                },
+                "contributes": {
+                  "value": 37,
+                  "min": 30,
+                  "max": 40
+                }
+              }
+            ],
+            "roll": {
+              "value": 37,
+              "min": 36,
+              "default": {
+                "min": 36,
+                "max": 38
+              },
+              "bounds": {
+                "min": 30,
+                "max": 40
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.7
+            },
+            "disabled": false
+          }
+        ]
+      }
+    ]
+  },
+  "tradeMode": "trade",
+  "tradeQuery": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "and",
+          "filters": [
+            {
+              "id": "implicit.stat_3441501978",
+              "value": {
+                "min": 12
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3462132936",
+              "value": {},
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2638352064",
+              "value": {},
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3964634628",
+              "value": {
+                "min": 25
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2231156303",
+              "value": {
+                "min": 27
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1050105434",
+              "value": {
+                "min": 36
+              },
+              "disabled": false
+            }
+          ]
+        }
+      ],
+      "filters": {
+        "misc_filters": {
+          "filters": {
+            "corrupted": {
+              "option": "false"
+            },
+            "foulborn_item": {
+              "option": "false"
+            },
+            "vestigial": {
+              "option": "false"
+            },
+            "quality": {
+              "max": 0
+            }
+          }
+        }
+      },
+      "name": "Berek's Respite",
+      "type": "Two-Stone Ring"
+    },
+    "sort": {
+      "price": "asc"
+    }
+  }
+}

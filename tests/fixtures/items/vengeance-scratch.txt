@@ -1,0 +1,35 @@
+Item Class: Wands
+Rarity: Rare
+Vengeance Scratch
+Convoking Wand
+--------
+Wand
+Quality: +20% (augmented)
+Physical Damage: 34-62 (augmented)
+Critical Strike Chance: 8.00%
+Attacks per Second: 1.50
+--------
+Requirements:
+Level: 72
+Dex: 72 (unmet)
+Int: 242
+--------
+Sockets: W-B-W 
+--------
+Item Level: 83
+--------
+{ Implicit Modifier — Damage, Minion }
+Minions deal 30(26-30)% increased Damage
+--------
+{ Prefix Modifier "Frozen" (Tier: 4) — Damage, Elemental, Cold, Caster }
+Adds 28(24-31) to 49(47-54) Cold Damage to Spells
+{ Prefix Modifier "Princess's" (Tier: 3) — Damage, Minion }
+Minions deal 73(70-84)% increased Damage
+{ Master Crafted Prefix Modifier "Upgraded" — Gem }
++8(7-8)% to Quality of Socketed Gems
+{ Suffix Modifier "of Destiny" (Tier: 1) — Minion, Critical }
+Minions have 101(100-109)% increased Critical Strike Chance
+{ Suffix Modifier "of Provocation" (Tier: 2) — Attack, Caster, Speed, Minion }
+Minions have 21(20-22)% increased Attack and Cast Speed
+{ Suffix Modifier "of Euphoria" (Tier: 2) — Mana }
+55(50-59)% increased Mana Regeneration Rate

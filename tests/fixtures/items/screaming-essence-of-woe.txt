@@ -1,0 +1,22 @@
+Item Class: Stackable Currency
+Rarity: Currency
+Screaming Essence of Woe
+--------
+Stack Size: 1/10
+--------
+Upgrades a normal item to rare or reforges a rare item, guaranteeing one property
+
+Quiver: (31-36)% increased Damage with Bow Skills
+One Handed Weapon: (50-66)% increased Spell Damage
+Two Handed Weapon: (88-116)% increased Spell Damage
+
+Body Armour: (50-61) to maximum Energy Shield
+Helmet: (39-45) to maximum Energy Shield
+Shield: (50-59) to maximum Energy Shield
+Other Armour: (27-32) to maximum Energy Shield
+
+Amulet: (14-16)% increased maximum Energy Shield
+Ring: (27-31) to maximum Energy Shield
+Belt: (27-31) to maximum Energy Shield
+--------
+Right click this item then left click a normal or rare item to apply it.

@@ -1,0 +1,1671 @@
+{
+  "parsed": {
+    "ok": {
+      "rarity": "Rare",
+      "category": "Map",
+      "name": "Secluded Choice",
+      "baseType": "Map",
+      "isUnidentified": false,
+      "newMods": [
+        {
+          "info": {
+            "type": "implicit",
+            "tags": []
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Area is influenced by The Elder",
+                "better": 0,
+                "matchers": [
+                  {
+                    "string": "Area is influenced by The Elder"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "implicit": [
+                      "implicit.stat_1792283443|2"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Area is influenced by The Elder"
+              }
+            },
+            {
+              "stat": {
+                "ref": "Map is occupied by The Enslaver",
+                "better": 0,
+                "matchers": [
+                  {
+                    "string": "Map is occupied by The Enslaver"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "implicit": [
+                      "implicit.stat_3624393862|1"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Map is occupied by The Enslaver"
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "prefix",
+            "name": "Multifarious",
+            "tier": 1,
+            "tags": []
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Area has increased monster variety",
+                "better": 1,
+                "fromAreaMods": "yes",
+                "matchers": [
+                  {
+                    "string": "Area has increased monster variety"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_3561450806"
+                    ],
+                    "fractured": [
+                      "fractured.stat_3561450806"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Area has increased monster variety"
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "prefix",
+            "name": "Burning",
+            "tier": 1,
+            "tags": [
+              "Damage",
+              "Physical",
+              "Elemental",
+              "Fire"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Monsters deal #% extra Physical Damage as Fire",
+                "better": 1,
+                "fromAreaMods": "yes",
+                "matchers": [
+                  {
+                    "string": "Monsters deal #% extra Physical Damage as Fire"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_1497673356"
+                    ],
+                    "fractured": [
+                      "fractured.stat_1497673356"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Monsters deal #% extra Physical Damage as Fire"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 108,
+                "min": 90,
+                "max": 110
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "suffix",
+            "name": "of Power",
+            "tier": 1,
+            "tags": []
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Monsters have #% chance to gain a Power Charge on Hit",
+                "better": 1,
+                "fromAreaMods": "yes",
+                "matchers": [
+                  {
+                    "string": "Monsters have #% chance to gain a Power Charge on Hit"
+                  },
+                  {
+                    "string": "Monsters gain a Power Charge on Hit",
+                    "value": 100
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_406353061"
+                    ],
+                    "fractured": [
+                      "fractured.stat_406353061"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Monsters gain a Power Charge on Hit",
+                "value": 100
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 100,
+                "min": 100,
+                "max": 100
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "suffix",
+            "name": "of Bloodlines",
+            "tier": 1,
+            "tags": []
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% increased Magic Monsters",
+                "better": 1,
+                "fromAreaMods": "yes",
+                "matchers": [
+                  {
+                    "string": "#% increased Magic Monsters"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_1821565133"
+                    ],
+                    "fractured": [
+                      "fractured.stat_1821565133"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% increased Magic Monsters"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 27,
+                "min": 20,
+                "max": 30
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "suffix",
+            "name": "of Smothering",
+            "tier": 1,
+            "tags": [
+              "Life",
+              "Defences",
+              "Energy Shield"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Players have #% less Recovery Rate of Life and Energy Shield",
+                "better": -1,
+                "fromAreaMods": "yes",
+                "matchers": [
+                  {
+                    "string": "Players have #% more Recovery Rate of Life and Energy Shield"
+                  },
+                  {
+                    "string": "Players have #% less Recovery Rate of Life and Energy Shield",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_4181072906"
+                    ],
+                    "fractured": [
+                      "fractured.stat_4181072906"
+                    ]
+                  },
+                  "inverted": true
+                }
+              },
+              "translation": {
+                "string": "Players have #% less Recovery Rate of Life and Energy Shield",
+                "negate": true
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": -60,
+                "min": -60,
+                "max": -60
+              }
+            }
+          ]
+        }
+      ],
+      "statsByType": [
+        {
+          "stat": {
+            "ref": "Area is influenced by The Elder",
+            "better": 0,
+            "matchers": [
+              {
+                "string": "Area is influenced by The Elder"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "implicit": [
+                  "implicit.stat_1792283443|2"
+                ]
+              }
+            }
+          },
+          "type": "implicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "implicit",
+                  "tags": []
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Area is influenced by The Elder",
+                      "better": 0,
+                      "matchers": [
+                        {
+                          "string": "Area is influenced by The Elder"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "implicit": [
+                            "implicit.stat_1792283443|2"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Area is influenced by The Elder"
+                    }
+                  },
+                  {
+                    "stat": {
+                      "ref": "Map is occupied by The Enslaver",
+                      "better": 0,
+                      "matchers": [
+                        {
+                          "string": "Map is occupied by The Enslaver"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "implicit": [
+                            "implicit.stat_3624393862|1"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Map is occupied by The Enslaver"
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Area is influenced by The Elder",
+                  "better": 0,
+                  "matchers": [
+                    {
+                      "string": "Area is influenced by The Elder"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "implicit": [
+                        "implicit.stat_1792283443|2"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Area is influenced by The Elder"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Map is occupied by The Enslaver",
+            "better": 0,
+            "matchers": [
+              {
+                "string": "Map is occupied by The Enslaver"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "implicit": [
+                  "implicit.stat_3624393862|1"
+                ]
+              }
+            }
+          },
+          "type": "implicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "implicit",
+                  "tags": []
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Area is influenced by The Elder",
+                      "better": 0,
+                      "matchers": [
+                        {
+                          "string": "Area is influenced by The Elder"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "implicit": [
+                            "implicit.stat_1792283443|2"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Area is influenced by The Elder"
+                    }
+                  },
+                  {
+                    "stat": {
+                      "ref": "Map is occupied by The Enslaver",
+                      "better": 0,
+                      "matchers": [
+                        {
+                          "string": "Map is occupied by The Enslaver"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "implicit": [
+                            "implicit.stat_3624393862|1"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Map is occupied by The Enslaver"
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Map is occupied by The Enslaver",
+                  "better": 0,
+                  "matchers": [
+                    {
+                      "string": "Map is occupied by The Enslaver"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "implicit": [
+                        "implicit.stat_3624393862|1"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Map is occupied by The Enslaver"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Area has increased monster variety",
+            "better": 1,
+            "fromAreaMods": "yes",
+            "matchers": [
+              {
+                "string": "Area has increased monster variety"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_3561450806"
+                ],
+                "fractured": [
+                  "fractured.stat_3561450806"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "prefix",
+                  "name": "Multifarious",
+                  "tier": 1,
+                  "tags": []
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Area has increased monster variety",
+                      "better": 1,
+                      "fromAreaMods": "yes",
+                      "matchers": [
+                        {
+                          "string": "Area has increased monster variety"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_3561450806"
+                          ],
+                          "fractured": [
+                            "fractured.stat_3561450806"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Area has increased monster variety"
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Area has increased monster variety",
+                  "better": 1,
+                  "fromAreaMods": "yes",
+                  "matchers": [
+                    {
+                      "string": "Area has increased monster variety"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_3561450806"
+                      ],
+                      "fractured": [
+                        "fractured.stat_3561450806"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Area has increased monster variety"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Monsters deal #% extra Physical Damage as Fire",
+            "better": 1,
+            "fromAreaMods": "yes",
+            "matchers": [
+              {
+                "string": "Monsters deal #% extra Physical Damage as Fire"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_1497673356"
+                ],
+                "fractured": [
+                  "fractured.stat_1497673356"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "prefix",
+                  "name": "Burning",
+                  "tier": 1,
+                  "tags": [
+                    "Damage",
+                    "Physical",
+                    "Elemental",
+                    "Fire"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Monsters deal #% extra Physical Damage as Fire",
+                      "better": 1,
+                      "fromAreaMods": "yes",
+                      "matchers": [
+                        {
+                          "string": "Monsters deal #% extra Physical Damage as Fire"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_1497673356"
+                          ],
+                          "fractured": [
+                            "fractured.stat_1497673356"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Monsters deal #% extra Physical Damage as Fire"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 108,
+                      "min": 90,
+                      "max": 110
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Monsters deal #% extra Physical Damage as Fire",
+                  "better": 1,
+                  "fromAreaMods": "yes",
+                  "matchers": [
+                    {
+                      "string": "Monsters deal #% extra Physical Damage as Fire"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_1497673356"
+                      ],
+                      "fractured": [
+                        "fractured.stat_1497673356"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Monsters deal #% extra Physical Damage as Fire"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 108,
+                  "min": 90,
+                  "max": 110
+                }
+              },
+              "contributes": {
+                "value": 108,
+                "min": 90,
+                "max": 110
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Monsters have #% chance to gain a Power Charge on Hit",
+            "better": 1,
+            "fromAreaMods": "yes",
+            "matchers": [
+              {
+                "string": "Monsters have #% chance to gain a Power Charge on Hit"
+              },
+              {
+                "string": "Monsters gain a Power Charge on Hit",
+                "value": 100
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_406353061"
+                ],
+                "fractured": [
+                  "fractured.stat_406353061"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "suffix",
+                  "name": "of Power",
+                  "tier": 1,
+                  "tags": []
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Monsters have #% chance to gain a Power Charge on Hit",
+                      "better": 1,
+                      "fromAreaMods": "yes",
+                      "matchers": [
+                        {
+                          "string": "Monsters have #% chance to gain a Power Charge on Hit"
+                        },
+                        {
+                          "string": "Monsters gain a Power Charge on Hit",
+                          "value": 100
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_406353061"
+                          ],
+                          "fractured": [
+                            "fractured.stat_406353061"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Monsters gain a Power Charge on Hit",
+                      "value": 100
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 100,
+                      "min": 100,
+                      "max": 100
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Monsters have #% chance to gain a Power Charge on Hit",
+                  "better": 1,
+                  "fromAreaMods": "yes",
+                  "matchers": [
+                    {
+                      "string": "Monsters have #% chance to gain a Power Charge on Hit"
+                    },
+                    {
+                      "string": "Monsters gain a Power Charge on Hit",
+                      "value": 100
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_406353061"
+                      ],
+                      "fractured": [
+                        "fractured.stat_406353061"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Monsters gain a Power Charge on Hit",
+                  "value": 100
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 100,
+                  "min": 100,
+                  "max": 100
+                }
+              },
+              "contributes": {
+                "value": 100,
+                "min": 100,
+                "max": 100
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "#% increased Magic Monsters",
+            "better": 1,
+            "fromAreaMods": "yes",
+            "matchers": [
+              {
+                "string": "#% increased Magic Monsters"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_1821565133"
+                ],
+                "fractured": [
+                  "fractured.stat_1821565133"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "suffix",
+                  "name": "of Bloodlines",
+                  "tier": 1,
+                  "tags": []
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% increased Magic Monsters",
+                      "better": 1,
+                      "fromAreaMods": "yes",
+                      "matchers": [
+                        {
+                          "string": "#% increased Magic Monsters"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_1821565133"
+                          ],
+                          "fractured": [
+                            "fractured.stat_1821565133"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased Magic Monsters"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 27,
+                      "min": 20,
+                      "max": 30
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% increased Magic Monsters",
+                  "better": 1,
+                  "fromAreaMods": "yes",
+                  "matchers": [
+                    {
+                      "string": "#% increased Magic Monsters"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_1821565133"
+                      ],
+                      "fractured": [
+                        "fractured.stat_1821565133"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% increased Magic Monsters"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 27,
+                  "min": 20,
+                  "max": 30
+                }
+              },
+              "contributes": {
+                "value": 27,
+                "min": 20,
+                "max": 30
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Players have #% less Recovery Rate of Life and Energy Shield",
+            "better": -1,
+            "fromAreaMods": "yes",
+            "matchers": [
+              {
+                "string": "Players have #% more Recovery Rate of Life and Energy Shield"
+              },
+              {
+                "string": "Players have #% less Recovery Rate of Life and Energy Shield",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_4181072906"
+                ],
+                "fractured": [
+                  "fractured.stat_4181072906"
+                ]
+              },
+              "inverted": true
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "suffix",
+                  "name": "of Smothering",
+                  "tier": 1,
+                  "tags": [
+                    "Life",
+                    "Defences",
+                    "Energy Shield"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Players have #% less Recovery Rate of Life and Energy Shield",
+                      "better": -1,
+                      "fromAreaMods": "yes",
+                      "matchers": [
+                        {
+                          "string": "Players have #% more Recovery Rate of Life and Energy Shield"
+                        },
+                        {
+                          "string": "Players have #% less Recovery Rate of Life and Energy Shield",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_4181072906"
+                          ],
+                          "fractured": [
+                            "fractured.stat_4181072906"
+                          ]
+                        },
+                        "inverted": true
+                      }
+                    },
+                    "translation": {
+                      "string": "Players have #% less Recovery Rate of Life and Energy Shield",
+                      "negate": true
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": -60,
+                      "min": -60,
+                      "max": -60
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Players have #% less Recovery Rate of Life and Energy Shield",
+                  "better": -1,
+                  "fromAreaMods": "yes",
+                  "matchers": [
+                    {
+                      "string": "Players have #% more Recovery Rate of Life and Energy Shield"
+                    },
+                    {
+                      "string": "Players have #% less Recovery Rate of Life and Energy Shield",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_4181072906"
+                      ],
+                      "fractured": [
+                        "fractured.stat_4181072906"
+                      ]
+                    },
+                    "inverted": true
+                  }
+                },
+                "translation": {
+                  "string": "Players have #% less Recovery Rate of Life and Energy Shield",
+                  "negate": true
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": -60,
+                  "min": -60,
+                  "max": -60
+                }
+              },
+              "contributes": {
+                "value": -60,
+                "min": -60,
+                "max": -60
+              }
+            }
+          ]
+        }
+      ],
+      "unknownModifiers": [],
+      "influences": [],
+      "info": {
+        "name": "Map",
+        "refName": "Map",
+        "namespace": "ITEM",
+        "craftable": {
+          "category": "Map"
+        },
+        "icon": "/images/maps/normal.png",
+        "area": {}
+      },
+      "infoVariants": [
+        {
+          "name": "Map",
+          "refName": "Map",
+          "namespace": "ITEM",
+          "craftable": {
+            "category": "Map"
+          },
+          "icon": "/images/maps/normal.png",
+          "area": {}
+        }
+      ],
+      "rawText": "Item Class: Maps\nRarity: Rare\nSecluded Choice\nMap (Tier 16)\n--------\nAtlas Drops: +65% (augmented)\nItem Rarity: +38% (augmented)\nMonster Pack Size: +25% (augmented)\n--------\nItem Level: 83\n--------\nMonster Level: 83\n--------\n{ Implicit Modifier }\nArea is influenced by The Elder — Unscalable Value\nMap is occupied by The Enslaver(...) — Unscalable Value\n--------\n{ Prefix Modifier \"Multifarious\" (Tier: 1) }\nArea has increased monster variety — Unscalable Value\n{ Prefix Modifier \"Burning\" (Tier: 1) — Damage, Physical, Elemental, Fire }\nMonsters deal 108(90-110)% extra Physical Damage as Fire\n{ Suffix Modifier \"of Power\" (Tier: 1) }\nMonsters gain a Power Charge on Hit\n{ Suffix Modifier \"of Bloodlines\" (Tier: 1) }\n27(20-30)% increased Magic Monsters\n{ Suffix Modifier \"of Smothering\" (Tier: 1) — Life, Defences, Energy Shield }\nPlayers have 60% less Recovery Rate of Life and Energy Shield\n--------\nTravel to a Map of this tier or lower by using this in a personal Map Device. Maps can only be used once. \n",
+      "mapTier": 16,
+      "itemLevel": 83,
+      "areaAtlasDrops": 65,
+      "areaItemRarity": 38,
+      "areaPackSize": 25
+    }
+  },
+  "presets": {
+    "active": "filters.preset_pseudo",
+    "presets": [
+      {
+        "id": "filters.preset_pseudo",
+        "filters": {
+          "searchExact": {
+            "baseType": "Map",
+            "baseTypeTrade": "Map",
+            "discriminatorTrade": "map"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": "chaos_divine",
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": true
+          },
+          "mapBlighted": {
+            "value": false
+          },
+          "mapTier": {
+            "value": 16,
+            "disabled": false
+          },
+          "corrupted": {
+            "value": false,
+            "twice": false,
+            "exact": false
+          },
+          "rarity": {
+            "value": "nonunique",
+            "disabled": false
+          },
+          "mirrored": {
+            "disabled": true,
+            "hidden": true
+          },
+          "split": {
+            "disabled": true,
+            "hidden": true
+          },
+          "fractured": {
+            "value": false
+          }
+        },
+        "stats": [
+          {
+            "tradeId": [
+              "item.map_atlas_drops"
+            ],
+            "statRef": "Atlas Drops: +#%",
+            "text": "Atlas Drops: +#%",
+            "tag": "property",
+            "sources": [],
+            "roll": {
+              "value": 65,
+              "min": 58,
+              "default": {
+                "min": 58,
+                "max": 72
+              },
+              "bounds": {
+                "min": 0,
+                "max": 9007199254740991
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 7.216449660063519e-15
+            },
+            "disabled": false
+          },
+          {
+            "tradeId": [
+              "item.map_item_rarity"
+            ],
+            "statRef": "Item Rarity: +#%",
+            "text": "Item Rarity: +#%",
+            "tag": "property",
+            "sources": [],
+            "roll": {
+              "value": 38,
+              "min": 34,
+              "default": {
+                "min": 34,
+                "max": 42
+              },
+              "bounds": {
+                "min": 0,
+                "max": 9007199254740991
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 4.218847493575596e-15
+            },
+            "disabled": false
+          },
+          {
+            "tradeId": [
+              "item.map_pack_size"
+            ],
+            "statRef": "Monster Pack Size: +#%",
+            "text": "Monster Pack Size: +#%",
+            "tag": "property",
+            "sources": [],
+            "roll": {
+              "value": 25,
+              "min": 22,
+              "default": {
+                "min": 22,
+                "max": 28
+              },
+              "bounds": {
+                "min": 0,
+                "max": 9007199254740991
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 2.7755575615628917e-15
+            },
+            "disabled": false
+          },
+          {
+            "tradeId": [
+              "implicit.stat_1792283443|2"
+            ],
+            "statRef": "Area is influenced by The Elder",
+            "text": "Area is influenced by The Elder",
+            "tag": "variant",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "implicit",
+                    "tags": []
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Area is influenced by The Elder",
+                        "better": 0,
+                        "matchers": [
+                          {
+                            "string": "Area is influenced by The Elder"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "implicit": [
+                              "implicit.stat_1792283443|2"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Area is influenced by The Elder"
+                      }
+                    },
+                    {
+                      "stat": {
+                        "ref": "Map is occupied by The Enslaver",
+                        "better": 0,
+                        "matchers": [
+                          {
+                            "string": "Map is occupied by The Enslaver"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "implicit": [
+                              "implicit.stat_3624393862|1"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Map is occupied by The Enslaver"
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Area is influenced by The Elder",
+                    "better": 0,
+                    "matchers": [
+                      {
+                        "string": "Area is influenced by The Elder"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "implicit": [
+                          "implicit.stat_1792283443|2"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Area is influenced by The Elder"
+                  }
+                }
+              }
+            ],
+            "disabled": false
+          },
+          {
+            "tradeId": [
+              "implicit.stat_3624393862|1"
+            ],
+            "statRef": "Map is occupied by The Enslaver",
+            "text": "Map is occupied by The Enslaver",
+            "tag": "variant",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "implicit",
+                    "tags": []
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Area is influenced by The Elder",
+                        "better": 0,
+                        "matchers": [
+                          {
+                            "string": "Area is influenced by The Elder"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "implicit": [
+                              "implicit.stat_1792283443|2"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Area is influenced by The Elder"
+                      }
+                    },
+                    {
+                      "stat": {
+                        "ref": "Map is occupied by The Enslaver",
+                        "better": 0,
+                        "matchers": [
+                          {
+                            "string": "Map is occupied by The Enslaver"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "implicit": [
+                              "implicit.stat_3624393862|1"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Map is occupied by The Enslaver"
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Map is occupied by The Enslaver",
+                    "better": 0,
+                    "matchers": [
+                      {
+                        "string": "Map is occupied by The Enslaver"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "implicit": [
+                          "implicit.stat_3624393862|1"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Map is occupied by The Enslaver"
+                  }
+                }
+              }
+            ],
+            "disabled": false
+          }
+        ]
+      },
+      {
+        "id": "filters.preset_bulk",
+        "filters": {
+          "searchExact": {
+            "baseType": "Map",
+            "baseTypeTrade": "Map",
+            "discriminatorTrade": "map"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": "chaos_divine",
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": true
+          },
+          "mapBlighted": {
+            "value": false
+          },
+          "mapTier": {
+            "value": 16,
+            "disabled": false
+          },
+          "corrupted": {
+            "value": false,
+            "twice": false,
+            "exact": false
+          },
+          "rarity": {
+            "value": "nonunique",
+            "disabled": false
+          },
+          "mirrored": {
+            "disabled": true,
+            "hidden": true
+          },
+          "split": {
+            "disabled": true,
+            "hidden": true
+          },
+          "fractured": {
+            "value": false
+          }
+        },
+        "stats": [
+          {
+            "tradeId": [
+              "implicit.stat_1792283443|2"
+            ],
+            "statRef": "Area is influenced by The Elder",
+            "text": "Area is influenced by The Elder",
+            "tag": "variant",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "implicit",
+                    "tags": []
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Area is influenced by The Elder",
+                        "better": 0,
+                        "matchers": [
+                          {
+                            "string": "Area is influenced by The Elder"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "implicit": [
+                              "implicit.stat_1792283443|2"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Area is influenced by The Elder"
+                      }
+                    },
+                    {
+                      "stat": {
+                        "ref": "Map is occupied by The Enslaver",
+                        "better": 0,
+                        "matchers": [
+                          {
+                            "string": "Map is occupied by The Enslaver"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "implicit": [
+                              "implicit.stat_3624393862|1"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Map is occupied by The Enslaver"
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Area is influenced by The Elder",
+                    "better": 0,
+                    "matchers": [
+                      {
+                        "string": "Area is influenced by The Elder"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "implicit": [
+                          "implicit.stat_1792283443|2"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Area is influenced by The Elder"
+                  }
+                }
+              }
+            ],
+            "disabled": false
+          },
+          {
+            "tradeId": [
+              "implicit.stat_3624393862|1"
+            ],
+            "statRef": "Map is occupied by The Enslaver",
+            "text": "Map is occupied by The Enslaver",
+            "tag": "variant",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "implicit",
+                    "tags": []
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Area is influenced by The Elder",
+                        "better": 0,
+                        "matchers": [
+                          {
+                            "string": "Area is influenced by The Elder"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "implicit": [
+                              "implicit.stat_1792283443|2"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Area is influenced by The Elder"
+                      }
+                    },
+                    {
+                      "stat": {
+                        "ref": "Map is occupied by The Enslaver",
+                        "better": 0,
+                        "matchers": [
+                          {
+                            "string": "Map is occupied by The Enslaver"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "implicit": [
+                              "implicit.stat_3624393862|1"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Map is occupied by The Enslaver"
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Map is occupied by The Enslaver",
+                    "better": 0,
+                    "matchers": [
+                      {
+                        "string": "Map is occupied by The Enslaver"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "implicit": [
+                          "implicit.stat_3624393862|1"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Map is occupied by The Enslaver"
+                  }
+                }
+              }
+            ],
+            "disabled": false
+          }
+        ]
+      }
+    ]
+  },
+  "tradeMode": "trade",
+  "tradeQuery": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "and",
+          "filters": [
+            {
+              "id": "implicit.stat_1792283443|2",
+              "value": {},
+              "disabled": false
+            },
+            {
+              "id": "implicit.stat_3624393862|1",
+              "value": {},
+              "disabled": false
+            }
+          ]
+        }
+      ],
+      "filters": {
+        "trade_filters": {
+          "filters": {
+            "price": {
+              "option": "chaos_divine"
+            },
+            "collapse": {
+              "option": "true"
+            }
+          }
+        },
+        "type_filters": {
+          "filters": {
+            "rarity": {
+              "option": "nonunique"
+            }
+          }
+        },
+        "misc_filters": {
+          "filters": {
+            "corrupted": {
+              "option": "false"
+            },
+            "fractured_item": {
+              "option": "false"
+            },
+            "split": {
+              "option": "false"
+            },
+            "mirrored": {
+              "option": "false"
+            }
+          }
+        },
+        "map_filters": {
+          "filters": {
+            "map_tier": {
+              "min": 16,
+              "max": 16
+            },
+            "map_blighted": {
+              "option": "false"
+            },
+            "map_uberblighted": {
+              "option": "false"
+            },
+            "map_bonus": {
+              "min": 58
+            },
+            "map_iir": {
+              "min": 34
+            },
+            "map_packsize": {
+              "min": 22
+            }
+          }
+        }
+      },
+      "type": {
+        "discriminator": "map",
+        "option": "Map"
+      }
+    },
+    "sort": {
+      "price": "asc"
+    }
+  }
+}

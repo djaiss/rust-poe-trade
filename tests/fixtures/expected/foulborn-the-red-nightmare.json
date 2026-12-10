@@ -1,0 +1,626 @@
+{
+  "parsed": {
+    "ok": {
+      "rarity": "Unique",
+      "category": "Jewel",
+      "name": "The Red Nightmare",
+      "baseType": "Crimson Jewel",
+      "isUnidentified": false,
+      "newMods": [
+        {
+          "info": {
+            "type": "explicit",
+            "tags": []
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Passives granting Fire Resistance or all Elemental Resistances in Radius\nalso grant Chance to Block Attack Damage at #% of its value",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "Passives granting Fire Resistance or all Elemental Resistances in Radius\nalso grant Chance to Block Attack Damage at #% of its value"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_3931143552"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Passives granting Fire Resistance or all Elemental Resistances in Radius\nalso grant Chance to Block Attack Damage at #% of its value"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 50,
+                "min": 50,
+                "max": 50
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "mechanic": "foulborn",
+            "tags": [
+              "Elemental",
+              "Fire"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Fire Damage with Hits is Lucky if you've Blocked an Attack Recently",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "Fire Damage with Hits is Unlucky if you've Blocked an Attack Recently",
+                    "value": -1
+                  },
+                  {
+                    "string": "Fire Damage with Hits is Lucky if you've Blocked an Attack Recently",
+                    "value": 1
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_3601177816"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Fire Damage with Hits is Lucky if you've Blocked an Attack Recently",
+                "value": 1
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 1,
+                "min": 1,
+                "max": 1
+              }
+            }
+          ]
+        }
+      ],
+      "statsByType": [
+        {
+          "stat": {
+            "ref": "Passives granting Fire Resistance or all Elemental Resistances in Radius\nalso grant Chance to Block Attack Damage at #% of its value",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "Passives granting Fire Resistance or all Elemental Resistances in Radius\nalso grant Chance to Block Attack Damage at #% of its value"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_3931143552"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": []
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Passives granting Fire Resistance or all Elemental Resistances in Radius\nalso grant Chance to Block Attack Damage at #% of its value",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "Passives granting Fire Resistance or all Elemental Resistances in Radius\nalso grant Chance to Block Attack Damage at #% of its value"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_3931143552"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Passives granting Fire Resistance or all Elemental Resistances in Radius\nalso grant Chance to Block Attack Damage at #% of its value"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 50,
+                      "min": 50,
+                      "max": 50
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Passives granting Fire Resistance or all Elemental Resistances in Radius\nalso grant Chance to Block Attack Damage at #% of its value",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "Passives granting Fire Resistance or all Elemental Resistances in Radius\nalso grant Chance to Block Attack Damage at #% of its value"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_3931143552"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Passives granting Fire Resistance or all Elemental Resistances in Radius\nalso grant Chance to Block Attack Damage at #% of its value"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 50,
+                  "min": 50,
+                  "max": 50
+                }
+              },
+              "contributes": {
+                "value": 50,
+                "min": 50,
+                "max": 50
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Fire Damage with Hits is Lucky if you've Blocked an Attack Recently",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "Fire Damage with Hits is Unlucky if you've Blocked an Attack Recently",
+                "value": -1
+              },
+              {
+                "string": "Fire Damage with Hits is Lucky if you've Blocked an Attack Recently",
+                "value": 1
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_3601177816"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "mechanic": "foulborn",
+                  "tags": [
+                    "Elemental",
+                    "Fire"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Fire Damage with Hits is Lucky if you've Blocked an Attack Recently",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "Fire Damage with Hits is Unlucky if you've Blocked an Attack Recently",
+                          "value": -1
+                        },
+                        {
+                          "string": "Fire Damage with Hits is Lucky if you've Blocked an Attack Recently",
+                          "value": 1
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_3601177816"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Fire Damage with Hits is Lucky if you've Blocked an Attack Recently",
+                      "value": 1
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 1,
+                      "min": 1,
+                      "max": 1
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Fire Damage with Hits is Lucky if you've Blocked an Attack Recently",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "Fire Damage with Hits is Unlucky if you've Blocked an Attack Recently",
+                      "value": -1
+                    },
+                    {
+                      "string": "Fire Damage with Hits is Lucky if you've Blocked an Attack Recently",
+                      "value": 1
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_3601177816"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Fire Damage with Hits is Lucky if you've Blocked an Attack Recently",
+                  "value": 1
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 1,
+                  "min": 1,
+                  "max": 1
+                }
+              },
+              "contributes": {
+                "value": 1,
+                "min": 1,
+                "max": 1
+              }
+            }
+          ]
+        }
+      ],
+      "unknownModifiers": [],
+      "influences": [],
+      "info": {
+        "name": "The Red Nightmare",
+        "refName": "The Red Nightmare",
+        "namespace": "UNIQUE",
+        "unique": {
+          "base": "Crimson Jewel",
+          "disenchantValue": 21.92
+        },
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1RoZVJlZERyZWFtVXBncmFkZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/69a20aa6e0/TheRedDreamUpgrade.png"
+      },
+      "infoVariants": [
+        {
+          "name": "The Red Nightmare",
+          "refName": "The Red Nightmare",
+          "namespace": "UNIQUE",
+          "unique": {
+            "base": "Crimson Jewel",
+            "disenchantValue": 21.92
+          },
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1RoZVJlZERyZWFtVXBncmFkZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/69a20aa6e0/TheRedDreamUpgrade.png"
+        }
+      ],
+      "rawText": "Item Class: Jewels\nRarity: Unique\nFoulborn The Red Nightmare\nCrimson Jewel\n--------\nLimited to: 1\nRadius: Large\n--------\nItem Level: 83\n--------\n{ Unique Modifier }\nPassives granting Fire Resistance or all Elemental Resistances in Radius\nalso grant Chance to Block Attack Damage at 50% of its value\n{ Foulborn Unique Modifier — Elemental, Fire }\nFire Damage with Hits is Lucky if you've Blocked an Attack Recently\n(Recently refers to the past 4 seconds)\n--------\nWe coagulate; a crimson shell\nthat suffocates the unworthy.\n--------\nPlace into an allocated Jewel Socket on the Passive Skill Tree. Right click to remove from the Socket.\n--------\nCorrupted\n",
+      "isFoulborn": true,
+      "itemLevel": 83,
+      "isCorrupted": {},
+      "uniqueBase": {
+        "name": "Crimson Jewel",
+        "refName": "Crimson Jewel",
+        "namespace": "ITEM",
+        "craftable": {
+          "category": "Jewel"
+        },
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL2Jhc2ljc3RyIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/8129ab1f4d/basicstr.png"
+      },
+      "dustEquivalent": 52060
+    }
+  },
+  "presets": {
+    "active": "filters.preset_pseudo",
+    "presets": [
+      {
+        "id": "filters.preset_pseudo",
+        "filters": {
+          "searchExact": {
+            "name": "The Red Nightmare",
+            "nameTrade": "The Red Nightmare",
+            "baseTypeTrade": "Crimson Jewel"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": null,
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": false
+          },
+          "corrupted": {
+            "value": true,
+            "twice": false,
+            "exact": false
+          },
+          "foulborn": {
+            "value": true
+          },
+          "vestigial": {
+            "value": false
+          }
+        },
+        "stats": [
+          {
+            "tradeId": [
+              "explicit.stat_3931143552"
+            ],
+            "statRef": "Passives granting Fire Resistance or all Elemental Resistances in Radius\nalso grant Chance to Block Attack Damage at #% of its value",
+            "text": "Passives granting Fire Resistance or all Elemental Resistances in Radius\nalso grant Chance to Block Attack Damage at #% of its value",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": []
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Passives granting Fire Resistance or all Elemental Resistances in Radius\nalso grant Chance to Block Attack Damage at #% of its value",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "Passives granting Fire Resistance or all Elemental Resistances in Radius\nalso grant Chance to Block Attack Damage at #% of its value"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_3931143552"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Passives granting Fire Resistance or all Elemental Resistances in Radius\nalso grant Chance to Block Attack Damage at #% of its value"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 50,
+                        "min": 50,
+                        "max": 50
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Passives granting Fire Resistance or all Elemental Resistances in Radius\nalso grant Chance to Block Attack Damage at #% of its value",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "Passives granting Fire Resistance or all Elemental Resistances in Radius\nalso grant Chance to Block Attack Damage at #% of its value"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_3931143552"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Passives granting Fire Resistance or all Elemental Resistances in Radius\nalso grant Chance to Block Attack Damage at #% of its value"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 50,
+                    "min": 50,
+                    "max": 50
+                  }
+                },
+                "contributes": {
+                  "value": 50,
+                  "min": 50,
+                  "max": 50
+                }
+              }
+            ],
+            "roll": {
+              "value": 50,
+              "min": 50,
+              "default": {
+                "min": 50,
+                "max": 50
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": false
+          },
+          {
+            "tradeId": [
+              "explicit.stat_3601177816"
+            ],
+            "statRef": "Fire Damage with Hits is Lucky if you've Blocked an Attack Recently",
+            "text": "Fire Damage with Hits is Lucky if you've Blocked an Attack Recently",
+            "tag": "foulborn",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "mechanic": "foulborn",
+                    "tags": [
+                      "Elemental",
+                      "Fire"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Fire Damage with Hits is Lucky if you've Blocked an Attack Recently",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "Fire Damage with Hits is Unlucky if you've Blocked an Attack Recently",
+                            "value": -1
+                          },
+                          {
+                            "string": "Fire Damage with Hits is Lucky if you've Blocked an Attack Recently",
+                            "value": 1
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_3601177816"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Fire Damage with Hits is Lucky if you've Blocked an Attack Recently",
+                        "value": 1
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 1,
+                        "min": 1,
+                        "max": 1
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Fire Damage with Hits is Lucky if you've Blocked an Attack Recently",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "Fire Damage with Hits is Unlucky if you've Blocked an Attack Recently",
+                        "value": -1
+                      },
+                      {
+                        "string": "Fire Damage with Hits is Lucky if you've Blocked an Attack Recently",
+                        "value": 1
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_3601177816"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Fire Damage with Hits is Lucky if you've Blocked an Attack Recently",
+                    "value": 1
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 1,
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                "contributes": {
+                  "value": 1,
+                  "min": 1,
+                  "max": 1
+                }
+              }
+            ],
+            "roll": {
+              "value": 1,
+              "min": 1,
+              "default": {
+                "min": 1,
+                "max": 2
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": false
+          }
+        ]
+      }
+    ]
+  },
+  "tradeMode": "trade",
+  "tradeQuery": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "and",
+          "filters": [
+            {
+              "id": "explicit.stat_3931143552",
+              "value": {
+                "min": 50
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3601177816",
+              "value": {
+                "min": 1
+              },
+              "disabled": false
+            }
+          ]
+        }
+      ],
+      "filters": {
+        "misc_filters": {
+          "filters": {
+            "twice_corrupted": {
+              "option": "false"
+            },
+            "vestigial": {
+              "option": "false"
+            }
+          }
+        }
+      },
+      "name": "The Red Nightmare",
+      "type": "Crimson Jewel"
+    },
+    "sort": {
+      "price": "asc"
+    }
+  }
+}

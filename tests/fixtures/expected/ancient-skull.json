@@ -1,0 +1,2088 @@
+{
+  "parsed": {
+    "ok": {
+      "rarity": "Unique",
+      "category": "Helmet",
+      "name": "Ancient Skull",
+      "baseType": "Bone Helmet",
+      "isUnidentified": false,
+      "newMods": [
+        {
+          "info": {
+            "type": "implicit",
+            "tags": [
+              "Damage",
+              "Minion"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Minions deal #% increased Damage",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "Minions deal #% increased Damage"
+                  },
+                  {
+                    "string": "Minions deal #% reduced Damage",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_1589917703"
+                    ],
+                    "implicit": [
+                      "implicit.stat_1589917703"
+                    ],
+                    "fractured": [
+                      "fractured.stat_1589917703"
+                    ],
+                    "enchant": [
+                      "enchant.stat_1589917703"
+                    ],
+                    "crafted": [
+                      "crafted.stat_1589917703"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Minions deal #% increased Damage"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 30,
+                "min": 20,
+                "max": 30
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": [
+              "Defences",
+              "Armour",
+              "Energy Shield"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% increased Armour and Energy Shield",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% increased Armour and Energy Shield"
+                  },
+                  {
+                    "string": "#% reduced Armour and Energy Shield",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_3321629045"
+                    ],
+                    "fractured": [
+                      "fractured.stat_3321629045"
+                    ],
+                    "crafted": [
+                      "crafted.stat_3321629045"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% increased Armour and Energy Shield"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 160,
+                "min": 150,
+                "max": 200
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": [
+              "Life",
+              "Minion"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Minions have #% increased maximum Life",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "Minions have #% increased maximum Life"
+                  },
+                  {
+                    "string": "Minions have #% reduced maximum Life",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_770672621"
+                    ],
+                    "implicit": [
+                      "implicit.stat_770672621"
+                    ],
+                    "fractured": [
+                      "fractured.stat_770672621"
+                    ],
+                    "enchant": [
+                      "enchant.stat_770672621"
+                    ],
+                    "crafted": [
+                      "crafted.stat_770672621"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Minions have #% reduced maximum Life",
+                "negate": true
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": -40,
+                "min": -40,
+                "max": -20
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": [
+              "Speed",
+              "Minion"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Minions have #% increased Movement Speed",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "Minions have #% increased Movement Speed"
+                  },
+                  {
+                    "string": "Minions have #% reduced Movement Speed",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_174664100"
+                    ],
+                    "implicit": [
+                      "implicit.stat_174664100"
+                    ],
+                    "fractured": [
+                      "fractured.stat_174664100"
+                    ],
+                    "crafted": [
+                      "crafted.stat_174664100"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Minions have #% increased Movement Speed"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 20,
+                "min": 15,
+                "max": 25
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": [
+              "Minion",
+              "Critical"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Minions have #% increased Critical Strike Chance per Maximum Power Charge you have",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "Minions have #% increased Critical Strike Chance per Maximum Power Charge you have"
+                  },
+                  {
+                    "string": "Minions have #% reduced Critical Strike Chance per Maximum Power Charge you have",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_446070669"
+                    ],
+                    "implicit": [
+                      "implicit.stat_446070669"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Minions have #% increased Critical Strike Chance per Maximum Power Charge you have"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 50,
+                "min": 50,
+                "max": 50
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": [
+              "Minion",
+              "Critical"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Minions can hear the whispers for # seconds after they deal a Critical Strike",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "Minions can hear the whispers for # seconds after they deal a Critical Strike"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_2735021664"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Minions can hear the whispers for # seconds after they deal a Critical Strike"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 5,
+                "min": 5,
+                "max": 5
+              }
+            }
+          ]
+        }
+      ],
+      "statsByType": [
+        {
+          "stat": {
+            "ref": "Minions deal #% increased Damage",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "Minions deal #% increased Damage"
+              },
+              {
+                "string": "Minions deal #% reduced Damage",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_1589917703"
+                ],
+                "implicit": [
+                  "implicit.stat_1589917703"
+                ],
+                "fractured": [
+                  "fractured.stat_1589917703"
+                ],
+                "enchant": [
+                  "enchant.stat_1589917703"
+                ],
+                "crafted": [
+                  "crafted.stat_1589917703"
+                ]
+              }
+            }
+          },
+          "type": "implicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "implicit",
+                  "tags": [
+                    "Damage",
+                    "Minion"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Minions deal #% increased Damage",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "Minions deal #% increased Damage"
+                        },
+                        {
+                          "string": "Minions deal #% reduced Damage",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_1589917703"
+                          ],
+                          "implicit": [
+                            "implicit.stat_1589917703"
+                          ],
+                          "fractured": [
+                            "fractured.stat_1589917703"
+                          ],
+                          "enchant": [
+                            "enchant.stat_1589917703"
+                          ],
+                          "crafted": [
+                            "crafted.stat_1589917703"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Minions deal #% increased Damage"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 30,
+                      "min": 20,
+                      "max": 30
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Minions deal #% increased Damage",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "Minions deal #% increased Damage"
+                    },
+                    {
+                      "string": "Minions deal #% reduced Damage",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_1589917703"
+                      ],
+                      "implicit": [
+                        "implicit.stat_1589917703"
+                      ],
+                      "fractured": [
+                        "fractured.stat_1589917703"
+                      ],
+                      "enchant": [
+                        "enchant.stat_1589917703"
+                      ],
+                      "crafted": [
+                        "crafted.stat_1589917703"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Minions deal #% increased Damage"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 30,
+                  "min": 20,
+                  "max": 30
+                }
+              },
+              "contributes": {
+                "value": 30,
+                "min": 20,
+                "max": 30
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "#% increased Armour and Energy Shield",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% increased Armour and Energy Shield"
+              },
+              {
+                "string": "#% reduced Armour and Energy Shield",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_3321629045"
+                ],
+                "fractured": [
+                  "fractured.stat_3321629045"
+                ],
+                "crafted": [
+                  "crafted.stat_3321629045"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": [
+                    "Defences",
+                    "Armour",
+                    "Energy Shield"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% increased Armour and Energy Shield",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Armour and Energy Shield"
+                        },
+                        {
+                          "string": "#% reduced Armour and Energy Shield",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_3321629045"
+                          ],
+                          "fractured": [
+                            "fractured.stat_3321629045"
+                          ],
+                          "crafted": [
+                            "crafted.stat_3321629045"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased Armour and Energy Shield"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 160,
+                      "min": 150,
+                      "max": 200
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% increased Armour and Energy Shield",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% increased Armour and Energy Shield"
+                    },
+                    {
+                      "string": "#% reduced Armour and Energy Shield",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_3321629045"
+                      ],
+                      "fractured": [
+                        "fractured.stat_3321629045"
+                      ],
+                      "crafted": [
+                        "crafted.stat_3321629045"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% increased Armour and Energy Shield"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 160,
+                  "min": 150,
+                  "max": 200
+                }
+              },
+              "contributes": {
+                "value": 160,
+                "min": 150,
+                "max": 200
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Minions have #% increased maximum Life",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "Minions have #% increased maximum Life"
+              },
+              {
+                "string": "Minions have #% reduced maximum Life",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_770672621"
+                ],
+                "implicit": [
+                  "implicit.stat_770672621"
+                ],
+                "fractured": [
+                  "fractured.stat_770672621"
+                ],
+                "enchant": [
+                  "enchant.stat_770672621"
+                ],
+                "crafted": [
+                  "crafted.stat_770672621"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": [
+                    "Life",
+                    "Minion"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Minions have #% increased maximum Life",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "Minions have #% increased maximum Life"
+                        },
+                        {
+                          "string": "Minions have #% reduced maximum Life",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_770672621"
+                          ],
+                          "implicit": [
+                            "implicit.stat_770672621"
+                          ],
+                          "fractured": [
+                            "fractured.stat_770672621"
+                          ],
+                          "enchant": [
+                            "enchant.stat_770672621"
+                          ],
+                          "crafted": [
+                            "crafted.stat_770672621"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Minions have #% reduced maximum Life",
+                      "negate": true
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": -40,
+                      "min": -40,
+                      "max": -20
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Minions have #% increased maximum Life",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "Minions have #% increased maximum Life"
+                    },
+                    {
+                      "string": "Minions have #% reduced maximum Life",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_770672621"
+                      ],
+                      "implicit": [
+                        "implicit.stat_770672621"
+                      ],
+                      "fractured": [
+                        "fractured.stat_770672621"
+                      ],
+                      "enchant": [
+                        "enchant.stat_770672621"
+                      ],
+                      "crafted": [
+                        "crafted.stat_770672621"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Minions have #% reduced maximum Life",
+                  "negate": true
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": -40,
+                  "min": -40,
+                  "max": -20
+                }
+              },
+              "contributes": {
+                "value": -40,
+                "min": -40,
+                "max": -20
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Minions have #% increased Movement Speed",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "Minions have #% increased Movement Speed"
+              },
+              {
+                "string": "Minions have #% reduced Movement Speed",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_174664100"
+                ],
+                "implicit": [
+                  "implicit.stat_174664100"
+                ],
+                "fractured": [
+                  "fractured.stat_174664100"
+                ],
+                "crafted": [
+                  "crafted.stat_174664100"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": [
+                    "Speed",
+                    "Minion"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Minions have #% increased Movement Speed",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "Minions have #% increased Movement Speed"
+                        },
+                        {
+                          "string": "Minions have #% reduced Movement Speed",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_174664100"
+                          ],
+                          "implicit": [
+                            "implicit.stat_174664100"
+                          ],
+                          "fractured": [
+                            "fractured.stat_174664100"
+                          ],
+                          "crafted": [
+                            "crafted.stat_174664100"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Minions have #% increased Movement Speed"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 20,
+                      "min": 15,
+                      "max": 25
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Minions have #% increased Movement Speed",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "Minions have #% increased Movement Speed"
+                    },
+                    {
+                      "string": "Minions have #% reduced Movement Speed",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_174664100"
+                      ],
+                      "implicit": [
+                        "implicit.stat_174664100"
+                      ],
+                      "fractured": [
+                        "fractured.stat_174664100"
+                      ],
+                      "crafted": [
+                        "crafted.stat_174664100"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Minions have #% increased Movement Speed"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 20,
+                  "min": 15,
+                  "max": 25
+                }
+              },
+              "contributes": {
+                "value": 20,
+                "min": 15,
+                "max": 25
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Minions have #% increased Critical Strike Chance per Maximum Power Charge you have",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "Minions have #% increased Critical Strike Chance per Maximum Power Charge you have"
+              },
+              {
+                "string": "Minions have #% reduced Critical Strike Chance per Maximum Power Charge you have",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_446070669"
+                ],
+                "implicit": [
+                  "implicit.stat_446070669"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": [
+                    "Minion",
+                    "Critical"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Minions have #% increased Critical Strike Chance per Maximum Power Charge you have",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "Minions have #% increased Critical Strike Chance per Maximum Power Charge you have"
+                        },
+                        {
+                          "string": "Minions have #% reduced Critical Strike Chance per Maximum Power Charge you have",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_446070669"
+                          ],
+                          "implicit": [
+                            "implicit.stat_446070669"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Minions have #% increased Critical Strike Chance per Maximum Power Charge you have"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 50,
+                      "min": 50,
+                      "max": 50
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Minions have #% increased Critical Strike Chance per Maximum Power Charge you have",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "Minions have #% increased Critical Strike Chance per Maximum Power Charge you have"
+                    },
+                    {
+                      "string": "Minions have #% reduced Critical Strike Chance per Maximum Power Charge you have",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_446070669"
+                      ],
+                      "implicit": [
+                        "implicit.stat_446070669"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Minions have #% increased Critical Strike Chance per Maximum Power Charge you have"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 50,
+                  "min": 50,
+                  "max": 50
+                }
+              },
+              "contributes": {
+                "value": 50,
+                "min": 50,
+                "max": 50
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Minions can hear the whispers for # seconds after they deal a Critical Strike",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "Minions can hear the whispers for # seconds after they deal a Critical Strike"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_2735021664"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": [
+                    "Minion",
+                    "Critical"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Minions can hear the whispers for # seconds after they deal a Critical Strike",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "Minions can hear the whispers for # seconds after they deal a Critical Strike"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_2735021664"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Minions can hear the whispers for # seconds after they deal a Critical Strike"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 5,
+                      "min": 5,
+                      "max": 5
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Minions can hear the whispers for # seconds after they deal a Critical Strike",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "Minions can hear the whispers for # seconds after they deal a Critical Strike"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_2735021664"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Minions can hear the whispers for # seconds after they deal a Critical Strike"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 5,
+                  "min": 5,
+                  "max": 5
+                }
+              },
+              "contributes": {
+                "value": 5,
+                "min": 5,
+                "max": 5
+              }
+            }
+          ]
+        }
+      ],
+      "unknownModifiers": [],
+      "influences": [],
+      "info": {
+        "name": "Ancient Skull",
+        "refName": "Ancient Skull",
+        "namespace": "UNIQUE",
+        "unique": {
+          "base": "Bone Helmet",
+          "disenchantValue": 10.5
+        },
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvRWZmZWN0cy9IYXRzL0NodWh1dGx1c1NrdWxsIiwidyI6MiwiaCI6Miwic2NhbGUiOjF9XQ/65537c5ac3/ChuhutlusSkull.png"
+      },
+      "infoVariants": [
+        {
+          "name": "Ancient Skull",
+          "refName": "Ancient Skull",
+          "namespace": "UNIQUE",
+          "unique": {
+            "base": "Bone Helmet",
+            "disenchantValue": 10.5
+          },
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvRWZmZWN0cy9IYXRzL0NodWh1dGx1c1NrdWxsIiwidyI6MiwiaCI6Miwic2NhbGUiOjF9XQ/65537c5ac3/ChuhutlusSkull.png"
+        }
+      ],
+      "rawText": "Item Class: Helmets\nRarity: Unique\nAncient Skull\nBone Helmet\n--------\nArmour: 564 (augmented)\nEnergy Shield: 114 (augmented)\n--------\nRequirements:\nLevel: 73\nStr: 98 (unmet)\nInt: 111\n--------\nSockets: W-W-W-W \n--------\nItem Level: 85\n--------\n{ Implicit Modifier — Damage, Minion }\nMinions deal 30(20-30)% increased Damage\n--------\n{ Unique Modifier — Defences, Armour, Energy Shield }\n160(150-200)% increased Armour and Energy Shield\n{ Unique Modifier — Life, Minion }\nMinions have 40(40-20)% reduced maximum Life\n{ Unique Modifier — Speed, Minion }\nMinions have 20(15-25)% increased Movement Speed\n{ Unique Modifier — Minion, Critical }\nMinions have 50% increased Critical Strike Chance per Maximum Power Charge you have\n{ Unique Modifier — Minion, Critical }\nMinions can hear the whispers for 5 seconds after they deal a Critical Strike\n(Minions which hear the whispers take 20% of their maximum life as chaos damage per second, have 50% increased attack speed and damage, and do not listen to you)\n--------\nPrimordial rage slumbers, waiting for the call\nof the stars to return and swallow the world.\n",
+      "itemLevel": 85,
+      "armourAR": 564,
+      "armourES": 114,
+      "sockets": {
+        "white": 4
+      },
+      "uniqueBase": {
+        "name": "Bone Helmet",
+        "refName": "Bone Helmet",
+        "namespace": "ITEM",
+        "craftable": {
+          "category": "Helmet"
+        },
+        "armour": {
+          "ar": [
+            197,
+            227
+          ],
+          "es": [
+            40,
+            46
+          ]
+        },
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL0JvbmVIZWxtIiwidyI6MiwiaCI6Miwic2NhbGUiOjF9XQ/81dc21096f/BoneHelm.png",
+        "w": 2,
+        "h": 2
+      },
+      "dustEquivalent": 26250,
+      "basePercentile": 66
+    }
+  },
+  "presets": {
+    "active": "filters.preset_pseudo",
+    "presets": [
+      {
+        "id": "filters.preset_pseudo",
+        "filters": {
+          "searchExact": {
+            "name": "Ancient Skull",
+            "nameTrade": "Ancient Skull",
+            "baseTypeTrade": "Bone Helmet"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": null,
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": false
+          },
+          "corrupted": {
+            "value": false,
+            "twice": false,
+            "exact": false
+          },
+          "foulborn": {
+            "value": false
+          },
+          "vestigial": {
+            "value": false
+          }
+        },
+        "stats": [
+          {
+            "tradeId": [
+              "item.armour"
+            ],
+            "statRef": "Armour: #",
+            "text": "Armour: #",
+            "tag": "property",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": [
+                      "Defences",
+                      "Armour",
+                      "Energy Shield"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% increased Armour and Energy Shield",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Armour and Energy Shield"
+                          },
+                          {
+                            "string": "#% reduced Armour and Energy Shield",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_3321629045"
+                            ],
+                            "fractured": [
+                              "fractured.stat_3321629045"
+                            ],
+                            "crafted": [
+                              "crafted.stat_3321629045"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Armour and Energy Shield"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 160,
+                        "min": 150,
+                        "max": 200
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% increased Armour and Energy Shield",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% increased Armour and Energy Shield"
+                      },
+                      {
+                        "string": "#% reduced Armour and Energy Shield",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_3321629045"
+                        ],
+                        "fractured": [
+                          "fractured.stat_3321629045"
+                        ],
+                        "crafted": [
+                          "crafted.stat_3321629045"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% increased Armour and Energy Shield"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 160,
+                    "min": 150,
+                    "max": 200
+                  }
+                }
+              }
+            ],
+            "roll": {
+              "value": 676,
+              "min": 654,
+              "default": {
+                "min": 654,
+                "max": 700
+              },
+              "bounds": {
+                "min": 591,
+                "max": 818
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.37931034482758613
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "item.energy_shield"
+            ],
+            "statRef": "Energy Shield: #",
+            "text": "Energy Shield: #",
+            "tag": "property",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": [
+                      "Defences",
+                      "Armour",
+                      "Energy Shield"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% increased Armour and Energy Shield",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Armour and Energy Shield"
+                          },
+                          {
+                            "string": "#% reduced Armour and Energy Shield",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_3321629045"
+                            ],
+                            "fractured": [
+                              "fractured.stat_3321629045"
+                            ],
+                            "crafted": [
+                              "crafted.stat_3321629045"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Armour and Energy Shield"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 160,
+                        "min": 150,
+                        "max": 200
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% increased Armour and Energy Shield",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% increased Armour and Energy Shield"
+                      },
+                      {
+                        "string": "#% reduced Armour and Energy Shield",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_3321629045"
+                        ],
+                        "fractured": [
+                          "fractured.stat_3321629045"
+                        ],
+                        "crafted": [
+                          "crafted.stat_3321629045"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% increased Armour and Energy Shield"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 160,
+                    "min": 150,
+                    "max": 200
+                  }
+                }
+              }
+            ],
+            "roll": {
+              "value": 136,
+              "min": 132,
+              "default": {
+                "min": 132,
+                "max": 142
+              },
+              "bounds": {
+                "min": 120,
+                "max": 166
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.3684210526315786
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "item.base_percentile"
+            ],
+            "statRef": "Base Percentile: #%",
+            "text": "Base Percentile: #%",
+            "tag": "property",
+            "sources": [],
+            "roll": {
+              "value": 66,
+              "min": 56,
+              "default": {
+                "min": 56,
+                "max": 76
+              },
+              "bounds": {
+                "min": 0,
+                "max": 100
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.66
+            },
+            "disabled": true,
+            "hidden": "hide_redundant"
+          },
+          {
+            "tradeId": [
+              "implicit.stat_1589917703"
+            ],
+            "statRef": "Minions deal #% increased Damage",
+            "text": "Minions deal #% increased Damage",
+            "tag": "implicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "implicit",
+                    "tags": [
+                      "Damage",
+                      "Minion"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Minions deal #% increased Damage",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "Minions deal #% increased Damage"
+                          },
+                          {
+                            "string": "Minions deal #% reduced Damage",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_1589917703"
+                            ],
+                            "implicit": [
+                              "implicit.stat_1589917703"
+                            ],
+                            "fractured": [
+                              "fractured.stat_1589917703"
+                            ],
+                            "enchant": [
+                              "enchant.stat_1589917703"
+                            ],
+                            "crafted": [
+                              "crafted.stat_1589917703"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Minions deal #% increased Damage"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 30,
+                        "min": 20,
+                        "max": 30
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Minions deal #% increased Damage",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "Minions deal #% increased Damage"
+                      },
+                      {
+                        "string": "Minions deal #% reduced Damage",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_1589917703"
+                        ],
+                        "implicit": [
+                          "implicit.stat_1589917703"
+                        ],
+                        "fractured": [
+                          "fractured.stat_1589917703"
+                        ],
+                        "enchant": [
+                          "enchant.stat_1589917703"
+                        ],
+                        "crafted": [
+                          "crafted.stat_1589917703"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Minions deal #% increased Damage"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 30,
+                    "min": 20,
+                    "max": 30
+                  }
+                },
+                "contributes": {
+                  "value": 30,
+                  "min": 20,
+                  "max": 30
+                }
+              }
+            ],
+            "roll": {
+              "value": 30,
+              "min": 30,
+              "default": {
+                "min": 30,
+                "max": 30
+              },
+              "bounds": {
+                "min": 20,
+                "max": 30
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true,
+            "hidden": "hide_unique_base_implicit"
+          },
+          {
+            "tradeId": [
+              "explicit.stat_770672621"
+            ],
+            "statRef": "Minions have #% increased maximum Life",
+            "text": "Minions have #% reduced maximum Life",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": [
+                      "Life",
+                      "Minion"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Minions have #% increased maximum Life",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "Minions have #% increased maximum Life"
+                          },
+                          {
+                            "string": "Minions have #% reduced maximum Life",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_770672621"
+                            ],
+                            "implicit": [
+                              "implicit.stat_770672621"
+                            ],
+                            "fractured": [
+                              "fractured.stat_770672621"
+                            ],
+                            "enchant": [
+                              "enchant.stat_770672621"
+                            ],
+                            "crafted": [
+                              "crafted.stat_770672621"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Minions have #% reduced maximum Life",
+                        "negate": true
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": -40,
+                        "min": -40,
+                        "max": -20
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Minions have #% increased maximum Life",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "Minions have #% increased maximum Life"
+                      },
+                      {
+                        "string": "Minions have #% reduced maximum Life",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_770672621"
+                        ],
+                        "implicit": [
+                          "implicit.stat_770672621"
+                        ],
+                        "fractured": [
+                          "fractured.stat_770672621"
+                        ],
+                        "enchant": [
+                          "enchant.stat_770672621"
+                        ],
+                        "crafted": [
+                          "crafted.stat_770672621"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Minions have #% reduced maximum Life",
+                    "negate": true
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": -40,
+                    "min": -40,
+                    "max": -20
+                  }
+                },
+                "contributes": {
+                  "value": -40,
+                  "min": -40,
+                  "max": -20
+                }
+              }
+            ],
+            "roll": {
+              "value": 40,
+              "max": 40,
+              "default": {
+                "min": 38,
+                "max": 40
+              },
+              "bounds": {
+                "min": 20,
+                "max": 40
+              },
+              "dp": false,
+              "isNegated": true,
+              "tradeInvert": true,
+              "goodness": 0
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "explicit.stat_174664100"
+            ],
+            "statRef": "Minions have #% increased Movement Speed",
+            "text": "Minions have #% increased Movement Speed",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": [
+                      "Speed",
+                      "Minion"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Minions have #% increased Movement Speed",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "Minions have #% increased Movement Speed"
+                          },
+                          {
+                            "string": "Minions have #% reduced Movement Speed",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_174664100"
+                            ],
+                            "implicit": [
+                              "implicit.stat_174664100"
+                            ],
+                            "fractured": [
+                              "fractured.stat_174664100"
+                            ],
+                            "crafted": [
+                              "crafted.stat_174664100"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Minions have #% increased Movement Speed"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 20,
+                        "min": 15,
+                        "max": 25
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Minions have #% increased Movement Speed",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "Minions have #% increased Movement Speed"
+                      },
+                      {
+                        "string": "Minions have #% reduced Movement Speed",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_174664100"
+                        ],
+                        "implicit": [
+                          "implicit.stat_174664100"
+                        ],
+                        "fractured": [
+                          "fractured.stat_174664100"
+                        ],
+                        "crafted": [
+                          "crafted.stat_174664100"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Minions have #% increased Movement Speed"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 20,
+                    "min": 15,
+                    "max": 25
+                  }
+                },
+                "contributes": {
+                  "value": 20,
+                  "min": 15,
+                  "max": 25
+                }
+              }
+            ],
+            "roll": {
+              "value": 20,
+              "min": 19,
+              "default": {
+                "min": 19,
+                "max": 21
+              },
+              "bounds": {
+                "min": 15,
+                "max": 25
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.5
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "explicit.stat_446070669"
+            ],
+            "statRef": "Minions have #% increased Critical Strike Chance per Maximum Power Charge you have",
+            "text": "Minions have #% increased Critical Strike Chance per Maximum Power Charge you have",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": [
+                      "Minion",
+                      "Critical"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Minions have #% increased Critical Strike Chance per Maximum Power Charge you have",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "Minions have #% increased Critical Strike Chance per Maximum Power Charge you have"
+                          },
+                          {
+                            "string": "Minions have #% reduced Critical Strike Chance per Maximum Power Charge you have",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_446070669"
+                            ],
+                            "implicit": [
+                              "implicit.stat_446070669"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Minions have #% increased Critical Strike Chance per Maximum Power Charge you have"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 50,
+                        "min": 50,
+                        "max": 50
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Minions have #% increased Critical Strike Chance per Maximum Power Charge you have",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "Minions have #% increased Critical Strike Chance per Maximum Power Charge you have"
+                      },
+                      {
+                        "string": "Minions have #% reduced Critical Strike Chance per Maximum Power Charge you have",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_446070669"
+                        ],
+                        "implicit": [
+                          "implicit.stat_446070669"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Minions have #% increased Critical Strike Chance per Maximum Power Charge you have"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 50,
+                    "min": 50,
+                    "max": 50
+                  }
+                },
+                "contributes": {
+                  "value": 50,
+                  "min": 50,
+                  "max": 50
+                }
+              }
+            ],
+            "roll": {
+              "value": 50,
+              "default": {
+                "min": 50,
+                "max": 50
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true,
+            "hidden": "filters.hide_const_roll"
+          },
+          {
+            "tradeId": [
+              "explicit.stat_2735021664"
+            ],
+            "statRef": "Minions can hear the whispers for # seconds after they deal a Critical Strike",
+            "text": "Minions can hear the whispers for # seconds after they deal a Critical Strike",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": [
+                      "Minion",
+                      "Critical"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Minions can hear the whispers for # seconds after they deal a Critical Strike",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "Minions can hear the whispers for # seconds after they deal a Critical Strike"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_2735021664"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Minions can hear the whispers for # seconds after they deal a Critical Strike"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 5,
+                        "min": 5,
+                        "max": 5
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Minions can hear the whispers for # seconds after they deal a Critical Strike",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "Minions can hear the whispers for # seconds after they deal a Critical Strike"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_2735021664"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Minions can hear the whispers for # seconds after they deal a Critical Strike"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 5,
+                    "min": 5,
+                    "max": 5
+                  }
+                },
+                "contributes": {
+                  "value": 5,
+                  "min": 5,
+                  "max": 5
+                }
+              }
+            ],
+            "roll": {
+              "value": 5,
+              "default": {
+                "min": 5,
+                "max": 5
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true,
+            "hidden": "filters.hide_const_roll"
+          }
+        ]
+      }
+    ]
+  },
+  "tradeMode": "trade",
+  "tradeQuery": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "and",
+          "filters": [
+            {
+              "id": "implicit.stat_1589917703",
+              "value": {
+                "min": 30
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_770672621",
+              "value": {
+                "min": -40
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_174664100",
+              "value": {
+                "min": 19
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_446070669",
+              "value": {},
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2735021664",
+              "value": {},
+              "disabled": true
+            }
+          ]
+        }
+      ],
+      "filters": {
+        "misc_filters": {
+          "filters": {
+            "corrupted": {
+              "option": "false"
+            },
+            "foulborn_item": {
+              "option": "false"
+            },
+            "vestigial": {
+              "option": "false"
+            }
+          }
+        }
+      },
+      "name": "Ancient Skull",
+      "type": "Bone Helmet"
+    },
+    "sort": {
+      "price": "asc"
+    }
+  }
+}

@@ -1,0 +1,382 @@
+{
+  "parsed": {
+    "ok": {
+      "category": "Head Viscera",
+      "name": "Viscera",
+      "isUnidentified": false,
+      "newMods": [
+        {
+          "info": {
+            "type": "implicit",
+            "tags": []
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% chance to gain Phasing for 4 seconds on Kill",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% chance to gain Phasing for 4 seconds on Kill"
+                  },
+                  {
+                    "string": "Gain Phasing for 4 seconds on Kill",
+                    "value": 100
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_2918708827"
+                    ],
+                    "implicit": [
+                      "implicit.stat_2918708827"
+                    ],
+                    "fractured": [
+                      "fractured.stat_2918708827"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% chance to gain Phasing for 4 seconds on Kill"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 19,
+                "min": 15,
+                "max": 20
+              }
+            }
+          ]
+        }
+      ],
+      "statsByType": [
+        {
+          "stat": {
+            "ref": "#% chance to gain Phasing for 4 seconds on Kill",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% chance to gain Phasing for 4 seconds on Kill"
+              },
+              {
+                "string": "Gain Phasing for 4 seconds on Kill",
+                "value": 100
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_2918708827"
+                ],
+                "implicit": [
+                  "implicit.stat_2918708827"
+                ],
+                "fractured": [
+                  "fractured.stat_2918708827"
+                ]
+              }
+            }
+          },
+          "type": "implicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "implicit",
+                  "tags": []
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% chance to gain Phasing for 4 seconds on Kill",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% chance to gain Phasing for 4 seconds on Kill"
+                        },
+                        {
+                          "string": "Gain Phasing for 4 seconds on Kill",
+                          "value": 100
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_2918708827"
+                          ],
+                          "implicit": [
+                            "implicit.stat_2918708827"
+                          ],
+                          "fractured": [
+                            "fractured.stat_2918708827"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% chance to gain Phasing for 4 seconds on Kill"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 19,
+                      "min": 15,
+                      "max": 20
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% chance to gain Phasing for 4 seconds on Kill",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% chance to gain Phasing for 4 seconds on Kill"
+                    },
+                    {
+                      "string": "Gain Phasing for 4 seconds on Kill",
+                      "value": 100
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_2918708827"
+                      ],
+                      "implicit": [
+                        "implicit.stat_2918708827"
+                      ],
+                      "fractured": [
+                        "fractured.stat_2918708827"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% chance to gain Phasing for 4 seconds on Kill"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 19,
+                  "min": 15,
+                  "max": 20
+                }
+              },
+              "contributes": {
+                "value": 19,
+                "min": 15,
+                "max": 20
+              }
+            }
+          ]
+        }
+      ],
+      "unknownModifiers": [],
+      "influences": [],
+      "info": {
+        "name": "Viscera",
+        "refName": "Viscera",
+        "namespace": "ITEM",
+        "icon": ""
+      },
+      "infoVariants": [
+        {
+          "name": "Viscera",
+          "refName": "Viscera",
+          "namespace": "ITEM",
+          "icon": ""
+        }
+      ],
+      "rawText": "Item Class: Viscera\nMariner's Tricorne\n--------\nHead\n--------\nItem Level: 73\n--------\n{ Implicit Modifier }\n19(15-20)% chance to gain Phasing for 4 seconds on Kill\n(While you have Phasing, your movement is not blocked by Enemies)\n--------\nTake this to the Wickerman in a town or hideout to attach it.\n",
+      "itemLevel": 73
+    }
+  },
+  "presets": {
+    "active": "filters.preset_exact",
+    "presets": [
+      {
+        "id": "filters.preset_exact",
+        "filters": {
+          "searchExact": {
+            "category": "Head Viscera"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": "chaos_divine",
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": false
+          }
+        },
+        "stats": [
+          {
+            "tradeId": [
+              "implicit.stat_2918708827"
+            ],
+            "statRef": "#% chance to gain Phasing for 4 seconds on Kill",
+            "text": "#% chance to gain Phasing for 4 seconds on Kill",
+            "tag": "implicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "implicit",
+                    "tags": []
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% chance to gain Phasing for 4 seconds on Kill",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% chance to gain Phasing for 4 seconds on Kill"
+                          },
+                          {
+                            "string": "Gain Phasing for 4 seconds on Kill",
+                            "value": 100
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_2918708827"
+                            ],
+                            "implicit": [
+                              "implicit.stat_2918708827"
+                            ],
+                            "fractured": [
+                              "fractured.stat_2918708827"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% chance to gain Phasing for 4 seconds on Kill"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 19,
+                        "min": 15,
+                        "max": 20
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% chance to gain Phasing for 4 seconds on Kill",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% chance to gain Phasing for 4 seconds on Kill"
+                      },
+                      {
+                        "string": "Gain Phasing for 4 seconds on Kill",
+                        "value": 100
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_2918708827"
+                        ],
+                        "implicit": [
+                          "implicit.stat_2918708827"
+                        ],
+                        "fractured": [
+                          "fractured.stat_2918708827"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% chance to gain Phasing for 4 seconds on Kill"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 19,
+                    "min": 15,
+                    "max": 20
+                  }
+                },
+                "contributes": {
+                  "value": 19,
+                  "min": 15,
+                  "max": 20
+                }
+              }
+            ],
+            "roll": {
+              "value": 19,
+              "min": 19,
+              "default": {
+                "min": 19,
+                "max": 19
+              },
+              "bounds": {
+                "min": 15,
+                "max": 20
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.8
+            },
+            "disabled": false
+          }
+        ]
+      }
+    ]
+  },
+  "tradeMode": "trade",
+  "tradeQuery": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "and",
+          "filters": [
+            {
+              "id": "implicit.stat_2918708827",
+              "value": {
+                "min": 19
+              },
+              "disabled": false
+            }
+          ]
+        }
+      ],
+      "filters": {
+        "trade_filters": {
+          "filters": {
+            "price": {
+              "option": "chaos_divine"
+            }
+          }
+        },
+        "type_filters": {
+          "filters": {
+            "category": {
+              "option": "viscera.head"
+            }
+          }
+        }
+      }
+    },
+    "sort": {
+      "price": "asc"
+    }
+  }
+}

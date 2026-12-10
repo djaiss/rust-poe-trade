@@ -1,0 +1,22 @@
+Item Class: Support Gems
+Rarity: Gem
+More Duration Support
+--------
+Support, Duration
+Level: 19
+Cost & Reservation Multiplier: 130%
+--------
+Requirements:
+Level: 68
+Str: 108 (unmet)
+--------
+Supports any skill with a duration.
+--------
+Supported Skills have 39% more Skill Effect Duration
+
+Additional Effects From Quality:
+Supported Skills have 0(0-10)% more Skill Effect Duration
+--------
+Experience: 191,825,757/211,508,743
+--------
+This is a Support Gem. It does not grant a bonus to your character, but to skills in sockets connected to it. Place into an item socket connected to a socket containing the Skill Gem you wish to augment. Right click to remove from a socket.

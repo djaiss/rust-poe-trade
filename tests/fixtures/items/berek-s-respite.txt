@@ -1,0 +1,33 @@
+Item Class: Rings
+Rarity: Unique
+Berek's Respite
+Two-Stone Ring
+--------
+Requirements:
+Level: 20
+--------
+Item Level: 79
+--------
+{ Implicit Modifier — Elemental, Fire, Lightning, Resistance }
++13(12-16)% to Fire and Lightning Resistances
+--------
+{ Unique Modifier — Elemental, Lightning, Ailment }
+When you Kill a Shocked Enemy, inflict an equivalent Shock on each Enemy within 2 metres — Unscalable Value
+(Shock increases Damage taken by 15%, for 2 seconds)
+{ Unique Modifier — Elemental, Fire, Ailment }
+When you Kill an Ignited Enemy, inflict an equivalent Ignite on each Enemy within 2 metres — Unscalable Value
+(Ignite deals Fire Damage over time)
+{ Unique Modifier — Damage, Elemental, Fire, Attack, Caster }
+Adds 20(20-25) to 30(30-50) Fire Damage to Spells and Attacks
+{ Unique Modifier — Damage, Elemental, Lightning }
+28(25-30)% increased Lightning Damage
+{ Unique Modifier — Mana }
++37(30-40) to maximum Mana
+--------
+"With Flame licking at his heels
+Berek berated the clouds
+Until vengeful Storm spewed forth his rains
+And Berek held on tight
+As Fire screamed and steamed
+And fled."
+- Berek and the Untamed

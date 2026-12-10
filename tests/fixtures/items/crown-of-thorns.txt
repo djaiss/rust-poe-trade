@@ -1,0 +1,24 @@
+Item Class: Helmets
+Rarity: Unique
+Crown of Thorns
+Vine Circlet
+--------
+Energy Shield: 205 (augmented)
+--------
+Sockets: B-W-B B 
+--------
+Item Level: 84
+--------
+{ Unique Modifier — Defences, Energy Shield }
++196(150-225) to maximum Energy Shield
+{ Unique Modifier — Damage, Physical }
+Reflects 5 Physical Damage to Melee Attackers
+{ Unique Modifier — Physical }
++25 Physical Damage taken from Attack Hits
+{ Unique Modifier — Damage, Caster }
+Pain Attunement — Unscalable Value
+(You are on Low Life if you have 50% of your Maximum Life or less)
+(30% more Spell Damage when on Low Life)
+--------
+Lift it lightly, don it slow.
+The spikes point out and in, you know.

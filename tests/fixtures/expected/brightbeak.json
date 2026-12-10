@@ -1,0 +1,1884 @@
+{
+  "parsed": {
+    "ok": {
+      "rarity": "Unique",
+      "category": "One-Handed Mace",
+      "name": "Brightbeak",
+      "baseType": "War Hammer",
+      "isUnidentified": false,
+      "newMods": [
+        {
+          "info": {
+            "type": "implicit",
+            "tags": []
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% reduced Enemy Stun Threshold",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% reduced Enemy Stun Threshold"
+                  },
+                  {
+                    "string": "#% increased Enemy Stun Threshold",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_1443060084"
+                    ],
+                    "implicit": [
+                      "implicit.stat_1443060084"
+                    ],
+                    "fractured": [
+                      "fractured.stat_1443060084"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% reduced Enemy Stun Threshold"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 10,
+                "min": 10,
+                "max": 10
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": [
+              "Damage",
+              "Physical",
+              "Attack"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% increased Physical Damage",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "No Physical Damage",
+                    "value": -100
+                  },
+                  {
+                    "string": "#% increased Physical Damage"
+                  },
+                  {
+                    "string": "#% reduced Physical Damage",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_1509134228"
+                    ],
+                    "implicit": [
+                      "implicit.stat_1509134228"
+                    ],
+                    "fractured": [
+                      "fractured.stat_1509134228"
+                    ],
+                    "enchant": [
+                      "enchant.stat_1509134228"
+                    ],
+                    "crafted": [
+                      "crafted.stat_1509134228"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% increased Physical Damage"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 72,
+                "min": 50,
+                "max": 75
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": [
+              "Elemental",
+              "Fire",
+              "Resistance"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "+#% to Fire Resistance",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% to Fire Resistance"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_3372524247"
+                    ],
+                    "implicit": [
+                      "implicit.stat_3372524247"
+                    ],
+                    "fractured": [
+                      "fractured.stat_3372524247"
+                    ],
+                    "crafted": [
+                      "crafted.stat_3372524247"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% to Fire Resistance"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 21,
+                "min": 20,
+                "max": 30
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": [
+              "Elemental",
+              "Lightning",
+              "Resistance"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "+#% to Lightning Resistance",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% to Lightning Resistance"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_1671376347"
+                    ],
+                    "implicit": [
+                      "implicit.stat_1671376347"
+                    ],
+                    "fractured": [
+                      "fractured.stat_1671376347"
+                    ],
+                    "crafted": [
+                      "crafted.stat_1671376347"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% to Lightning Resistance"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 28,
+                "min": 20,
+                "max": 30
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": [
+              "Attack",
+              "Critical"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% increased Critical Strike Chance",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% increased Critical Strike Chance"
+                  },
+                  {
+                    "string": "#% reduced Critical Strike Chance",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_2375316951"
+                    ],
+                    "implicit": [
+                      "implicit.stat_2375316951"
+                    ],
+                    "fractured": [
+                      "fractured.stat_2375316951"
+                    ],
+                    "enchant": [
+                      "enchant.stat_2375316951"
+                    ],
+                    "crafted": [
+                      "crafted.stat_2375316951"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% increased Critical Strike Chance"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 25,
+                "min": 25,
+                "max": 25
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": [
+              "Attack",
+              "Speed"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% increased Attack Speed",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% increased Attack Speed"
+                  },
+                  {
+                    "string": "#% reduced Attack Speed",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_210067635"
+                    ],
+                    "implicit": [
+                      "implicit.stat_210067635"
+                    ],
+                    "fractured": [
+                      "fractured.stat_210067635"
+                    ],
+                    "enchant": [
+                      "enchant.stat_210067635"
+                    ],
+                    "crafted": [
+                      "crafted.stat_210067635"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% increased Attack Speed"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 45,
+                "min": 45,
+                "max": 45
+              }
+            }
+          ]
+        }
+      ],
+      "statsByType": [
+        {
+          "stat": {
+            "ref": "#% reduced Enemy Stun Threshold",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% reduced Enemy Stun Threshold"
+              },
+              {
+                "string": "#% increased Enemy Stun Threshold",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_1443060084"
+                ],
+                "implicit": [
+                  "implicit.stat_1443060084"
+                ],
+                "fractured": [
+                  "fractured.stat_1443060084"
+                ]
+              }
+            }
+          },
+          "type": "implicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "implicit",
+                  "tags": []
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% reduced Enemy Stun Threshold",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% reduced Enemy Stun Threshold"
+                        },
+                        {
+                          "string": "#% increased Enemy Stun Threshold",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_1443060084"
+                          ],
+                          "implicit": [
+                            "implicit.stat_1443060084"
+                          ],
+                          "fractured": [
+                            "fractured.stat_1443060084"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% reduced Enemy Stun Threshold"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 10,
+                      "min": 10,
+                      "max": 10
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% reduced Enemy Stun Threshold",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% reduced Enemy Stun Threshold"
+                    },
+                    {
+                      "string": "#% increased Enemy Stun Threshold",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_1443060084"
+                      ],
+                      "implicit": [
+                        "implicit.stat_1443060084"
+                      ],
+                      "fractured": [
+                        "fractured.stat_1443060084"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% reduced Enemy Stun Threshold"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 10,
+                  "min": 10,
+                  "max": 10
+                }
+              },
+              "contributes": {
+                "value": 10,
+                "min": 10,
+                "max": 10
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "#% increased Physical Damage",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "No Physical Damage",
+                "value": -100
+              },
+              {
+                "string": "#% increased Physical Damage"
+              },
+              {
+                "string": "#% reduced Physical Damage",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_1509134228"
+                ],
+                "implicit": [
+                  "implicit.stat_1509134228"
+                ],
+                "fractured": [
+                  "fractured.stat_1509134228"
+                ],
+                "enchant": [
+                  "enchant.stat_1509134228"
+                ],
+                "crafted": [
+                  "crafted.stat_1509134228"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": [
+                    "Damage",
+                    "Physical",
+                    "Attack"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% increased Physical Damage",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "No Physical Damage",
+                          "value": -100
+                        },
+                        {
+                          "string": "#% increased Physical Damage"
+                        },
+                        {
+                          "string": "#% reduced Physical Damage",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_1509134228"
+                          ],
+                          "implicit": [
+                            "implicit.stat_1509134228"
+                          ],
+                          "fractured": [
+                            "fractured.stat_1509134228"
+                          ],
+                          "enchant": [
+                            "enchant.stat_1509134228"
+                          ],
+                          "crafted": [
+                            "crafted.stat_1509134228"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased Physical Damage"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 72,
+                      "min": 50,
+                      "max": 75
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% increased Physical Damage",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "No Physical Damage",
+                      "value": -100
+                    },
+                    {
+                      "string": "#% increased Physical Damage"
+                    },
+                    {
+                      "string": "#% reduced Physical Damage",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_1509134228"
+                      ],
+                      "implicit": [
+                        "implicit.stat_1509134228"
+                      ],
+                      "fractured": [
+                        "fractured.stat_1509134228"
+                      ],
+                      "enchant": [
+                        "enchant.stat_1509134228"
+                      ],
+                      "crafted": [
+                        "crafted.stat_1509134228"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% increased Physical Damage"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 72,
+                  "min": 50,
+                  "max": 75
+                }
+              },
+              "contributes": {
+                "value": 72,
+                "min": 50,
+                "max": 75
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "+#% to Fire Resistance",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% to Fire Resistance"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_3372524247"
+                ],
+                "implicit": [
+                  "implicit.stat_3372524247"
+                ],
+                "fractured": [
+                  "fractured.stat_3372524247"
+                ],
+                "crafted": [
+                  "crafted.stat_3372524247"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": [
+                    "Elemental",
+                    "Fire",
+                    "Resistance"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "+#% to Fire Resistance",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% to Fire Resistance"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_3372524247"
+                          ],
+                          "implicit": [
+                            "implicit.stat_3372524247"
+                          ],
+                          "fractured": [
+                            "fractured.stat_3372524247"
+                          ],
+                          "crafted": [
+                            "crafted.stat_3372524247"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% to Fire Resistance"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 21,
+                      "min": 20,
+                      "max": 30
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "+#% to Fire Resistance",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% to Fire Resistance"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_3372524247"
+                      ],
+                      "implicit": [
+                        "implicit.stat_3372524247"
+                      ],
+                      "fractured": [
+                        "fractured.stat_3372524247"
+                      ],
+                      "crafted": [
+                        "crafted.stat_3372524247"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% to Fire Resistance"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 21,
+                  "min": 20,
+                  "max": 30
+                }
+              },
+              "contributes": {
+                "value": 21,
+                "min": 20,
+                "max": 30
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "+#% to Lightning Resistance",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% to Lightning Resistance"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_1671376347"
+                ],
+                "implicit": [
+                  "implicit.stat_1671376347"
+                ],
+                "fractured": [
+                  "fractured.stat_1671376347"
+                ],
+                "crafted": [
+                  "crafted.stat_1671376347"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": [
+                    "Elemental",
+                    "Lightning",
+                    "Resistance"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "+#% to Lightning Resistance",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% to Lightning Resistance"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_1671376347"
+                          ],
+                          "implicit": [
+                            "implicit.stat_1671376347"
+                          ],
+                          "fractured": [
+                            "fractured.stat_1671376347"
+                          ],
+                          "crafted": [
+                            "crafted.stat_1671376347"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% to Lightning Resistance"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 28,
+                      "min": 20,
+                      "max": 30
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "+#% to Lightning Resistance",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% to Lightning Resistance"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_1671376347"
+                      ],
+                      "implicit": [
+                        "implicit.stat_1671376347"
+                      ],
+                      "fractured": [
+                        "fractured.stat_1671376347"
+                      ],
+                      "crafted": [
+                        "crafted.stat_1671376347"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% to Lightning Resistance"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 28,
+                  "min": 20,
+                  "max": 30
+                }
+              },
+              "contributes": {
+                "value": 28,
+                "min": 20,
+                "max": 30
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "#% increased Critical Strike Chance",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% increased Critical Strike Chance"
+              },
+              {
+                "string": "#% reduced Critical Strike Chance",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_2375316951"
+                ],
+                "implicit": [
+                  "implicit.stat_2375316951"
+                ],
+                "fractured": [
+                  "fractured.stat_2375316951"
+                ],
+                "enchant": [
+                  "enchant.stat_2375316951"
+                ],
+                "crafted": [
+                  "crafted.stat_2375316951"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": [
+                    "Attack",
+                    "Critical"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% increased Critical Strike Chance",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Critical Strike Chance"
+                        },
+                        {
+                          "string": "#% reduced Critical Strike Chance",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_2375316951"
+                          ],
+                          "implicit": [
+                            "implicit.stat_2375316951"
+                          ],
+                          "fractured": [
+                            "fractured.stat_2375316951"
+                          ],
+                          "enchant": [
+                            "enchant.stat_2375316951"
+                          ],
+                          "crafted": [
+                            "crafted.stat_2375316951"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased Critical Strike Chance"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 25,
+                      "min": 25,
+                      "max": 25
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% increased Critical Strike Chance",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% increased Critical Strike Chance"
+                    },
+                    {
+                      "string": "#% reduced Critical Strike Chance",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_2375316951"
+                      ],
+                      "implicit": [
+                        "implicit.stat_2375316951"
+                      ],
+                      "fractured": [
+                        "fractured.stat_2375316951"
+                      ],
+                      "enchant": [
+                        "enchant.stat_2375316951"
+                      ],
+                      "crafted": [
+                        "crafted.stat_2375316951"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% increased Critical Strike Chance"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 25,
+                  "min": 25,
+                  "max": 25
+                }
+              },
+              "contributes": {
+                "value": 25,
+                "min": 25,
+                "max": 25
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "#% increased Attack Speed",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% increased Attack Speed"
+              },
+              {
+                "string": "#% reduced Attack Speed",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_210067635"
+                ],
+                "implicit": [
+                  "implicit.stat_210067635"
+                ],
+                "fractured": [
+                  "fractured.stat_210067635"
+                ],
+                "enchant": [
+                  "enchant.stat_210067635"
+                ],
+                "crafted": [
+                  "crafted.stat_210067635"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": [
+                    "Attack",
+                    "Speed"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% increased Attack Speed",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Attack Speed"
+                        },
+                        {
+                          "string": "#% reduced Attack Speed",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_210067635"
+                          ],
+                          "implicit": [
+                            "implicit.stat_210067635"
+                          ],
+                          "fractured": [
+                            "fractured.stat_210067635"
+                          ],
+                          "enchant": [
+                            "enchant.stat_210067635"
+                          ],
+                          "crafted": [
+                            "crafted.stat_210067635"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased Attack Speed"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 45,
+                      "min": 45,
+                      "max": 45
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% increased Attack Speed",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% increased Attack Speed"
+                    },
+                    {
+                      "string": "#% reduced Attack Speed",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_210067635"
+                      ],
+                      "implicit": [
+                        "implicit.stat_210067635"
+                      ],
+                      "fractured": [
+                        "fractured.stat_210067635"
+                      ],
+                      "enchant": [
+                        "enchant.stat_210067635"
+                      ],
+                      "crafted": [
+                        "crafted.stat_210067635"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% increased Attack Speed"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 45,
+                  "min": 45,
+                  "max": 45
+                }
+              },
+              "contributes": {
+                "value": 45,
+                "min": 45,
+                "max": 45
+              }
+            }
+          ]
+        }
+      ],
+      "unknownModifiers": [],
+      "influences": [],
+      "info": {
+        "name": "Brightbeak",
+        "refName": "Brightbeak",
+        "namespace": "UNIQUE",
+        "unique": {
+          "base": "War Hammer",
+          "disenchantValue": 1.75
+        },
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9PbmVIYW5kTWFjZXMvT25lSGFuZE1hY2U1VW5pcXVlIiwidyI6MiwiaCI6Mywic2NhbGUiOjF9XQ/d3f763cad7/OneHandMace5Unique.png"
+      },
+      "infoVariants": [
+        {
+          "name": "Brightbeak",
+          "refName": "Brightbeak",
+          "namespace": "UNIQUE",
+          "unique": {
+            "base": "War Hammer",
+            "disenchantValue": 1.75
+          },
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9PbmVIYW5kTWFjZXMvT25lSGFuZE1hY2U1VW5pcXVlIiwidyI6MiwiaCI6Mywic2NhbGUiOjF9XQ/d3f763cad7/OneHandMace5Unique.png"
+        }
+      ],
+      "rawText": "Item Class: One Hand Maces\nRarity: Unique\nBrightbeak\nWar Hammer\n--------\nOne Handed Mace\nPhysical Damage: 22-53 (augmented)\nCritical Strike Chance: 6.25% (augmented)\nAttacks per Second: 2.11 (augmented)\nWeapon Range: 1.1 metres\n--------\nRequirements:\nLevel: 20\nStr: 71\n--------\nSockets: W-W \n--------\nItem Level: 85\n--------\n{ Implicit Modifier }\n10% reduced Enemy Stun Threshold\n(The Stun Threshold determines how much Damage can Stun something)\n--------\n{ Unique Modifier — Damage, Physical, Attack }\n72(50-75)% increased Physical Damage\n{ Unique Modifier — Elemental, Fire, Resistance }\n+21(20-30)% to Fire Resistance\n{ Unique Modifier — Elemental, Lightning, Resistance }\n+28(20-30)% to Lightning Resistance\n{ Unique Modifier — Attack, Critical }\n25% increased Critical Strike Chance\n{ Unique Modifier — Attack, Speed }\n45% increased Attack Speed\n--------\n\"I know how to say 'faster' and 'attack'\nin Karui, Marak and Ezo.\"\n- Voll of Thebrus\n",
+      "itemLevel": 85,
+      "weaponPHYSICAL": 37.5,
+      "weaponCRIT": 6.25,
+      "weaponAS": 2.11,
+      "sockets": {
+        "white": 2
+      },
+      "uniqueBase": {
+        "name": "War Hammer",
+        "refName": "War Hammer",
+        "namespace": "ITEM",
+        "craftable": {
+          "category": "One-Handed Mace"
+        },
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9PbmVIYW5kTWFjZXMvT25lSGFuZE1hY2U1IiwidyI6MiwiaCI6Mywic2NhbGUiOjF9XQ/7a42346f2b/OneHandMace5.png",
+        "w": 2,
+        "h": 3
+      },
+      "dustEquivalent": 4375
+    }
+  },
+  "presets": {
+    "active": "filters.preset_pseudo",
+    "presets": [
+      {
+        "id": "filters.preset_pseudo",
+        "filters": {
+          "searchExact": {
+            "name": "Brightbeak",
+            "nameTrade": "Brightbeak",
+            "baseTypeTrade": "War Hammer"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": null,
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": false
+          },
+          "corrupted": {
+            "value": false,
+            "twice": false,
+            "exact": false
+          },
+          "foulborn": {
+            "value": false
+          },
+          "vestigial": {
+            "value": false
+          }
+        },
+        "stats": [
+          {
+            "tradeId": [
+              "item.physical_dps"
+            ],
+            "statRef": "Physical DPS: #",
+            "text": "Physical DPS: #",
+            "tag": "property",
+            "sources": [],
+            "roll": {
+              "value": 94,
+              "min": 93,
+              "default": {
+                "min": 93,
+                "max": 97
+              },
+              "bounds": {
+                "min": 82,
+                "max": 97
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.8799999999999999
+            },
+            "disabled": false
+          },
+          {
+            "tradeId": [
+              "item.aps"
+            ],
+            "statRef": "Attacks per Second: #",
+            "text": "Attacks per Second: #",
+            "tag": "property",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": [
+                      "Attack",
+                      "Speed"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% increased Attack Speed",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Attack Speed"
+                          },
+                          {
+                            "string": "#% reduced Attack Speed",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_210067635"
+                            ],
+                            "implicit": [
+                              "implicit.stat_210067635"
+                            ],
+                            "fractured": [
+                              "fractured.stat_210067635"
+                            ],
+                            "enchant": [
+                              "enchant.stat_210067635"
+                            ],
+                            "crafted": [
+                              "crafted.stat_210067635"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Attack Speed"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 45,
+                        "min": 45,
+                        "max": 45
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% increased Attack Speed",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% increased Attack Speed"
+                      },
+                      {
+                        "string": "#% reduced Attack Speed",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_210067635"
+                        ],
+                        "implicit": [
+                          "implicit.stat_210067635"
+                        ],
+                        "fractured": [
+                          "fractured.stat_210067635"
+                        ],
+                        "enchant": [
+                          "enchant.stat_210067635"
+                        ],
+                        "crafted": [
+                          "crafted.stat_210067635"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% increased Attack Speed"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 45,
+                    "min": 45,
+                    "max": 45
+                  }
+                },
+                "contributes": {
+                  "value": 0.6548275862068965,
+                  "min": 0.6548275862068965,
+                  "max": 0.6548275862068965
+                }
+              }
+            ],
+            "roll": {
+              "value": 2.11,
+              "default": {
+                "min": 2.11,
+                "max": 2.12
+              },
+              "dp": true,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true,
+            "hidden": "filters.hide_const_roll"
+          },
+          {
+            "tradeId": [
+              "item.crit"
+            ],
+            "statRef": "Critical Strike Chance: #%",
+            "text": "Critical Strike Chance: #%",
+            "tag": "property",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": [
+                      "Attack",
+                      "Critical"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% increased Critical Strike Chance",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Critical Strike Chance"
+                          },
+                          {
+                            "string": "#% reduced Critical Strike Chance",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_2375316951"
+                            ],
+                            "implicit": [
+                              "implicit.stat_2375316951"
+                            ],
+                            "fractured": [
+                              "fractured.stat_2375316951"
+                            ],
+                            "enchant": [
+                              "enchant.stat_2375316951"
+                            ],
+                            "crafted": [
+                              "crafted.stat_2375316951"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Critical Strike Chance"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 25,
+                        "min": 25,
+                        "max": 25
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% increased Critical Strike Chance",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% increased Critical Strike Chance"
+                      },
+                      {
+                        "string": "#% reduced Critical Strike Chance",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_2375316951"
+                        ],
+                        "implicit": [
+                          "implicit.stat_2375316951"
+                        ],
+                        "fractured": [
+                          "fractured.stat_2375316951"
+                        ],
+                        "enchant": [
+                          "enchant.stat_2375316951"
+                        ],
+                        "crafted": [
+                          "crafted.stat_2375316951"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% increased Critical Strike Chance"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 25,
+                    "min": 25,
+                    "max": 25
+                  }
+                },
+                "contributes": {
+                  "value": 1.25,
+                  "min": 1.25,
+                  "max": 1.25
+                }
+              }
+            ],
+            "roll": {
+              "value": 6.2,
+              "default": {
+                "min": 6.2,
+                "max": 6.3
+              },
+              "dp": true,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true,
+            "hidden": "filters.hide_const_roll"
+          },
+          {
+            "tradeId": [
+              "pseudo.pseudo_total_elemental_resistance"
+            ],
+            "statRef": "+#% total Elemental Resistance",
+            "text": "+#% total Elemental Resistance ",
+            "tag": "pseudo",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": [
+                      "Elemental",
+                      "Fire",
+                      "Resistance"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "+#% to Fire Resistance",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% to Fire Resistance"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_3372524247"
+                            ],
+                            "implicit": [
+                              "implicit.stat_3372524247"
+                            ],
+                            "fractured": [
+                              "fractured.stat_3372524247"
+                            ],
+                            "crafted": [
+                              "crafted.stat_3372524247"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% to Fire Resistance"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 21,
+                        "min": 20,
+                        "max": 30
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "+#% to Fire Resistance",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% to Fire Resistance"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_3372524247"
+                        ],
+                        "implicit": [
+                          "implicit.stat_3372524247"
+                        ],
+                        "fractured": [
+                          "fractured.stat_3372524247"
+                        ],
+                        "crafted": [
+                          "crafted.stat_3372524247"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% to Fire Resistance"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 21,
+                    "min": 20,
+                    "max": 30
+                  }
+                },
+                "contributes": {
+                  "value": 21,
+                  "min": 20,
+                  "max": 30
+                }
+              },
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": [
+                      "Elemental",
+                      "Lightning",
+                      "Resistance"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "+#% to Lightning Resistance",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% to Lightning Resistance"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_1671376347"
+                            ],
+                            "implicit": [
+                              "implicit.stat_1671376347"
+                            ],
+                            "fractured": [
+                              "fractured.stat_1671376347"
+                            ],
+                            "crafted": [
+                              "crafted.stat_1671376347"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% to Lightning Resistance"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 28,
+                        "min": 20,
+                        "max": 30
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "+#% to Lightning Resistance",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% to Lightning Resistance"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_1671376347"
+                        ],
+                        "implicit": [
+                          "implicit.stat_1671376347"
+                        ],
+                        "fractured": [
+                          "fractured.stat_1671376347"
+                        ],
+                        "crafted": [
+                          "crafted.stat_1671376347"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% to Lightning Resistance"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 28,
+                    "min": 20,
+                    "max": 30
+                  }
+                },
+                "contributes": {
+                  "value": 28,
+                  "min": 20,
+                  "max": 30
+                }
+              }
+            ],
+            "roll": {
+              "value": 49,
+              "min": 47,
+              "default": {
+                "min": 47,
+                "max": 51
+              },
+              "bounds": {
+                "min": 40,
+                "max": 60
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.45
+            },
+            "disabled": false
+          },
+          {
+            "tradeId": [
+              "implicit.stat_1443060084"
+            ],
+            "statRef": "#% reduced Enemy Stun Threshold",
+            "text": "#% reduced Enemy Stun Threshold",
+            "tag": "implicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "implicit",
+                    "tags": []
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% reduced Enemy Stun Threshold",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% reduced Enemy Stun Threshold"
+                          },
+                          {
+                            "string": "#% increased Enemy Stun Threshold",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_1443060084"
+                            ],
+                            "implicit": [
+                              "implicit.stat_1443060084"
+                            ],
+                            "fractured": [
+                              "fractured.stat_1443060084"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% reduced Enemy Stun Threshold"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 10,
+                        "min": 10,
+                        "max": 10
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% reduced Enemy Stun Threshold",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% reduced Enemy Stun Threshold"
+                      },
+                      {
+                        "string": "#% increased Enemy Stun Threshold",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_1443060084"
+                        ],
+                        "implicit": [
+                          "implicit.stat_1443060084"
+                        ],
+                        "fractured": [
+                          "fractured.stat_1443060084"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% reduced Enemy Stun Threshold"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 10,
+                    "min": 10,
+                    "max": 10
+                  }
+                },
+                "contributes": {
+                  "value": 10,
+                  "min": 10,
+                  "max": 10
+                }
+              }
+            ],
+            "roll": {
+              "value": 10,
+              "min": 10,
+              "default": {
+                "min": 10,
+                "max": 10
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true,
+            "hidden": "hide_unique_base_implicit"
+          }
+        ]
+      }
+    ]
+  },
+  "tradeMode": "trade",
+  "tradeQuery": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "and",
+          "filters": [
+            {
+              "id": "pseudo.pseudo_total_elemental_resistance",
+              "value": {
+                "min": 47
+              },
+              "disabled": false
+            },
+            {
+              "id": "implicit.stat_1443060084",
+              "value": {
+                "min": 10
+              },
+              "disabled": true
+            }
+          ]
+        }
+      ],
+      "filters": {
+        "misc_filters": {
+          "filters": {
+            "corrupted": {
+              "option": "false"
+            },
+            "foulborn_item": {
+              "option": "false"
+            },
+            "vestigial": {
+              "option": "false"
+            }
+          }
+        },
+        "weapon_filters": {
+          "filters": {
+            "pdps": {
+              "min": 93
+            }
+          }
+        }
+      },
+      "name": "Brightbeak",
+      "type": "War Hammer"
+    },
+    "sort": {
+      "price": "asc"
+    }
+  }
+}

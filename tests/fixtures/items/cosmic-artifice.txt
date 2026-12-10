@@ -1,0 +1,28 @@
+Item Class: Maps
+Rarity: Rare
+Cosmic Artifice
+Shaper Guardian Map
+--------
+Atlas Drops: +49% (augmented)
+Item Rarity: +29% (augmented)
+Monster Pack Size: +19% (augmented)
+--------
+Item Level: 83
+--------
+Monster Level: 83
+--------
+{ Implicit Modifier }
+Area is influenced by The Shaper — Unscalable Value
+--------
+{ Prefix Modifier "Antagonist's" (Tier: 1) }
+26(20-30)% increased number of Rare Monsters
+{ Prefix Modifier "Conflagrating" (Tier: 1) — Elemental, Fire, Ailment }
+All Monster Damage from Hits always Ignites — Unscalable Value
+(Ignite deals Fire Damage over time, based on the base Fire Damage of the Skill, for 4 seconds)
+{ Prefix Modifier "Enthralled" (Tier: 1) }
+Unique Bosses are Possessed
+{ Suffix Modifier "of Impedance" (Tier: 1) }
+Monsters Hinder on Hit with Spells
+(Hinder reduces movement speed by 30% for 4 seconds)
+--------
+Travel to a Map of this tier or lower by using this in a personal Map Device. Maps can only be used once. 

@@ -1,0 +1,15 @@
+Item Class: Stackable Currency
+Rarity: Currency
+Screaming Essence of Sorrow
+--------
+Stack Size: 3/10
+--------
+Upgrades a normal item to rare or reforges a rare item, guaranteeing one property
+
+One Handed Weapon: Damage Penetrates 6% Cold Resistance
+Two Handed Weapon: Damage Penetrates (11-12)% Cold Resistance
+
+Other Item: (33-37) to Dexterity
+--------
+Right click this item then left click a normal or rare item to apply it.
+Shift click to unstack.

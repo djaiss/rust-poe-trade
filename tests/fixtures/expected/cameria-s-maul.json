@@ -1,0 +1,1809 @@
+{
+  "parsed": {
+    "ok": {
+      "rarity": "Unique",
+      "category": "One-Handed Mace",
+      "name": "Cameria's Maul",
+      "baseType": "Gavel",
+      "isUnidentified": false,
+      "newMods": [
+        {
+          "info": {
+            "type": "implicit",
+            "tags": []
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% reduced Enemy Stun Threshold",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% reduced Enemy Stun Threshold"
+                  },
+                  {
+                    "string": "#% increased Enemy Stun Threshold",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_1443060084"
+                    ],
+                    "implicit": [
+                      "implicit.stat_1443060084"
+                    ],
+                    "fractured": [
+                      "fractured.stat_1443060084"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% reduced Enemy Stun Threshold"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 15,
+                "min": 15,
+                "max": 15
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": [
+              "Damage",
+              "Physical",
+              "Attack"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% increased Physical Damage",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "No Physical Damage",
+                    "value": -100
+                  },
+                  {
+                    "string": "#% increased Physical Damage"
+                  },
+                  {
+                    "string": "#% reduced Physical Damage",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_1509134228"
+                    ],
+                    "implicit": [
+                      "implicit.stat_1509134228"
+                    ],
+                    "fractured": [
+                      "fractured.stat_1509134228"
+                    ],
+                    "enchant": [
+                      "enchant.stat_1509134228"
+                    ],
+                    "crafted": [
+                      "crafted.stat_1509134228"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% increased Physical Damage"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 160,
+                "min": 140,
+                "max": 180
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": [
+              "Damage",
+              "Elemental",
+              "Cold",
+              "Attack"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Adds # to # Cold Damage",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "Adds # to # Cold Damage"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "pseudo": [
+                      "pseudo.pseudo_adds_cold_damage"
+                    ],
+                    "explicit": [
+                      "explicit.stat_1037193709"
+                    ],
+                    "implicit": [
+                      "implicit.stat_1037193709"
+                    ],
+                    "fractured": [
+                      "fractured.stat_1037193709"
+                    ],
+                    "enchant": [
+                      "enchant.stat_1037193709"
+                    ],
+                    "crafted": [
+                      "crafted.stat_1037193709"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Adds # to # Cold Damage"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 29.5,
+                "min": 20,
+                "max": 35
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": [
+              "Attack",
+              "Critical"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% increased Critical Strike Chance",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% increased Critical Strike Chance"
+                  },
+                  {
+                    "string": "#% reduced Critical Strike Chance",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_2375316951"
+                    ],
+                    "implicit": [
+                      "implicit.stat_2375316951"
+                    ],
+                    "fractured": [
+                      "fractured.stat_2375316951"
+                    ],
+                    "enchant": [
+                      "enchant.stat_2375316951"
+                    ],
+                    "crafted": [
+                      "crafted.stat_2375316951"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% increased Critical Strike Chance"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 36,
+                "min": 15,
+                "max": 40
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": [
+              "Damage",
+              "Elemental",
+              "Cold",
+              "Attack"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% increased Cold Damage with Attack Skills",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% increased Cold Damage with Attack Skills"
+                  },
+                  {
+                    "string": "#% reduced Cold Damage with Attack Skills",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "pseudo": [
+                      "pseudo.pseudo_increased_cold_damage_with_attack_skills"
+                    ],
+                    "explicit": [
+                      "explicit.stat_860668586"
+                    ],
+                    "implicit": [
+                      "implicit.stat_860668586"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% increased Cold Damage with Attack Skills"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 34,
+                "min": 30,
+                "max": 40
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": [
+              "Drop"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "+#% to Rarity of Items Dropped by Frozen Enemies",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% to Rarity of Items Dropped by Frozen Enemies"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_2138434718"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% to Rarity of Items Dropped by Frozen Enemies"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 40,
+                "min": 40,
+                "max": 40
+              }
+            }
+          ]
+        }
+      ],
+      "statsByType": [
+        {
+          "stat": {
+            "ref": "#% reduced Enemy Stun Threshold",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% reduced Enemy Stun Threshold"
+              },
+              {
+                "string": "#% increased Enemy Stun Threshold",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_1443060084"
+                ],
+                "implicit": [
+                  "implicit.stat_1443060084"
+                ],
+                "fractured": [
+                  "fractured.stat_1443060084"
+                ]
+              }
+            }
+          },
+          "type": "implicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "implicit",
+                  "tags": []
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% reduced Enemy Stun Threshold",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% reduced Enemy Stun Threshold"
+                        },
+                        {
+                          "string": "#% increased Enemy Stun Threshold",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_1443060084"
+                          ],
+                          "implicit": [
+                            "implicit.stat_1443060084"
+                          ],
+                          "fractured": [
+                            "fractured.stat_1443060084"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% reduced Enemy Stun Threshold"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 15,
+                      "min": 15,
+                      "max": 15
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% reduced Enemy Stun Threshold",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% reduced Enemy Stun Threshold"
+                    },
+                    {
+                      "string": "#% increased Enemy Stun Threshold",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_1443060084"
+                      ],
+                      "implicit": [
+                        "implicit.stat_1443060084"
+                      ],
+                      "fractured": [
+                        "fractured.stat_1443060084"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% reduced Enemy Stun Threshold"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 15,
+                  "min": 15,
+                  "max": 15
+                }
+              },
+              "contributes": {
+                "value": 15,
+                "min": 15,
+                "max": 15
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "#% increased Physical Damage",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "No Physical Damage",
+                "value": -100
+              },
+              {
+                "string": "#% increased Physical Damage"
+              },
+              {
+                "string": "#% reduced Physical Damage",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_1509134228"
+                ],
+                "implicit": [
+                  "implicit.stat_1509134228"
+                ],
+                "fractured": [
+                  "fractured.stat_1509134228"
+                ],
+                "enchant": [
+                  "enchant.stat_1509134228"
+                ],
+                "crafted": [
+                  "crafted.stat_1509134228"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": [
+                    "Damage",
+                    "Physical",
+                    "Attack"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% increased Physical Damage",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "No Physical Damage",
+                          "value": -100
+                        },
+                        {
+                          "string": "#% increased Physical Damage"
+                        },
+                        {
+                          "string": "#% reduced Physical Damage",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_1509134228"
+                          ],
+                          "implicit": [
+                            "implicit.stat_1509134228"
+                          ],
+                          "fractured": [
+                            "fractured.stat_1509134228"
+                          ],
+                          "enchant": [
+                            "enchant.stat_1509134228"
+                          ],
+                          "crafted": [
+                            "crafted.stat_1509134228"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased Physical Damage"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 160,
+                      "min": 140,
+                      "max": 180
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% increased Physical Damage",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "No Physical Damage",
+                      "value": -100
+                    },
+                    {
+                      "string": "#% increased Physical Damage"
+                    },
+                    {
+                      "string": "#% reduced Physical Damage",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_1509134228"
+                      ],
+                      "implicit": [
+                        "implicit.stat_1509134228"
+                      ],
+                      "fractured": [
+                        "fractured.stat_1509134228"
+                      ],
+                      "enchant": [
+                        "enchant.stat_1509134228"
+                      ],
+                      "crafted": [
+                        "crafted.stat_1509134228"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% increased Physical Damage"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 160,
+                  "min": 140,
+                  "max": 180
+                }
+              },
+              "contributes": {
+                "value": 160,
+                "min": 140,
+                "max": 180
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Adds # to # Cold Damage",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "Adds # to # Cold Damage"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "pseudo": [
+                  "pseudo.pseudo_adds_cold_damage"
+                ],
+                "explicit": [
+                  "explicit.stat_1037193709"
+                ],
+                "implicit": [
+                  "implicit.stat_1037193709"
+                ],
+                "fractured": [
+                  "fractured.stat_1037193709"
+                ],
+                "enchant": [
+                  "enchant.stat_1037193709"
+                ],
+                "crafted": [
+                  "crafted.stat_1037193709"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": [
+                    "Damage",
+                    "Elemental",
+                    "Cold",
+                    "Attack"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Adds # to # Cold Damage",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "Adds # to # Cold Damage"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "pseudo": [
+                            "pseudo.pseudo_adds_cold_damage"
+                          ],
+                          "explicit": [
+                            "explicit.stat_1037193709"
+                          ],
+                          "implicit": [
+                            "implicit.stat_1037193709"
+                          ],
+                          "fractured": [
+                            "fractured.stat_1037193709"
+                          ],
+                          "enchant": [
+                            "enchant.stat_1037193709"
+                          ],
+                          "crafted": [
+                            "crafted.stat_1037193709"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Adds # to # Cold Damage"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 29.5,
+                      "min": 20,
+                      "max": 35
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Adds # to # Cold Damage",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "Adds # to # Cold Damage"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "pseudo": [
+                        "pseudo.pseudo_adds_cold_damage"
+                      ],
+                      "explicit": [
+                        "explicit.stat_1037193709"
+                      ],
+                      "implicit": [
+                        "implicit.stat_1037193709"
+                      ],
+                      "fractured": [
+                        "fractured.stat_1037193709"
+                      ],
+                      "enchant": [
+                        "enchant.stat_1037193709"
+                      ],
+                      "crafted": [
+                        "crafted.stat_1037193709"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Adds # to # Cold Damage"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 29.5,
+                  "min": 20,
+                  "max": 35
+                }
+              },
+              "contributes": {
+                "value": 29.5,
+                "min": 20,
+                "max": 35
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "#% increased Critical Strike Chance",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% increased Critical Strike Chance"
+              },
+              {
+                "string": "#% reduced Critical Strike Chance",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_2375316951"
+                ],
+                "implicit": [
+                  "implicit.stat_2375316951"
+                ],
+                "fractured": [
+                  "fractured.stat_2375316951"
+                ],
+                "enchant": [
+                  "enchant.stat_2375316951"
+                ],
+                "crafted": [
+                  "crafted.stat_2375316951"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": [
+                    "Attack",
+                    "Critical"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% increased Critical Strike Chance",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Critical Strike Chance"
+                        },
+                        {
+                          "string": "#% reduced Critical Strike Chance",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_2375316951"
+                          ],
+                          "implicit": [
+                            "implicit.stat_2375316951"
+                          ],
+                          "fractured": [
+                            "fractured.stat_2375316951"
+                          ],
+                          "enchant": [
+                            "enchant.stat_2375316951"
+                          ],
+                          "crafted": [
+                            "crafted.stat_2375316951"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased Critical Strike Chance"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 36,
+                      "min": 15,
+                      "max": 40
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% increased Critical Strike Chance",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% increased Critical Strike Chance"
+                    },
+                    {
+                      "string": "#% reduced Critical Strike Chance",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_2375316951"
+                      ],
+                      "implicit": [
+                        "implicit.stat_2375316951"
+                      ],
+                      "fractured": [
+                        "fractured.stat_2375316951"
+                      ],
+                      "enchant": [
+                        "enchant.stat_2375316951"
+                      ],
+                      "crafted": [
+                        "crafted.stat_2375316951"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% increased Critical Strike Chance"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 36,
+                  "min": 15,
+                  "max": 40
+                }
+              },
+              "contributes": {
+                "value": 36,
+                "min": 15,
+                "max": 40
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "#% increased Cold Damage with Attack Skills",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% increased Cold Damage with Attack Skills"
+              },
+              {
+                "string": "#% reduced Cold Damage with Attack Skills",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "pseudo": [
+                  "pseudo.pseudo_increased_cold_damage_with_attack_skills"
+                ],
+                "explicit": [
+                  "explicit.stat_860668586"
+                ],
+                "implicit": [
+                  "implicit.stat_860668586"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": [
+                    "Damage",
+                    "Elemental",
+                    "Cold",
+                    "Attack"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% increased Cold Damage with Attack Skills",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Cold Damage with Attack Skills"
+                        },
+                        {
+                          "string": "#% reduced Cold Damage with Attack Skills",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "pseudo": [
+                            "pseudo.pseudo_increased_cold_damage_with_attack_skills"
+                          ],
+                          "explicit": [
+                            "explicit.stat_860668586"
+                          ],
+                          "implicit": [
+                            "implicit.stat_860668586"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased Cold Damage with Attack Skills"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 34,
+                      "min": 30,
+                      "max": 40
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% increased Cold Damage with Attack Skills",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% increased Cold Damage with Attack Skills"
+                    },
+                    {
+                      "string": "#% reduced Cold Damage with Attack Skills",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "pseudo": [
+                        "pseudo.pseudo_increased_cold_damage_with_attack_skills"
+                      ],
+                      "explicit": [
+                        "explicit.stat_860668586"
+                      ],
+                      "implicit": [
+                        "implicit.stat_860668586"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% increased Cold Damage with Attack Skills"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 34,
+                  "min": 30,
+                  "max": 40
+                }
+              },
+              "contributes": {
+                "value": 34,
+                "min": 30,
+                "max": 40
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "+#% to Rarity of Items Dropped by Frozen Enemies",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% to Rarity of Items Dropped by Frozen Enemies"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_2138434718"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": [
+                    "Drop"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "+#% to Rarity of Items Dropped by Frozen Enemies",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% to Rarity of Items Dropped by Frozen Enemies"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_2138434718"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% to Rarity of Items Dropped by Frozen Enemies"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 40,
+                      "min": 40,
+                      "max": 40
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "+#% to Rarity of Items Dropped by Frozen Enemies",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% to Rarity of Items Dropped by Frozen Enemies"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_2138434718"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% to Rarity of Items Dropped by Frozen Enemies"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 40,
+                  "min": 40,
+                  "max": 40
+                }
+              },
+              "contributes": {
+                "value": 40,
+                "min": 40,
+                "max": 40
+              }
+            }
+          ]
+        }
+      ],
+      "unknownModifiers": [],
+      "influences": [],
+      "info": {
+        "name": "Cameria's Maul",
+        "refName": "Cameria's Maul",
+        "namespace": "UNIQUE",
+        "unique": {
+          "base": "Gavel",
+          "disenchantValue": 5.72
+        },
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9PbmVIYW5kTWFjZXMvQW1lcmljc01hdWwiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MX1d/e1b9d35ca3/AmericsMaul.png"
+      },
+      "infoVariants": [
+        {
+          "name": "Cameria's Maul",
+          "refName": "Cameria's Maul",
+          "namespace": "UNIQUE",
+          "unique": {
+            "base": "Gavel",
+            "disenchantValue": 5.72
+          },
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9PbmVIYW5kTWFjZXMvQW1lcmljc01hdWwiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MX1d/e1b9d35ca3/AmericsMaul.png"
+        }
+      ],
+      "rawText": "Item Class: One Hand Maces\nRarity: Unique\nCameria's Maul\nGavel\n--------\nOne Handed Mace\nPhysical Damage: 140-263 (augmented)\nElemental Damage: 18-41 (augmented)\nCritical Strike Chance: 6.80% (augmented)\nAttacks per Second: 1.15\nWeapon Range: 1.1 metres\n--------\nRequirements:\nLevel: 60\nStr: 212 (unmet)\n--------\nSockets: R-W \n--------\nItem Level: 75\n--------\n{ Implicit Modifier }\n15% reduced Enemy Stun Threshold\n(The Stun Threshold determines how much Damage can Stun something)\n--------\n{ Unique Modifier — Damage, Physical, Attack }\n160(140-180)% increased Physical Damage\n{ Unique Modifier — Damage, Elemental, Cold, Attack }\nAdds 18(10-20) to 41(30-50) Cold Damage\n{ Unique Modifier — Attack, Critical }\n36(15-40)% increased Critical Strike Chance\n{ Unique Modifier — Damage, Elemental, Cold, Attack }\n34(30-40)% increased Cold Damage with Attack Skills\n{ Unique Modifier — Drop }\n+40% to Rarity of Items Dropped by Frozen Enemies\n--------\n\"You'll have my riches when you pry them\nfrom my cold, dead hands!\"\n\"That's how I prefer it.\"\n",
+      "itemLevel": 75,
+      "weaponPHYSICAL": 201.5,
+      "weaponELEMENTAL": 29.5,
+      "weaponCRIT": 6.8,
+      "weaponAS": 1.15,
+      "sockets": {
+        "white": 1
+      },
+      "uniqueBase": {
+        "name": "Gavel",
+        "refName": "Gavel",
+        "namespace": "ITEM",
+        "craftable": {
+          "category": "One-Handed Mace"
+        },
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9PbmVIYW5kTWFjZXMvT25lSGFuZE1hY2U0IiwidyI6MiwiaCI6Mywic2NhbGUiOjF9XQ/b0b1a18a0c/OneHandMace4.png",
+        "w": 2,
+        "h": 3
+      },
+      "dustEquivalent": 7865
+    }
+  },
+  "presets": {
+    "active": "filters.preset_pseudo",
+    "presets": [
+      {
+        "id": "filters.preset_pseudo",
+        "filters": {
+          "searchExact": {
+            "name": "Cameria's Maul",
+            "nameTrade": "Cameria's Maul",
+            "baseTypeTrade": "Gavel"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": null,
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": false
+          },
+          "corrupted": {
+            "value": false,
+            "twice": false,
+            "exact": false
+          },
+          "foulborn": {
+            "value": false
+          },
+          "vestigial": {
+            "value": false
+          }
+        },
+        "stats": [
+          {
+            "tradeId": [
+              "item.total_dps"
+            ],
+            "statRef": "Total DPS: #",
+            "text": "Total DPS: #",
+            "tag": "property",
+            "sources": [],
+            "roll": {
+              "value": 311,
+              "min": 305,
+              "default": {
+                "min": 305,
+                "max": 318
+              },
+              "bounds": {
+                "min": 279,
+                "max": 340
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.5383141762452109
+            },
+            "disabled": false
+          },
+          {
+            "tradeId": [
+              "item.elemental_dps"
+            ],
+            "statRef": "Elemental DPS: #",
+            "text": "Elemental DPS: #",
+            "tag": "property",
+            "sources": [],
+            "roll": {
+              "value": 33,
+              "min": 32,
+              "default": {
+                "min": 32,
+                "max": 36
+              },
+              "bounds": {
+                "min": 23,
+                "max": 41
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.6333333333333332
+            },
+            "disabled": true,
+            "hidden": "filters.hide_ele_dps"
+          },
+          {
+            "tradeId": [
+              "item.physical_dps"
+            ],
+            "statRef": "Physical DPS: #",
+            "text": "Physical DPS: #",
+            "tag": "property",
+            "sources": [],
+            "roll": {
+              "value": 278,
+              "min": 273,
+              "default": {
+                "min": 273,
+                "max": 283
+              },
+              "bounds": {
+                "min": 256,
+                "max": 300
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.5
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "item.aps"
+            ],
+            "statRef": "Attacks per Second: #",
+            "text": "Attacks per Second: #",
+            "tag": "property",
+            "sources": [],
+            "roll": {
+              "value": 1.14,
+              "default": {
+                "min": 1.15,
+                "max": 1.16
+              },
+              "dp": true,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true,
+            "hidden": "filters.hide_const_roll"
+          },
+          {
+            "tradeId": [
+              "item.crit"
+            ],
+            "statRef": "Critical Strike Chance: #%",
+            "text": "Critical Strike Chance: #%",
+            "tag": "property",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": [
+                      "Attack",
+                      "Critical"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% increased Critical Strike Chance",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Critical Strike Chance"
+                          },
+                          {
+                            "string": "#% reduced Critical Strike Chance",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_2375316951"
+                            ],
+                            "implicit": [
+                              "implicit.stat_2375316951"
+                            ],
+                            "fractured": [
+                              "fractured.stat_2375316951"
+                            ],
+                            "enchant": [
+                              "enchant.stat_2375316951"
+                            ],
+                            "crafted": [
+                              "crafted.stat_2375316951"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Critical Strike Chance"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 36,
+                        "min": 15,
+                        "max": 40
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% increased Critical Strike Chance",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% increased Critical Strike Chance"
+                      },
+                      {
+                        "string": "#% reduced Critical Strike Chance",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_2375316951"
+                        ],
+                        "implicit": [
+                          "implicit.stat_2375316951"
+                        ],
+                        "fractured": [
+                          "fractured.stat_2375316951"
+                        ],
+                        "enchant": [
+                          "enchant.stat_2375316951"
+                        ],
+                        "crafted": [
+                          "crafted.stat_2375316951"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% increased Critical Strike Chance"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 36,
+                    "min": 15,
+                    "max": 40
+                  }
+                },
+                "contributes": {
+                  "value": 1.8,
+                  "min": 0.75,
+                  "max": 2
+                }
+              }
+            ],
+            "roll": {
+              "value": 6.7,
+              "min": 6.6,
+              "default": {
+                "min": 6.6,
+                "max": 7
+              },
+              "bounds": {
+                "min": 5.7,
+                "max": 7
+              },
+              "dp": true,
+              "isNegated": false,
+              "goodness": 0.8399999999999992
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "implicit.stat_1443060084"
+            ],
+            "statRef": "#% reduced Enemy Stun Threshold",
+            "text": "#% reduced Enemy Stun Threshold",
+            "tag": "implicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "implicit",
+                    "tags": []
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% reduced Enemy Stun Threshold",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% reduced Enemy Stun Threshold"
+                          },
+                          {
+                            "string": "#% increased Enemy Stun Threshold",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_1443060084"
+                            ],
+                            "implicit": [
+                              "implicit.stat_1443060084"
+                            ],
+                            "fractured": [
+                              "fractured.stat_1443060084"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% reduced Enemy Stun Threshold"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 15,
+                        "min": 15,
+                        "max": 15
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% reduced Enemy Stun Threshold",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% reduced Enemy Stun Threshold"
+                      },
+                      {
+                        "string": "#% increased Enemy Stun Threshold",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_1443060084"
+                        ],
+                        "implicit": [
+                          "implicit.stat_1443060084"
+                        ],
+                        "fractured": [
+                          "fractured.stat_1443060084"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% reduced Enemy Stun Threshold"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 15,
+                    "min": 15,
+                    "max": 15
+                  }
+                },
+                "contributes": {
+                  "value": 15,
+                  "min": 15,
+                  "max": 15
+                }
+              }
+            ],
+            "roll": {
+              "value": 15,
+              "min": 15,
+              "default": {
+                "min": 15,
+                "max": 15
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true,
+            "hidden": "hide_unique_base_implicit"
+          },
+          {
+            "tradeId": [
+              "explicit.stat_860668586"
+            ],
+            "statRef": "#% increased Cold Damage with Attack Skills",
+            "text": "#% increased Cold Damage with Attack Skills",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": [
+                      "Damage",
+                      "Elemental",
+                      "Cold",
+                      "Attack"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% increased Cold Damage with Attack Skills",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Cold Damage with Attack Skills"
+                          },
+                          {
+                            "string": "#% reduced Cold Damage with Attack Skills",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "pseudo": [
+                              "pseudo.pseudo_increased_cold_damage_with_attack_skills"
+                            ],
+                            "explicit": [
+                              "explicit.stat_860668586"
+                            ],
+                            "implicit": [
+                              "implicit.stat_860668586"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Cold Damage with Attack Skills"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 34,
+                        "min": 30,
+                        "max": 40
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% increased Cold Damage with Attack Skills",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% increased Cold Damage with Attack Skills"
+                      },
+                      {
+                        "string": "#% reduced Cold Damage with Attack Skills",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "pseudo": [
+                          "pseudo.pseudo_increased_cold_damage_with_attack_skills"
+                        ],
+                        "explicit": [
+                          "explicit.stat_860668586"
+                        ],
+                        "implicit": [
+                          "implicit.stat_860668586"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% increased Cold Damage with Attack Skills"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 34,
+                    "min": 30,
+                    "max": 40
+                  }
+                },
+                "contributes": {
+                  "value": 34,
+                  "min": 30,
+                  "max": 40
+                }
+              }
+            ],
+            "roll": {
+              "value": 34,
+              "min": 33,
+              "default": {
+                "min": 33,
+                "max": 35
+              },
+              "bounds": {
+                "min": 30,
+                "max": 40
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.4
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "explicit.stat_2138434718"
+            ],
+            "statRef": "+#% to Rarity of Items Dropped by Frozen Enemies",
+            "text": "#% to Rarity of Items Dropped by Frozen Enemies",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": [
+                      "Drop"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "+#% to Rarity of Items Dropped by Frozen Enemies",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% to Rarity of Items Dropped by Frozen Enemies"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_2138434718"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% to Rarity of Items Dropped by Frozen Enemies"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 40,
+                        "min": 40,
+                        "max": 40
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "+#% to Rarity of Items Dropped by Frozen Enemies",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% to Rarity of Items Dropped by Frozen Enemies"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_2138434718"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% to Rarity of Items Dropped by Frozen Enemies"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 40,
+                    "min": 40,
+                    "max": 40
+                  }
+                },
+                "contributes": {
+                  "value": 40,
+                  "min": 40,
+                  "max": 40
+                }
+              }
+            ],
+            "roll": {
+              "value": 40,
+              "default": {
+                "min": 40,
+                "max": 40
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true,
+            "hidden": "filters.hide_const_roll"
+          }
+        ]
+      }
+    ]
+  },
+  "tradeMode": "trade",
+  "tradeQuery": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "and",
+          "filters": [
+            {
+              "id": "implicit.stat_1443060084",
+              "value": {
+                "min": 15
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_860668586",
+              "value": {
+                "min": 33
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2138434718",
+              "value": {},
+              "disabled": true
+            }
+          ]
+        }
+      ],
+      "filters": {
+        "misc_filters": {
+          "filters": {
+            "corrupted": {
+              "option": "false"
+            },
+            "foulborn_item": {
+              "option": "false"
+            },
+            "vestigial": {
+              "option": "false"
+            }
+          }
+        },
+        "weapon_filters": {
+          "filters": {
+            "dps": {
+              "min": 305
+            }
+          }
+        }
+      },
+      "name": "Cameria's Maul",
+      "type": "Gavel"
+    },
+    "sort": {
+      "price": "asc"
+    }
+  }
+}

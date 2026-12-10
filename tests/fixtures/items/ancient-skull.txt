@@ -1,0 +1,34 @@
+Item Class: Helmets
+Rarity: Unique
+Ancient Skull
+Bone Helmet
+--------
+Armour: 564 (augmented)
+Energy Shield: 114 (augmented)
+--------
+Requirements:
+Level: 73
+Str: 98 (unmet)
+Int: 111
+--------
+Sockets: W-W-W-W 
+--------
+Item Level: 85
+--------
+{ Implicit Modifier — Damage, Minion }
+Minions deal 30(20-30)% increased Damage
+--------
+{ Unique Modifier — Defences, Armour, Energy Shield }
+160(150-200)% increased Armour and Energy Shield
+{ Unique Modifier — Life, Minion }
+Minions have 40(40-20)% reduced maximum Life
+{ Unique Modifier — Speed, Minion }
+Minions have 20(15-25)% increased Movement Speed
+{ Unique Modifier — Minion, Critical }
+Minions have 50% increased Critical Strike Chance per Maximum Power Charge you have
+{ Unique Modifier — Minion, Critical }
+Minions can hear the whispers for 5 seconds after they deal a Critical Strike
+(Minions which hear the whispers take 20% of their maximum life as chaos damage per second, have 50% increased attack speed and damage, and do not listen to you)
+--------
+Primordial rage slumbers, waiting for the call
+of the stars to return and swallow the world.

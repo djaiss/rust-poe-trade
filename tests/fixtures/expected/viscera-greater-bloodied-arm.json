@@ -1,0 +1,340 @@
+{
+  "parsed": {
+    "ok": {
+      "category": "Upper Limb Viscera",
+      "name": "Viscera",
+      "isUnidentified": false,
+      "newMods": [
+        {
+          "info": {
+            "type": "implicit",
+            "tags": []
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Bleeding Enemies you Kill Explode, dealing #% of\ntheir Maximum Life as Physical Damage",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "Bleeding Enemies you Kill Explode, dealing #% of\ntheir Maximum Life as Physical Damage"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_3133323410"
+                    ],
+                    "implicit": [
+                      "implicit.stat_3133323410"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Bleeding Enemies you Kill Explode, dealing #% of\ntheir Maximum Life as Physical Damage"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 2,
+                "min": 2,
+                "max": 3
+              }
+            }
+          ]
+        }
+      ],
+      "statsByType": [
+        {
+          "stat": {
+            "ref": "Bleeding Enemies you Kill Explode, dealing #% of\ntheir Maximum Life as Physical Damage",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "Bleeding Enemies you Kill Explode, dealing #% of\ntheir Maximum Life as Physical Damage"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_3133323410"
+                ],
+                "implicit": [
+                  "implicit.stat_3133323410"
+                ]
+              }
+            }
+          },
+          "type": "implicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "implicit",
+                  "tags": []
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Bleeding Enemies you Kill Explode, dealing #% of\ntheir Maximum Life as Physical Damage",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "Bleeding Enemies you Kill Explode, dealing #% of\ntheir Maximum Life as Physical Damage"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_3133323410"
+                          ],
+                          "implicit": [
+                            "implicit.stat_3133323410"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Bleeding Enemies you Kill Explode, dealing #% of\ntheir Maximum Life as Physical Damage"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 2,
+                      "min": 2,
+                      "max": 3
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Bleeding Enemies you Kill Explode, dealing #% of\ntheir Maximum Life as Physical Damage",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "Bleeding Enemies you Kill Explode, dealing #% of\ntheir Maximum Life as Physical Damage"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_3133323410"
+                      ],
+                      "implicit": [
+                        "implicit.stat_3133323410"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Bleeding Enemies you Kill Explode, dealing #% of\ntheir Maximum Life as Physical Damage"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 2,
+                  "min": 2,
+                  "max": 3
+                }
+              },
+              "contributes": {
+                "value": 2,
+                "min": 2,
+                "max": 3
+              }
+            }
+          ]
+        }
+      ],
+      "unknownModifiers": [],
+      "influences": [],
+      "info": {
+        "name": "Viscera",
+        "refName": "Viscera",
+        "namespace": "ITEM",
+        "icon": ""
+      },
+      "infoVariants": [
+        {
+          "name": "Viscera",
+          "refName": "Viscera",
+          "namespace": "ITEM",
+          "icon": ""
+        }
+      ],
+      "rawText": "Item Class: Viscera\nGreater Bloodied Arm\n--------\nUpper Limb\n--------\nItem Level: 82\n--------\n{ Implicit Modifier }\nBleeding Enemies you Kill Explode, dealing 2(2-3)% of\ntheir Maximum Life as Physical Damage\n--------\nTake this to the Wickerman in a town or hideout to attach it.\n",
+      "itemLevel": 82
+    }
+  },
+  "presets": {
+    "active": "filters.preset_exact",
+    "presets": [
+      {
+        "id": "filters.preset_exact",
+        "filters": {
+          "searchExact": {
+            "category": "Upper Limb Viscera"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": "chaos_divine",
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": false
+          }
+        },
+        "stats": [
+          {
+            "tradeId": [
+              "implicit.stat_3133323410"
+            ],
+            "statRef": "Bleeding Enemies you Kill Explode, dealing #% of\ntheir Maximum Life as Physical Damage",
+            "text": "Bleeding Enemies you Kill Explode, dealing #% of\ntheir Maximum Life as Physical Damage",
+            "tag": "implicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "implicit",
+                    "tags": []
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Bleeding Enemies you Kill Explode, dealing #% of\ntheir Maximum Life as Physical Damage",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "Bleeding Enemies you Kill Explode, dealing #% of\ntheir Maximum Life as Physical Damage"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_3133323410"
+                            ],
+                            "implicit": [
+                              "implicit.stat_3133323410"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Bleeding Enemies you Kill Explode, dealing #% of\ntheir Maximum Life as Physical Damage"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 2,
+                        "min": 2,
+                        "max": 3
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Bleeding Enemies you Kill Explode, dealing #% of\ntheir Maximum Life as Physical Damage",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "Bleeding Enemies you Kill Explode, dealing #% of\ntheir Maximum Life as Physical Damage"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_3133323410"
+                        ],
+                        "implicit": [
+                          "implicit.stat_3133323410"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Bleeding Enemies you Kill Explode, dealing #% of\ntheir Maximum Life as Physical Damage"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 2,
+                    "min": 2,
+                    "max": 3
+                  }
+                },
+                "contributes": {
+                  "value": 2,
+                  "min": 2,
+                  "max": 3
+                }
+              }
+            ],
+            "roll": {
+              "value": 2,
+              "min": 2,
+              "default": {
+                "min": 2,
+                "max": 2
+              },
+              "bounds": {
+                "min": 2,
+                "max": 3
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0
+            },
+            "disabled": false
+          }
+        ]
+      }
+    ]
+  },
+  "tradeMode": "trade",
+  "tradeQuery": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "and",
+          "filters": [
+            {
+              "id": "implicit.stat_3133323410",
+              "value": {
+                "min": 2
+              },
+              "disabled": false
+            }
+          ]
+        }
+      ],
+      "filters": {
+        "trade_filters": {
+          "filters": {
+            "price": {
+              "option": "chaos_divine"
+            }
+          }
+        },
+        "type_filters": {
+          "filters": {
+            "category": {
+              "option": "viscera.arm"
+            }
+          }
+        }
+      }
+    },
+    "sort": {
+      "price": "asc"
+    }
+  }
+}

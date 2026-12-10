@@ -1,0 +1,31 @@
+Item Class: Helmets
+Rarity: Unique
+Alpha's Howl
+Sinner Tricorne
+--------
+Evasion Rating: 735 (augmented)
+--------
+Requirements:
+Level: 64
+Dex: 138 (unmet)
+--------
+Sockets: W 
+--------
+Item Level: 75
+--------
+{ Unique Modifier — Defences, Evasion }
+89(80-100)% increased Evasion Rating
+{ Unique Modifier — Aura, Gem }
++2 to Level of Socketed Aura Gems
+{ Unique Modifier — Mana }
+16% increased Mana Reservation Efficiency of Skills
+{ Unique Modifier — Elemental, Cold, Ailment }
+Cannot be Frozen — Unscalable Value
+{ Unique Modifier — Elemental, Cold, Ailment }
+25% chance to Avoid being Chilled
+{ Unique Modifier — Elemental, Cold, Resistance }
++22(20-30)% to Cold Resistance
+--------
+Nature respects the strong
+And paints the snow red
+With the blood of the weak

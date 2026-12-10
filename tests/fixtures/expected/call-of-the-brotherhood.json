@@ -1,0 +1,1903 @@
+{
+  "parsed": {
+    "ok": {
+      "rarity": "Unique",
+      "category": "Ring",
+      "name": "Call of the Brotherhood",
+      "baseType": "Two-Stone Ring",
+      "isUnidentified": false,
+      "newMods": [
+        {
+          "info": {
+            "type": "implicit",
+            "tags": [
+              "Elemental",
+              "Cold",
+              "Lightning",
+              "Resistance"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "+#% to Cold and Lightning Resistances",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% to Cold and Lightning Resistances"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_4277795662"
+                    ],
+                    "implicit": [
+                      "implicit.stat_4277795662"
+                    ],
+                    "fractured": [
+                      "fractured.stat_4277795662"
+                    ],
+                    "crafted": [
+                      "crafted.stat_4277795662"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% to Cold and Lightning Resistances"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 16,
+                "min": 12,
+                "max": 16
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": [
+              "Damage",
+              "Elemental",
+              "Lightning"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% increased Lightning Damage",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% increased Lightning Damage"
+                  },
+                  {
+                    "string": "#% reduced Lightning Damage",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "pseudo": [
+                      "pseudo.pseudo_increased_lightning_damage"
+                    ],
+                    "explicit": [
+                      "explicit.stat_2231156303"
+                    ],
+                    "implicit": [
+                      "implicit.stat_2231156303"
+                    ],
+                    "fractured": [
+                      "fractured.stat_2231156303"
+                    ],
+                    "enchant": [
+                      "enchant.stat_2231156303"
+                    ],
+                    "crafted": [
+                      "crafted.stat_2231156303"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% increased Lightning Damage"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 20,
+                "min": 15,
+                "max": 25
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": [
+              "Mana"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% increased Mana Regeneration Rate",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% increased Mana Regeneration Rate"
+                  },
+                  {
+                    "string": "#% reduced Mana Regeneration Rate",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "pseudo": [
+                      "pseudo.pseudo_increased_mana_regen"
+                    ],
+                    "explicit": [
+                      "explicit.stat_789117908"
+                    ],
+                    "implicit": [
+                      "implicit.stat_789117908"
+                    ],
+                    "fractured": [
+                      "fractured.stat_789117908"
+                    ],
+                    "crafted": [
+                      "crafted.stat_789117908"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% increased Mana Regeneration Rate"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 40,
+                "min": 30,
+                "max": 40
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": [
+              "Attribute"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "+# to Intelligence",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "# to Intelligence"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_328541901"
+                    ],
+                    "implicit": [
+                      "implicit.stat_328541901"
+                    ],
+                    "fractured": [
+                      "fractured.stat_328541901"
+                    ],
+                    "crafted": [
+                      "crafted.stat_328541901"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "# to Intelligence"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 22,
+                "min": 15,
+                "max": 25
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": [
+              "Damage",
+              "Elemental",
+              "Cold",
+              "Lightning"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% of Lightning Damage Converted to Cold Damage",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% of Lightning Damage Converted to Cold Damage"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_2158060122"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% of Lightning Damage Converted to Cold Damage"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 40,
+                "min": 40,
+                "max": 40
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": [
+              "Elemental",
+              "Lightning",
+              "Caster",
+              "Ailment"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Your spells have #% chance to Shock against Frozen Enemies",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "Your spells have #% chance to Shock against Frozen Enemies"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_288651645"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Your spells have #% chance to Shock against Frozen Enemies"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 100,
+                "min": 100,
+                "max": 100
+              }
+            }
+          ]
+        }
+      ],
+      "statsByType": [
+        {
+          "stat": {
+            "ref": "+#% to Cold and Lightning Resistances",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% to Cold and Lightning Resistances"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_4277795662"
+                ],
+                "implicit": [
+                  "implicit.stat_4277795662"
+                ],
+                "fractured": [
+                  "fractured.stat_4277795662"
+                ],
+                "crafted": [
+                  "crafted.stat_4277795662"
+                ]
+              }
+            }
+          },
+          "type": "implicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "implicit",
+                  "tags": [
+                    "Elemental",
+                    "Cold",
+                    "Lightning",
+                    "Resistance"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "+#% to Cold and Lightning Resistances",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% to Cold and Lightning Resistances"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_4277795662"
+                          ],
+                          "implicit": [
+                            "implicit.stat_4277795662"
+                          ],
+                          "fractured": [
+                            "fractured.stat_4277795662"
+                          ],
+                          "crafted": [
+                            "crafted.stat_4277795662"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% to Cold and Lightning Resistances"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 16,
+                      "min": 12,
+                      "max": 16
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "+#% to Cold and Lightning Resistances",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% to Cold and Lightning Resistances"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_4277795662"
+                      ],
+                      "implicit": [
+                        "implicit.stat_4277795662"
+                      ],
+                      "fractured": [
+                        "fractured.stat_4277795662"
+                      ],
+                      "crafted": [
+                        "crafted.stat_4277795662"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% to Cold and Lightning Resistances"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 16,
+                  "min": 12,
+                  "max": 16
+                }
+              },
+              "contributes": {
+                "value": 16,
+                "min": 12,
+                "max": 16
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "#% increased Lightning Damage",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% increased Lightning Damage"
+              },
+              {
+                "string": "#% reduced Lightning Damage",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "pseudo": [
+                  "pseudo.pseudo_increased_lightning_damage"
+                ],
+                "explicit": [
+                  "explicit.stat_2231156303"
+                ],
+                "implicit": [
+                  "implicit.stat_2231156303"
+                ],
+                "fractured": [
+                  "fractured.stat_2231156303"
+                ],
+                "enchant": [
+                  "enchant.stat_2231156303"
+                ],
+                "crafted": [
+                  "crafted.stat_2231156303"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": [
+                    "Damage",
+                    "Elemental",
+                    "Lightning"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% increased Lightning Damage",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Lightning Damage"
+                        },
+                        {
+                          "string": "#% reduced Lightning Damage",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "pseudo": [
+                            "pseudo.pseudo_increased_lightning_damage"
+                          ],
+                          "explicit": [
+                            "explicit.stat_2231156303"
+                          ],
+                          "implicit": [
+                            "implicit.stat_2231156303"
+                          ],
+                          "fractured": [
+                            "fractured.stat_2231156303"
+                          ],
+                          "enchant": [
+                            "enchant.stat_2231156303"
+                          ],
+                          "crafted": [
+                            "crafted.stat_2231156303"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased Lightning Damage"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 20,
+                      "min": 15,
+                      "max": 25
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% increased Lightning Damage",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% increased Lightning Damage"
+                    },
+                    {
+                      "string": "#% reduced Lightning Damage",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "pseudo": [
+                        "pseudo.pseudo_increased_lightning_damage"
+                      ],
+                      "explicit": [
+                        "explicit.stat_2231156303"
+                      ],
+                      "implicit": [
+                        "implicit.stat_2231156303"
+                      ],
+                      "fractured": [
+                        "fractured.stat_2231156303"
+                      ],
+                      "enchant": [
+                        "enchant.stat_2231156303"
+                      ],
+                      "crafted": [
+                        "crafted.stat_2231156303"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% increased Lightning Damage"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 20,
+                  "min": 15,
+                  "max": 25
+                }
+              },
+              "contributes": {
+                "value": 20,
+                "min": 15,
+                "max": 25
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "#% increased Mana Regeneration Rate",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% increased Mana Regeneration Rate"
+              },
+              {
+                "string": "#% reduced Mana Regeneration Rate",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "pseudo": [
+                  "pseudo.pseudo_increased_mana_regen"
+                ],
+                "explicit": [
+                  "explicit.stat_789117908"
+                ],
+                "implicit": [
+                  "implicit.stat_789117908"
+                ],
+                "fractured": [
+                  "fractured.stat_789117908"
+                ],
+                "crafted": [
+                  "crafted.stat_789117908"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": [
+                    "Mana"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% increased Mana Regeneration Rate",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Mana Regeneration Rate"
+                        },
+                        {
+                          "string": "#% reduced Mana Regeneration Rate",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "pseudo": [
+                            "pseudo.pseudo_increased_mana_regen"
+                          ],
+                          "explicit": [
+                            "explicit.stat_789117908"
+                          ],
+                          "implicit": [
+                            "implicit.stat_789117908"
+                          ],
+                          "fractured": [
+                            "fractured.stat_789117908"
+                          ],
+                          "crafted": [
+                            "crafted.stat_789117908"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased Mana Regeneration Rate"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 40,
+                      "min": 30,
+                      "max": 40
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% increased Mana Regeneration Rate",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% increased Mana Regeneration Rate"
+                    },
+                    {
+                      "string": "#% reduced Mana Regeneration Rate",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "pseudo": [
+                        "pseudo.pseudo_increased_mana_regen"
+                      ],
+                      "explicit": [
+                        "explicit.stat_789117908"
+                      ],
+                      "implicit": [
+                        "implicit.stat_789117908"
+                      ],
+                      "fractured": [
+                        "fractured.stat_789117908"
+                      ],
+                      "crafted": [
+                        "crafted.stat_789117908"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% increased Mana Regeneration Rate"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 40,
+                  "min": 30,
+                  "max": 40
+                }
+              },
+              "contributes": {
+                "value": 40,
+                "min": 30,
+                "max": 40
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "+# to Intelligence",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "# to Intelligence"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_328541901"
+                ],
+                "implicit": [
+                  "implicit.stat_328541901"
+                ],
+                "fractured": [
+                  "fractured.stat_328541901"
+                ],
+                "crafted": [
+                  "crafted.stat_328541901"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": [
+                    "Attribute"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "+# to Intelligence",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "# to Intelligence"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_328541901"
+                          ],
+                          "implicit": [
+                            "implicit.stat_328541901"
+                          ],
+                          "fractured": [
+                            "fractured.stat_328541901"
+                          ],
+                          "crafted": [
+                            "crafted.stat_328541901"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "# to Intelligence"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 22,
+                      "min": 15,
+                      "max": 25
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "+# to Intelligence",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "# to Intelligence"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_328541901"
+                      ],
+                      "implicit": [
+                        "implicit.stat_328541901"
+                      ],
+                      "fractured": [
+                        "fractured.stat_328541901"
+                      ],
+                      "crafted": [
+                        "crafted.stat_328541901"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "# to Intelligence"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 22,
+                  "min": 15,
+                  "max": 25
+                }
+              },
+              "contributes": {
+                "value": 22,
+                "min": 15,
+                "max": 25
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "#% of Lightning Damage Converted to Cold Damage",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% of Lightning Damage Converted to Cold Damage"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_2158060122"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": [
+                    "Damage",
+                    "Elemental",
+                    "Cold",
+                    "Lightning"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% of Lightning Damage Converted to Cold Damage",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% of Lightning Damage Converted to Cold Damage"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_2158060122"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% of Lightning Damage Converted to Cold Damage"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 40,
+                      "min": 40,
+                      "max": 40
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% of Lightning Damage Converted to Cold Damage",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% of Lightning Damage Converted to Cold Damage"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_2158060122"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% of Lightning Damage Converted to Cold Damage"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 40,
+                  "min": 40,
+                  "max": 40
+                }
+              },
+              "contributes": {
+                "value": 40,
+                "min": 40,
+                "max": 40
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Your spells have #% chance to Shock against Frozen Enemies",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "Your spells have #% chance to Shock against Frozen Enemies"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_288651645"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": [
+                    "Elemental",
+                    "Lightning",
+                    "Caster",
+                    "Ailment"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Your spells have #% chance to Shock against Frozen Enemies",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "Your spells have #% chance to Shock against Frozen Enemies"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_288651645"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Your spells have #% chance to Shock against Frozen Enemies"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 100,
+                      "min": 100,
+                      "max": 100
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Your spells have #% chance to Shock against Frozen Enemies",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "Your spells have #% chance to Shock against Frozen Enemies"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_288651645"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Your spells have #% chance to Shock against Frozen Enemies"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 100,
+                  "min": 100,
+                  "max": 100
+                }
+              },
+              "contributes": {
+                "value": 100,
+                "min": 100,
+                "max": 100
+              }
+            }
+          ]
+        }
+      ],
+      "unknownModifiers": [],
+      "influences": [],
+      "info": {
+        "name": "Call of the Brotherhood",
+        "refName": "Call of the Brotherhood",
+        "namespace": "UNIQUE",
+        "unique": {
+          "base": "Two-Stone Ring",
+          "disenchantValue": 6.33
+        },
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvQnJvdGhlcmhvb2QiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/956d645be0/Brotherhood.png"
+      },
+      "infoVariants": [
+        {
+          "name": "Call of the Brotherhood",
+          "refName": "Call of the Brotherhood",
+          "namespace": "UNIQUE",
+          "unique": {
+            "base": "Two-Stone Ring",
+            "disenchantValue": 6.33
+          },
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvQnJvdGhlcmhvb2QiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/956d645be0/Brotherhood.png"
+        }
+      ],
+      "rawText": "Item Class: Rings\nRarity: Unique\nCall of the Brotherhood\nTwo-Stone Ring\n--------\nRequirements:\nLevel: 20\n--------\nItem Level: 74\n--------\n{ Implicit Modifier — Elemental, Cold, Lightning, Resistance }\n+16(12-16)% to Cold and Lightning Resistances\n--------\n{ Unique Modifier — Damage, Elemental, Lightning }\n20(15-25)% increased Lightning Damage\n{ Unique Modifier — Mana }\n40(30-40)% increased Mana Regeneration Rate\n{ Unique Modifier — Attribute }\n+22(15-25) to Intelligence\n{ Unique Modifier — Damage, Elemental, Cold, Lightning }\n40% of Lightning Damage Converted to Cold Damage\n{ Unique Modifier — Elemental, Lightning, Caster, Ailment }\nYour spells have 100% chance to Shock against Frozen Enemies\n(Shock increases Damage taken by up to 50%, depending on the amount of Lightning Damage in the hit, for 2 seconds)\n--------\nForged by three brothers\nso that they may recognize each other\nacross any distance of time or travel.\n",
+      "itemLevel": 74,
+      "uniqueBase": {
+        "name": "Two-Stone Ring",
+        "refName": "Two-Stone Ring",
+        "namespace": "ITEM",
+        "craftable": {
+          "category": "Ring"
+        },
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvVG9wYXpTYXBwaGlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/0c211c12b4/TopazSapphire.png",
+        "disc": {
+          "hasImplicit": {
+            "ref": "+#% to Cold and Lightning Resistances"
+          }
+        }
+      },
+      "dustEquivalent": 7912
+    }
+  },
+  "presets": {
+    "active": "filters.preset_pseudo",
+    "presets": [
+      {
+        "id": "filters.preset_pseudo",
+        "filters": {
+          "searchExact": {
+            "name": "Call of the Brotherhood",
+            "nameTrade": "Call of the Brotherhood",
+            "baseTypeTrade": "Two-Stone Ring"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": null,
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": false
+          },
+          "notCatalysed": {
+            "disabled": false
+          },
+          "corrupted": {
+            "value": false,
+            "twice": false,
+            "exact": false
+          },
+          "foulborn": {
+            "value": false
+          },
+          "vestigial": {
+            "value": false
+          }
+        },
+        "stats": [
+          {
+            "tradeId": [
+              "implicit.stat_4277795662"
+            ],
+            "statRef": "+#% to Cold and Lightning Resistances",
+            "text": "#% to Cold and Lightning Resistances",
+            "tag": "implicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "implicit",
+                    "tags": [
+                      "Elemental",
+                      "Cold",
+                      "Lightning",
+                      "Resistance"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "+#% to Cold and Lightning Resistances",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% to Cold and Lightning Resistances"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_4277795662"
+                            ],
+                            "implicit": [
+                              "implicit.stat_4277795662"
+                            ],
+                            "fractured": [
+                              "fractured.stat_4277795662"
+                            ],
+                            "crafted": [
+                              "crafted.stat_4277795662"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% to Cold and Lightning Resistances"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 16,
+                        "min": 12,
+                        "max": 16
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "+#% to Cold and Lightning Resistances",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% to Cold and Lightning Resistances"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_4277795662"
+                        ],
+                        "implicit": [
+                          "implicit.stat_4277795662"
+                        ],
+                        "fractured": [
+                          "fractured.stat_4277795662"
+                        ],
+                        "crafted": [
+                          "crafted.stat_4277795662"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% to Cold and Lightning Resistances"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 16,
+                    "min": 12,
+                    "max": 16
+                  }
+                },
+                "contributes": {
+                  "value": 16,
+                  "min": 12,
+                  "max": 16
+                }
+              }
+            ],
+            "roll": {
+              "value": 16,
+              "min": 16,
+              "default": {
+                "min": 16,
+                "max": 16
+              },
+              "bounds": {
+                "min": 12,
+                "max": 16
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true,
+            "hidden": "hide_unique_base_implicit"
+          },
+          {
+            "tradeId": [
+              "explicit.stat_2231156303"
+            ],
+            "statRef": "#% increased Lightning Damage",
+            "text": "#% increased Lightning Damage",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": [
+                      "Damage",
+                      "Elemental",
+                      "Lightning"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% increased Lightning Damage",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Lightning Damage"
+                          },
+                          {
+                            "string": "#% reduced Lightning Damage",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "pseudo": [
+                              "pseudo.pseudo_increased_lightning_damage"
+                            ],
+                            "explicit": [
+                              "explicit.stat_2231156303"
+                            ],
+                            "implicit": [
+                              "implicit.stat_2231156303"
+                            ],
+                            "fractured": [
+                              "fractured.stat_2231156303"
+                            ],
+                            "enchant": [
+                              "enchant.stat_2231156303"
+                            ],
+                            "crafted": [
+                              "crafted.stat_2231156303"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Lightning Damage"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 20,
+                        "min": 15,
+                        "max": 25
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% increased Lightning Damage",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% increased Lightning Damage"
+                      },
+                      {
+                        "string": "#% reduced Lightning Damage",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "pseudo": [
+                          "pseudo.pseudo_increased_lightning_damage"
+                        ],
+                        "explicit": [
+                          "explicit.stat_2231156303"
+                        ],
+                        "implicit": [
+                          "implicit.stat_2231156303"
+                        ],
+                        "fractured": [
+                          "fractured.stat_2231156303"
+                        ],
+                        "enchant": [
+                          "enchant.stat_2231156303"
+                        ],
+                        "crafted": [
+                          "crafted.stat_2231156303"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% increased Lightning Damage"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 20,
+                    "min": 15,
+                    "max": 25
+                  }
+                },
+                "contributes": {
+                  "value": 20,
+                  "min": 15,
+                  "max": 25
+                }
+              }
+            ],
+            "roll": {
+              "value": 20,
+              "min": 19,
+              "default": {
+                "min": 19,
+                "max": 21
+              },
+              "bounds": {
+                "min": 15,
+                "max": 25
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.5
+            },
+            "disabled": false
+          },
+          {
+            "tradeId": [
+              "explicit.stat_789117908"
+            ],
+            "statRef": "#% increased Mana Regeneration Rate",
+            "text": "#% increased Mana Regeneration Rate",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": [
+                      "Mana"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% increased Mana Regeneration Rate",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Mana Regeneration Rate"
+                          },
+                          {
+                            "string": "#% reduced Mana Regeneration Rate",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "pseudo": [
+                              "pseudo.pseudo_increased_mana_regen"
+                            ],
+                            "explicit": [
+                              "explicit.stat_789117908"
+                            ],
+                            "implicit": [
+                              "implicit.stat_789117908"
+                            ],
+                            "fractured": [
+                              "fractured.stat_789117908"
+                            ],
+                            "crafted": [
+                              "crafted.stat_789117908"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Mana Regeneration Rate"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 40,
+                        "min": 30,
+                        "max": 40
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% increased Mana Regeneration Rate",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% increased Mana Regeneration Rate"
+                      },
+                      {
+                        "string": "#% reduced Mana Regeneration Rate",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "pseudo": [
+                          "pseudo.pseudo_increased_mana_regen"
+                        ],
+                        "explicit": [
+                          "explicit.stat_789117908"
+                        ],
+                        "implicit": [
+                          "implicit.stat_789117908"
+                        ],
+                        "fractured": [
+                          "fractured.stat_789117908"
+                        ],
+                        "crafted": [
+                          "crafted.stat_789117908"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% increased Mana Regeneration Rate"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 40,
+                    "min": 30,
+                    "max": 40
+                  }
+                },
+                "contributes": {
+                  "value": 40,
+                  "min": 30,
+                  "max": 40
+                }
+              }
+            ],
+            "roll": {
+              "value": 40,
+              "min": 40,
+              "default": {
+                "min": 40,
+                "max": 40
+              },
+              "bounds": {
+                "min": 30,
+                "max": 40
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": false
+          },
+          {
+            "tradeId": [
+              "explicit.stat_328541901"
+            ],
+            "statRef": "+# to Intelligence",
+            "text": "# to Intelligence",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": [
+                      "Attribute"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "+# to Intelligence",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "# to Intelligence"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_328541901"
+                            ],
+                            "implicit": [
+                              "implicit.stat_328541901"
+                            ],
+                            "fractured": [
+                              "fractured.stat_328541901"
+                            ],
+                            "crafted": [
+                              "crafted.stat_328541901"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "# to Intelligence"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 22,
+                        "min": 15,
+                        "max": 25
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "+# to Intelligence",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "# to Intelligence"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_328541901"
+                        ],
+                        "implicit": [
+                          "implicit.stat_328541901"
+                        ],
+                        "fractured": [
+                          "fractured.stat_328541901"
+                        ],
+                        "crafted": [
+                          "crafted.stat_328541901"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "# to Intelligence"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 22,
+                    "min": 15,
+                    "max": 25
+                  }
+                },
+                "contributes": {
+                  "value": 22,
+                  "min": 15,
+                  "max": 25
+                }
+              }
+            ],
+            "roll": {
+              "value": 22,
+              "min": 21,
+              "default": {
+                "min": 21,
+                "max": 23
+              },
+              "bounds": {
+                "min": 15,
+                "max": 25
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.7
+            },
+            "disabled": false
+          },
+          {
+            "tradeId": [
+              "explicit.stat_2158060122"
+            ],
+            "statRef": "#% of Lightning Damage Converted to Cold Damage",
+            "text": "#% of Lightning Damage Converted to Cold Damage",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": [
+                      "Damage",
+                      "Elemental",
+                      "Cold",
+                      "Lightning"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% of Lightning Damage Converted to Cold Damage",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% of Lightning Damage Converted to Cold Damage"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_2158060122"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% of Lightning Damage Converted to Cold Damage"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 40,
+                        "min": 40,
+                        "max": 40
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% of Lightning Damage Converted to Cold Damage",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% of Lightning Damage Converted to Cold Damage"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_2158060122"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% of Lightning Damage Converted to Cold Damage"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 40,
+                    "min": 40,
+                    "max": 40
+                  }
+                },
+                "contributes": {
+                  "value": 40,
+                  "min": 40,
+                  "max": 40
+                }
+              }
+            ],
+            "roll": {
+              "value": 40,
+              "default": {
+                "min": 40,
+                "max": 40
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true,
+            "hidden": "filters.hide_const_roll"
+          },
+          {
+            "tradeId": [
+              "explicit.stat_288651645"
+            ],
+            "statRef": "Your spells have #% chance to Shock against Frozen Enemies",
+            "text": "Your spells have #% chance to Shock against Frozen Enemies",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": [
+                      "Elemental",
+                      "Lightning",
+                      "Caster",
+                      "Ailment"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Your spells have #% chance to Shock against Frozen Enemies",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "Your spells have #% chance to Shock against Frozen Enemies"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_288651645"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Your spells have #% chance to Shock against Frozen Enemies"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 100,
+                        "min": 100,
+                        "max": 100
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Your spells have #% chance to Shock against Frozen Enemies",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "Your spells have #% chance to Shock against Frozen Enemies"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_288651645"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Your spells have #% chance to Shock against Frozen Enemies"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 100,
+                    "min": 100,
+                    "max": 100
+                  }
+                },
+                "contributes": {
+                  "value": 100,
+                  "min": 100,
+                  "max": 100
+                }
+              }
+            ],
+            "roll": {
+              "value": 100,
+              "default": {
+                "min": 100,
+                "max": 100
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true,
+            "hidden": "filters.hide_const_roll"
+          }
+        ]
+      }
+    ]
+  },
+  "tradeMode": "trade",
+  "tradeQuery": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "and",
+          "filters": [
+            {
+              "id": "implicit.stat_4277795662",
+              "value": {
+                "min": 16
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2231156303",
+              "value": {
+                "min": 19
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_789117908",
+              "value": {
+                "min": 40
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_328541901",
+              "value": {
+                "min": 21
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2158060122",
+              "value": {},
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_288651645",
+              "value": {},
+              "disabled": true
+            }
+          ]
+        }
+      ],
+      "filters": {
+        "misc_filters": {
+          "filters": {
+            "corrupted": {
+              "option": "false"
+            },
+            "foulborn_item": {
+              "option": "false"
+            },
+            "vestigial": {
+              "option": "false"
+            },
+            "quality": {
+              "max": 0
+            }
+          }
+        }
+      },
+      "name": "Call of the Brotherhood",
+      "type": "Two-Stone Ring"
+    },
+    "sort": {
+      "price": "asc"
+    }
+  }
+}

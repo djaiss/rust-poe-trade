@@ -1,0 +1,11 @@
+Item Class: Viscera
+Skeletal Beast Leg
+--------
+Lower Limb
+--------
+Item Level: 73
+--------
+{ Implicit Modifier }
+32(30-40)% chance to Avoid Bleeding
+--------
+Take this to the Wickerman in a town or hideout to attach it.

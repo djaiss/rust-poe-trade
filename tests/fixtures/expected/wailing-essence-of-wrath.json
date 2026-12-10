@@ -1,0 +1,85 @@
+{
+  "parsed": {
+    "ok": {
+      "category": "Currency",
+      "name": "Wailing Essence of Wrath",
+      "isUnidentified": false,
+      "newMods": [],
+      "statsByType": [],
+      "unknownModifiers": [],
+      "influences": [],
+      "info": {
+        "name": "Wailing Essence of Wrath",
+        "refName": "Wailing Essence of Wrath",
+        "namespace": "ITEM",
+        "tradeTag": "wailing-essence-of-wrath",
+        "exchangeable": true,
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXNzZW5jZS9XcmF0aDQiLCJzY2FsZSI6MX1d/24ec8dd88b/Wrath4.png"
+      },
+      "infoVariants": [
+        {
+          "name": "Wailing Essence of Wrath",
+          "refName": "Wailing Essence of Wrath",
+          "namespace": "ITEM",
+          "tradeTag": "wailing-essence-of-wrath",
+          "exchangeable": true,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXNzZW5jZS9XcmF0aDQiLCJzY2FsZSI6MX1d/24ec8dd88b/Wrath4.png"
+        }
+      ],
+      "rawText": "Item Class: Stackable Currency\nRarity: Currency\nWailing Essence of Wrath\n--------\nStack Size: 1/10\n--------\nUpgrades a normal item to rare with one guaranteed property\nProperties restricted to level 75 and below\n\nBow: Adds (11-14) to (208-242) Lightning Damage\nQuiver: (24-29)% to Lightning Resistance\nTwo Handed Melee Weapon: Adds (11-14) to (208-242) Lightning Damage\nOther Weapon: Adds (5-8) to (112-131) Lightning Damage\n\nArmour: (24-29)% to Lightning Resistance\n\nBelt: (24-29)% to Lightning Resistance\nOther Jewellery: (16-18)% increased Lightning Damage\n--------\nRight click this item then left click a normal item to apply it.\n",
+      "armourAR": null,
+      "stackSize": {
+        "value": 1,
+        "max": 10
+      }
+    }
+  },
+  "presets": {
+    "active": "filters.preset_exact",
+    "presets": [
+      {
+        "id": "filters.preset_exact",
+        "filters": {
+          "searchExact": {
+            "baseType": "Wailing Essence of Wrath",
+            "baseTypeTrade": "Wailing Essence of Wrath"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": "chaos_divine",
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": true
+          },
+          "stackSize": {
+            "value": 1,
+            "disabled": true
+          }
+        },
+        "stats": []
+      }
+    ]
+  },
+  "tradeMode": "bulk",
+  "tradeQuery": {
+    "engine": "new",
+    "query": {
+      "have": [
+        "divine",
+        "chaos"
+      ],
+      "want": [
+        "wailing-essence-of-wrath"
+      ],
+      "status": {
+        "option": "online"
+      }
+    },
+    "sort": {
+      "have": "asc"
+    }
+  }
+}

@@ -1,0 +1,314 @@
+{
+  "parsed": {
+    "ok": {
+      "rarity": "Rare",
+      "category": "Map",
+      "name": "Shaper Guardian Map",
+      "isUnidentified": true,
+      "newMods": [
+        {
+          "info": {
+            "type": "implicit",
+            "tags": []
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Area is influenced by The Shaper",
+                "better": 0,
+                "matchers": [
+                  {
+                    "string": "Area is influenced by The Shaper"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "implicit": [
+                      "implicit.stat_1792283443|1"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Area is influenced by The Shaper"
+              }
+            }
+          ]
+        }
+      ],
+      "statsByType": [
+        {
+          "stat": {
+            "ref": "Area is influenced by The Shaper",
+            "better": 0,
+            "matchers": [
+              {
+                "string": "Area is influenced by The Shaper"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "implicit": [
+                  "implicit.stat_1792283443|1"
+                ]
+              }
+            }
+          },
+          "type": "implicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "implicit",
+                  "tags": []
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Area is influenced by The Shaper",
+                      "better": 0,
+                      "matchers": [
+                        {
+                          "string": "Area is influenced by The Shaper"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "implicit": [
+                            "implicit.stat_1792283443|1"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Area is influenced by The Shaper"
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Area is influenced by The Shaper",
+                  "better": 0,
+                  "matchers": [
+                    {
+                      "string": "Area is influenced by The Shaper"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "implicit": [
+                        "implicit.stat_1792283443|1"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Area is influenced by The Shaper"
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "unknownModifiers": [],
+      "influences": [],
+      "info": {
+        "name": "Shaper Guardian Map",
+        "refName": "Shaper Guardian Map",
+        "namespace": "ITEM",
+        "craftable": {
+          "category": "Map"
+        },
+        "icon": "https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9BdGxhczJNYXBzL05ldy9TaGFwZXJHdWFyZGlhblN5bWJvbCIsInciOjEsImgiOjEsInNjYWxlIjoxLCJtbiI6MjQsIm10IjowLCJtaSI6MX1d/b5e61824db/ShaperGuardianSymbol.png",
+        "area": {}
+      },
+      "infoVariants": [
+        {
+          "name": "Shaper Guardian Map",
+          "refName": "Shaper Guardian Map",
+          "namespace": "ITEM",
+          "craftable": {
+            "category": "Map"
+          },
+          "icon": "https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9BdGxhczJNYXBzL05ldy9TaGFwZXJHdWFyZGlhblN5bWJvbCIsInciOjEsImgiOjEsInNjYWxlIjoxLCJtbiI6MjQsIm10IjowLCJtaSI6MX1d/b5e61824db/ShaperGuardianSymbol.png",
+          "area": {}
+        }
+      ],
+      "rawText": "Item Class: Maps\nRarity: Rare\nShaper Guardian Map\n--------\nItem Level: 83\n--------\nMonster Level: 83\n--------\n{ Implicit Modifier }\nArea is influenced by The Shaper — Unscalable Value\n--------\nUnidentified\n--------\nTravel to a Map of this tier or lower by using this in a personal Map Device. Maps can only be used once. \n",
+      "itemLevel": 83
+    }
+  },
+  "presets": {
+    "active": "filters.preset_bulk",
+    "presets": [
+      {
+        "id": "filters.preset_bulk",
+        "filters": {
+          "searchExact": {
+            "baseType": "Shaper Guardian Map",
+            "baseTypeTrade": "Shaper Guardian Map"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": "chaos_divine",
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": true
+          },
+          "corrupted": {
+            "value": false,
+            "twice": false,
+            "exact": false
+          },
+          "rarity": {
+            "value": "nonunique",
+            "disabled": false
+          },
+          "mirrored": {
+            "disabled": true,
+            "hidden": true
+          },
+          "split": {
+            "disabled": true,
+            "hidden": true
+          },
+          "fractured": {
+            "value": false
+          },
+          "unidentified": {
+            "value": true,
+            "disabled": true
+          }
+        },
+        "stats": [
+          {
+            "tradeId": [
+              "implicit.stat_1792283443|1"
+            ],
+            "statRef": "Area is influenced by The Shaper",
+            "text": "Area is influenced by The Shaper",
+            "tag": "variant",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "implicit",
+                    "tags": []
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Area is influenced by The Shaper",
+                        "better": 0,
+                        "matchers": [
+                          {
+                            "string": "Area is influenced by The Shaper"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "implicit": [
+                              "implicit.stat_1792283443|1"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Area is influenced by The Shaper"
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Area is influenced by The Shaper",
+                    "better": 0,
+                    "matchers": [
+                      {
+                        "string": "Area is influenced by The Shaper"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "implicit": [
+                          "implicit.stat_1792283443|1"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Area is influenced by The Shaper"
+                  }
+                }
+              }
+            ],
+            "disabled": false
+          }
+        ]
+      }
+    ]
+  },
+  "tradeMode": "trade",
+  "tradeQuery": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "and",
+          "filters": [
+            {
+              "id": "implicit.stat_1792283443|1",
+              "value": {},
+              "disabled": false
+            }
+          ]
+        }
+      ],
+      "filters": {
+        "trade_filters": {
+          "filters": {
+            "price": {
+              "option": "chaos_divine"
+            },
+            "collapse": {
+              "option": "true"
+            }
+          }
+        },
+        "type_filters": {
+          "filters": {
+            "rarity": {
+              "option": "nonunique"
+            }
+          }
+        },
+        "misc_filters": {
+          "filters": {
+            "corrupted": {
+              "option": "false"
+            },
+            "fractured_item": {
+              "option": "false"
+            },
+            "split": {
+              "option": "false"
+            },
+            "mirrored": {
+              "option": "false"
+            }
+          }
+        }
+      },
+      "type": "Shaper Guardian Map"
+    },
+    "sort": {
+      "price": "asc"
+    }
+  }
+}

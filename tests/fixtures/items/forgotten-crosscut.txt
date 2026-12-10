@@ -1,0 +1,28 @@
+Item Class: Maps
+Rarity: Rare
+Forgotten Crosscut
+Map (Tier 16)
+--------
+Atlas Drops: +61% (augmented)
+Item Rarity: +35% (augmented)
+Monster Pack Size: +23% (augmented)
+--------
+Item Level: 83
+--------
+Monster Level: 83
+--------
+{ Implicit Modifier }
+Area is influenced by The Elder — Unscalable Value
+Map is occupied by The Enslaver(...) — Unscalable Value
+--------
+{ Prefix Modifier "Enthralled" (Tier: 1) }
+Unique Bosses are Possessed
+{ Prefix Modifier "Burning" (Tier: 1) — Damage, Physical, Elemental, Fire }
+Monsters deal 101(90-110)% extra Physical Damage as Fire
+{ Prefix Modifier "Shocking" (Tier: 1) — Damage, Physical, Elemental, Lightning }
+Monsters deal 91(90-110)% extra Physical Damage as Lightning
+{ Suffix Modifier "of Temporal Chains" (Tier: 1) — Caster, Curse }
+Players are Cursed with Temporal Chains
+(Temporal Chains is a Hex which reduces Action Speed by 15%, or 9% on Rare or Unique targets, and makes other effects on the target expire 40% slower. It has 50% less effect on Players and lasts 5 seconds)
+--------
+Travel to a Map of this tier or lower by using this in a personal Map Device. Maps can only be used once. 

@@ -1,0 +1,33 @@
+Item Class: Utility Flasks
+Rarity: Unique
+Witchfire Brew
+Stibnite Flask
+--------
+Lasts 8 Seconds
+Consumes 43 (augmented) of 60 Charges on use
+Currently has 60 Charges
+20% more Evasion Rating
+--------
+Requirements:
+Level: 48
+--------
+Item Level: 74
+--------
+Used when Charges reach full (enchant)
+--------
+{ Implicit Modifier }
+Creates a Smoke Cloud on Use
+(Enemies standing in Smoke Clouds are Blinded)
+--------
+{ Unique Modifier — Caster, Curse }
+Grants Level 21 Despair Curse Aura during Effect — Unscalable Value
+{ Unique Modifier }
+8(-10-10)% increased Charges per use
+--------
+"Think of those that cursed us, judged us, 
+and burned our sisters upon the pyre. 
+Think of their names as you drink, 
+and even their children will feel what we do to them today." 
+-Vadinya, to her coven
+--------
+Right click to drink. Can only hold charges while in belt. Refills as you kill monsters.

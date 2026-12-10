@@ -1,0 +1,14 @@
+Item Class: Stackable Currency
+Rarity: Currency
+Screaming Essence of Rage
+--------
+Stack Size: 1/10
+--------
+Upgrades a normal item to rare or reforges a rare item, guaranteeing one property
+
+One Handed Weapon: Damage Penetrates 6% Fire Resistance
+Two Handed Weapon: Damage Penetrates (11-12)% Fire Resistance
+
+Other Item: (33-37) to Strength
+--------
+Right click this item then left click a normal or rare item to apply it.

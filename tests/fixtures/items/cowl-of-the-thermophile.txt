@@ -1,0 +1,32 @@
+Item Class: Helmets
+Rarity: Unique
+Cowl of the Thermophile
+Ezomyte Burgonet
+--------
+Armour: 597 (augmented)
+--------
+Requirements:
+Level: 60
+Str: 138 (unmet)
+--------
+Sockets: W 
+--------
+Item Level: 81
+--------
+{ Unique Modifier }
+Can have a second Enchantment Modifier
+{ Unique Modifier — Attribute }
++21(20-30) to all Attributes
+(Attributes are Strength, Dexterity, and Intelligence)
+{ Unique Modifier — Defences, Armour }
+71(60-80)% increased Armour
+{ Unique Modifier — Elemental, Fire, Resistance }
+Fire Resistance is 75% — Unscalable Value
+{ Unique Modifier — Elemental, Cold, Resistance }
+51(55-50)% reduced Cold Resistance
+{ Unique Modifier — Elemental, Lightning, Resistance }
+51(55-50)% reduced Lightning Resistance
+--------
+The villagers seared the blight with fire, but it only spread like dancing flames.
+
+This item can be anointed by Cassia

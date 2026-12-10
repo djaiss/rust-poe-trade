@@ -1,0 +1,1226 @@
+{
+  "parsed": {
+    "ok": {
+      "rarity": "Unique",
+      "category": "Helmet",
+      "name": "Crown of Thorns",
+      "baseType": "Vine Circlet",
+      "isUnidentified": false,
+      "newMods": [
+        {
+          "info": {
+            "type": "explicit",
+            "tags": [
+              "Defences",
+              "Energy Shield"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "+# to maximum Energy Shield",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "# to maximum Energy Shield"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_4052037485"
+                    ],
+                    "implicit": [
+                      "implicit.stat_4052037485"
+                    ],
+                    "fractured": [
+                      "fractured.stat_4052037485"
+                    ],
+                    "crafted": [
+                      "crafted.stat_4052037485"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "# to maximum Energy Shield"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 196,
+                "min": 150,
+                "max": 225
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": [
+              "Damage",
+              "Physical"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Reflects # Physical Damage to Melee Attackers",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "Reflects # Physical Damage to Melee Attackers"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_3767873853"
+                    ],
+                    "implicit": [
+                      "implicit.stat_3767873853"
+                    ],
+                    "fractured": [
+                      "fractured.stat_3767873853"
+                    ],
+                    "crafted": [
+                      "crafted.stat_3767873853"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Reflects # Physical Damage to Melee Attackers"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 5,
+                "min": 5,
+                "max": 5
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": [
+              "Physical"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "+# Physical Damage taken from Attack Hits",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "# Physical Damage taken from Attack Hits"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_3441651621"
+                    ],
+                    "implicit": [
+                      "implicit.stat_3441651621"
+                    ],
+                    "fractured": [
+                      "fractured.stat_3441651621"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "# Physical Damage taken from Attack Hits"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 25,
+                "min": 25,
+                "max": 25
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": [
+              "Damage",
+              "Caster"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Pain Attunement",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "Pain Attunement"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_98977150"
+                    ],
+                    "implicit": [
+                      "implicit.stat_98977150"
+                    ],
+                    "fractured": [
+                      "fractured.stat_98977150"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Pain Attunement"
+              }
+            }
+          ]
+        }
+      ],
+      "statsByType": [
+        {
+          "stat": {
+            "ref": "+# to maximum Energy Shield",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "# to maximum Energy Shield"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_4052037485"
+                ],
+                "implicit": [
+                  "implicit.stat_4052037485"
+                ],
+                "fractured": [
+                  "fractured.stat_4052037485"
+                ],
+                "crafted": [
+                  "crafted.stat_4052037485"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": [
+                    "Defences",
+                    "Energy Shield"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "+# to maximum Energy Shield",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "# to maximum Energy Shield"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_4052037485"
+                          ],
+                          "implicit": [
+                            "implicit.stat_4052037485"
+                          ],
+                          "fractured": [
+                            "fractured.stat_4052037485"
+                          ],
+                          "crafted": [
+                            "crafted.stat_4052037485"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "# to maximum Energy Shield"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 196,
+                      "min": 150,
+                      "max": 225
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "+# to maximum Energy Shield",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "# to maximum Energy Shield"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_4052037485"
+                      ],
+                      "implicit": [
+                        "implicit.stat_4052037485"
+                      ],
+                      "fractured": [
+                        "fractured.stat_4052037485"
+                      ],
+                      "crafted": [
+                        "crafted.stat_4052037485"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "# to maximum Energy Shield"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 196,
+                  "min": 150,
+                  "max": 225
+                }
+              },
+              "contributes": {
+                "value": 196,
+                "min": 150,
+                "max": 225
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Reflects # Physical Damage to Melee Attackers",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "Reflects # Physical Damage to Melee Attackers"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_3767873853"
+                ],
+                "implicit": [
+                  "implicit.stat_3767873853"
+                ],
+                "fractured": [
+                  "fractured.stat_3767873853"
+                ],
+                "crafted": [
+                  "crafted.stat_3767873853"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": [
+                    "Damage",
+                    "Physical"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Reflects # Physical Damage to Melee Attackers",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "Reflects # Physical Damage to Melee Attackers"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_3767873853"
+                          ],
+                          "implicit": [
+                            "implicit.stat_3767873853"
+                          ],
+                          "fractured": [
+                            "fractured.stat_3767873853"
+                          ],
+                          "crafted": [
+                            "crafted.stat_3767873853"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Reflects # Physical Damage to Melee Attackers"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 5,
+                      "min": 5,
+                      "max": 5
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Reflects # Physical Damage to Melee Attackers",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "Reflects # Physical Damage to Melee Attackers"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_3767873853"
+                      ],
+                      "implicit": [
+                        "implicit.stat_3767873853"
+                      ],
+                      "fractured": [
+                        "fractured.stat_3767873853"
+                      ],
+                      "crafted": [
+                        "crafted.stat_3767873853"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Reflects # Physical Damage to Melee Attackers"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 5,
+                  "min": 5,
+                  "max": 5
+                }
+              },
+              "contributes": {
+                "value": 5,
+                "min": 5,
+                "max": 5
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "+# Physical Damage taken from Attack Hits",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "# Physical Damage taken from Attack Hits"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_3441651621"
+                ],
+                "implicit": [
+                  "implicit.stat_3441651621"
+                ],
+                "fractured": [
+                  "fractured.stat_3441651621"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": [
+                    "Physical"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "+# Physical Damage taken from Attack Hits",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "# Physical Damage taken from Attack Hits"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_3441651621"
+                          ],
+                          "implicit": [
+                            "implicit.stat_3441651621"
+                          ],
+                          "fractured": [
+                            "fractured.stat_3441651621"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "# Physical Damage taken from Attack Hits"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 25,
+                      "min": 25,
+                      "max": 25
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "+# Physical Damage taken from Attack Hits",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "# Physical Damage taken from Attack Hits"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_3441651621"
+                      ],
+                      "implicit": [
+                        "implicit.stat_3441651621"
+                      ],
+                      "fractured": [
+                        "fractured.stat_3441651621"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "# Physical Damage taken from Attack Hits"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 25,
+                  "min": 25,
+                  "max": 25
+                }
+              },
+              "contributes": {
+                "value": 25,
+                "min": 25,
+                "max": 25
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Pain Attunement",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "Pain Attunement"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_98977150"
+                ],
+                "implicit": [
+                  "implicit.stat_98977150"
+                ],
+                "fractured": [
+                  "fractured.stat_98977150"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": [
+                    "Damage",
+                    "Caster"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Pain Attunement",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "Pain Attunement"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_98977150"
+                          ],
+                          "implicit": [
+                            "implicit.stat_98977150"
+                          ],
+                          "fractured": [
+                            "fractured.stat_98977150"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Pain Attunement"
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Pain Attunement",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "Pain Attunement"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_98977150"
+                      ],
+                      "implicit": [
+                        "implicit.stat_98977150"
+                      ],
+                      "fractured": [
+                        "fractured.stat_98977150"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Pain Attunement"
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "unknownModifiers": [],
+      "influences": [],
+      "info": {
+        "name": "Crown of Thorns",
+        "refName": "Crown of Thorns",
+        "namespace": "UNIQUE",
+        "unique": {
+          "base": "Vine Circlet",
+          "disenchantValue": 1.06
+        },
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL0Nyb3dub2ZUaG9ybnMiLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MX1d/23054b0443/CrownofThorns.png"
+      },
+      "infoVariants": [
+        {
+          "name": "Crown of Thorns",
+          "refName": "Crown of Thorns",
+          "namespace": "UNIQUE",
+          "unique": {
+            "base": "Vine Circlet",
+            "disenchantValue": 1.06
+          },
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL0Nyb3dub2ZUaG9ybnMiLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MX1d/23054b0443/CrownofThorns.png"
+        }
+      ],
+      "rawText": "Item Class: Helmets\nRarity: Unique\nCrown of Thorns\nVine Circlet\n--------\nEnergy Shield: 205 (augmented)\n--------\nSockets: B-W-B B \n--------\nItem Level: 84\n--------\n{ Unique Modifier — Defences, Energy Shield }\n+196(150-225) to maximum Energy Shield\n{ Unique Modifier — Damage, Physical }\nReflects 5 Physical Damage to Melee Attackers\n{ Unique Modifier — Physical }\n+25 Physical Damage taken from Attack Hits\n{ Unique Modifier — Damage, Caster }\nPain Attunement — Unscalable Value\n(You are on Low Life if you have 50% of your Maximum Life or less)\n(30% more Spell Damage when on Low Life)\n--------\nLift it lightly, don it slow.\nThe spikes point out and in, you know.\n",
+      "itemLevel": 84,
+      "armourES": 205,
+      "sockets": {
+        "white": 1
+      },
+      "uniqueBase": {
+        "name": "Vine Circlet",
+        "refName": "Vine Circlet",
+        "namespace": "ITEM",
+        "craftable": {
+          "category": "Helmet"
+        },
+        "armour": {
+          "es": [
+            7,
+            10
+          ]
+        },
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL0hlbG1ldEludDEiLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MX1d/78dd152257/HelmetInt1.png",
+        "w": 2,
+        "h": 2
+      },
+      "dustEquivalent": 2650,
+      "basePercentile": 67
+    }
+  },
+  "presets": {
+    "active": "filters.preset_pseudo",
+    "presets": [
+      {
+        "id": "filters.preset_pseudo",
+        "filters": {
+          "searchExact": {
+            "name": "Crown of Thorns",
+            "nameTrade": "Crown of Thorns",
+            "baseTypeTrade": "Vine Circlet"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": null,
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": false
+          },
+          "corrupted": {
+            "value": false,
+            "twice": false,
+            "exact": false
+          },
+          "foulborn": {
+            "value": false
+          },
+          "vestigial": {
+            "value": false
+          }
+        },
+        "stats": [
+          {
+            "tradeId": [
+              "item.energy_shield"
+            ],
+            "statRef": "Energy Shield: #",
+            "text": "Energy Shield: #",
+            "tag": "property",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": [
+                      "Defences",
+                      "Energy Shield"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "+# to maximum Energy Shield",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "# to maximum Energy Shield"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_4052037485"
+                            ],
+                            "implicit": [
+                              "implicit.stat_4052037485"
+                            ],
+                            "fractured": [
+                              "fractured.stat_4052037485"
+                            ],
+                            "crafted": [
+                              "crafted.stat_4052037485"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "# to maximum Energy Shield"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 196,
+                        "min": 150,
+                        "max": 225
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "+# to maximum Energy Shield",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "# to maximum Energy Shield"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_4052037485"
+                        ],
+                        "implicit": [
+                          "implicit.stat_4052037485"
+                        ],
+                        "fractured": [
+                          "fractured.stat_4052037485"
+                        ],
+                        "crafted": [
+                          "crafted.stat_4052037485"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "# to maximum Energy Shield"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 196,
+                    "min": 150,
+                    "max": 225
+                  }
+                }
+              }
+            ],
+            "roll": {
+              "value": 246,
+              "min": 236,
+              "default": {
+                "min": 236,
+                "max": 256
+              },
+              "bounds": {
+                "min": 188,
+                "max": 282
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.6153846153846153
+            },
+            "disabled": false
+          },
+          {
+            "tradeId": [
+              "item.base_percentile"
+            ],
+            "statRef": "Base Percentile: #%",
+            "text": "Base Percentile: #%",
+            "tag": "property",
+            "sources": [],
+            "roll": {
+              "value": 67,
+              "min": 57,
+              "default": {
+                "min": 57,
+                "max": 77
+              },
+              "bounds": {
+                "min": 0,
+                "max": 100
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.67
+            },
+            "disabled": true,
+            "hidden": "hide_redundant"
+          },
+          {
+            "tradeId": [
+              "explicit.stat_3767873853"
+            ],
+            "statRef": "Reflects # Physical Damage to Melee Attackers",
+            "text": "Reflects # Physical Damage to Melee Attackers",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": [
+                      "Damage",
+                      "Physical"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Reflects # Physical Damage to Melee Attackers",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "Reflects # Physical Damage to Melee Attackers"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_3767873853"
+                            ],
+                            "implicit": [
+                              "implicit.stat_3767873853"
+                            ],
+                            "fractured": [
+                              "fractured.stat_3767873853"
+                            ],
+                            "crafted": [
+                              "crafted.stat_3767873853"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Reflects # Physical Damage to Melee Attackers"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 5,
+                        "min": 5,
+                        "max": 5
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Reflects # Physical Damage to Melee Attackers",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "Reflects # Physical Damage to Melee Attackers"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_3767873853"
+                        ],
+                        "implicit": [
+                          "implicit.stat_3767873853"
+                        ],
+                        "fractured": [
+                          "fractured.stat_3767873853"
+                        ],
+                        "crafted": [
+                          "crafted.stat_3767873853"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Reflects # Physical Damage to Melee Attackers"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 5,
+                    "min": 5,
+                    "max": 5
+                  }
+                },
+                "contributes": {
+                  "value": 5,
+                  "min": 5,
+                  "max": 5
+                }
+              }
+            ],
+            "roll": {
+              "value": 5,
+              "default": {
+                "min": 5,
+                "max": 5
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true,
+            "hidden": "filters.hide_const_roll"
+          },
+          {
+            "tradeId": [
+              "explicit.stat_3441651621"
+            ],
+            "statRef": "+# Physical Damage taken from Attack Hits",
+            "text": "# Physical Damage taken from Attack Hits",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": [
+                      "Physical"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "+# Physical Damage taken from Attack Hits",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "# Physical Damage taken from Attack Hits"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_3441651621"
+                            ],
+                            "implicit": [
+                              "implicit.stat_3441651621"
+                            ],
+                            "fractured": [
+                              "fractured.stat_3441651621"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "# Physical Damage taken from Attack Hits"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 25,
+                        "min": 25,
+                        "max": 25
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "+# Physical Damage taken from Attack Hits",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "# Physical Damage taken from Attack Hits"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_3441651621"
+                        ],
+                        "implicit": [
+                          "implicit.stat_3441651621"
+                        ],
+                        "fractured": [
+                          "fractured.stat_3441651621"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "# Physical Damage taken from Attack Hits"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 25,
+                    "min": 25,
+                    "max": 25
+                  }
+                },
+                "contributes": {
+                  "value": 25,
+                  "min": 25,
+                  "max": 25
+                }
+              }
+            ],
+            "roll": {
+              "value": 25,
+              "default": {
+                "min": 25,
+                "max": 25
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true,
+            "hidden": "filters.hide_const_roll"
+          },
+          {
+            "tradeId": [
+              "explicit.stat_98977150"
+            ],
+            "statRef": "Pain Attunement",
+            "text": "Pain Attunement",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": [
+                      "Damage",
+                      "Caster"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Pain Attunement",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "Pain Attunement"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_98977150"
+                            ],
+                            "implicit": [
+                              "implicit.stat_98977150"
+                            ],
+                            "fractured": [
+                              "fractured.stat_98977150"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Pain Attunement"
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Pain Attunement",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "Pain Attunement"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_98977150"
+                        ],
+                        "implicit": [
+                          "implicit.stat_98977150"
+                        ],
+                        "fractured": [
+                          "fractured.stat_98977150"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Pain Attunement"
+                  }
+                }
+              }
+            ],
+            "disabled": true,
+            "hidden": "filters.hide_const_roll"
+          }
+        ]
+      }
+    ]
+  },
+  "tradeMode": "trade",
+  "tradeQuery": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "and",
+          "filters": [
+            {
+              "id": "explicit.stat_3767873853",
+              "value": {},
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3441651621",
+              "value": {},
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_98977150",
+              "value": {},
+              "disabled": true
+            }
+          ]
+        }
+      ],
+      "filters": {
+        "misc_filters": {
+          "filters": {
+            "corrupted": {
+              "option": "false"
+            },
+            "foulborn_item": {
+              "option": "false"
+            },
+            "vestigial": {
+              "option": "false"
+            }
+          }
+        },
+        "armour_filters": {
+          "filters": {
+            "es": {
+              "min": 236
+            }
+          }
+        }
+      },
+      "name": "Crown of Thorns",
+      "type": "Vine Circlet"
+    },
+    "sort": {
+      "price": "asc"
+    }
+  }
+}

@@ -1,0 +1,38 @@
+Item Class: Maps
+Rarity: Rare
+Remote Control
+Blighted Map (Tier 13)
+--------
+Map Area: Wasteland
+Atlas Drops: +55% (augmented)
+Item Rarity: +43% (augmented)
+Monster Pack Size: +39% (augmented)
+--------
+Item Level: 83
+--------
+Monster Level: 80
+--------
+Blight Monsters spawn 60% faster (enchant)
+Lanes of Blight Encounters have 25% chance for an additional Reward Chest (enchant)
+Encounter duration is 100 seconds shorter (enchant)
+--------
+{ Implicit Modifier }
+Area is infested with Fungal Growths
+Can be Anointed up to 3 times — Unscalable Value
+Natural inhabitants of this area have been removed — Unscalable Value
+{ Corruption Implicit Modifier }
++10(10-20)% Item Rarity
+--------
+{ Prefix Modifier "Titan's" (Tier: 1) — Life }
+Unique Boss has 35% increased Life
+Unique Boss has 70% increased Area of Effect
+{ Prefix Modifier "Slithering" (Tier: 1) }
+Area is inhabited by Sea Witches and their Spawn — Unscalable Value
+{ Prefix Modifier "Mirrored" (Tier: 1) — Damage, Elemental }
+Rare Monsters have Elemental Thorns reflecting 1500 Elemental Damage
+{ Suffix Modifier "of Exposure" (Tier: 1) — Elemental, Resistance }
+Players have -11(-12--9)% to all maximum Resistances
+--------
+Travel to a Map of this tier or lower by using this in a personal Map Device. Maps can only be used once. 
+--------
+Corrupted

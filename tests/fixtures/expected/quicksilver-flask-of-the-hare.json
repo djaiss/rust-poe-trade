@@ -1,0 +1,592 @@
+{
+  "parsed": {
+    "ok": {
+      "rarity": "Magic",
+      "category": "Flask",
+      "name": "Quicksilver Flask",
+      "isUnidentified": false,
+      "newMods": [
+        {
+          "info": {
+            "type": "enchant",
+            "tags": []
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Used when Charges reach full",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "Used when Charges reach full"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "enchant": [
+                      "enchant.stat_3287581721"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Used when Charges reach full"
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "suffix",
+            "name": "of the Hare",
+            "tier": 3,
+            "tags": [
+              "Speed"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% increased Movement Speed during Effect",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% increased Movement Speed during Effect"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_3182498570"
+                    ],
+                    "fractured": [
+                      "fractured.stat_3182498570"
+                    ],
+                    "crafted": [
+                      "crafted.stat_3182498570"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% increased Movement Speed during Effect"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 8,
+                "min": 6,
+                "max": 8
+              }
+            }
+          ]
+        }
+      ],
+      "statsByType": [
+        {
+          "stat": {
+            "ref": "Used when Charges reach full",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "Used when Charges reach full"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "enchant": [
+                  "enchant.stat_3287581721"
+                ]
+              }
+            }
+          },
+          "type": "enchant",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "enchant",
+                  "tags": []
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Used when Charges reach full",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "Used when Charges reach full"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "enchant": [
+                            "enchant.stat_3287581721"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Used when Charges reach full"
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Used when Charges reach full",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "Used when Charges reach full"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "enchant": [
+                        "enchant.stat_3287581721"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Used when Charges reach full"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "#% increased Movement Speed during Effect",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% increased Movement Speed during Effect"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_3182498570"
+                ],
+                "fractured": [
+                  "fractured.stat_3182498570"
+                ],
+                "crafted": [
+                  "crafted.stat_3182498570"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "suffix",
+                  "name": "of the Hare",
+                  "tier": 3,
+                  "tags": [
+                    "Speed"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% increased Movement Speed during Effect",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Movement Speed during Effect"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_3182498570"
+                          ],
+                          "fractured": [
+                            "fractured.stat_3182498570"
+                          ],
+                          "crafted": [
+                            "crafted.stat_3182498570"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased Movement Speed during Effect"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 8,
+                      "min": 6,
+                      "max": 8
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% increased Movement Speed during Effect",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% increased Movement Speed during Effect"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_3182498570"
+                      ],
+                      "fractured": [
+                        "fractured.stat_3182498570"
+                      ],
+                      "crafted": [
+                        "crafted.stat_3182498570"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% increased Movement Speed during Effect"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 8,
+                  "min": 6,
+                  "max": 8
+                }
+              },
+              "contributes": {
+                "value": 8,
+                "min": 6,
+                "max": 8
+              }
+            }
+          ]
+        }
+      ],
+      "unknownModifiers": [],
+      "influences": [],
+      "info": {
+        "name": "Quicksilver Flask",
+        "refName": "Quicksilver Flask",
+        "namespace": "ITEM",
+        "craftable": {
+          "category": "Flask"
+        },
+        "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3Mvc3ByaW50IiwidyI6MSwiaCI6Miwic2NhbGUiOjEsImxldmVsIjoxfV0/aa66be180b/sprint.png",
+        "h": 2
+      },
+      "infoVariants": [
+        {
+          "name": "Quicksilver Flask",
+          "refName": "Quicksilver Flask",
+          "namespace": "ITEM",
+          "craftable": {
+            "category": "Flask"
+          },
+          "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3Mvc3ByaW50IiwidyI6MSwiaCI6Miwic2NhbGUiOjEsImxldmVsIjoxfV0/aa66be180b/sprint.png",
+          "h": 2
+        }
+      ],
+      "rawText": "Item Class: Utility Flasks\nRarity: Magic\nQuicksilver Flask of the Hare\n--------\nLasts 6 Seconds\nConsumes 30 of 60 Charges on use\nCurrently has 60 Charges\n40% increased Movement Speed\n--------\nRequirements:\nLevel: 4\n--------\nItem Level: 48\n--------\nUsed when Charges reach full (enchant)\n--------\n{ Suffix Modifier \"of the Hare\" (Tier: 3) — Speed }\n8(6-8)% increased Movement Speed during Effect\n--------\nRight click to drink. Can only hold charges while in belt. Refills as you kill monsters.\n",
+      "itemLevel": 48
+    }
+  },
+  "presets": {
+    "active": "filters.preset_exact",
+    "presets": [
+      {
+        "id": "filters.preset_exact",
+        "filters": {
+          "searchExact": {
+            "baseType": "Quicksilver Flask",
+            "baseTypeTrade": "Quicksilver Flask"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": null,
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": false
+          },
+          "searchRelaxed": {
+            "category": "Flask",
+            "disabled": true
+          },
+          "corrupted": {
+            "value": false,
+            "twice": false,
+            "exact": false
+          },
+          "rarity": {
+            "value": "nonunique",
+            "disabled": false
+          },
+          "mirrored": {
+            "disabled": true,
+            "hidden": true
+          },
+          "split": {
+            "disabled": true,
+            "hidden": true
+          },
+          "fractured": {
+            "value": false
+          },
+          "itemLevel": {
+            "value": 48,
+            "disabled": true
+          }
+        },
+        "stats": [
+          {
+            "tradeId": [
+              "enchant.stat_3287581721"
+            ],
+            "statRef": "Used when Charges reach full",
+            "text": "Used when Charges reach full",
+            "tag": "enchant",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "enchant",
+                    "tags": []
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Used when Charges reach full",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "Used when Charges reach full"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "enchant": [
+                              "enchant.stat_3287581721"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Used when Charges reach full"
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Used when Charges reach full",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "Used when Charges reach full"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "enchant": [
+                          "enchant.stat_3287581721"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Used when Charges reach full"
+                  }
+                }
+              }
+            ],
+            "disabled": true,
+            "hidden": "hide_harvest_and_instilling"
+          },
+          {
+            "tradeId": [
+              "explicit.stat_3182498570"
+            ],
+            "statRef": "#% increased Movement Speed during Effect",
+            "text": "#% increased Movement Speed during Effect",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "suffix",
+                    "name": "of the Hare",
+                    "tier": 3,
+                    "tags": [
+                      "Speed"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% increased Movement Speed during Effect",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Movement Speed during Effect"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_3182498570"
+                            ],
+                            "fractured": [
+                              "fractured.stat_3182498570"
+                            ],
+                            "crafted": [
+                              "crafted.stat_3182498570"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Movement Speed during Effect"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 8,
+                        "min": 6,
+                        "max": 8
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% increased Movement Speed during Effect",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% increased Movement Speed during Effect"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_3182498570"
+                        ],
+                        "fractured": [
+                          "fractured.stat_3182498570"
+                        ],
+                        "crafted": [
+                          "crafted.stat_3182498570"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% increased Movement Speed during Effect"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 8,
+                    "min": 6,
+                    "max": 8
+                  }
+                },
+                "contributes": {
+                  "value": 8,
+                  "min": 6,
+                  "max": 8
+                }
+              }
+            ],
+            "roll": {
+              "value": 8,
+              "min": 7,
+              "default": {
+                "min": 7,
+                "max": 8
+              },
+              "bounds": {
+                "min": 6,
+                "max": 8
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true
+          }
+        ]
+      }
+    ]
+  },
+  "tradeMode": "trade",
+  "tradeQuery": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "and",
+          "filters": [
+            {
+              "id": "enchant.stat_3287581721",
+              "value": {},
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3182498570",
+              "value": {
+                "min": 7
+              },
+              "disabled": true
+            }
+          ]
+        }
+      ],
+      "filters": {
+        "type_filters": {
+          "filters": {
+            "rarity": {
+              "option": "nonunique"
+            }
+          }
+        },
+        "misc_filters": {
+          "filters": {
+            "corrupted": {
+              "option": "false"
+            },
+            "fractured_item": {
+              "option": "false"
+            },
+            "split": {
+              "option": "false"
+            },
+            "mirrored": {
+              "option": "false"
+            }
+          }
+        }
+      },
+      "type": "Quicksilver Flask"
+    },
+    "sort": {
+      "price": "asc"
+    }
+  }
+}

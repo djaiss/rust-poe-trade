@@ -1,0 +1,3022 @@
+{
+  "parsed": {
+    "ok": {
+      "rarity": "Rare",
+      "category": "Boots",
+      "name": "Behemoth Dash",
+      "baseType": "Soldier Boots",
+      "isUnidentified": false,
+      "newMods": [
+        {
+          "info": {
+            "type": "implicit",
+            "mechanic": "eldritch",
+            "rank": 1,
+            "tags": [
+              "Elemental",
+              "Lightning",
+              "Ailment"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% chance to Avoid being Shocked",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% chance to Avoid being Shocked"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_1871765599"
+                    ],
+                    "implicit": [
+                      "implicit.stat_1871765599"
+                    ],
+                    "fractured": [
+                      "fractured.stat_1871765599"
+                    ],
+                    "enchant": [
+                      "enchant.stat_1871765599"
+                    ],
+                    "crafted": [
+                      "crafted.stat_1871765599"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% chance to Avoid being Shocked"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 34,
+                "min": 33,
+                "max": 35
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "implicit",
+            "mechanic": "eldritch",
+            "rank": 1,
+            "tags": [
+              "Life"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% increased Life Regeneration rate",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% increased Life Regeneration rate"
+                  },
+                  {
+                    "string": "#% reduced Life Regeneration rate",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_44972811"
+                    ],
+                    "implicit": [
+                      "implicit.stat_44972811"
+                    ],
+                    "fractured": [
+                      "fractured.stat_44972811"
+                    ],
+                    "crafted": [
+                      "crafted.stat_44972811"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% increased Life Regeneration rate"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 7,
+                "min": 7,
+                "max": 7
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "prefix",
+            "name": "Stout",
+            "tier": 5,
+            "tags": [
+              "Life"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "+# to maximum Life",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "# to maximum Life"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_3299347043"
+                    ],
+                    "implicit": [
+                      "implicit.stat_3299347043"
+                    ],
+                    "fractured": [
+                      "fractured.stat_3299347043"
+                    ],
+                    "crafted": [
+                      "crafted.stat_3299347043"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "# to maximum Life"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 56,
+                "min": 55,
+                "max": 69
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "crafted",
+            "generation": "prefix",
+            "name": "Upgraded",
+            "tags": [
+              "Speed"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% increased Movement Speed",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% increased Movement Speed"
+                  },
+                  {
+                    "string": "#% reduced Movement Speed",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "pseudo": [
+                      "pseudo.pseudo_increased_movement_speed"
+                    ],
+                    "explicit": [
+                      "explicit.stat_2250533757"
+                    ],
+                    "implicit": [
+                      "implicit.stat_2250533757"
+                    ],
+                    "fractured": [
+                      "fractured.stat_2250533757"
+                    ],
+                    "enchant": [
+                      "enchant.stat_2250533757"
+                    ],
+                    "crafted": [
+                      "crafted.stat_2250533757"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% increased Movement Speed"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 18,
+                "min": 18,
+                "max": 20
+              }
+            },
+            {
+              "stat": {
+                "ref": "#% chance to gain Onslaught for 4 seconds on Kill",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% chance to gain Onslaught for 4 seconds on Kill"
+                  },
+                  {
+                    "string": "Gain Onslaught for 4 seconds on Kill",
+                    "value": 100
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_3023957681"
+                    ],
+                    "implicit": [
+                      "implicit.stat_3023957681"
+                    ],
+                    "fractured": [
+                      "fractured.stat_3023957681"
+                    ],
+                    "crafted": [
+                      "crafted.stat_3023957681"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% chance to gain Onslaught for 4 seconds on Kill"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 8,
+                "min": 8,
+                "max": 12
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "suffix",
+            "name": "of the Maelstrom",
+            "tier": 3,
+            "tags": [
+              "Elemental",
+              "Lightning",
+              "Resistance"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "+#% to Lightning Resistance",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% to Lightning Resistance"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_1671376347"
+                    ],
+                    "implicit": [
+                      "implicit.stat_1671376347"
+                    ],
+                    "fractured": [
+                      "fractured.stat_1671376347"
+                    ],
+                    "crafted": [
+                      "crafted.stat_1671376347"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% to Lightning Resistance"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 38,
+                "min": 36,
+                "max": 41
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "suffix",
+            "name": "of the Troll",
+            "tier": 3,
+            "tags": [
+              "Life"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Regenerate # Life per second",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "Regenerate # Life per second"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_3325883026"
+                    ],
+                    "implicit": [
+                      "implicit.stat_3325883026"
+                    ],
+                    "fractured": [
+                      "fractured.stat_3325883026"
+                    ],
+                    "crafted": [
+                      "crafted.stat_3325883026"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Regenerate # Life per second"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": true,
+                "value": 46.2,
+                "min": 32.1,
+                "max": 48
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "suffix",
+            "name": "of Bameth",
+            "tier": 1,
+            "tags": [
+              "Chaos",
+              "Resistance"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "+#% to Chaos Resistance",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% to Chaos Resistance"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_2923486259"
+                    ],
+                    "implicit": [
+                      "implicit.stat_2923486259"
+                    ],
+                    "fractured": [
+                      "fractured.stat_2923486259"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% to Chaos Resistance"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 35,
+                "min": 31,
+                "max": 35
+              }
+            }
+          ]
+        }
+      ],
+      "statsByType": [
+        {
+          "stat": {
+            "ref": "#% chance to Avoid being Shocked",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% chance to Avoid being Shocked"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_1871765599"
+                ],
+                "implicit": [
+                  "implicit.stat_1871765599"
+                ],
+                "fractured": [
+                  "fractured.stat_1871765599"
+                ],
+                "enchant": [
+                  "enchant.stat_1871765599"
+                ],
+                "crafted": [
+                  "crafted.stat_1871765599"
+                ]
+              }
+            }
+          },
+          "type": "implicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "implicit",
+                  "mechanic": "eldritch",
+                  "rank": 1,
+                  "tags": [
+                    "Elemental",
+                    "Lightning",
+                    "Ailment"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% chance to Avoid being Shocked",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% chance to Avoid being Shocked"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_1871765599"
+                          ],
+                          "implicit": [
+                            "implicit.stat_1871765599"
+                          ],
+                          "fractured": [
+                            "fractured.stat_1871765599"
+                          ],
+                          "enchant": [
+                            "enchant.stat_1871765599"
+                          ],
+                          "crafted": [
+                            "crafted.stat_1871765599"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% chance to Avoid being Shocked"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 34,
+                      "min": 33,
+                      "max": 35
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% chance to Avoid being Shocked",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% chance to Avoid being Shocked"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_1871765599"
+                      ],
+                      "implicit": [
+                        "implicit.stat_1871765599"
+                      ],
+                      "fractured": [
+                        "fractured.stat_1871765599"
+                      ],
+                      "enchant": [
+                        "enchant.stat_1871765599"
+                      ],
+                      "crafted": [
+                        "crafted.stat_1871765599"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% chance to Avoid being Shocked"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 34,
+                  "min": 33,
+                  "max": 35
+                }
+              },
+              "contributes": {
+                "value": 34,
+                "min": 33,
+                "max": 35
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "#% increased Life Regeneration rate",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% increased Life Regeneration rate"
+              },
+              {
+                "string": "#% reduced Life Regeneration rate",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_44972811"
+                ],
+                "implicit": [
+                  "implicit.stat_44972811"
+                ],
+                "fractured": [
+                  "fractured.stat_44972811"
+                ],
+                "crafted": [
+                  "crafted.stat_44972811"
+                ]
+              }
+            }
+          },
+          "type": "implicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "implicit",
+                  "mechanic": "eldritch",
+                  "rank": 1,
+                  "tags": [
+                    "Life"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% increased Life Regeneration rate",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Life Regeneration rate"
+                        },
+                        {
+                          "string": "#% reduced Life Regeneration rate",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_44972811"
+                          ],
+                          "implicit": [
+                            "implicit.stat_44972811"
+                          ],
+                          "fractured": [
+                            "fractured.stat_44972811"
+                          ],
+                          "crafted": [
+                            "crafted.stat_44972811"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased Life Regeneration rate"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 7,
+                      "min": 7,
+                      "max": 7
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% increased Life Regeneration rate",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% increased Life Regeneration rate"
+                    },
+                    {
+                      "string": "#% reduced Life Regeneration rate",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_44972811"
+                      ],
+                      "implicit": [
+                        "implicit.stat_44972811"
+                      ],
+                      "fractured": [
+                        "fractured.stat_44972811"
+                      ],
+                      "crafted": [
+                        "crafted.stat_44972811"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% increased Life Regeneration rate"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 7,
+                  "min": 7,
+                  "max": 7
+                }
+              },
+              "contributes": {
+                "value": 7,
+                "min": 7,
+                "max": 7
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "+# to maximum Life",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "# to maximum Life"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_3299347043"
+                ],
+                "implicit": [
+                  "implicit.stat_3299347043"
+                ],
+                "fractured": [
+                  "fractured.stat_3299347043"
+                ],
+                "crafted": [
+                  "crafted.stat_3299347043"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "prefix",
+                  "name": "Stout",
+                  "tier": 5,
+                  "tags": [
+                    "Life"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "+# to maximum Life",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "# to maximum Life"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_3299347043"
+                          ],
+                          "implicit": [
+                            "implicit.stat_3299347043"
+                          ],
+                          "fractured": [
+                            "fractured.stat_3299347043"
+                          ],
+                          "crafted": [
+                            "crafted.stat_3299347043"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "# to maximum Life"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 56,
+                      "min": 55,
+                      "max": 69
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "+# to maximum Life",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "# to maximum Life"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_3299347043"
+                      ],
+                      "implicit": [
+                        "implicit.stat_3299347043"
+                      ],
+                      "fractured": [
+                        "fractured.stat_3299347043"
+                      ],
+                      "crafted": [
+                        "crafted.stat_3299347043"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "# to maximum Life"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 56,
+                  "min": 55,
+                  "max": 69
+                }
+              },
+              "contributes": {
+                "value": 56,
+                "min": 55,
+                "max": 69
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "#% increased Movement Speed",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% increased Movement Speed"
+              },
+              {
+                "string": "#% reduced Movement Speed",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "pseudo": [
+                  "pseudo.pseudo_increased_movement_speed"
+                ],
+                "explicit": [
+                  "explicit.stat_2250533757"
+                ],
+                "implicit": [
+                  "implicit.stat_2250533757"
+                ],
+                "fractured": [
+                  "fractured.stat_2250533757"
+                ],
+                "enchant": [
+                  "enchant.stat_2250533757"
+                ],
+                "crafted": [
+                  "crafted.stat_2250533757"
+                ]
+              }
+            }
+          },
+          "type": "crafted",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "crafted",
+                  "generation": "prefix",
+                  "name": "Upgraded",
+                  "tags": [
+                    "Speed"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% increased Movement Speed",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Movement Speed"
+                        },
+                        {
+                          "string": "#% reduced Movement Speed",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "pseudo": [
+                            "pseudo.pseudo_increased_movement_speed"
+                          ],
+                          "explicit": [
+                            "explicit.stat_2250533757"
+                          ],
+                          "implicit": [
+                            "implicit.stat_2250533757"
+                          ],
+                          "fractured": [
+                            "fractured.stat_2250533757"
+                          ],
+                          "enchant": [
+                            "enchant.stat_2250533757"
+                          ],
+                          "crafted": [
+                            "crafted.stat_2250533757"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased Movement Speed"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 18,
+                      "min": 18,
+                      "max": 20
+                    }
+                  },
+                  {
+                    "stat": {
+                      "ref": "#% chance to gain Onslaught for 4 seconds on Kill",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% chance to gain Onslaught for 4 seconds on Kill"
+                        },
+                        {
+                          "string": "Gain Onslaught for 4 seconds on Kill",
+                          "value": 100
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_3023957681"
+                          ],
+                          "implicit": [
+                            "implicit.stat_3023957681"
+                          ],
+                          "fractured": [
+                            "fractured.stat_3023957681"
+                          ],
+                          "crafted": [
+                            "crafted.stat_3023957681"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% chance to gain Onslaught for 4 seconds on Kill"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 8,
+                      "min": 8,
+                      "max": 12
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% increased Movement Speed",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% increased Movement Speed"
+                    },
+                    {
+                      "string": "#% reduced Movement Speed",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "pseudo": [
+                        "pseudo.pseudo_increased_movement_speed"
+                      ],
+                      "explicit": [
+                        "explicit.stat_2250533757"
+                      ],
+                      "implicit": [
+                        "implicit.stat_2250533757"
+                      ],
+                      "fractured": [
+                        "fractured.stat_2250533757"
+                      ],
+                      "enchant": [
+                        "enchant.stat_2250533757"
+                      ],
+                      "crafted": [
+                        "crafted.stat_2250533757"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% increased Movement Speed"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 18,
+                  "min": 18,
+                  "max": 20
+                }
+              },
+              "contributes": {
+                "value": 18,
+                "min": 18,
+                "max": 20
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "#% chance to gain Onslaught for 4 seconds on Kill",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% chance to gain Onslaught for 4 seconds on Kill"
+              },
+              {
+                "string": "Gain Onslaught for 4 seconds on Kill",
+                "value": 100
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_3023957681"
+                ],
+                "implicit": [
+                  "implicit.stat_3023957681"
+                ],
+                "fractured": [
+                  "fractured.stat_3023957681"
+                ],
+                "crafted": [
+                  "crafted.stat_3023957681"
+                ]
+              }
+            }
+          },
+          "type": "crafted",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "crafted",
+                  "generation": "prefix",
+                  "name": "Upgraded",
+                  "tags": [
+                    "Speed"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% increased Movement Speed",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Movement Speed"
+                        },
+                        {
+                          "string": "#% reduced Movement Speed",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "pseudo": [
+                            "pseudo.pseudo_increased_movement_speed"
+                          ],
+                          "explicit": [
+                            "explicit.stat_2250533757"
+                          ],
+                          "implicit": [
+                            "implicit.stat_2250533757"
+                          ],
+                          "fractured": [
+                            "fractured.stat_2250533757"
+                          ],
+                          "enchant": [
+                            "enchant.stat_2250533757"
+                          ],
+                          "crafted": [
+                            "crafted.stat_2250533757"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased Movement Speed"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 18,
+                      "min": 18,
+                      "max": 20
+                    }
+                  },
+                  {
+                    "stat": {
+                      "ref": "#% chance to gain Onslaught for 4 seconds on Kill",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% chance to gain Onslaught for 4 seconds on Kill"
+                        },
+                        {
+                          "string": "Gain Onslaught for 4 seconds on Kill",
+                          "value": 100
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_3023957681"
+                          ],
+                          "implicit": [
+                            "implicit.stat_3023957681"
+                          ],
+                          "fractured": [
+                            "fractured.stat_3023957681"
+                          ],
+                          "crafted": [
+                            "crafted.stat_3023957681"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% chance to gain Onslaught for 4 seconds on Kill"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 8,
+                      "min": 8,
+                      "max": 12
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% chance to gain Onslaught for 4 seconds on Kill",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% chance to gain Onslaught for 4 seconds on Kill"
+                    },
+                    {
+                      "string": "Gain Onslaught for 4 seconds on Kill",
+                      "value": 100
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_3023957681"
+                      ],
+                      "implicit": [
+                        "implicit.stat_3023957681"
+                      ],
+                      "fractured": [
+                        "fractured.stat_3023957681"
+                      ],
+                      "crafted": [
+                        "crafted.stat_3023957681"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% chance to gain Onslaught for 4 seconds on Kill"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 8,
+                  "min": 8,
+                  "max": 12
+                }
+              },
+              "contributes": {
+                "value": 8,
+                "min": 8,
+                "max": 12
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "+#% to Lightning Resistance",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% to Lightning Resistance"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_1671376347"
+                ],
+                "implicit": [
+                  "implicit.stat_1671376347"
+                ],
+                "fractured": [
+                  "fractured.stat_1671376347"
+                ],
+                "crafted": [
+                  "crafted.stat_1671376347"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "suffix",
+                  "name": "of the Maelstrom",
+                  "tier": 3,
+                  "tags": [
+                    "Elemental",
+                    "Lightning",
+                    "Resistance"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "+#% to Lightning Resistance",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% to Lightning Resistance"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_1671376347"
+                          ],
+                          "implicit": [
+                            "implicit.stat_1671376347"
+                          ],
+                          "fractured": [
+                            "fractured.stat_1671376347"
+                          ],
+                          "crafted": [
+                            "crafted.stat_1671376347"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% to Lightning Resistance"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 38,
+                      "min": 36,
+                      "max": 41
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "+#% to Lightning Resistance",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% to Lightning Resistance"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_1671376347"
+                      ],
+                      "implicit": [
+                        "implicit.stat_1671376347"
+                      ],
+                      "fractured": [
+                        "fractured.stat_1671376347"
+                      ],
+                      "crafted": [
+                        "crafted.stat_1671376347"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% to Lightning Resistance"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 38,
+                  "min": 36,
+                  "max": 41
+                }
+              },
+              "contributes": {
+                "value": 38,
+                "min": 36,
+                "max": 41
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Regenerate # Life per second",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "Regenerate # Life per second"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_3325883026"
+                ],
+                "implicit": [
+                  "implicit.stat_3325883026"
+                ],
+                "fractured": [
+                  "fractured.stat_3325883026"
+                ],
+                "crafted": [
+                  "crafted.stat_3325883026"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "suffix",
+                  "name": "of the Troll",
+                  "tier": 3,
+                  "tags": [
+                    "Life"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Regenerate # Life per second",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "Regenerate # Life per second"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_3325883026"
+                          ],
+                          "implicit": [
+                            "implicit.stat_3325883026"
+                          ],
+                          "fractured": [
+                            "fractured.stat_3325883026"
+                          ],
+                          "crafted": [
+                            "crafted.stat_3325883026"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Regenerate # Life per second"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": true,
+                      "value": 46.2,
+                      "min": 32.1,
+                      "max": 48
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Regenerate # Life per second",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "Regenerate # Life per second"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_3325883026"
+                      ],
+                      "implicit": [
+                        "implicit.stat_3325883026"
+                      ],
+                      "fractured": [
+                        "fractured.stat_3325883026"
+                      ],
+                      "crafted": [
+                        "crafted.stat_3325883026"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Regenerate # Life per second"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": true,
+                  "value": 46.2,
+                  "min": 32.1,
+                  "max": 48
+                }
+              },
+              "contributes": {
+                "value": 46.2,
+                "min": 32.1,
+                "max": 48
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "+#% to Chaos Resistance",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% to Chaos Resistance"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_2923486259"
+                ],
+                "implicit": [
+                  "implicit.stat_2923486259"
+                ],
+                "fractured": [
+                  "fractured.stat_2923486259"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "suffix",
+                  "name": "of Bameth",
+                  "tier": 1,
+                  "tags": [
+                    "Chaos",
+                    "Resistance"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "+#% to Chaos Resistance",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% to Chaos Resistance"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_2923486259"
+                          ],
+                          "implicit": [
+                            "implicit.stat_2923486259"
+                          ],
+                          "fractured": [
+                            "fractured.stat_2923486259"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% to Chaos Resistance"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 35,
+                      "min": 31,
+                      "max": 35
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "+#% to Chaos Resistance",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% to Chaos Resistance"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_2923486259"
+                      ],
+                      "implicit": [
+                        "implicit.stat_2923486259"
+                      ],
+                      "fractured": [
+                        "fractured.stat_2923486259"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% to Chaos Resistance"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 35,
+                  "min": 31,
+                  "max": 35
+                }
+              },
+              "contributes": {
+                "value": 35,
+                "min": 31,
+                "max": 35
+              }
+            }
+          ]
+        }
+      ],
+      "unknownModifiers": [],
+      "influences": [],
+      "info": {
+        "name": "Soldier Boots",
+        "refName": "Soldier Boots",
+        "namespace": "ITEM",
+        "craftable": {
+          "category": "Boots"
+        },
+        "armour": {
+          "ar": [
+            88,
+            99
+          ],
+          "es": [
+            18,
+            20
+          ]
+        },
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb290cy9Cb290c1N0ckludDMiLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MX1d/e75ade3184/BootsStrInt3.png",
+        "w": 2,
+        "h": 2
+      },
+      "infoVariants": [
+        {
+          "name": "Soldier Boots",
+          "refName": "Soldier Boots",
+          "namespace": "ITEM",
+          "craftable": {
+            "category": "Boots"
+          },
+          "armour": {
+            "ar": [
+              88,
+              99
+            ],
+            "es": [
+              18,
+              20
+            ]
+          },
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb290cy9Cb290c1N0ckludDMiLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MX1d/e75ade3184/BootsStrInt3.png",
+          "w": 2,
+          "h": 2
+        }
+      ],
+      "rawText": "Item Class: Boots\nRarity: Rare\nBehemoth Dash\nSoldier Boots\n--------\nQuality: +14% (augmented)\nArmour: 109 (augmented)\nEnergy Shield: 22 (augmented)\n--------\nRequirements:\nLevel: 64\nStr: 47\nInt: 47\n--------\nSockets: W-W-W-W \n--------\nItem Level: 84\n--------\n{ Searing Exarch Implicit Modifier (Lesser) — Elemental, Lightning, Ailment }\n34(33-35)% chance to Avoid being Shocked\n{ Eater of Worlds Implicit Modifier (Lesser) — Life }\n7% increased Life Regeneration rate\n--------\n{ Prefix Modifier \"Stout\" (Tier: 5) — Life }\n+56(55-69) to maximum Life\n{ Master Crafted Prefix Modifier \"Upgraded\" — Speed }\n18(18-20)% increased Movement Speed\n8(8-12)% chance to gain Onslaught for 4 seconds on Kill\n{ Suffix Modifier \"of the Maelstrom\" (Tier: 3) — Elemental, Lightning, Resistance }\n+38(36-41)% to Lightning Resistance\n{ Suffix Modifier \"of the Troll\" (Tier: 3) — Life }\nRegenerate 46.2(32.1-48) Life per second\n{ Suffix Modifier \"of Bameth\" (Tier: 1) — Chaos, Resistance }\n+35(31-35)% to Chaos Resistance\nSearing Exarch Item\nEater of Worlds Item\n",
+      "itemLevel": 84,
+      "armourAR": 109,
+      "armourES": 22,
+      "quality": 14,
+      "sockets": {
+        "white": 4
+      },
+      "basePercentile": 69
+    }
+  },
+  "presets": {
+    "active": "filters.preset_pseudo",
+    "presets": [
+      {
+        "id": "filters.preset_pseudo",
+        "filters": {
+          "searchExact": {
+            "baseType": "Soldier Boots",
+            "baseTypeTrade": "Soldier Boots"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": null,
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": false
+          },
+          "searchRelaxed": {
+            "category": "Boots",
+            "disabled": false
+          },
+          "corrupted": {
+            "value": false,
+            "twice": false,
+            "exact": false
+          },
+          "rarity": {
+            "value": "nonunique",
+            "disabled": false
+          },
+          "mirrored": {
+            "disabled": true,
+            "hidden": true
+          },
+          "fractured": {
+            "value": false
+          },
+          "itemLevel": {
+            "value": 84,
+            "disabled": true
+          }
+        },
+        "stats": [
+          {
+            "tradeId": [
+              "item.armour"
+            ],
+            "statRef": "Armour: #",
+            "text": "Armour: #",
+            "tag": "property",
+            "sources": [],
+            "roll": {
+              "value": 114,
+              "min": 105,
+              "default": {
+                "min": 105,
+                "max": 119
+              },
+              "bounds": {
+                "min": 105,
+                "max": 119
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.6921850079744803
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "item.energy_shield"
+            ],
+            "statRef": "Energy Shield: #",
+            "text": "Energy Shield: #",
+            "tag": "property",
+            "sources": [],
+            "roll": {
+              "value": 23,
+              "min": 21,
+              "default": {
+                "min": 21,
+                "max": 24
+              },
+              "bounds": {
+                "min": 21,
+                "max": 24
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.6491228070175431
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "pseudo.pseudo_total_elemental_resistance"
+            ],
+            "statRef": "+#% total Elemental Resistance",
+            "text": "+#% total Elemental Resistance ",
+            "tag": "pseudo",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "suffix",
+                    "name": "of the Maelstrom",
+                    "tier": 3,
+                    "tags": [
+                      "Elemental",
+                      "Lightning",
+                      "Resistance"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "+#% to Lightning Resistance",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% to Lightning Resistance"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_1671376347"
+                            ],
+                            "implicit": [
+                              "implicit.stat_1671376347"
+                            ],
+                            "fractured": [
+                              "fractured.stat_1671376347"
+                            ],
+                            "crafted": [
+                              "crafted.stat_1671376347"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% to Lightning Resistance"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 38,
+                        "min": 36,
+                        "max": 41
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "+#% to Lightning Resistance",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% to Lightning Resistance"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_1671376347"
+                        ],
+                        "implicit": [
+                          "implicit.stat_1671376347"
+                        ],
+                        "fractured": [
+                          "fractured.stat_1671376347"
+                        ],
+                        "crafted": [
+                          "crafted.stat_1671376347"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% to Lightning Resistance"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 38,
+                    "min": 36,
+                    "max": 41
+                  }
+                },
+                "contributes": {
+                  "value": 38,
+                  "min": 36,
+                  "max": 41
+                }
+              }
+            ],
+            "roll": {
+              "value": 38,
+              "min": 36,
+              "default": {
+                "min": 36,
+                "max": 41
+              },
+              "bounds": {
+                "min": 36,
+                "max": 41
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.4
+            },
+            "disabled": false
+          },
+          {
+            "tradeId": [
+              "pseudo.pseudo_total_lightning_resistance"
+            ],
+            "statRef": "+#% total to Lightning Resistance",
+            "text": "+#% total to Lightning Resistance ",
+            "tag": "pseudo",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "suffix",
+                    "name": "of the Maelstrom",
+                    "tier": 3,
+                    "tags": [
+                      "Elemental",
+                      "Lightning",
+                      "Resistance"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "+#% to Lightning Resistance",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% to Lightning Resistance"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_1671376347"
+                            ],
+                            "implicit": [
+                              "implicit.stat_1671376347"
+                            ],
+                            "fractured": [
+                              "fractured.stat_1671376347"
+                            ],
+                            "crafted": [
+                              "crafted.stat_1671376347"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% to Lightning Resistance"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 38,
+                        "min": 36,
+                        "max": 41
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "+#% to Lightning Resistance",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% to Lightning Resistance"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_1671376347"
+                        ],
+                        "implicit": [
+                          "implicit.stat_1671376347"
+                        ],
+                        "fractured": [
+                          "fractured.stat_1671376347"
+                        ],
+                        "crafted": [
+                          "crafted.stat_1671376347"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% to Lightning Resistance"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 38,
+                    "min": 36,
+                    "max": 41
+                  }
+                },
+                "contributes": {
+                  "value": 38,
+                  "min": 36,
+                  "max": 41
+                }
+              }
+            ],
+            "roll": {
+              "value": 38,
+              "min": 36,
+              "default": {
+                "min": 36,
+                "max": 41
+              },
+              "bounds": {
+                "min": 36,
+                "max": 41
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.4
+            },
+            "disabled": true,
+            "hidden": "filters.hide_ele_res"
+          },
+          {
+            "tradeId": [
+              "pseudo.pseudo_total_chaos_resistance"
+            ],
+            "statRef": "+#% total to Chaos Resistance",
+            "text": "+#% total to Chaos Resistance ",
+            "tag": "pseudo",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "suffix",
+                    "name": "of Bameth",
+                    "tier": 1,
+                    "tags": [
+                      "Chaos",
+                      "Resistance"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "+#% to Chaos Resistance",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% to Chaos Resistance"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_2923486259"
+                            ],
+                            "implicit": [
+                              "implicit.stat_2923486259"
+                            ],
+                            "fractured": [
+                              "fractured.stat_2923486259"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% to Chaos Resistance"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 35,
+                        "min": 31,
+                        "max": 35
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "+#% to Chaos Resistance",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% to Chaos Resistance"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_2923486259"
+                        ],
+                        "implicit": [
+                          "implicit.stat_2923486259"
+                        ],
+                        "fractured": [
+                          "fractured.stat_2923486259"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% to Chaos Resistance"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 35,
+                    "min": 31,
+                    "max": 35
+                  }
+                },
+                "contributes": {
+                  "value": 35,
+                  "min": 31,
+                  "max": 35
+                }
+              }
+            ],
+            "roll": {
+              "value": 35,
+              "min": 31,
+              "default": {
+                "min": 31,
+                "max": 35
+              },
+              "bounds": {
+                "min": 31,
+                "max": 35
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": false
+          },
+          {
+            "tradeId": [
+              "pseudo.pseudo_total_life"
+            ],
+            "statRef": "+# total maximum Life",
+            "text": "+# total maximum Life ",
+            "tag": "pseudo",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "prefix",
+                    "name": "Stout",
+                    "tier": 5,
+                    "tags": [
+                      "Life"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "+# to maximum Life",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "# to maximum Life"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_3299347043"
+                            ],
+                            "implicit": [
+                              "implicit.stat_3299347043"
+                            ],
+                            "fractured": [
+                              "fractured.stat_3299347043"
+                            ],
+                            "crafted": [
+                              "crafted.stat_3299347043"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "# to maximum Life"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 56,
+                        "min": 55,
+                        "max": 69
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "+# to maximum Life",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "# to maximum Life"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_3299347043"
+                        ],
+                        "implicit": [
+                          "implicit.stat_3299347043"
+                        ],
+                        "fractured": [
+                          "fractured.stat_3299347043"
+                        ],
+                        "crafted": [
+                          "crafted.stat_3299347043"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "# to maximum Life"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 56,
+                    "min": 55,
+                    "max": 69
+                  }
+                },
+                "contributes": {
+                  "value": 56,
+                  "min": 55,
+                  "max": 69
+                }
+              }
+            ],
+            "roll": {
+              "value": 56,
+              "min": 55,
+              "default": {
+                "min": 55,
+                "max": 62
+              },
+              "bounds": {
+                "min": 55,
+                "max": 69
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.07142857142857142
+            },
+            "disabled": false
+          },
+          {
+            "tradeId": [
+              "pseudo.pseudo_increased_movement_speed"
+            ],
+            "statRef": "#% increased Movement Speed",
+            "text": "#% increased Movement Speed",
+            "tag": "pseudo",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "crafted",
+                    "generation": "prefix",
+                    "name": "Upgraded",
+                    "tags": [
+                      "Speed"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% increased Movement Speed",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Movement Speed"
+                          },
+                          {
+                            "string": "#% reduced Movement Speed",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "pseudo": [
+                              "pseudo.pseudo_increased_movement_speed"
+                            ],
+                            "explicit": [
+                              "explicit.stat_2250533757"
+                            ],
+                            "implicit": [
+                              "implicit.stat_2250533757"
+                            ],
+                            "fractured": [
+                              "fractured.stat_2250533757"
+                            ],
+                            "enchant": [
+                              "enchant.stat_2250533757"
+                            ],
+                            "crafted": [
+                              "crafted.stat_2250533757"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Movement Speed"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 18,
+                        "min": 18,
+                        "max": 20
+                      }
+                    },
+                    {
+                      "stat": {
+                        "ref": "#% chance to gain Onslaught for 4 seconds on Kill",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% chance to gain Onslaught for 4 seconds on Kill"
+                          },
+                          {
+                            "string": "Gain Onslaught for 4 seconds on Kill",
+                            "value": 100
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_3023957681"
+                            ],
+                            "implicit": [
+                              "implicit.stat_3023957681"
+                            ],
+                            "fractured": [
+                              "fractured.stat_3023957681"
+                            ],
+                            "crafted": [
+                              "crafted.stat_3023957681"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% chance to gain Onslaught for 4 seconds on Kill"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 8,
+                        "min": 8,
+                        "max": 12
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% increased Movement Speed",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% increased Movement Speed"
+                      },
+                      {
+                        "string": "#% reduced Movement Speed",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "pseudo": [
+                          "pseudo.pseudo_increased_movement_speed"
+                        ],
+                        "explicit": [
+                          "explicit.stat_2250533757"
+                        ],
+                        "implicit": [
+                          "implicit.stat_2250533757"
+                        ],
+                        "fractured": [
+                          "fractured.stat_2250533757"
+                        ],
+                        "enchant": [
+                          "enchant.stat_2250533757"
+                        ],
+                        "crafted": [
+                          "crafted.stat_2250533757"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% increased Movement Speed"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 18,
+                    "min": 18,
+                    "max": 20
+                  }
+                },
+                "contributes": {
+                  "value": 18,
+                  "min": 18,
+                  "max": 20
+                }
+              }
+            ],
+            "roll": {
+              "value": 18,
+              "min": 18,
+              "default": {
+                "min": 18,
+                "max": 20
+              },
+              "bounds": {
+                "min": 18,
+                "max": 20
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "pseudo.pseudo_total_life_regen"
+            ],
+            "statRef": "# Life Regenerated per Second",
+            "text": "# Life Regenerated per Second ",
+            "tag": "pseudo",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "suffix",
+                    "name": "of the Troll",
+                    "tier": 3,
+                    "tags": [
+                      "Life"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Regenerate # Life per second",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "Regenerate # Life per second"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_3325883026"
+                            ],
+                            "implicit": [
+                              "implicit.stat_3325883026"
+                            ],
+                            "fractured": [
+                              "fractured.stat_3325883026"
+                            ],
+                            "crafted": [
+                              "crafted.stat_3325883026"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Regenerate # Life per second"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": true,
+                        "value": 46.2,
+                        "min": 32.1,
+                        "max": 48
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Regenerate # Life per second",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "Regenerate # Life per second"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_3325883026"
+                        ],
+                        "implicit": [
+                          "implicit.stat_3325883026"
+                        ],
+                        "fractured": [
+                          "fractured.stat_3325883026"
+                        ],
+                        "crafted": [
+                          "crafted.stat_3325883026"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Regenerate # Life per second"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": true,
+                    "value": 46.2,
+                    "min": 32.1,
+                    "max": 48
+                  }
+                },
+                "contributes": {
+                  "value": 46.2,
+                  "min": 32.1,
+                  "max": 48
+                }
+              }
+            ],
+            "roll": {
+              "value": 46,
+              "min": 41,
+              "default": {
+                "min": 41,
+                "max": 48
+              },
+              "bounds": {
+                "min": 32,
+                "max": 48
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.8867924528301888
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "implicit.stat_1871765599"
+            ],
+            "statRef": "#% chance to Avoid being Shocked",
+            "text": "#% chance to Avoid being Shocked",
+            "tag": "eldritch",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "implicit",
+                    "mechanic": "eldritch",
+                    "rank": 1,
+                    "tags": [
+                      "Elemental",
+                      "Lightning",
+                      "Ailment"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% chance to Avoid being Shocked",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% chance to Avoid being Shocked"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_1871765599"
+                            ],
+                            "implicit": [
+                              "implicit.stat_1871765599"
+                            ],
+                            "fractured": [
+                              "fractured.stat_1871765599"
+                            ],
+                            "enchant": [
+                              "enchant.stat_1871765599"
+                            ],
+                            "crafted": [
+                              "crafted.stat_1871765599"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% chance to Avoid being Shocked"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 34,
+                        "min": 33,
+                        "max": 35
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% chance to Avoid being Shocked",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% chance to Avoid being Shocked"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_1871765599"
+                        ],
+                        "implicit": [
+                          "implicit.stat_1871765599"
+                        ],
+                        "fractured": [
+                          "fractured.stat_1871765599"
+                        ],
+                        "enchant": [
+                          "enchant.stat_1871765599"
+                        ],
+                        "crafted": [
+                          "crafted.stat_1871765599"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% chance to Avoid being Shocked"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 34,
+                    "min": 33,
+                    "max": 35
+                  }
+                },
+                "contributes": {
+                  "value": 34,
+                  "min": 33,
+                  "max": 35
+                }
+              }
+            ],
+            "roll": {
+              "value": 34,
+              "min": 33,
+              "default": {
+                "min": 33,
+                "max": 35
+              },
+              "bounds": {
+                "min": 33,
+                "max": 35
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.5
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "implicit.stat_44972811"
+            ],
+            "statRef": "#% increased Life Regeneration rate",
+            "text": "#% increased Life Regeneration rate",
+            "tag": "eldritch",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "implicit",
+                    "mechanic": "eldritch",
+                    "rank": 1,
+                    "tags": [
+                      "Life"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% increased Life Regeneration rate",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Life Regeneration rate"
+                          },
+                          {
+                            "string": "#% reduced Life Regeneration rate",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_44972811"
+                            ],
+                            "implicit": [
+                              "implicit.stat_44972811"
+                            ],
+                            "fractured": [
+                              "fractured.stat_44972811"
+                            ],
+                            "crafted": [
+                              "crafted.stat_44972811"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Life Regeneration rate"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 7,
+                        "min": 7,
+                        "max": 7
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% increased Life Regeneration rate",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% increased Life Regeneration rate"
+                      },
+                      {
+                        "string": "#% reduced Life Regeneration rate",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_44972811"
+                        ],
+                        "implicit": [
+                          "implicit.stat_44972811"
+                        ],
+                        "fractured": [
+                          "fractured.stat_44972811"
+                        ],
+                        "crafted": [
+                          "crafted.stat_44972811"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% increased Life Regeneration rate"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 7,
+                    "min": 7,
+                    "max": 7
+                  }
+                },
+                "contributes": {
+                  "value": 7,
+                  "min": 7,
+                  "max": 7
+                }
+              }
+            ],
+            "roll": {
+              "value": 7,
+              "min": 7,
+              "default": {
+                "min": 7,
+                "max": 7
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "crafted.stat_3023957681"
+            ],
+            "statRef": "#% chance to gain Onslaught for 4 seconds on Kill",
+            "text": "#% chance to gain Onslaught for 4 seconds on Kill",
+            "tag": "crafted",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "crafted",
+                    "generation": "prefix",
+                    "name": "Upgraded",
+                    "tags": [
+                      "Speed"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% increased Movement Speed",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Movement Speed"
+                          },
+                          {
+                            "string": "#% reduced Movement Speed",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "pseudo": [
+                              "pseudo.pseudo_increased_movement_speed"
+                            ],
+                            "explicit": [
+                              "explicit.stat_2250533757"
+                            ],
+                            "implicit": [
+                              "implicit.stat_2250533757"
+                            ],
+                            "fractured": [
+                              "fractured.stat_2250533757"
+                            ],
+                            "enchant": [
+                              "enchant.stat_2250533757"
+                            ],
+                            "crafted": [
+                              "crafted.stat_2250533757"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Movement Speed"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 18,
+                        "min": 18,
+                        "max": 20
+                      }
+                    },
+                    {
+                      "stat": {
+                        "ref": "#% chance to gain Onslaught for 4 seconds on Kill",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% chance to gain Onslaught for 4 seconds on Kill"
+                          },
+                          {
+                            "string": "Gain Onslaught for 4 seconds on Kill",
+                            "value": 100
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_3023957681"
+                            ],
+                            "implicit": [
+                              "implicit.stat_3023957681"
+                            ],
+                            "fractured": [
+                              "fractured.stat_3023957681"
+                            ],
+                            "crafted": [
+                              "crafted.stat_3023957681"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% chance to gain Onslaught for 4 seconds on Kill"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 8,
+                        "min": 8,
+                        "max": 12
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% chance to gain Onslaught for 4 seconds on Kill",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% chance to gain Onslaught for 4 seconds on Kill"
+                      },
+                      {
+                        "string": "Gain Onslaught for 4 seconds on Kill",
+                        "value": 100
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_3023957681"
+                        ],
+                        "implicit": [
+                          "implicit.stat_3023957681"
+                        ],
+                        "fractured": [
+                          "fractured.stat_3023957681"
+                        ],
+                        "crafted": [
+                          "crafted.stat_3023957681"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% chance to gain Onslaught for 4 seconds on Kill"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 8,
+                    "min": 8,
+                    "max": 12
+                  }
+                },
+                "contributes": {
+                  "value": 8,
+                  "min": 8,
+                  "max": 12
+                }
+              }
+            ],
+            "roll": {
+              "value": 8,
+              "min": 8,
+              "default": {
+                "min": 8,
+                "max": 9
+              },
+              "bounds": {
+                "min": 8,
+                "max": 12
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0
+            },
+            "disabled": true
+          }
+        ]
+      }
+    ]
+  },
+  "tradeMode": "trade",
+  "tradeQuery": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "and",
+          "filters": [
+            {
+              "id": "pseudo.pseudo_total_elemental_resistance",
+              "value": {
+                "min": 36
+              },
+              "disabled": false
+            },
+            {
+              "id": "pseudo.pseudo_total_lightning_resistance",
+              "value": {
+                "min": 36
+              },
+              "disabled": true
+            },
+            {
+              "id": "pseudo.pseudo_total_chaos_resistance",
+              "value": {
+                "min": 31
+              },
+              "disabled": false
+            },
+            {
+              "id": "pseudo.pseudo_total_life",
+              "value": {
+                "min": 55
+              },
+              "disabled": false
+            },
+            {
+              "id": "pseudo.pseudo_increased_movement_speed",
+              "value": {
+                "min": 18
+              },
+              "disabled": true
+            },
+            {
+              "id": "pseudo.pseudo_total_life_regen",
+              "value": {
+                "min": 41
+              },
+              "disabled": true
+            },
+            {
+              "id": "implicit.stat_1871765599",
+              "value": {
+                "min": 33
+              },
+              "disabled": true
+            },
+            {
+              "id": "implicit.stat_44972811",
+              "value": {
+                "min": 7
+              },
+              "disabled": true
+            },
+            {
+              "id": "crafted.stat_3023957681",
+              "value": {
+                "min": 8
+              },
+              "disabled": true
+            }
+          ]
+        }
+      ],
+      "filters": {
+        "type_filters": {
+          "filters": {
+            "rarity": {
+              "option": "nonunique"
+            },
+            "category": {
+              "option": "armour.boots"
+            }
+          }
+        },
+        "misc_filters": {
+          "filters": {
+            "corrupted": {
+              "option": "false"
+            },
+            "fractured_item": {
+              "option": "false"
+            },
+            "mirrored": {
+              "option": "false"
+            }
+          }
+        }
+      }
+    },
+    "sort": {
+      "price": "asc"
+    }
+  }
+}

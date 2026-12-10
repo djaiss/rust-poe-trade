@@ -1,0 +1,20 @@
+Item Class: Stackable Currency
+Rarity: Currency
+Deafening Essence of Doubt
+--------
+Stack Size: 1/10
+--------
+Upgrades a normal item to rare or reforges a rare item, guaranteeing one property
+
+Quiver: (481-600) to Accuracy Rating
+Weapon: (625-780) to Accuracy Rating
+
+Body Armour: (390-475) to Evasion Rating
+Helmet: (161-180) to Evasion Rating
+Shield: (301-375) to Evasion Rating
+Other Armour: (121-135) to Evasion Rating
+
+Amulet: (32-33)% increased Evasion Rating
+Other Jewellery: (151-180) to Evasion Rating
+--------
+Right click this item then left click a normal or rare item to apply it.

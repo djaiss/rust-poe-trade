@@ -1,0 +1,3275 @@
+{
+  "parsed": {
+    "ok": {
+      "rarity": "Rare",
+      "category": "Gloves",
+      "name": "Rune Grip",
+      "baseType": "Sage Gloves",
+      "isUnidentified": false,
+      "newMods": [
+        {
+          "info": {
+            "type": "implicit",
+            "mechanic": "eldritch",
+            "rank": 1,
+            "tags": [
+              "Damage",
+              "Minion"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Minions deal #% increased Damage",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "Minions deal #% increased Damage"
+                  },
+                  {
+                    "string": "Minions deal #% reduced Damage",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_1589917703"
+                    ],
+                    "implicit": [
+                      "implicit.stat_1589917703"
+                    ],
+                    "fractured": [
+                      "fractured.stat_1589917703"
+                    ],
+                    "enchant": [
+                      "enchant.stat_1589917703"
+                    ],
+                    "crafted": [
+                      "crafted.stat_1589917703"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Minions deal #% increased Damage"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 16,
+                "min": 14,
+                "max": 16
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "implicit",
+            "mechanic": "eldritch",
+            "rank": 1,
+            "tags": [
+              "Caster",
+              "Curse"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% increased Effect of your Marks",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% increased Effect of your Marks"
+                  },
+                  {
+                    "string": "#% reduced Effect of your Marks",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_803185500"
+                    ],
+                    "implicit": [
+                      "implicit.stat_803185500"
+                    ],
+                    "fractured": [
+                      "fractured.stat_803185500"
+                    ],
+                    "enchant": [
+                      "enchant.stat_803185500"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% increased Effect of your Marks"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 7,
+                "min": 6,
+                "max": 7
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "fractured",
+            "generation": "prefix",
+            "name": "Athlete's",
+            "tier": 1,
+            "tags": [
+              "Life"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "+# to maximum Life",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "# to maximum Life"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_3299347043"
+                    ],
+                    "implicit": [
+                      "implicit.stat_3299347043"
+                    ],
+                    "fractured": [
+                      "fractured.stat_3299347043"
+                    ],
+                    "crafted": [
+                      "crafted.stat_3299347043"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "# to maximum Life"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 121,
+                "min": 115,
+                "max": 129
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "prefix",
+            "name": "Gremlin's",
+            "tier": 5,
+            "tags": [
+              "Defences",
+              "Energy Shield"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% increased Energy Shield",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% increased Energy Shield"
+                  },
+                  {
+                    "string": "#% reduced Energy Shield",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_4015621042"
+                    ],
+                    "implicit": [
+                      "implicit.stat_4015621042"
+                    ],
+                    "fractured": [
+                      "fractured.stat_4015621042"
+                    ],
+                    "crafted": [
+                      "crafted.stat_4015621042"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% increased Energy Shield"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 16,
+                "min": 14,
+                "max": 20
+              }
+            },
+            {
+              "stat": {
+                "ref": "#% increased Stun and Block Recovery",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% increased Stun and Block Recovery"
+                  },
+                  {
+                    "string": "#% reduced Stun and Block Recovery",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_2511217560"
+                    ],
+                    "implicit": [
+                      "implicit.stat_2511217560"
+                    ],
+                    "fractured": [
+                      "fractured.stat_2511217560"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% increased Stun and Block Recovery"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 9,
+                "min": 8,
+                "max": 9
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "prefix",
+            "name": "Radiating",
+            "tier": 3,
+            "tags": [
+              "Defences",
+              "Energy Shield"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "+# to maximum Energy Shield",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "# to maximum Energy Shield"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_4052037485"
+                    ],
+                    "implicit": [
+                      "implicit.stat_4052037485"
+                    ],
+                    "fractured": [
+                      "fractured.stat_4052037485"
+                    ],
+                    "crafted": [
+                      "crafted.stat_4052037485"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "# to maximum Energy Shield"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 28,
+                "min": 24,
+                "max": 30
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "suffix",
+            "name": "of Bameth",
+            "tier": 1,
+            "tags": [
+              "Chaos",
+              "Resistance"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "+#% to Chaos Resistance",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% to Chaos Resistance"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_2923486259"
+                    ],
+                    "implicit": [
+                      "implicit.stat_2923486259"
+                    ],
+                    "fractured": [
+                      "fractured.stat_2923486259"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% to Chaos Resistance"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 35,
+                "min": 31,
+                "max": 35
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "suffix",
+            "name": "of the Walrus",
+            "tier": 4,
+            "tags": [
+              "Elemental",
+              "Cold",
+              "Resistance"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "+#% to Cold Resistance",
+                "better": 1,
+                "fromAreaMods": "yes",
+                "matchers": [
+                  {
+                    "string": "#% to Cold Resistance"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_4220027924"
+                    ],
+                    "implicit": [
+                      "implicit.stat_4220027924"
+                    ],
+                    "fractured": [
+                      "fractured.stat_4220027924"
+                    ],
+                    "crafted": [
+                      "crafted.stat_4220027924"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% to Cold Resistance"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 34,
+                "min": 30,
+                "max": 35
+              }
+            }
+          ]
+        }
+      ],
+      "statsByType": [
+        {
+          "stat": {
+            "ref": "Minions deal #% increased Damage",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "Minions deal #% increased Damage"
+              },
+              {
+                "string": "Minions deal #% reduced Damage",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_1589917703"
+                ],
+                "implicit": [
+                  "implicit.stat_1589917703"
+                ],
+                "fractured": [
+                  "fractured.stat_1589917703"
+                ],
+                "enchant": [
+                  "enchant.stat_1589917703"
+                ],
+                "crafted": [
+                  "crafted.stat_1589917703"
+                ]
+              }
+            }
+          },
+          "type": "implicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "implicit",
+                  "mechanic": "eldritch",
+                  "rank": 1,
+                  "tags": [
+                    "Damage",
+                    "Minion"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Minions deal #% increased Damage",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "Minions deal #% increased Damage"
+                        },
+                        {
+                          "string": "Minions deal #% reduced Damage",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_1589917703"
+                          ],
+                          "implicit": [
+                            "implicit.stat_1589917703"
+                          ],
+                          "fractured": [
+                            "fractured.stat_1589917703"
+                          ],
+                          "enchant": [
+                            "enchant.stat_1589917703"
+                          ],
+                          "crafted": [
+                            "crafted.stat_1589917703"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Minions deal #% increased Damage"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 16,
+                      "min": 14,
+                      "max": 16
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Minions deal #% increased Damage",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "Minions deal #% increased Damage"
+                    },
+                    {
+                      "string": "Minions deal #% reduced Damage",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_1589917703"
+                      ],
+                      "implicit": [
+                        "implicit.stat_1589917703"
+                      ],
+                      "fractured": [
+                        "fractured.stat_1589917703"
+                      ],
+                      "enchant": [
+                        "enchant.stat_1589917703"
+                      ],
+                      "crafted": [
+                        "crafted.stat_1589917703"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Minions deal #% increased Damage"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 16,
+                  "min": 14,
+                  "max": 16
+                }
+              },
+              "contributes": {
+                "value": 16,
+                "min": 14,
+                "max": 16
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "#% increased Effect of your Marks",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% increased Effect of your Marks"
+              },
+              {
+                "string": "#% reduced Effect of your Marks",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_803185500"
+                ],
+                "implicit": [
+                  "implicit.stat_803185500"
+                ],
+                "fractured": [
+                  "fractured.stat_803185500"
+                ],
+                "enchant": [
+                  "enchant.stat_803185500"
+                ]
+              }
+            }
+          },
+          "type": "implicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "implicit",
+                  "mechanic": "eldritch",
+                  "rank": 1,
+                  "tags": [
+                    "Caster",
+                    "Curse"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% increased Effect of your Marks",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Effect of your Marks"
+                        },
+                        {
+                          "string": "#% reduced Effect of your Marks",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_803185500"
+                          ],
+                          "implicit": [
+                            "implicit.stat_803185500"
+                          ],
+                          "fractured": [
+                            "fractured.stat_803185500"
+                          ],
+                          "enchant": [
+                            "enchant.stat_803185500"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased Effect of your Marks"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 7,
+                      "min": 6,
+                      "max": 7
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% increased Effect of your Marks",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% increased Effect of your Marks"
+                    },
+                    {
+                      "string": "#% reduced Effect of your Marks",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_803185500"
+                      ],
+                      "implicit": [
+                        "implicit.stat_803185500"
+                      ],
+                      "fractured": [
+                        "fractured.stat_803185500"
+                      ],
+                      "enchant": [
+                        "enchant.stat_803185500"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% increased Effect of your Marks"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 7,
+                  "min": 6,
+                  "max": 7
+                }
+              },
+              "contributes": {
+                "value": 7,
+                "min": 6,
+                "max": 7
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "+# to maximum Life",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "# to maximum Life"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_3299347043"
+                ],
+                "implicit": [
+                  "implicit.stat_3299347043"
+                ],
+                "fractured": [
+                  "fractured.stat_3299347043"
+                ],
+                "crafted": [
+                  "crafted.stat_3299347043"
+                ]
+              }
+            }
+          },
+          "type": "fractured",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "fractured",
+                  "generation": "prefix",
+                  "name": "Athlete's",
+                  "tier": 1,
+                  "tags": [
+                    "Life"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "+# to maximum Life",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "# to maximum Life"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_3299347043"
+                          ],
+                          "implicit": [
+                            "implicit.stat_3299347043"
+                          ],
+                          "fractured": [
+                            "fractured.stat_3299347043"
+                          ],
+                          "crafted": [
+                            "crafted.stat_3299347043"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "# to maximum Life"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 121,
+                      "min": 115,
+                      "max": 129
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "+# to maximum Life",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "# to maximum Life"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_3299347043"
+                      ],
+                      "implicit": [
+                        "implicit.stat_3299347043"
+                      ],
+                      "fractured": [
+                        "fractured.stat_3299347043"
+                      ],
+                      "crafted": [
+                        "crafted.stat_3299347043"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "# to maximum Life"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 121,
+                  "min": 115,
+                  "max": 129
+                }
+              },
+              "contributes": {
+                "value": 121,
+                "min": 115,
+                "max": 129
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "#% increased Energy Shield",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% increased Energy Shield"
+              },
+              {
+                "string": "#% reduced Energy Shield",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_4015621042"
+                ],
+                "implicit": [
+                  "implicit.stat_4015621042"
+                ],
+                "fractured": [
+                  "fractured.stat_4015621042"
+                ],
+                "crafted": [
+                  "crafted.stat_4015621042"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "prefix",
+                  "name": "Gremlin's",
+                  "tier": 5,
+                  "tags": [
+                    "Defences",
+                    "Energy Shield"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% increased Energy Shield",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Energy Shield"
+                        },
+                        {
+                          "string": "#% reduced Energy Shield",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_4015621042"
+                          ],
+                          "implicit": [
+                            "implicit.stat_4015621042"
+                          ],
+                          "fractured": [
+                            "fractured.stat_4015621042"
+                          ],
+                          "crafted": [
+                            "crafted.stat_4015621042"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased Energy Shield"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 16,
+                      "min": 14,
+                      "max": 20
+                    }
+                  },
+                  {
+                    "stat": {
+                      "ref": "#% increased Stun and Block Recovery",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Stun and Block Recovery"
+                        },
+                        {
+                          "string": "#% reduced Stun and Block Recovery",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_2511217560"
+                          ],
+                          "implicit": [
+                            "implicit.stat_2511217560"
+                          ],
+                          "fractured": [
+                            "fractured.stat_2511217560"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased Stun and Block Recovery"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 9,
+                      "min": 8,
+                      "max": 9
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% increased Energy Shield",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% increased Energy Shield"
+                    },
+                    {
+                      "string": "#% reduced Energy Shield",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_4015621042"
+                      ],
+                      "implicit": [
+                        "implicit.stat_4015621042"
+                      ],
+                      "fractured": [
+                        "fractured.stat_4015621042"
+                      ],
+                      "crafted": [
+                        "crafted.stat_4015621042"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% increased Energy Shield"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 16,
+                  "min": 14,
+                  "max": 20
+                }
+              },
+              "contributes": {
+                "value": 16,
+                "min": 14,
+                "max": 20
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "#% increased Stun and Block Recovery",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% increased Stun and Block Recovery"
+              },
+              {
+                "string": "#% reduced Stun and Block Recovery",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_2511217560"
+                ],
+                "implicit": [
+                  "implicit.stat_2511217560"
+                ],
+                "fractured": [
+                  "fractured.stat_2511217560"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "prefix",
+                  "name": "Gremlin's",
+                  "tier": 5,
+                  "tags": [
+                    "Defences",
+                    "Energy Shield"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% increased Energy Shield",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Energy Shield"
+                        },
+                        {
+                          "string": "#% reduced Energy Shield",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_4015621042"
+                          ],
+                          "implicit": [
+                            "implicit.stat_4015621042"
+                          ],
+                          "fractured": [
+                            "fractured.stat_4015621042"
+                          ],
+                          "crafted": [
+                            "crafted.stat_4015621042"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased Energy Shield"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 16,
+                      "min": 14,
+                      "max": 20
+                    }
+                  },
+                  {
+                    "stat": {
+                      "ref": "#% increased Stun and Block Recovery",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Stun and Block Recovery"
+                        },
+                        {
+                          "string": "#% reduced Stun and Block Recovery",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_2511217560"
+                          ],
+                          "implicit": [
+                            "implicit.stat_2511217560"
+                          ],
+                          "fractured": [
+                            "fractured.stat_2511217560"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased Stun and Block Recovery"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 9,
+                      "min": 8,
+                      "max": 9
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% increased Stun and Block Recovery",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% increased Stun and Block Recovery"
+                    },
+                    {
+                      "string": "#% reduced Stun and Block Recovery",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_2511217560"
+                      ],
+                      "implicit": [
+                        "implicit.stat_2511217560"
+                      ],
+                      "fractured": [
+                        "fractured.stat_2511217560"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% increased Stun and Block Recovery"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 9,
+                  "min": 8,
+                  "max": 9
+                }
+              },
+              "contributes": {
+                "value": 9,
+                "min": 8,
+                "max": 9
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "+# to maximum Energy Shield",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "# to maximum Energy Shield"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_4052037485"
+                ],
+                "implicit": [
+                  "implicit.stat_4052037485"
+                ],
+                "fractured": [
+                  "fractured.stat_4052037485"
+                ],
+                "crafted": [
+                  "crafted.stat_4052037485"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "prefix",
+                  "name": "Radiating",
+                  "tier": 3,
+                  "tags": [
+                    "Defences",
+                    "Energy Shield"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "+# to maximum Energy Shield",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "# to maximum Energy Shield"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_4052037485"
+                          ],
+                          "implicit": [
+                            "implicit.stat_4052037485"
+                          ],
+                          "fractured": [
+                            "fractured.stat_4052037485"
+                          ],
+                          "crafted": [
+                            "crafted.stat_4052037485"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "# to maximum Energy Shield"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 28,
+                      "min": 24,
+                      "max": 30
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "+# to maximum Energy Shield",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "# to maximum Energy Shield"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_4052037485"
+                      ],
+                      "implicit": [
+                        "implicit.stat_4052037485"
+                      ],
+                      "fractured": [
+                        "fractured.stat_4052037485"
+                      ],
+                      "crafted": [
+                        "crafted.stat_4052037485"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "# to maximum Energy Shield"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 28,
+                  "min": 24,
+                  "max": 30
+                }
+              },
+              "contributes": {
+                "value": 28,
+                "min": 24,
+                "max": 30
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "+#% to Chaos Resistance",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% to Chaos Resistance"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_2923486259"
+                ],
+                "implicit": [
+                  "implicit.stat_2923486259"
+                ],
+                "fractured": [
+                  "fractured.stat_2923486259"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "suffix",
+                  "name": "of Bameth",
+                  "tier": 1,
+                  "tags": [
+                    "Chaos",
+                    "Resistance"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "+#% to Chaos Resistance",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% to Chaos Resistance"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_2923486259"
+                          ],
+                          "implicit": [
+                            "implicit.stat_2923486259"
+                          ],
+                          "fractured": [
+                            "fractured.stat_2923486259"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% to Chaos Resistance"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 35,
+                      "min": 31,
+                      "max": 35
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "+#% to Chaos Resistance",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% to Chaos Resistance"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_2923486259"
+                      ],
+                      "implicit": [
+                        "implicit.stat_2923486259"
+                      ],
+                      "fractured": [
+                        "fractured.stat_2923486259"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% to Chaos Resistance"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 35,
+                  "min": 31,
+                  "max": 35
+                }
+              },
+              "contributes": {
+                "value": 35,
+                "min": 31,
+                "max": 35
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "+#% to Cold Resistance",
+            "better": 1,
+            "fromAreaMods": "yes",
+            "matchers": [
+              {
+                "string": "#% to Cold Resistance"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_4220027924"
+                ],
+                "implicit": [
+                  "implicit.stat_4220027924"
+                ],
+                "fractured": [
+                  "fractured.stat_4220027924"
+                ],
+                "crafted": [
+                  "crafted.stat_4220027924"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "suffix",
+                  "name": "of the Walrus",
+                  "tier": 4,
+                  "tags": [
+                    "Elemental",
+                    "Cold",
+                    "Resistance"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "+#% to Cold Resistance",
+                      "better": 1,
+                      "fromAreaMods": "yes",
+                      "matchers": [
+                        {
+                          "string": "#% to Cold Resistance"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_4220027924"
+                          ],
+                          "implicit": [
+                            "implicit.stat_4220027924"
+                          ],
+                          "fractured": [
+                            "fractured.stat_4220027924"
+                          ],
+                          "crafted": [
+                            "crafted.stat_4220027924"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% to Cold Resistance"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 34,
+                      "min": 30,
+                      "max": 35
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "+#% to Cold Resistance",
+                  "better": 1,
+                  "fromAreaMods": "yes",
+                  "matchers": [
+                    {
+                      "string": "#% to Cold Resistance"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_4220027924"
+                      ],
+                      "implicit": [
+                        "implicit.stat_4220027924"
+                      ],
+                      "fractured": [
+                        "fractured.stat_4220027924"
+                      ],
+                      "crafted": [
+                        "crafted.stat_4220027924"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% to Cold Resistance"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 34,
+                  "min": 30,
+                  "max": 35
+                }
+              },
+              "contributes": {
+                "value": 34,
+                "min": 30,
+                "max": 35
+              }
+            }
+          ]
+        }
+      ],
+      "unknownModifiers": [],
+      "influences": [],
+      "info": {
+        "name": "Sage Gloves",
+        "refName": "Sage Gloves",
+        "namespace": "ITEM",
+        "craftable": {
+          "category": "Gloves"
+        },
+        "armour": {
+          "es": [
+            62,
+            71
+          ]
+        },
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9HbG92ZXMvR2xvdmVzSW50MyIsInciOjIsImgiOjIsInNjYWxlIjoxfV0/abe163b992/GlovesInt3.png",
+        "w": 2,
+        "h": 2
+      },
+      "infoVariants": [
+        {
+          "name": "Sage Gloves",
+          "refName": "Sage Gloves",
+          "namespace": "ITEM",
+          "craftable": {
+            "category": "Gloves"
+          },
+          "armour": {
+            "es": [
+              62,
+              71
+            ]
+          },
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9HbG92ZXMvR2xvdmVzSW50MyIsInciOjIsImgiOjIsInNjYWxlIjoxfV0/abe163b992/GlovesInt3.png",
+          "w": 2,
+          "h": 2
+        }
+      ],
+      "rawText": "Item Class: Gloves\nRarity: Rare\nRune Grip\nSage Gloves\n--------\nQuality: +25% (augmented)\nEnergy Shield: 133 (augmented)\n--------\nRequirements:\nLevel: 78\nStr: 148 (unmet)\nDex: 72 (unmet)\nInt: 125\n--------\nSockets: W-B-W-W \n--------\nItem Level: 85\n--------\n{ Searing Exarch Implicit Modifier (Lesser) — Damage, Minion }\nMinions deal 16(14-16)% increased Damage\n{ Eater of Worlds Implicit Modifier (Lesser) — Caster, Curse }\n7(6-7)% increased Effect of your Marks\n--------\n{ Fractured Prefix Modifier \"Athlete's\" (Tier: 1) — Life }\n+121(115-129) to maximum Life\n{ Prefix Modifier \"Gremlin's\" (Tier: 5) — Defences, Energy Shield }\n16(14-20)% increased Energy Shield\n9(8-9)% increased Stun and Block Recovery\n{ Prefix Modifier \"Radiating\" (Tier: 3) — Defences, Energy Shield }\n+28(24-30) to maximum Energy Shield\n{ Suffix Modifier \"of Bameth\" (Tier: 1) — Chaos, Resistance }\n+35(31-35)% to Chaos Resistance\n{ Suffix Modifier \"of the Walrus\" (Tier: 4) — Elemental, Cold, Resistance }\n+34(30-35)% to Cold Resistance\nSearing Exarch Item\nEater of Worlds Item\n--------\nFractured Item\n",
+      "itemLevel": 85,
+      "armourES": 133,
+      "quality": 25,
+      "sockets": {
+        "white": 3
+      },
+      "isFractured": true,
+      "basePercentile": 19
+    }
+  },
+  "presets": {
+    "active": "filters.preset_pseudo",
+    "presets": [
+      {
+        "id": "filters.preset_pseudo",
+        "filters": {
+          "searchExact": {
+            "baseType": "Sage Gloves",
+            "baseTypeTrade": "Sage Gloves"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": null,
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": false
+          },
+          "searchRelaxed": {
+            "category": "Gloves",
+            "disabled": false
+          },
+          "corrupted": {
+            "value": false,
+            "twice": false,
+            "exact": false
+          },
+          "rarity": {
+            "value": "nonunique",
+            "disabled": false
+          },
+          "mirrored": {
+            "disabled": true,
+            "hidden": true
+          },
+          "itemLevel": {
+            "value": 85,
+            "disabled": true
+          }
+        },
+        "stats": [
+          {
+            "tradeId": [
+              "item.energy_shield"
+            ],
+            "statRef": "Energy Shield: #",
+            "text": "Energy Shield: #",
+            "tag": "property",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "prefix",
+                    "name": "Gremlin's",
+                    "tier": 5,
+                    "tags": [
+                      "Defences",
+                      "Energy Shield"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% increased Energy Shield",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Energy Shield"
+                          },
+                          {
+                            "string": "#% reduced Energy Shield",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_4015621042"
+                            ],
+                            "implicit": [
+                              "implicit.stat_4015621042"
+                            ],
+                            "fractured": [
+                              "fractured.stat_4015621042"
+                            ],
+                            "crafted": [
+                              "crafted.stat_4015621042"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Energy Shield"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 16,
+                        "min": 14,
+                        "max": 20
+                      }
+                    },
+                    {
+                      "stat": {
+                        "ref": "#% increased Stun and Block Recovery",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Stun and Block Recovery"
+                          },
+                          {
+                            "string": "#% reduced Stun and Block Recovery",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_2511217560"
+                            ],
+                            "implicit": [
+                              "implicit.stat_2511217560"
+                            ],
+                            "fractured": [
+                              "fractured.stat_2511217560"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Stun and Block Recovery"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 9,
+                        "min": 8,
+                        "max": 9
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% increased Energy Shield",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% increased Energy Shield"
+                      },
+                      {
+                        "string": "#% reduced Energy Shield",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_4015621042"
+                        ],
+                        "implicit": [
+                          "implicit.stat_4015621042"
+                        ],
+                        "fractured": [
+                          "fractured.stat_4015621042"
+                        ],
+                        "crafted": [
+                          "crafted.stat_4015621042"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% increased Energy Shield"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 16,
+                    "min": 14,
+                    "max": 20
+                  }
+                }
+              },
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "prefix",
+                    "name": "Radiating",
+                    "tier": 3,
+                    "tags": [
+                      "Defences",
+                      "Energy Shield"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "+# to maximum Energy Shield",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "# to maximum Energy Shield"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_4052037485"
+                            ],
+                            "implicit": [
+                              "implicit.stat_4052037485"
+                            ],
+                            "fractured": [
+                              "fractured.stat_4052037485"
+                            ],
+                            "crafted": [
+                              "crafted.stat_4052037485"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "# to maximum Energy Shield"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 28,
+                        "min": 24,
+                        "max": 30
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "+# to maximum Energy Shield",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "# to maximum Energy Shield"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_4052037485"
+                        ],
+                        "implicit": [
+                          "implicit.stat_4052037485"
+                        ],
+                        "fractured": [
+                          "fractured.stat_4052037485"
+                        ],
+                        "crafted": [
+                          "crafted.stat_4052037485"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "# to maximum Energy Shield"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 28,
+                    "min": 24,
+                    "max": 30
+                  }
+                }
+              }
+            ],
+            "roll": {
+              "value": 133,
+              "min": 122,
+              "default": {
+                "min": 122,
+                "max": 147
+              },
+              "bounds": {
+                "min": 122,
+                "max": 152
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.36096718480138146
+            },
+            "disabled": false
+          },
+          {
+            "tradeId": [
+              "pseudo.pseudo_total_elemental_resistance"
+            ],
+            "statRef": "+#% total Elemental Resistance",
+            "text": "+#% total Elemental Resistance ",
+            "tag": "pseudo",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "suffix",
+                    "name": "of the Walrus",
+                    "tier": 4,
+                    "tags": [
+                      "Elemental",
+                      "Cold",
+                      "Resistance"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "+#% to Cold Resistance",
+                        "better": 1,
+                        "fromAreaMods": "yes",
+                        "matchers": [
+                          {
+                            "string": "#% to Cold Resistance"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_4220027924"
+                            ],
+                            "implicit": [
+                              "implicit.stat_4220027924"
+                            ],
+                            "fractured": [
+                              "fractured.stat_4220027924"
+                            ],
+                            "crafted": [
+                              "crafted.stat_4220027924"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% to Cold Resistance"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 34,
+                        "min": 30,
+                        "max": 35
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "+#% to Cold Resistance",
+                    "better": 1,
+                    "fromAreaMods": "yes",
+                    "matchers": [
+                      {
+                        "string": "#% to Cold Resistance"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_4220027924"
+                        ],
+                        "implicit": [
+                          "implicit.stat_4220027924"
+                        ],
+                        "fractured": [
+                          "fractured.stat_4220027924"
+                        ],
+                        "crafted": [
+                          "crafted.stat_4220027924"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% to Cold Resistance"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 34,
+                    "min": 30,
+                    "max": 35
+                  }
+                },
+                "contributes": {
+                  "value": 34,
+                  "min": 30,
+                  "max": 35
+                }
+              }
+            ],
+            "roll": {
+              "value": 34,
+              "min": 30,
+              "default": {
+                "min": 30,
+                "max": 35
+              },
+              "bounds": {
+                "min": 30,
+                "max": 35
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.8
+            },
+            "disabled": false
+          },
+          {
+            "tradeId": [
+              "pseudo.pseudo_total_cold_resistance"
+            ],
+            "statRef": "+#% total to Cold Resistance",
+            "text": "+#% total to Cold Resistance ",
+            "tag": "pseudo",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "suffix",
+                    "name": "of the Walrus",
+                    "tier": 4,
+                    "tags": [
+                      "Elemental",
+                      "Cold",
+                      "Resistance"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "+#% to Cold Resistance",
+                        "better": 1,
+                        "fromAreaMods": "yes",
+                        "matchers": [
+                          {
+                            "string": "#% to Cold Resistance"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_4220027924"
+                            ],
+                            "implicit": [
+                              "implicit.stat_4220027924"
+                            ],
+                            "fractured": [
+                              "fractured.stat_4220027924"
+                            ],
+                            "crafted": [
+                              "crafted.stat_4220027924"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% to Cold Resistance"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 34,
+                        "min": 30,
+                        "max": 35
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "+#% to Cold Resistance",
+                    "better": 1,
+                    "fromAreaMods": "yes",
+                    "matchers": [
+                      {
+                        "string": "#% to Cold Resistance"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_4220027924"
+                        ],
+                        "implicit": [
+                          "implicit.stat_4220027924"
+                        ],
+                        "fractured": [
+                          "fractured.stat_4220027924"
+                        ],
+                        "crafted": [
+                          "crafted.stat_4220027924"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% to Cold Resistance"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 34,
+                    "min": 30,
+                    "max": 35
+                  }
+                },
+                "contributes": {
+                  "value": 34,
+                  "min": 30,
+                  "max": 35
+                }
+              }
+            ],
+            "roll": {
+              "value": 34,
+              "min": 30,
+              "default": {
+                "min": 30,
+                "max": 35
+              },
+              "bounds": {
+                "min": 30,
+                "max": 35
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.8
+            },
+            "disabled": true,
+            "hidden": "filters.hide_ele_res"
+          },
+          {
+            "tradeId": [
+              "pseudo.pseudo_total_chaos_resistance"
+            ],
+            "statRef": "+#% total to Chaos Resistance",
+            "text": "+#% total to Chaos Resistance ",
+            "tag": "pseudo",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "suffix",
+                    "name": "of Bameth",
+                    "tier": 1,
+                    "tags": [
+                      "Chaos",
+                      "Resistance"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "+#% to Chaos Resistance",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% to Chaos Resistance"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_2923486259"
+                            ],
+                            "implicit": [
+                              "implicit.stat_2923486259"
+                            ],
+                            "fractured": [
+                              "fractured.stat_2923486259"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% to Chaos Resistance"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 35,
+                        "min": 31,
+                        "max": 35
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "+#% to Chaos Resistance",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% to Chaos Resistance"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_2923486259"
+                        ],
+                        "implicit": [
+                          "implicit.stat_2923486259"
+                        ],
+                        "fractured": [
+                          "fractured.stat_2923486259"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% to Chaos Resistance"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 35,
+                    "min": 31,
+                    "max": 35
+                  }
+                },
+                "contributes": {
+                  "value": 35,
+                  "min": 31,
+                  "max": 35
+                }
+              }
+            ],
+            "roll": {
+              "value": 35,
+              "min": 31,
+              "default": {
+                "min": 31,
+                "max": 35
+              },
+              "bounds": {
+                "min": 31,
+                "max": 35
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": false
+          },
+          {
+            "tradeId": [
+              "pseudo.pseudo_total_life"
+            ],
+            "statRef": "+# total maximum Life",
+            "text": "+# total maximum Life ",
+            "tag": "pseudo",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "fractured",
+                    "generation": "prefix",
+                    "name": "Athlete's",
+                    "tier": 1,
+                    "tags": [
+                      "Life"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "+# to maximum Life",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "# to maximum Life"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_3299347043"
+                            ],
+                            "implicit": [
+                              "implicit.stat_3299347043"
+                            ],
+                            "fractured": [
+                              "fractured.stat_3299347043"
+                            ],
+                            "crafted": [
+                              "crafted.stat_3299347043"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "# to maximum Life"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 121,
+                        "min": 115,
+                        "max": 129
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "+# to maximum Life",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "# to maximum Life"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_3299347043"
+                        ],
+                        "implicit": [
+                          "implicit.stat_3299347043"
+                        ],
+                        "fractured": [
+                          "fractured.stat_3299347043"
+                        ],
+                        "crafted": [
+                          "crafted.stat_3299347043"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "# to maximum Life"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 121,
+                    "min": 115,
+                    "max": 129
+                  }
+                },
+                "contributes": {
+                  "value": 121,
+                  "min": 115,
+                  "max": 129
+                }
+              }
+            ],
+            "roll": {
+              "value": 121,
+              "min": 115,
+              "default": {
+                "min": 115,
+                "max": 129
+              },
+              "bounds": {
+                "min": 115,
+                "max": 129
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.42857142857142855
+            },
+            "disabled": false
+          },
+          {
+            "tradeId": [
+              "implicit.stat_1589917703"
+            ],
+            "statRef": "Minions deal #% increased Damage",
+            "text": "Minions deal #% increased Damage",
+            "tag": "eldritch",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "implicit",
+                    "mechanic": "eldritch",
+                    "rank": 1,
+                    "tags": [
+                      "Damage",
+                      "Minion"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Minions deal #% increased Damage",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "Minions deal #% increased Damage"
+                          },
+                          {
+                            "string": "Minions deal #% reduced Damage",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_1589917703"
+                            ],
+                            "implicit": [
+                              "implicit.stat_1589917703"
+                            ],
+                            "fractured": [
+                              "fractured.stat_1589917703"
+                            ],
+                            "enchant": [
+                              "enchant.stat_1589917703"
+                            ],
+                            "crafted": [
+                              "crafted.stat_1589917703"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Minions deal #% increased Damage"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 16,
+                        "min": 14,
+                        "max": 16
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Minions deal #% increased Damage",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "Minions deal #% increased Damage"
+                      },
+                      {
+                        "string": "Minions deal #% reduced Damage",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_1589917703"
+                        ],
+                        "implicit": [
+                          "implicit.stat_1589917703"
+                        ],
+                        "fractured": [
+                          "fractured.stat_1589917703"
+                        ],
+                        "enchant": [
+                          "enchant.stat_1589917703"
+                        ],
+                        "crafted": [
+                          "crafted.stat_1589917703"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Minions deal #% increased Damage"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 16,
+                    "min": 14,
+                    "max": 16
+                  }
+                },
+                "contributes": {
+                  "value": 16,
+                  "min": 14,
+                  "max": 16
+                }
+              }
+            ],
+            "roll": {
+              "value": 16,
+              "min": 14,
+              "default": {
+                "min": 14,
+                "max": 16
+              },
+              "bounds": {
+                "min": 14,
+                "max": 16
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "implicit.stat_803185500"
+            ],
+            "statRef": "#% increased Effect of your Marks",
+            "text": "#% increased Effect of your Marks",
+            "tag": "eldritch",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "implicit",
+                    "mechanic": "eldritch",
+                    "rank": 1,
+                    "tags": [
+                      "Caster",
+                      "Curse"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% increased Effect of your Marks",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Effect of your Marks"
+                          },
+                          {
+                            "string": "#% reduced Effect of your Marks",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_803185500"
+                            ],
+                            "implicit": [
+                              "implicit.stat_803185500"
+                            ],
+                            "fractured": [
+                              "fractured.stat_803185500"
+                            ],
+                            "enchant": [
+                              "enchant.stat_803185500"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Effect of your Marks"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 7,
+                        "min": 6,
+                        "max": 7
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% increased Effect of your Marks",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% increased Effect of your Marks"
+                      },
+                      {
+                        "string": "#% reduced Effect of your Marks",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_803185500"
+                        ],
+                        "implicit": [
+                          "implicit.stat_803185500"
+                        ],
+                        "fractured": [
+                          "fractured.stat_803185500"
+                        ],
+                        "enchant": [
+                          "enchant.stat_803185500"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% increased Effect of your Marks"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 7,
+                    "min": 6,
+                    "max": 7
+                  }
+                },
+                "contributes": {
+                  "value": 7,
+                  "min": 6,
+                  "max": 7
+                }
+              }
+            ],
+            "roll": {
+              "value": 7,
+              "min": 6,
+              "default": {
+                "min": 6,
+                "max": 7
+              },
+              "bounds": {
+                "min": 6,
+                "max": 7
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "explicit.stat_2511217560"
+            ],
+            "statRef": "#% increased Stun and Block Recovery",
+            "text": "#% increased Stun and Block Recovery",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "prefix",
+                    "name": "Gremlin's",
+                    "tier": 5,
+                    "tags": [
+                      "Defences",
+                      "Energy Shield"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% increased Energy Shield",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Energy Shield"
+                          },
+                          {
+                            "string": "#% reduced Energy Shield",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_4015621042"
+                            ],
+                            "implicit": [
+                              "implicit.stat_4015621042"
+                            ],
+                            "fractured": [
+                              "fractured.stat_4015621042"
+                            ],
+                            "crafted": [
+                              "crafted.stat_4015621042"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Energy Shield"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 16,
+                        "min": 14,
+                        "max": 20
+                      }
+                    },
+                    {
+                      "stat": {
+                        "ref": "#% increased Stun and Block Recovery",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Stun and Block Recovery"
+                          },
+                          {
+                            "string": "#% reduced Stun and Block Recovery",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_2511217560"
+                            ],
+                            "implicit": [
+                              "implicit.stat_2511217560"
+                            ],
+                            "fractured": [
+                              "fractured.stat_2511217560"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Stun and Block Recovery"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 9,
+                        "min": 8,
+                        "max": 9
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% increased Stun and Block Recovery",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% increased Stun and Block Recovery"
+                      },
+                      {
+                        "string": "#% reduced Stun and Block Recovery",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_2511217560"
+                        ],
+                        "implicit": [
+                          "implicit.stat_2511217560"
+                        ],
+                        "fractured": [
+                          "fractured.stat_2511217560"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% increased Stun and Block Recovery"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 9,
+                    "min": 8,
+                    "max": 9
+                  }
+                },
+                "contributes": {
+                  "value": 9,
+                  "min": 8,
+                  "max": 9
+                }
+              }
+            ],
+            "roll": {
+              "value": 9,
+              "min": 8,
+              "default": {
+                "min": 8,
+                "max": 9
+              },
+              "bounds": {
+                "min": 8,
+                "max": 9
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "fractured.stat_3299347043"
+            ],
+            "statRef": "+# to maximum Life",
+            "text": "# to maximum Life",
+            "tag": "fractured",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "fractured",
+                    "generation": "prefix",
+                    "name": "Athlete's",
+                    "tier": 1,
+                    "tags": [
+                      "Life"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "+# to maximum Life",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "# to maximum Life"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_3299347043"
+                            ],
+                            "implicit": [
+                              "implicit.stat_3299347043"
+                            ],
+                            "fractured": [
+                              "fractured.stat_3299347043"
+                            ],
+                            "crafted": [
+                              "crafted.stat_3299347043"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "# to maximum Life"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 121,
+                        "min": 115,
+                        "max": 129
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "+# to maximum Life",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "# to maximum Life"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_3299347043"
+                        ],
+                        "implicit": [
+                          "implicit.stat_3299347043"
+                        ],
+                        "fractured": [
+                          "fractured.stat_3299347043"
+                        ],
+                        "crafted": [
+                          "crafted.stat_3299347043"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "# to maximum Life"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 121,
+                    "min": 115,
+                    "max": 129
+                  }
+                },
+                "contributes": {
+                  "value": 121,
+                  "min": 115,
+                  "max": 129
+                }
+              }
+            ],
+            "roll": {
+              "value": 121,
+              "min": 115,
+              "default": {
+                "min": 115,
+                "max": 129
+              },
+              "bounds": {
+                "min": 115,
+                "max": 129
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.42857142857142855
+            },
+            "disabled": true,
+            "hidden": "filters.hide_for_crafting"
+          },
+          {
+            "tradeId": [
+              "item.has_empty_modifier"
+            ],
+            "text": "1 Empty or Crafted Modifier",
+            "statRef": "1 Empty or Crafted Modifier",
+            "disabled": true,
+            "hidden": "filters.hide_empty_mod",
+            "tag": "pseudo",
+            "sources": [],
+            "option": {
+              "value": 2
+            }
+          }
+        ]
+      },
+      {
+        "id": "filters.preset_base_item",
+        "filters": {
+          "searchExact": {
+            "baseType": "Sage Gloves",
+            "baseTypeTrade": "Sage Gloves"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": null,
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": false
+          },
+          "searchRelaxed": {
+            "category": "Gloves",
+            "disabled": true
+          },
+          "quality": {
+            "value": 25,
+            "disabled": false
+          },
+          "corrupted": {
+            "value": false,
+            "twice": false,
+            "exact": false
+          },
+          "rarity": {
+            "value": "nonunique",
+            "disabled": false
+          },
+          "mirrored": {
+            "disabled": true,
+            "hidden": true
+          },
+          "itemLevel": {
+            "value": 85,
+            "disabled": false
+          }
+        },
+        "stats": [
+          {
+            "tradeId": [
+              "item.base_percentile"
+            ],
+            "statRef": "Base Percentile: #%",
+            "text": "Base Percentile: #%",
+            "tag": "property",
+            "sources": [],
+            "roll": {
+              "value": 19,
+              "min": 18,
+              "default": {
+                "min": 18,
+                "max": 20
+              },
+              "bounds": {
+                "min": 0,
+                "max": 100
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.19
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "fractured.stat_3299347043"
+            ],
+            "statRef": "+# to maximum Life",
+            "text": "# to maximum Life",
+            "tag": "fractured",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "fractured",
+                    "generation": "prefix",
+                    "name": "Athlete's",
+                    "tier": 1,
+                    "tags": [
+                      "Life"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "+# to maximum Life",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "# to maximum Life"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_3299347043"
+                            ],
+                            "implicit": [
+                              "implicit.stat_3299347043"
+                            ],
+                            "fractured": [
+                              "fractured.stat_3299347043"
+                            ],
+                            "crafted": [
+                              "crafted.stat_3299347043"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "# to maximum Life"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 121,
+                        "min": 115,
+                        "max": 129
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "+# to maximum Life",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "# to maximum Life"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_3299347043"
+                        ],
+                        "implicit": [
+                          "implicit.stat_3299347043"
+                        ],
+                        "fractured": [
+                          "fractured.stat_3299347043"
+                        ],
+                        "crafted": [
+                          "crafted.stat_3299347043"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "# to maximum Life"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 121,
+                    "min": 115,
+                    "max": 129
+                  }
+                },
+                "contributes": {
+                  "value": 121,
+                  "min": 115,
+                  "max": 129
+                }
+              }
+            ],
+            "roll": {
+              "value": 121,
+              "min": 118,
+              "default": {
+                "min": 118,
+                "max": 124
+              },
+              "bounds": {
+                "min": 115,
+                "max": 129
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.42857142857142855
+            },
+            "disabled": false
+          }
+        ]
+      }
+    ]
+  },
+  "tradeMode": "trade",
+  "tradeQuery": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "and",
+          "filters": [
+            {
+              "id": "pseudo.pseudo_total_elemental_resistance",
+              "value": {
+                "min": 30
+              },
+              "disabled": false
+            },
+            {
+              "id": "pseudo.pseudo_total_cold_resistance",
+              "value": {
+                "min": 30
+              },
+              "disabled": true
+            },
+            {
+              "id": "pseudo.pseudo_total_chaos_resistance",
+              "value": {
+                "min": 31
+              },
+              "disabled": false
+            },
+            {
+              "id": "pseudo.pseudo_total_life",
+              "value": {
+                "min": 115
+              },
+              "disabled": false
+            },
+            {
+              "id": "implicit.stat_1589917703",
+              "value": {
+                "min": 14
+              },
+              "disabled": true
+            },
+            {
+              "id": "implicit.stat_803185500",
+              "value": {
+                "min": 6
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2511217560",
+              "value": {
+                "min": 8
+              },
+              "disabled": true
+            },
+            {
+              "id": "fractured.stat_3299347043",
+              "value": {
+                "min": 115
+              },
+              "disabled": true
+            }
+          ]
+        },
+        {
+          "type": "count",
+          "value": {
+            "min": 1,
+            "max": 1
+          },
+          "disabled": true,
+          "filters": [
+            {
+              "id": "pseudo.pseudo_number_of_empty_suffix_mods",
+              "value": {
+                "min": 1,
+                "max": 1
+              },
+              "disabled": true
+            },
+            {
+              "id": "pseudo.pseudo_number_of_crafted_suffix_mods",
+              "value": {
+                "min": 1
+              },
+              "disabled": true
+            }
+          ]
+        },
+        {
+          "type": "count",
+          "value": {
+            "min": 1,
+            "max": 1
+          },
+          "disabled": true,
+          "filters": [
+            {
+              "id": "pseudo.pseudo_number_of_empty_suffix_mods",
+              "value": {
+                "min": 1,
+                "max": 1
+              },
+              "disabled": true
+            },
+            {
+              "id": "pseudo.pseudo_number_of_affix_mods",
+              "value": {
+                "min": 6
+              },
+              "disabled": true
+            }
+          ]
+        }
+      ],
+      "filters": {
+        "type_filters": {
+          "filters": {
+            "rarity": {
+              "option": "nonunique"
+            },
+            "category": {
+              "option": "armour.gloves"
+            }
+          }
+        },
+        "misc_filters": {
+          "filters": {
+            "corrupted": {
+              "option": "false"
+            },
+            "mirrored": {
+              "option": "false"
+            }
+          }
+        },
+        "armour_filters": {
+          "filters": {
+            "es": {
+              "min": 122
+            }
+          }
+        }
+      }
+    },
+    "sort": {
+      "price": "asc"
+    }
+  }
+}

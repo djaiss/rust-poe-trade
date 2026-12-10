@@ -1,0 +1,30 @@
+Item Class: Rings
+Rarity: Unique
+Berek's Pass
+Two-Stone Ring
+--------
+Requirements:
+Level: 20
+--------
+Item Level: 73
+--------
+{ Implicit Modifier — Elemental, Fire, Cold, Resistance }
++14(12-16)% to Fire and Cold Resistances
+--------
+{ Unique Modifier — Damage }
+30% increased Damage while Ignited
+{ Unique Modifier — Defences, Armour }
++5000 to Armour while Frozen
+{ Unique Modifier — Damage, Elemental, Cold, Attack, Caster }
+Adds 24(20-25) to 49(30-50) Cold Damage to Spells and Attacks
+{ Unique Modifier — Damage, Elemental, Fire }
+28(25-30)% increased Fire Damage
+{ Unique Modifier — Defences, Energy Shield }
++33(30-40) to maximum Energy Shield
+--------
+"From Frost's ice-bound pass
+Berek taunted and jeered
+Until furious Flame scaled the mountain
+Berek escaped through the thaw
+And Frost's tortured moans."
+- Berek and the Untamed

@@ -1,0 +1,113 @@
+{
+  "parsed": {
+    "ok": {
+      "category": "Gem",
+      "name": "Charged Mines Support",
+      "isUnidentified": false,
+      "newMods": [],
+      "statsByType": [],
+      "unknownModifiers": [],
+      "influences": [],
+      "info": {
+        "name": "Charged Mines Support",
+        "refName": "Charged Mines Support",
+        "namespace": "GEM",
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9TdXBwb3J0L0ludGVsbGlnZW5jZVBvd2VyRnJlbnp5Q2hhcmdlIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/af11e7653b/IntelligencePowerFrenzyCharge.png",
+        "gem": {
+          "maxLevel": 20
+        }
+      },
+      "infoVariants": [
+        {
+          "name": "Charged Mines Support",
+          "refName": "Charged Mines Support",
+          "namespace": "GEM",
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9TdXBwb3J0L0ludGVsbGlnZW5jZVBvd2VyRnJlbnp5Q2hhcmdlIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/af11e7653b/IntelligencePowerFrenzyCharge.png",
+          "gem": {
+            "maxLevel": 20
+          }
+        }
+      ],
+      "rawText": "Item Class: Support Gems\nRarity: Gem\nCharged Mines Support\n--------\nCritical, Support, Mine\nLevel: 19\nCost & Reservation Multiplier: 140%\nQuality: +20% (augmented)\n--------\nRequirements:\nLevel: 68\nDex: 47 (unmet)\nInt: 68\n--------\nSupports skills which throw mines.\n--------\nSupported Skills have 8% increased Mine Throwing Speed per Frenzy Charge\nSupported Skills have 20% increased Critical Strike Chance per\nPower Charge when used by Mines\n29% chance to gain a Frenzy Charge when a Mine from Supported\nSkills is Detonated targeting an Enemy\n29% chance to gain a Power Charge when a Mine from Supported\nSkills is Detonated targeting an Enemy\n\nAdditional Effects From Quality:\n10(0-10)% increased Mine Damage\n--------\nExperience: 124,246,122/211,508,743\n--------\nThis is a Support Gem. It does not grant a bonus to your character, but to skills in sockets connected to it. Place into an item socket connected to a socket containing the Skill Gem you wish to augment. Right click to remove from a socket.\n",
+      "gemLevel": 19,
+      "quality": 20
+    }
+  },
+  "presets": {
+    "active": "filters.preset_exact",
+    "presets": [
+      {
+        "id": "filters.preset_exact",
+        "filters": {
+          "searchExact": {
+            "baseType": "Charged Mines Support",
+            "baseTypeTrade": "Charged Mines Support"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": "chaos_divine",
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": true
+          },
+          "corrupted": {
+            "value": false,
+            "twice": false
+          },
+          "gemLevel": {
+            "value": 19,
+            "disabled": true
+          },
+          "quality": {
+            "value": 20,
+            "disabled": false
+          }
+        },
+        "stats": []
+      }
+    ]
+  },
+  "tradeMode": "trade",
+  "tradeQuery": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "and",
+          "filters": []
+        }
+      ],
+      "filters": {
+        "trade_filters": {
+          "filters": {
+            "price": {
+              "option": "chaos_divine"
+            },
+            "collapse": {
+              "option": "true"
+            }
+          }
+        },
+        "misc_filters": {
+          "filters": {
+            "corrupted": {
+              "option": "false"
+            },
+            "quality": {
+              "min": 20
+            }
+          }
+        }
+      },
+      "type": "Charged Mines Support"
+    },
+    "sort": {
+      "price": "asc"
+    }
+  }
+}

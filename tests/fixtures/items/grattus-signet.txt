@@ -1,0 +1,30 @@
+Item Class: Rings
+Rarity: Unique
+Grattus Signet
+Diamond Ring
+--------
+Requirements:
+Level: 20
+--------
+Item Level: 75
+--------
+{ Implicit Modifier — Critical }
+20(20-30)% increased Global Critical Strike Chance
+--------
+{ Unique Modifier — Attack, Speed }
+8(5-10)% increased Attack Speed
+{ Unique Modifier — Caster, Speed }
+10(5-10)% increased Cast Speed
+{ Unique Modifier — Defences, Energy Shield }
++41(40-60) to maximum Energy Shield
+{ Unique Modifier — Life }
++45(30-50) to maximum Life
+{ Unique Modifier }
+Attacks inflict Unnerve on Critical Strike for 4 seconds — Unscalable Value
+(Unnerved enemies take 10% increased Spell Damage)
+{ Unique Modifier }
+Spells inflict Intimidate on Critical Strike for 4 seconds — Unscalable Value
+(Intimidated enemies take 10% increased Attack Damage)
+--------
+The first Grattus patriarch had only one tell. When he
+slowly turned his ring, all cowered before him.

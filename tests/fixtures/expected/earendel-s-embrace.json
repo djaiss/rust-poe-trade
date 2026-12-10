@@ -1,0 +1,1834 @@
+{
+  "parsed": {
+    "ok": {
+      "rarity": "Unique",
+      "category": "Sceptre",
+      "name": "Earendel's Embrace",
+      "baseType": "Grinning Fetish",
+      "isUnidentified": false,
+      "newMods": [
+        {
+          "info": {
+            "type": "implicit",
+            "tags": [
+              "Damage",
+              "Elemental"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% increased Elemental Damage",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% increased Elemental Damage"
+                  },
+                  {
+                    "string": "#% reduced Elemental Damage",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "pseudo": [
+                      "pseudo.pseudo_increased_elemental_damage"
+                    ],
+                    "explicit": [
+                      "explicit.stat_3141070085"
+                    ],
+                    "implicit": [
+                      "implicit.stat_3141070085"
+                    ],
+                    "fractured": [
+                      "fractured.stat_3141070085"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% increased Elemental Damage"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 18,
+                "min": 18,
+                "max": 18
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": [
+              "Attribute"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "+# to all Attributes",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "# to all Attributes"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_1379411836"
+                    ],
+                    "implicit": [
+                      "implicit.stat_1379411836"
+                    ],
+                    "fractured": [
+                      "fractured.stat_1379411836"
+                    ],
+                    "crafted": [
+                      "crafted.stat_1379411836"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "# to all Attributes"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 29,
+                "min": 20,
+                "max": 30
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": [
+              "Damage",
+              "Minion"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Minions deal #% increased Damage",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "Minions deal #% increased Damage"
+                  },
+                  {
+                    "string": "Minions deal #% reduced Damage",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_1589917703"
+                    ],
+                    "implicit": [
+                      "implicit.stat_1589917703"
+                    ],
+                    "fractured": [
+                      "fractured.stat_1589917703"
+                    ],
+                    "enchant": [
+                      "enchant.stat_1589917703"
+                    ],
+                    "crafted": [
+                      "crafted.stat_1589917703"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Minions deal #% increased Damage"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 32,
+                "min": 30,
+                "max": 40
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": [
+              "Damage",
+              "Elemental",
+              "Fire",
+              "Minion"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Summoned Skeletons take #% of their Maximum Life per second as Fire Damage",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "Summoned Skeletons take #% of their Maximum Life per second as Fire Damage"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_2912438397"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Summoned Skeletons take #% of their Maximum Life per second as Fire Damage"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": true,
+                "value": 16.2,
+                "min": 15,
+                "max": 30
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": [
+              "Minion"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Summoned Skeletons have a #% chance to Cover Enemies in Ash on Hit",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "Summoned Skeletons have a #% chance to Cover Enemies in Ash on Hit"
+                  },
+                  {
+                    "string": "Summoned Skeletons Cover Enemies in Ash on Hit",
+                    "value": 100
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_3074608753"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Summoned Skeletons Cover Enemies in Ash on Hit",
+                "value": 100
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 100,
+                "min": 100,
+                "max": 100
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": [
+              "Damage",
+              "Elemental",
+              "Fire",
+              "Minion"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Summoned Skeletons have Avatar of Fire",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "Summoned Skeletons have Avatar of Fire"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_1958210928"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Summoned Skeletons have Avatar of Fire"
+              }
+            }
+          ]
+        }
+      ],
+      "statsByType": [
+        {
+          "stat": {
+            "ref": "#% increased Elemental Damage",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% increased Elemental Damage"
+              },
+              {
+                "string": "#% reduced Elemental Damage",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "pseudo": [
+                  "pseudo.pseudo_increased_elemental_damage"
+                ],
+                "explicit": [
+                  "explicit.stat_3141070085"
+                ],
+                "implicit": [
+                  "implicit.stat_3141070085"
+                ],
+                "fractured": [
+                  "fractured.stat_3141070085"
+                ]
+              }
+            }
+          },
+          "type": "implicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "implicit",
+                  "tags": [
+                    "Damage",
+                    "Elemental"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% increased Elemental Damage",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Elemental Damage"
+                        },
+                        {
+                          "string": "#% reduced Elemental Damage",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "pseudo": [
+                            "pseudo.pseudo_increased_elemental_damage"
+                          ],
+                          "explicit": [
+                            "explicit.stat_3141070085"
+                          ],
+                          "implicit": [
+                            "implicit.stat_3141070085"
+                          ],
+                          "fractured": [
+                            "fractured.stat_3141070085"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased Elemental Damage"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 18,
+                      "min": 18,
+                      "max": 18
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% increased Elemental Damage",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% increased Elemental Damage"
+                    },
+                    {
+                      "string": "#% reduced Elemental Damage",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "pseudo": [
+                        "pseudo.pseudo_increased_elemental_damage"
+                      ],
+                      "explicit": [
+                        "explicit.stat_3141070085"
+                      ],
+                      "implicit": [
+                        "implicit.stat_3141070085"
+                      ],
+                      "fractured": [
+                        "fractured.stat_3141070085"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% increased Elemental Damage"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 18,
+                  "min": 18,
+                  "max": 18
+                }
+              },
+              "contributes": {
+                "value": 18,
+                "min": 18,
+                "max": 18
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "+# to all Attributes",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "# to all Attributes"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_1379411836"
+                ],
+                "implicit": [
+                  "implicit.stat_1379411836"
+                ],
+                "fractured": [
+                  "fractured.stat_1379411836"
+                ],
+                "crafted": [
+                  "crafted.stat_1379411836"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": [
+                    "Attribute"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "+# to all Attributes",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "# to all Attributes"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_1379411836"
+                          ],
+                          "implicit": [
+                            "implicit.stat_1379411836"
+                          ],
+                          "fractured": [
+                            "fractured.stat_1379411836"
+                          ],
+                          "crafted": [
+                            "crafted.stat_1379411836"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "# to all Attributes"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 29,
+                      "min": 20,
+                      "max": 30
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "+# to all Attributes",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "# to all Attributes"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_1379411836"
+                      ],
+                      "implicit": [
+                        "implicit.stat_1379411836"
+                      ],
+                      "fractured": [
+                        "fractured.stat_1379411836"
+                      ],
+                      "crafted": [
+                        "crafted.stat_1379411836"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "# to all Attributes"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 29,
+                  "min": 20,
+                  "max": 30
+                }
+              },
+              "contributes": {
+                "value": 29,
+                "min": 20,
+                "max": 30
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Minions deal #% increased Damage",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "Minions deal #% increased Damage"
+              },
+              {
+                "string": "Minions deal #% reduced Damage",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_1589917703"
+                ],
+                "implicit": [
+                  "implicit.stat_1589917703"
+                ],
+                "fractured": [
+                  "fractured.stat_1589917703"
+                ],
+                "enchant": [
+                  "enchant.stat_1589917703"
+                ],
+                "crafted": [
+                  "crafted.stat_1589917703"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": [
+                    "Damage",
+                    "Minion"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Minions deal #% increased Damage",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "Minions deal #% increased Damage"
+                        },
+                        {
+                          "string": "Minions deal #% reduced Damage",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_1589917703"
+                          ],
+                          "implicit": [
+                            "implicit.stat_1589917703"
+                          ],
+                          "fractured": [
+                            "fractured.stat_1589917703"
+                          ],
+                          "enchant": [
+                            "enchant.stat_1589917703"
+                          ],
+                          "crafted": [
+                            "crafted.stat_1589917703"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Minions deal #% increased Damage"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 32,
+                      "min": 30,
+                      "max": 40
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Minions deal #% increased Damage",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "Minions deal #% increased Damage"
+                    },
+                    {
+                      "string": "Minions deal #% reduced Damage",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_1589917703"
+                      ],
+                      "implicit": [
+                        "implicit.stat_1589917703"
+                      ],
+                      "fractured": [
+                        "fractured.stat_1589917703"
+                      ],
+                      "enchant": [
+                        "enchant.stat_1589917703"
+                      ],
+                      "crafted": [
+                        "crafted.stat_1589917703"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Minions deal #% increased Damage"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 32,
+                  "min": 30,
+                  "max": 40
+                }
+              },
+              "contributes": {
+                "value": 32,
+                "min": 30,
+                "max": 40
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Summoned Skeletons take #% of their Maximum Life per second as Fire Damage",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "Summoned Skeletons take #% of their Maximum Life per second as Fire Damage"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_2912438397"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": [
+                    "Damage",
+                    "Elemental",
+                    "Fire",
+                    "Minion"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Summoned Skeletons take #% of their Maximum Life per second as Fire Damage",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "Summoned Skeletons take #% of their Maximum Life per second as Fire Damage"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_2912438397"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Summoned Skeletons take #% of their Maximum Life per second as Fire Damage"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": true,
+                      "value": 16.2,
+                      "min": 15,
+                      "max": 30
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Summoned Skeletons take #% of their Maximum Life per second as Fire Damage",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "Summoned Skeletons take #% of their Maximum Life per second as Fire Damage"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_2912438397"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Summoned Skeletons take #% of their Maximum Life per second as Fire Damage"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": true,
+                  "value": 16.2,
+                  "min": 15,
+                  "max": 30
+                }
+              },
+              "contributes": {
+                "value": 16.2,
+                "min": 15,
+                "max": 30
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Summoned Skeletons have a #% chance to Cover Enemies in Ash on Hit",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "Summoned Skeletons have a #% chance to Cover Enemies in Ash on Hit"
+              },
+              {
+                "string": "Summoned Skeletons Cover Enemies in Ash on Hit",
+                "value": 100
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_3074608753"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": [
+                    "Minion"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Summoned Skeletons have a #% chance to Cover Enemies in Ash on Hit",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "Summoned Skeletons have a #% chance to Cover Enemies in Ash on Hit"
+                        },
+                        {
+                          "string": "Summoned Skeletons Cover Enemies in Ash on Hit",
+                          "value": 100
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_3074608753"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Summoned Skeletons Cover Enemies in Ash on Hit",
+                      "value": 100
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 100,
+                      "min": 100,
+                      "max": 100
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Summoned Skeletons have a #% chance to Cover Enemies in Ash on Hit",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "Summoned Skeletons have a #% chance to Cover Enemies in Ash on Hit"
+                    },
+                    {
+                      "string": "Summoned Skeletons Cover Enemies in Ash on Hit",
+                      "value": 100
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_3074608753"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Summoned Skeletons Cover Enemies in Ash on Hit",
+                  "value": 100
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 100,
+                  "min": 100,
+                  "max": 100
+                }
+              },
+              "contributes": {
+                "value": 100,
+                "min": 100,
+                "max": 100
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Summoned Skeletons have Avatar of Fire",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "Summoned Skeletons have Avatar of Fire"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_1958210928"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": [
+                    "Damage",
+                    "Elemental",
+                    "Fire",
+                    "Minion"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Summoned Skeletons have Avatar of Fire",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "Summoned Skeletons have Avatar of Fire"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_1958210928"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Summoned Skeletons have Avatar of Fire"
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Summoned Skeletons have Avatar of Fire",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "Summoned Skeletons have Avatar of Fire"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_1958210928"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Summoned Skeletons have Avatar of Fire"
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "unknownModifiers": [],
+      "influences": [],
+      "info": {
+        "name": "Earendel's Embrace",
+        "refName": "Earendel's Embrace",
+        "namespace": "UNIQUE",
+        "unique": {
+          "base": "Grinning Fetish",
+          "disenchantValue": 2.73
+        },
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9TY2VwdGVycy9FYXJlbmRlbHNFbWJyYWNlIiwidyI6MiwiaCI6Mywic2NhbGUiOjF9XQ/7fbecdb2b3/EarendelsEmbrace.png"
+      },
+      "infoVariants": [
+        {
+          "name": "Earendel's Embrace",
+          "refName": "Earendel's Embrace",
+          "namespace": "UNIQUE",
+          "unique": {
+            "base": "Grinning Fetish",
+            "disenchantValue": 2.73
+          },
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9TY2VwdGVycy9FYXJlbmRlbHNFbWJyYWNlIiwidyI6MiwiaCI6Mywic2NhbGUiOjF9XQ/7fbecdb2b3/EarendelsEmbrace.png"
+        }
+      ],
+      "rawText": "Item Class: Sceptres\nRarity: Unique\nEarendel's Embrace\nGrinning Fetish\n--------\nSceptre\nPhysical Damage: 24-36\nCritical Strike Chance: 7.00%\nAttacks per Second: 1.50\nWeapon Range: 1.1 metres\n--------\nRequirements:\nLevel: 35\nStr: 62\nInt: 62\n--------\nSockets: B-W-W \n--------\nItem Level: 80\n--------\n{ Implicit Modifier — Damage, Elemental }\n18% increased Elemental Damage\n--------\n{ Unique Modifier — Attribute }\n+29(20-30) to all Attributes\n(Attributes are Strength, Dexterity, and Intelligence)\n{ Unique Modifier — Damage, Minion }\nMinions deal 32(30-40)% increased Damage\n{ Unique Modifier — Damage, Elemental, Fire, Minion }\nSummoned Skeletons take 16.2(15-30)% of their Maximum Life per second as Fire Damage\n{ Unique Modifier — Minion }\nSummoned Skeletons Cover Enemies in Ash on Hit\n(Being Covered in Ash applies 20% less Movement Speed and 20% increased Fire Damage Taken, for 4 seconds)\n{ Unique Modifier — Damage, Elemental, Fire, Minion }\nSummoned Skeletons have Avatar of Fire — Unscalable Value\n(50% of Physical, Cold and Lightning Damage Converted to Fire Damage.\nDeal no Non-Fire Damage)\n--------\nThere the weary multitude of man-kind \nshall turn in their masses into the wide fire, \nwhere the destroying flame embraces the living, \nsome will go up, some down, filled with misery.\n",
+      "itemLevel": 80,
+      "weaponPHYSICAL": 30,
+      "weaponCRIT": 7,
+      "weaponAS": 1.5,
+      "sockets": {
+        "white": 2
+      },
+      "uniqueBase": {
+        "name": "Grinning Fetish",
+        "refName": "Grinning Fetish",
+        "namespace": "ITEM",
+        "craftable": {
+          "category": "Sceptre"
+        },
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9TY2VwdGVycy9zY2VwdGVyMiIsInciOjIsImgiOjMsInNjYWxlIjoxfV0/e3e72321e0/scepter2.png",
+        "w": 2,
+        "h": 3
+      },
+      "dustEquivalent": 5460
+    }
+  },
+  "presets": {
+    "active": "filters.preset_pseudo",
+    "presets": [
+      {
+        "id": "filters.preset_pseudo",
+        "filters": {
+          "searchExact": {
+            "name": "Earendel's Embrace",
+            "nameTrade": "Earendel's Embrace",
+            "baseTypeTrade": "Grinning Fetish"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": null,
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": false
+          },
+          "corrupted": {
+            "value": false,
+            "twice": false,
+            "exact": false
+          },
+          "foulborn": {
+            "value": false
+          },
+          "vestigial": {
+            "value": false
+          }
+        },
+        "stats": [
+          {
+            "tradeId": [
+              "item.physical_dps"
+            ],
+            "statRef": "Physical DPS: #",
+            "text": "Physical DPS: #",
+            "tag": "property",
+            "sources": [],
+            "roll": {
+              "value": 54,
+              "default": {
+                "min": 54,
+                "max": 54
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true,
+            "hidden": "filters.hide_const_roll"
+          },
+          {
+            "tradeId": [
+              "item.aps"
+            ],
+            "statRef": "Attacks per Second: #",
+            "text": "Attacks per Second: #",
+            "tag": "property",
+            "sources": [],
+            "roll": {
+              "value": 1.5,
+              "default": {
+                "min": 1.5,
+                "max": 1.51
+              },
+              "dp": true,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true,
+            "hidden": "filters.hide_const_roll"
+          },
+          {
+            "tradeId": [
+              "item.crit"
+            ],
+            "statRef": "Critical Strike Chance: #%",
+            "text": "Critical Strike Chance: #%",
+            "tag": "property",
+            "sources": [],
+            "roll": {
+              "value": 7,
+              "default": {
+                "min": 7,
+                "max": 7
+              },
+              "dp": true,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true,
+            "hidden": "filters.hide_const_roll"
+          },
+          {
+            "tradeId": [
+              "implicit.stat_3141070085"
+            ],
+            "statRef": "#% increased Elemental Damage",
+            "text": "#% increased Elemental Damage",
+            "tag": "implicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "implicit",
+                    "tags": [
+                      "Damage",
+                      "Elemental"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% increased Elemental Damage",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Elemental Damage"
+                          },
+                          {
+                            "string": "#% reduced Elemental Damage",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "pseudo": [
+                              "pseudo.pseudo_increased_elemental_damage"
+                            ],
+                            "explicit": [
+                              "explicit.stat_3141070085"
+                            ],
+                            "implicit": [
+                              "implicit.stat_3141070085"
+                            ],
+                            "fractured": [
+                              "fractured.stat_3141070085"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Elemental Damage"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 18,
+                        "min": 18,
+                        "max": 18
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% increased Elemental Damage",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% increased Elemental Damage"
+                      },
+                      {
+                        "string": "#% reduced Elemental Damage",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "pseudo": [
+                          "pseudo.pseudo_increased_elemental_damage"
+                        ],
+                        "explicit": [
+                          "explicit.stat_3141070085"
+                        ],
+                        "implicit": [
+                          "implicit.stat_3141070085"
+                        ],
+                        "fractured": [
+                          "fractured.stat_3141070085"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% increased Elemental Damage"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 18,
+                    "min": 18,
+                    "max": 18
+                  }
+                },
+                "contributes": {
+                  "value": 18,
+                  "min": 18,
+                  "max": 18
+                }
+              }
+            ],
+            "roll": {
+              "value": 18,
+              "min": 18,
+              "default": {
+                "min": 18,
+                "max": 18
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true,
+            "hidden": "hide_unique_base_implicit"
+          },
+          {
+            "tradeId": [
+              "explicit.stat_1379411836"
+            ],
+            "statRef": "+# to all Attributes",
+            "text": "# to all Attributes",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": [
+                      "Attribute"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "+# to all Attributes",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "# to all Attributes"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_1379411836"
+                            ],
+                            "implicit": [
+                              "implicit.stat_1379411836"
+                            ],
+                            "fractured": [
+                              "fractured.stat_1379411836"
+                            ],
+                            "crafted": [
+                              "crafted.stat_1379411836"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "# to all Attributes"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 29,
+                        "min": 20,
+                        "max": 30
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "+# to all Attributes",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "# to all Attributes"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_1379411836"
+                        ],
+                        "implicit": [
+                          "implicit.stat_1379411836"
+                        ],
+                        "fractured": [
+                          "fractured.stat_1379411836"
+                        ],
+                        "crafted": [
+                          "crafted.stat_1379411836"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "# to all Attributes"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 29,
+                    "min": 20,
+                    "max": 30
+                  }
+                },
+                "contributes": {
+                  "value": 29,
+                  "min": 20,
+                  "max": 30
+                }
+              }
+            ],
+            "roll": {
+              "value": 29,
+              "min": 28,
+              "default": {
+                "min": 28,
+                "max": 30
+              },
+              "bounds": {
+                "min": 20,
+                "max": 30
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.9
+            },
+            "disabled": false
+          },
+          {
+            "tradeId": [
+              "explicit.stat_1589917703"
+            ],
+            "statRef": "Minions deal #% increased Damage",
+            "text": "Minions deal #% increased Damage",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": [
+                      "Damage",
+                      "Minion"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Minions deal #% increased Damage",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "Minions deal #% increased Damage"
+                          },
+                          {
+                            "string": "Minions deal #% reduced Damage",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_1589917703"
+                            ],
+                            "implicit": [
+                              "implicit.stat_1589917703"
+                            ],
+                            "fractured": [
+                              "fractured.stat_1589917703"
+                            ],
+                            "enchant": [
+                              "enchant.stat_1589917703"
+                            ],
+                            "crafted": [
+                              "crafted.stat_1589917703"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Minions deal #% increased Damage"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 32,
+                        "min": 30,
+                        "max": 40
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Minions deal #% increased Damage",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "Minions deal #% increased Damage"
+                      },
+                      {
+                        "string": "Minions deal #% reduced Damage",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_1589917703"
+                        ],
+                        "implicit": [
+                          "implicit.stat_1589917703"
+                        ],
+                        "fractured": [
+                          "fractured.stat_1589917703"
+                        ],
+                        "enchant": [
+                          "enchant.stat_1589917703"
+                        ],
+                        "crafted": [
+                          "crafted.stat_1589917703"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Minions deal #% increased Damage"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 32,
+                    "min": 30,
+                    "max": 40
+                  }
+                },
+                "contributes": {
+                  "value": 32,
+                  "min": 30,
+                  "max": 40
+                }
+              }
+            ],
+            "roll": {
+              "value": 32,
+              "min": 31,
+              "default": {
+                "min": 31,
+                "max": 33
+              },
+              "bounds": {
+                "min": 30,
+                "max": 40
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.2
+            },
+            "disabled": false
+          },
+          {
+            "tradeId": [
+              "explicit.stat_2912438397"
+            ],
+            "statRef": "Summoned Skeletons take #% of their Maximum Life per second as Fire Damage",
+            "text": "Summoned Skeletons take #% of their Maximum Life per second as Fire Damage",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": [
+                      "Damage",
+                      "Elemental",
+                      "Fire",
+                      "Minion"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Summoned Skeletons take #% of their Maximum Life per second as Fire Damage",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "Summoned Skeletons take #% of their Maximum Life per second as Fire Damage"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_2912438397"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Summoned Skeletons take #% of their Maximum Life per second as Fire Damage"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": true,
+                        "value": 16.2,
+                        "min": 15,
+                        "max": 30
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Summoned Skeletons take #% of their Maximum Life per second as Fire Damage",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "Summoned Skeletons take #% of their Maximum Life per second as Fire Damage"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_2912438397"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Summoned Skeletons take #% of their Maximum Life per second as Fire Damage"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": true,
+                    "value": 16.2,
+                    "min": 15,
+                    "max": 30
+                  }
+                },
+                "contributes": {
+                  "value": 16.2,
+                  "min": 15,
+                  "max": 30
+                }
+              }
+            ],
+            "roll": {
+              "value": 16,
+              "min": 15,
+              "default": {
+                "min": 15,
+                "max": 18
+              },
+              "bounds": {
+                "min": 15,
+                "max": 30
+              },
+              "dp": true,
+              "isNegated": false,
+              "goodness": 0.07999999999999995
+            },
+            "disabled": false
+          },
+          {
+            "tradeId": [
+              "explicit.stat_3074608753"
+            ],
+            "statRef": "Summoned Skeletons have a #% chance to Cover Enemies in Ash on Hit",
+            "text": "Summoned Skeletons Cover Enemies in Ash on Hit",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": [
+                      "Minion"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Summoned Skeletons have a #% chance to Cover Enemies in Ash on Hit",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "Summoned Skeletons have a #% chance to Cover Enemies in Ash on Hit"
+                          },
+                          {
+                            "string": "Summoned Skeletons Cover Enemies in Ash on Hit",
+                            "value": 100
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_3074608753"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Summoned Skeletons Cover Enemies in Ash on Hit",
+                        "value": 100
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 100,
+                        "min": 100,
+                        "max": 100
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Summoned Skeletons have a #% chance to Cover Enemies in Ash on Hit",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "Summoned Skeletons have a #% chance to Cover Enemies in Ash on Hit"
+                      },
+                      {
+                        "string": "Summoned Skeletons Cover Enemies in Ash on Hit",
+                        "value": 100
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_3074608753"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Summoned Skeletons Cover Enemies in Ash on Hit",
+                    "value": 100
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 100,
+                    "min": 100,
+                    "max": 100
+                  }
+                },
+                "contributes": {
+                  "value": 100,
+                  "min": 100,
+                  "max": 100
+                }
+              }
+            ],
+            "roll": {
+              "value": 100,
+              "default": {
+                "min": 100,
+                "max": 100
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true,
+            "hidden": "filters.hide_const_roll"
+          },
+          {
+            "tradeId": [
+              "explicit.stat_1958210928"
+            ],
+            "statRef": "Summoned Skeletons have Avatar of Fire",
+            "text": "Summoned Skeletons have Avatar of Fire",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": [
+                      "Damage",
+                      "Elemental",
+                      "Fire",
+                      "Minion"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Summoned Skeletons have Avatar of Fire",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "Summoned Skeletons have Avatar of Fire"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_1958210928"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Summoned Skeletons have Avatar of Fire"
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Summoned Skeletons have Avatar of Fire",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "Summoned Skeletons have Avatar of Fire"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_1958210928"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Summoned Skeletons have Avatar of Fire"
+                  }
+                }
+              }
+            ],
+            "disabled": true,
+            "hidden": "filters.hide_const_roll"
+          }
+        ]
+      }
+    ]
+  },
+  "tradeMode": "trade",
+  "tradeQuery": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "and",
+          "filters": [
+            {
+              "id": "implicit.stat_3141070085",
+              "value": {
+                "min": 18
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1379411836",
+              "value": {
+                "min": 28
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1589917703",
+              "value": {
+                "min": 31
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2912438397",
+              "value": {
+                "min": 15
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3074608753",
+              "value": {},
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1958210928",
+              "value": {},
+              "disabled": true
+            }
+          ]
+        }
+      ],
+      "filters": {
+        "misc_filters": {
+          "filters": {
+            "corrupted": {
+              "option": "false"
+            },
+            "foulborn_item": {
+              "option": "false"
+            },
+            "vestigial": {
+              "option": "false"
+            }
+          }
+        }
+      },
+      "name": "Earendel's Embrace",
+      "type": "Grinning Fetish"
+    },
+    "sort": {
+      "price": "asc"
+    }
+  }
+}

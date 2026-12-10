@@ -1,0 +1,84 @@
+{
+  "parsed": {
+    "ok": {
+      "category": "Currency",
+      "name": "Turbulent Catalyst",
+      "isUnidentified": false,
+      "newMods": [],
+      "statsByType": [],
+      "unknownModifiers": [],
+      "influences": [],
+      "info": {
+        "name": "Turbulent Catalyst",
+        "refName": "Turbulent Catalyst",
+        "namespace": "ITEM",
+        "tradeTag": "turbulent-catalyst",
+        "exchangeable": true,
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2F0YWx5c3RzL1R1cmJ1bGVudENhdGFseXN0Iiwic2NhbGUiOjF9XQ/1f49d03e58/TurbulentCatalyst.png"
+      },
+      "infoVariants": [
+        {
+          "name": "Turbulent Catalyst",
+          "refName": "Turbulent Catalyst",
+          "namespace": "ITEM",
+          "tradeTag": "turbulent-catalyst",
+          "exchangeable": true,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2F0YWx5c3RzL1R1cmJ1bGVudENhdGFseXN0Iiwic2NhbGUiOjF9XQ/1f49d03e58/TurbulentCatalyst.png"
+        }
+      ],
+      "rawText": "Item Class: Stackable Currency\nRarity: Currency\nTurbulent Catalyst\n--------\nStack Size: 5/20\n--------\nAdds quality that enhances Elemental Damage modifiers on a ring, amulet or belt\nReplaces other quality types\n--------\nRight click this item then left click a ring, amulet or belt to apply it. Has greater effect on lower item level, non-unique jewellery. The maximum quality is 20%.\nShift click to unstack.\n",
+      "stackSize": {
+        "value": 5,
+        "max": 20
+      }
+    }
+  },
+  "presets": {
+    "active": "filters.preset_exact",
+    "presets": [
+      {
+        "id": "filters.preset_exact",
+        "filters": {
+          "searchExact": {
+            "baseType": "Turbulent Catalyst",
+            "baseTypeTrade": "Turbulent Catalyst"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": "chaos_divine",
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": true
+          },
+          "stackSize": {
+            "value": 5,
+            "disabled": true
+          }
+        },
+        "stats": []
+      }
+    ]
+  },
+  "tradeMode": "bulk",
+  "tradeQuery": {
+    "engine": "new",
+    "query": {
+      "have": [
+        "divine",
+        "chaos"
+      ],
+      "want": [
+        "turbulent-catalyst"
+      ],
+      "status": {
+        "option": "online"
+      }
+    },
+    "sort": {
+      "have": "asc"
+    }
+  }
+}

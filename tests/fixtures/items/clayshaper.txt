@@ -1,0 +1,36 @@
+Item Class: One Hand Maces
+Rarity: Unique
+Clayshaper
+Rock Breaker
+--------
+One Handed Mace
+Physical Damage: 66-105 (augmented)
+Critical Strike Chance: 5.00%
+Attacks per Second: 1.24 (augmented)
+Weapon Range: 1.1 metres
+--------
+Requirements:
+Level: 41
+Str: 134 (unmet)
+--------
+Sockets: W W 
+--------
+Item Level: 76
+--------
+{ Implicit Modifier }
+15% reduced Enemy Stun Threshold
+(The Stun Threshold determines how much Damage can Stun something)
+--------
+{ Unique Modifier — Minion }
++1 to maximum number of Summoned Golems
+{ Unique Modifier — Damage, Physical, Attack }
+Adds 29(24-30) to 36(34-40) Physical Damage
+{ Unique Modifier — Attack, Speed }
+8(8-10)% increased Attack Speed
+{ Unique Modifier }
+Grants Level 12 ​Summon Stone Golem — Unscalable Value
+{ Unique Modifier }
+Golems have 119(96-120) to 140(132-160) Added Attack Physical Damage
+--------
+There is nothing, flesh, spirit, or stone
+Free from our hunger for dominion.

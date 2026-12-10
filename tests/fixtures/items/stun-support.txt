@@ -1,0 +1,22 @@
+Item Class: Support Gems
+Rarity: Gem
+Stun Support
+--------
+Support
+Level: 21 (Max)
+--------
+Requirements:
+Level: 72
+Str: 114 (unmet)
+--------
+Supports any skill that hits enemies, making it easier to stun enemies with those skills.
+--------
+Supported Skills have 50% reduced Enemy Stun Threshold
+(The Stun Threshold determines how much Damage can Stun something)
+
+Additional Effects From Quality:
+Supported Skills have 0(0-10)% chance to double Stun Duration
+--------
+This is a Support Gem. It does not grant a bonus to your character, but to skills in sockets connected to it. Place into an item socket connected to a socket containing the Skill Gem you wish to augment. Right click to remove from a socket.
+--------
+Corrupted

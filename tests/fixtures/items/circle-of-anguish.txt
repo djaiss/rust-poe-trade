@@ -1,0 +1,30 @@
+Item Class: Rings
+Rarity: Unique
+Circle of Anguish
+Synthesised Ruby Ring
+--------
+Requirements:
+Level: 52
+--------
+Item Level: 83
+--------
+{ Implicit Modifier — Attribute }
++8(6-8) to Strength
+{ Implicit Modifier — Elemental, Lightning, Resistance }
++9(9-10)% to Lightning Resistance
+--------
+{ Unique Modifier — Attribute }
++28(20-30) to Strength
+{ Unique Modifier — Damage, Elemental, Fire }
+Adds 25(20-25) to 28(26-35) Fire Damage
+{ Unique Modifier — Elemental, Fire, Resistance }
++25(20-30)% to Fire Resistance
+{ Unique Modifier }
+Herald of Ash has 58(40-60)% increased Buff Effect
+{ Unique Modifier — Damage, Elemental, Fire }
+60(40-60)% increased Fire Damage while affected by Herald of Ash
+--------
+I condemned an innocent man to the pyres, but to admit this mistake is to condemn myself.
+My only choice is to strive harder.
+--------
+Synthesised Item

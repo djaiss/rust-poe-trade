@@ -1,0 +1,115 @@
+{
+  "parsed": {
+    "ok": {
+      "category": "Gem",
+      "name": "Stun Support",
+      "isUnidentified": false,
+      "newMods": [],
+      "statsByType": [],
+      "unknownModifiers": [],
+      "influences": [],
+      "info": {
+        "name": "Stun Support",
+        "refName": "Stun Support",
+        "namespace": "GEM",
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9TdXBwb3J0L1N0dW4iLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/38371dbefc/Stun.png",
+        "gem": {
+          "maxLevel": 20
+        }
+      },
+      "infoVariants": [
+        {
+          "name": "Stun Support",
+          "refName": "Stun Support",
+          "namespace": "GEM",
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9TdXBwb3J0L1N0dW4iLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/38371dbefc/Stun.png",
+          "gem": {
+            "maxLevel": 20
+          }
+        }
+      ],
+      "rawText": "Item Class: Support Gems\nRarity: Gem\nStun Support\n--------\nSupport\nLevel: 21 (Max)\n--------\nRequirements:\nLevel: 72\nStr: 114 (unmet)\n--------\nSupports any skill that hits enemies, making it easier to stun enemies with those skills.\n--------\nSupported Skills have 50% reduced Enemy Stun Threshold\n(The Stun Threshold determines how much Damage can Stun something)\n\nAdditional Effects From Quality:\nSupported Skills have 0(0-10)% chance to double Stun Duration\n--------\nThis is a Support Gem. It does not grant a bonus to your character, but to skills in sockets connected to it. Place into an item socket connected to a socket containing the Skill Gem you wish to augment. Right click to remove from a socket.\n--------\nCorrupted\n",
+      "gemLevel": 21,
+      "isCorrupted": {}
+    }
+  },
+  "presets": {
+    "active": "filters.preset_exact",
+    "presets": [
+      {
+        "id": "filters.preset_exact",
+        "filters": {
+          "searchExact": {
+            "baseType": "Stun Support",
+            "baseTypeTrade": "Stun Support"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": "chaos_divine",
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": true
+          },
+          "corrupted": {
+            "value": true,
+            "twice": false
+          },
+          "imbuedGem": {
+            "disabled": true
+          },
+          "gemLevel": {
+            "value": 21,
+            "disabled": false
+          }
+        },
+        "stats": []
+      }
+    ]
+  },
+  "tradeMode": "trade",
+  "tradeQuery": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "and",
+          "filters": []
+        }
+      ],
+      "filters": {
+        "trade_filters": {
+          "filters": {
+            "price": {
+              "option": "chaos_divine"
+            },
+            "collapse": {
+              "option": "true"
+            }
+          }
+        },
+        "misc_filters": {
+          "filters": {
+            "twice_corrupted": {
+              "option": "false"
+            },
+            "gem_imbued": {
+              "option": "false"
+            },
+            "gem_level": {
+              "min": 21
+            }
+          }
+        }
+      },
+      "type": "Stun Support"
+    },
+    "sort": {
+      "price": "asc"
+    }
+  }
+}

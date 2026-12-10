@@ -1,0 +1,994 @@
+{
+  "parsed": {
+    "ok": {
+      "rarity": "Unique",
+      "category": "Flask",
+      "name": "Witchfire Brew",
+      "baseType": "Stibnite Flask",
+      "isUnidentified": false,
+      "newMods": [
+        {
+          "info": {
+            "type": "enchant",
+            "tags": []
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Used when Charges reach full",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "Used when Charges reach full"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "enchant": [
+                      "enchant.stat_3287581721"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Used when Charges reach full"
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "implicit",
+            "tags": []
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Creates a Smoke Cloud on Use",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "Creates a Smoke Cloud on Use"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "implicit": [
+                      "implicit.stat_538730182"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Creates a Smoke Cloud on Use"
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": [
+              "Caster",
+              "Curse"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Grants Level # Despair Curse Aura during Effect",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "Grants Level # Despair Curse Aura during Effect"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_1604995720"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Grants Level # Despair Curse Aura during Effect"
+              },
+              "roll": {
+                "unscalable": true,
+                "dp": false,
+                "value": 21,
+                "min": 21,
+                "max": 21
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": []
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% increased Charges per use",
+                "better": -1,
+                "matchers": [
+                  {
+                    "string": "#% increased Charges per use"
+                  },
+                  {
+                    "string": "#% reduced Charges per use",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_388617051"
+                    ],
+                    "fractured": [
+                      "fractured.stat_388617051"
+                    ],
+                    "enchant": [
+                      "enchant.stat_388617051"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% increased Charges per use"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 8,
+                "min": -10,
+                "max": 10
+              }
+            }
+          ]
+        }
+      ],
+      "statsByType": [
+        {
+          "stat": {
+            "ref": "Used when Charges reach full",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "Used when Charges reach full"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "enchant": [
+                  "enchant.stat_3287581721"
+                ]
+              }
+            }
+          },
+          "type": "enchant",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "enchant",
+                  "tags": []
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Used when Charges reach full",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "Used when Charges reach full"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "enchant": [
+                            "enchant.stat_3287581721"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Used when Charges reach full"
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Used when Charges reach full",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "Used when Charges reach full"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "enchant": [
+                        "enchant.stat_3287581721"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Used when Charges reach full"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Creates a Smoke Cloud on Use",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "Creates a Smoke Cloud on Use"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "implicit": [
+                  "implicit.stat_538730182"
+                ]
+              }
+            }
+          },
+          "type": "implicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "implicit",
+                  "tags": []
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Creates a Smoke Cloud on Use",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "Creates a Smoke Cloud on Use"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "implicit": [
+                            "implicit.stat_538730182"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Creates a Smoke Cloud on Use"
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Creates a Smoke Cloud on Use",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "Creates a Smoke Cloud on Use"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "implicit": [
+                        "implicit.stat_538730182"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Creates a Smoke Cloud on Use"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Grants Level # Despair Curse Aura during Effect",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "Grants Level # Despair Curse Aura during Effect"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_1604995720"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": [
+                    "Caster",
+                    "Curse"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Grants Level # Despair Curse Aura during Effect",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "Grants Level # Despair Curse Aura during Effect"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_1604995720"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Grants Level # Despair Curse Aura during Effect"
+                    },
+                    "roll": {
+                      "unscalable": true,
+                      "dp": false,
+                      "value": 21,
+                      "min": 21,
+                      "max": 21
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Grants Level # Despair Curse Aura during Effect",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "Grants Level # Despair Curse Aura during Effect"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_1604995720"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Grants Level # Despair Curse Aura during Effect"
+                },
+                "roll": {
+                  "unscalable": true,
+                  "dp": false,
+                  "value": 21,
+                  "min": 21,
+                  "max": 21
+                }
+              },
+              "contributes": {
+                "value": 21,
+                "min": 21,
+                "max": 21
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "#% increased Charges per use",
+            "better": -1,
+            "matchers": [
+              {
+                "string": "#% increased Charges per use"
+              },
+              {
+                "string": "#% reduced Charges per use",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_388617051"
+                ],
+                "fractured": [
+                  "fractured.stat_388617051"
+                ],
+                "enchant": [
+                  "enchant.stat_388617051"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": []
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% increased Charges per use",
+                      "better": -1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Charges per use"
+                        },
+                        {
+                          "string": "#% reduced Charges per use",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_388617051"
+                          ],
+                          "fractured": [
+                            "fractured.stat_388617051"
+                          ],
+                          "enchant": [
+                            "enchant.stat_388617051"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased Charges per use"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 8,
+                      "min": -10,
+                      "max": 10
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% increased Charges per use",
+                  "better": -1,
+                  "matchers": [
+                    {
+                      "string": "#% increased Charges per use"
+                    },
+                    {
+                      "string": "#% reduced Charges per use",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_388617051"
+                      ],
+                      "fractured": [
+                        "fractured.stat_388617051"
+                      ],
+                      "enchant": [
+                        "enchant.stat_388617051"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% increased Charges per use"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 8,
+                  "min": -10,
+                  "max": 10
+                }
+              },
+              "contributes": {
+                "value": 8,
+                "min": -10,
+                "max": 10
+              }
+            }
+          ]
+        }
+      ],
+      "unknownModifiers": [],
+      "influences": [],
+      "info": {
+        "name": "Witchfire Brew",
+        "refName": "Witchfire Brew",
+        "namespace": "UNIQUE",
+        "unique": {
+          "base": "Stibnite Flask",
+          "disenchantValue": 8.02
+        },
+        "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvV2l0Y2hGaXJlQnJldyIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/1696a739f5/WitchFireBrew.png"
+      },
+      "infoVariants": [
+        {
+          "name": "Witchfire Brew",
+          "refName": "Witchfire Brew",
+          "namespace": "UNIQUE",
+          "unique": {
+            "base": "Stibnite Flask",
+            "disenchantValue": 8.02
+          },
+          "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvV2l0Y2hGaXJlQnJldyIsInciOjEsImgiOjIsInNjYWxlIjoxLCJsZXZlbCI6MX1d/1696a739f5/WitchFireBrew.png"
+        }
+      ],
+      "rawText": "Item Class: Utility Flasks\nRarity: Unique\nWitchfire Brew\nStibnite Flask\n--------\nLasts 8 Seconds\nConsumes 43 (augmented) of 60 Charges on use\nCurrently has 60 Charges\n20% more Evasion Rating\n--------\nRequirements:\nLevel: 48\n--------\nItem Level: 74\n--------\nUsed when Charges reach full (enchant)\n--------\n{ Implicit Modifier }\nCreates a Smoke Cloud on Use\n(Enemies standing in Smoke Clouds are Blinded)\n--------\n{ Unique Modifier — Caster, Curse }\nGrants Level 21 Despair Curse Aura during Effect — Unscalable Value\n{ Unique Modifier }\n8(-10-10)% increased Charges per use\n--------\n\"Think of those that cursed us, judged us, \nand burned our sisters upon the pyre. \nThink of their names as you drink, \nand even their children will feel what we do to them today.\" \n-Vadinya, to her coven\n--------\nRight click to drink. Can only hold charges while in belt. Refills as you kill monsters.\n",
+      "itemLevel": 74,
+      "uniqueBase": {
+        "name": "Stibnite Flask",
+        "refName": "Stibnite Flask",
+        "namespace": "ITEM",
+        "craftable": {
+          "category": "Flask"
+        },
+        "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3Mvc3RpYm5pdGUiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjF9XQ/35fbc2f198/stibnite.png",
+        "h": 2
+      },
+      "dustEquivalent": 10025
+    }
+  },
+  "presets": {
+    "active": "filters.preset_pseudo",
+    "presets": [
+      {
+        "id": "filters.preset_pseudo",
+        "filters": {
+          "searchExact": {
+            "name": "Witchfire Brew",
+            "nameTrade": "Witchfire Brew",
+            "baseTypeTrade": "Stibnite Flask"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": null,
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": false
+          },
+          "corrupted": {
+            "value": false,
+            "twice": false,
+            "exact": false
+          },
+          "foulborn": {
+            "value": false
+          },
+          "vestigial": {
+            "value": false
+          }
+        },
+        "stats": [
+          {
+            "tradeId": [
+              "enchant.stat_3287581721"
+            ],
+            "statRef": "Used when Charges reach full",
+            "text": "Used when Charges reach full",
+            "tag": "enchant",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "enchant",
+                    "tags": []
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Used when Charges reach full",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "Used when Charges reach full"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "enchant": [
+                              "enchant.stat_3287581721"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Used when Charges reach full"
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Used when Charges reach full",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "Used when Charges reach full"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "enchant": [
+                          "enchant.stat_3287581721"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Used when Charges reach full"
+                  }
+                }
+              }
+            ],
+            "disabled": true,
+            "hidden": "hide_harvest_and_instilling"
+          },
+          {
+            "tradeId": [
+              "implicit.stat_538730182"
+            ],
+            "statRef": "Creates a Smoke Cloud on Use",
+            "text": "Creates a Smoke Cloud on Use",
+            "tag": "implicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "implicit",
+                    "tags": []
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Creates a Smoke Cloud on Use",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "Creates a Smoke Cloud on Use"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "implicit": [
+                              "implicit.stat_538730182"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Creates a Smoke Cloud on Use"
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Creates a Smoke Cloud on Use",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "Creates a Smoke Cloud on Use"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "implicit": [
+                          "implicit.stat_538730182"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Creates a Smoke Cloud on Use"
+                  }
+                }
+              }
+            ],
+            "disabled": true,
+            "hidden": "hide_unique_base_implicit"
+          },
+          {
+            "tradeId": [
+              "explicit.stat_1604995720"
+            ],
+            "statRef": "Grants Level # Despair Curse Aura during Effect",
+            "text": "Grants Level # Despair Curse Aura during Effect",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": [
+                      "Caster",
+                      "Curse"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Grants Level # Despair Curse Aura during Effect",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "Grants Level # Despair Curse Aura during Effect"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_1604995720"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Grants Level # Despair Curse Aura during Effect"
+                      },
+                      "roll": {
+                        "unscalable": true,
+                        "dp": false,
+                        "value": 21,
+                        "min": 21,
+                        "max": 21
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Grants Level # Despair Curse Aura during Effect",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "Grants Level # Despair Curse Aura during Effect"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_1604995720"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Grants Level # Despair Curse Aura during Effect"
+                  },
+                  "roll": {
+                    "unscalable": true,
+                    "dp": false,
+                    "value": 21,
+                    "min": 21,
+                    "max": 21
+                  }
+                },
+                "contributes": {
+                  "value": 21,
+                  "min": 21,
+                  "max": 21
+                }
+              }
+            ],
+            "roll": {
+              "value": 21,
+              "default": {
+                "min": 21,
+                "max": 21
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true,
+            "hidden": "filters.hide_const_roll"
+          },
+          {
+            "tradeId": [
+              "explicit.stat_388617051"
+            ],
+            "statRef": "#% increased Charges per use",
+            "text": "#% increased Charges per use",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": []
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% increased Charges per use",
+                        "better": -1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Charges per use"
+                          },
+                          {
+                            "string": "#% reduced Charges per use",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_388617051"
+                            ],
+                            "fractured": [
+                              "fractured.stat_388617051"
+                            ],
+                            "enchant": [
+                              "enchant.stat_388617051"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Charges per use"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 8,
+                        "min": -10,
+                        "max": 10
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% increased Charges per use",
+                    "better": -1,
+                    "matchers": [
+                      {
+                        "string": "#% increased Charges per use"
+                      },
+                      {
+                        "string": "#% reduced Charges per use",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_388617051"
+                        ],
+                        "fractured": [
+                          "fractured.stat_388617051"
+                        ],
+                        "enchant": [
+                          "enchant.stat_388617051"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% increased Charges per use"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 8,
+                    "min": -10,
+                    "max": 10
+                  }
+                },
+                "contributes": {
+                  "value": 8,
+                  "min": -10,
+                  "max": 10
+                }
+              }
+            ],
+            "roll": {
+              "value": 8,
+              "max": 10,
+              "default": {
+                "min": 6,
+                "max": 10
+              },
+              "bounds": {
+                "min": -10,
+                "max": 10
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.09999999999999998
+            },
+            "disabled": false
+          }
+        ]
+      }
+    ]
+  },
+  "tradeMode": "trade",
+  "tradeQuery": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "and",
+          "filters": [
+            {
+              "id": "enchant.stat_3287581721",
+              "value": {},
+              "disabled": true
+            },
+            {
+              "id": "implicit.stat_538730182",
+              "value": {},
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1604995720",
+              "value": {},
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_388617051",
+              "value": {
+                "max": 10
+              },
+              "disabled": false
+            }
+          ]
+        }
+      ],
+      "filters": {
+        "misc_filters": {
+          "filters": {
+            "corrupted": {
+              "option": "false"
+            },
+            "foulborn_item": {
+              "option": "false"
+            },
+            "vestigial": {
+              "option": "false"
+            }
+          }
+        }
+      },
+      "name": "Witchfire Brew",
+      "type": "Stibnite Flask"
+    },
+    "sort": {
+      "price": "asc"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+Item Class: Rings
+Rarity: Unique
+Call of the Brotherhood
+Two-Stone Ring
+--------
+Requirements:
+Level: 20
+--------
+Item Level: 74
+--------
+{ Implicit Modifier — Elemental, Cold, Lightning, Resistance }
++16(12-16)% to Cold and Lightning Resistances
+--------
+{ Unique Modifier — Damage, Elemental, Lightning }
+20(15-25)% increased Lightning Damage
+{ Unique Modifier — Mana }
+40(30-40)% increased Mana Regeneration Rate
+{ Unique Modifier — Attribute }
++22(15-25) to Intelligence
+{ Unique Modifier — Damage, Elemental, Cold, Lightning }
+40% of Lightning Damage Converted to Cold Damage
+{ Unique Modifier — Elemental, Lightning, Caster, Ailment }
+Your spells have 100% chance to Shock against Frozen Enemies
+(Shock increases Damage taken by up to 50%, depending on the amount of Lightning Damage in the hit, for 2 seconds)
+--------
+Forged by three brothers
+so that they may recognize each other
+across any distance of time or travel.

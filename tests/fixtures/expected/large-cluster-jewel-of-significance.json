@@ -1,0 +1,1947 @@
+{
+  "parsed": {
+    "ok": {
+      "rarity": "Magic",
+      "category": "Cluster Jewel",
+      "name": "Large Cluster Jewel",
+      "isUnidentified": false,
+      "newMods": [
+        {
+          "info": {
+            "type": "enchant",
+            "tags": []
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Adds # Passive Skills",
+                "better": -1,
+                "matchers": [
+                  {
+                    "string": "Adds # Passive Skills"
+                  },
+                  {
+                    "string": "Adds 1 Passive Skill",
+                    "value": 1
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_3086156145"
+                    ],
+                    "enchant": [
+                      "enchant.stat_3086156145"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Adds # Passive Skills"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 11,
+                "min": 11,
+                "max": 11
+              }
+            },
+            {
+              "stat": {
+                "ref": "# Added Passive Skills are Jewel Sockets",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "# Added Passive Skills are Jewel Sockets"
+                  },
+                  {
+                    "string": "1 Added Passive Skill is a Jewel Socket",
+                    "value": 1
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_4079888060"
+                    ],
+                    "fractured": [
+                      "fractured.stat_4079888060"
+                    ],
+                    "enchant": [
+                      "enchant.stat_4079888060"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "# Added Passive Skills are Jewel Sockets"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 2,
+                "min": 2,
+                "max": 2
+              }
+            },
+            {
+              "stat": {
+                "ref": "Added Small Passive Skills grant: 12% increased Cold Damage",
+                "better": 0,
+                "matchers": [
+                  {
+                    "string": "Added Small Passive Skills grant: 12% increased Cold Damage"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "enchant": [
+                      "enchant.stat_3948993189|15"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Added Small Passive Skills grant: 12% increased Cold Damage"
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "suffix",
+            "name": "of Significance",
+            "tier": 1,
+            "tags": [
+              "Damage",
+              "Elemental"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "1 Added Passive Skill is Widespread Destruction",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "1 Added Passive Skill is Widespread Destruction"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_1678643716"
+                    ],
+                    "fractured": [
+                      "fractured.stat_1678643716"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "1 Added Passive Skill is Widespread Destruction"
+              }
+            }
+          ]
+        }
+      ],
+      "statsByType": [
+        {
+          "stat": {
+            "ref": "Adds # Passive Skills",
+            "better": -1,
+            "matchers": [
+              {
+                "string": "Adds # Passive Skills"
+              },
+              {
+                "string": "Adds 1 Passive Skill",
+                "value": 1
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_3086156145"
+                ],
+                "enchant": [
+                  "enchant.stat_3086156145"
+                ]
+              }
+            }
+          },
+          "type": "enchant",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "enchant",
+                  "tags": []
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Adds # Passive Skills",
+                      "better": -1,
+                      "matchers": [
+                        {
+                          "string": "Adds # Passive Skills"
+                        },
+                        {
+                          "string": "Adds 1 Passive Skill",
+                          "value": 1
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_3086156145"
+                          ],
+                          "enchant": [
+                            "enchant.stat_3086156145"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Adds # Passive Skills"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 11,
+                      "min": 11,
+                      "max": 11
+                    }
+                  },
+                  {
+                    "stat": {
+                      "ref": "# Added Passive Skills are Jewel Sockets",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "# Added Passive Skills are Jewel Sockets"
+                        },
+                        {
+                          "string": "1 Added Passive Skill is a Jewel Socket",
+                          "value": 1
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_4079888060"
+                          ],
+                          "fractured": [
+                            "fractured.stat_4079888060"
+                          ],
+                          "enchant": [
+                            "enchant.stat_4079888060"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "# Added Passive Skills are Jewel Sockets"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 2,
+                      "min": 2,
+                      "max": 2
+                    }
+                  },
+                  {
+                    "stat": {
+                      "ref": "Added Small Passive Skills grant: 12% increased Cold Damage",
+                      "better": 0,
+                      "matchers": [
+                        {
+                          "string": "Added Small Passive Skills grant: 12% increased Cold Damage"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "enchant": [
+                            "enchant.stat_3948993189|15"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Added Small Passive Skills grant: 12% increased Cold Damage"
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Adds # Passive Skills",
+                  "better": -1,
+                  "matchers": [
+                    {
+                      "string": "Adds # Passive Skills"
+                    },
+                    {
+                      "string": "Adds 1 Passive Skill",
+                      "value": 1
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_3086156145"
+                      ],
+                      "enchant": [
+                        "enchant.stat_3086156145"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Adds # Passive Skills"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 11,
+                  "min": 11,
+                  "max": 11
+                }
+              },
+              "contributes": {
+                "value": 11,
+                "min": 11,
+                "max": 11
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "# Added Passive Skills are Jewel Sockets",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "# Added Passive Skills are Jewel Sockets"
+              },
+              {
+                "string": "1 Added Passive Skill is a Jewel Socket",
+                "value": 1
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_4079888060"
+                ],
+                "fractured": [
+                  "fractured.stat_4079888060"
+                ],
+                "enchant": [
+                  "enchant.stat_4079888060"
+                ]
+              }
+            }
+          },
+          "type": "enchant",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "enchant",
+                  "tags": []
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Adds # Passive Skills",
+                      "better": -1,
+                      "matchers": [
+                        {
+                          "string": "Adds # Passive Skills"
+                        },
+                        {
+                          "string": "Adds 1 Passive Skill",
+                          "value": 1
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_3086156145"
+                          ],
+                          "enchant": [
+                            "enchant.stat_3086156145"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Adds # Passive Skills"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 11,
+                      "min": 11,
+                      "max": 11
+                    }
+                  },
+                  {
+                    "stat": {
+                      "ref": "# Added Passive Skills are Jewel Sockets",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "# Added Passive Skills are Jewel Sockets"
+                        },
+                        {
+                          "string": "1 Added Passive Skill is a Jewel Socket",
+                          "value": 1
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_4079888060"
+                          ],
+                          "fractured": [
+                            "fractured.stat_4079888060"
+                          ],
+                          "enchant": [
+                            "enchant.stat_4079888060"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "# Added Passive Skills are Jewel Sockets"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 2,
+                      "min": 2,
+                      "max": 2
+                    }
+                  },
+                  {
+                    "stat": {
+                      "ref": "Added Small Passive Skills grant: 12% increased Cold Damage",
+                      "better": 0,
+                      "matchers": [
+                        {
+                          "string": "Added Small Passive Skills grant: 12% increased Cold Damage"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "enchant": [
+                            "enchant.stat_3948993189|15"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Added Small Passive Skills grant: 12% increased Cold Damage"
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "# Added Passive Skills are Jewel Sockets",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "# Added Passive Skills are Jewel Sockets"
+                    },
+                    {
+                      "string": "1 Added Passive Skill is a Jewel Socket",
+                      "value": 1
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_4079888060"
+                      ],
+                      "fractured": [
+                        "fractured.stat_4079888060"
+                      ],
+                      "enchant": [
+                        "enchant.stat_4079888060"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "# Added Passive Skills are Jewel Sockets"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 2,
+                  "min": 2,
+                  "max": 2
+                }
+              },
+              "contributes": {
+                "value": 2,
+                "min": 2,
+                "max": 2
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Added Small Passive Skills grant: 12% increased Cold Damage",
+            "better": 0,
+            "matchers": [
+              {
+                "string": "Added Small Passive Skills grant: 12% increased Cold Damage"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "enchant": [
+                  "enchant.stat_3948993189|15"
+                ]
+              }
+            }
+          },
+          "type": "enchant",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "enchant",
+                  "tags": []
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Adds # Passive Skills",
+                      "better": -1,
+                      "matchers": [
+                        {
+                          "string": "Adds # Passive Skills"
+                        },
+                        {
+                          "string": "Adds 1 Passive Skill",
+                          "value": 1
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_3086156145"
+                          ],
+                          "enchant": [
+                            "enchant.stat_3086156145"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Adds # Passive Skills"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 11,
+                      "min": 11,
+                      "max": 11
+                    }
+                  },
+                  {
+                    "stat": {
+                      "ref": "# Added Passive Skills are Jewel Sockets",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "# Added Passive Skills are Jewel Sockets"
+                        },
+                        {
+                          "string": "1 Added Passive Skill is a Jewel Socket",
+                          "value": 1
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_4079888060"
+                          ],
+                          "fractured": [
+                            "fractured.stat_4079888060"
+                          ],
+                          "enchant": [
+                            "enchant.stat_4079888060"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "# Added Passive Skills are Jewel Sockets"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 2,
+                      "min": 2,
+                      "max": 2
+                    }
+                  },
+                  {
+                    "stat": {
+                      "ref": "Added Small Passive Skills grant: 12% increased Cold Damage",
+                      "better": 0,
+                      "matchers": [
+                        {
+                          "string": "Added Small Passive Skills grant: 12% increased Cold Damage"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "enchant": [
+                            "enchant.stat_3948993189|15"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Added Small Passive Skills grant: 12% increased Cold Damage"
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Added Small Passive Skills grant: 12% increased Cold Damage",
+                  "better": 0,
+                  "matchers": [
+                    {
+                      "string": "Added Small Passive Skills grant: 12% increased Cold Damage"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "enchant": [
+                        "enchant.stat_3948993189|15"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Added Small Passive Skills grant: 12% increased Cold Damage"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "1 Added Passive Skill is Widespread Destruction",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "1 Added Passive Skill is Widespread Destruction"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_1678643716"
+                ],
+                "fractured": [
+                  "fractured.stat_1678643716"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "suffix",
+                  "name": "of Significance",
+                  "tier": 1,
+                  "tags": [
+                    "Damage",
+                    "Elemental"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "1 Added Passive Skill is Widespread Destruction",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "1 Added Passive Skill is Widespread Destruction"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_1678643716"
+                          ],
+                          "fractured": [
+                            "fractured.stat_1678643716"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "1 Added Passive Skill is Widespread Destruction"
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "1 Added Passive Skill is Widespread Destruction",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "1 Added Passive Skill is Widespread Destruction"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_1678643716"
+                      ],
+                      "fractured": [
+                        "fractured.stat_1678643716"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "1 Added Passive Skill is Widespread Destruction"
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "unknownModifiers": [],
+      "influences": [],
+      "info": {
+        "name": "Large Cluster Jewel",
+        "refName": "Large Cluster Jewel",
+        "namespace": "ITEM",
+        "craftable": {
+          "category": "Cluster Jewel"
+        },
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL05ld0dlbUJhc2UzIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/db35e60885/NewGemBase3.png"
+      },
+      "infoVariants": [
+        {
+          "name": "Large Cluster Jewel",
+          "refName": "Large Cluster Jewel",
+          "namespace": "ITEM",
+          "craftable": {
+            "category": "Cluster Jewel"
+          },
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL05ld0dlbUJhc2UzIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/db35e60885/NewGemBase3.png"
+        }
+      ],
+      "rawText": "Item Class: Jewels\nRarity: Magic\nLarge Cluster Jewel of Significance\n--------\nItem Level: 81\n--------\nAdds 11 Passive Skills (enchant)\n(Added Passive Skills are never considered to be in Radius by other Jewels) (enchant)\n(All Added Passive Skills are Small unless otherwise specified) (enchant)\n2 Added Passive Skills are Jewel Sockets (enchant)\nAdded Small Passive Skills grant: 12% increased Cold Damage (enchant)\n(Passive Skills that are not Notable, Masteries, Keystones, or Jewel Sockets are Small) (enchant)\n--------\n{ Suffix Modifier \"of Significance\" (Tier: 1) — Damage, Elemental }\n1 Added Passive Skill is Widespread Destruction — Unscalable Value\n--------\nPlace into an allocated Large Jewel Socket on the Passive Skill Tree. Added passives do not interact with jewel radiuses. Right click to remove from the Socket.\n",
+      "itemLevel": 81
+    }
+  },
+  "presets": {
+    "active": "filters.preset_pseudo",
+    "presets": [
+      {
+        "id": "filters.preset_pseudo",
+        "filters": {
+          "searchExact": {
+            "baseType": "Large Cluster Jewel",
+            "baseTypeTrade": "Large Cluster Jewel"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": null,
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": false
+          },
+          "searchRelaxed": {
+            "category": "Cluster Jewel",
+            "disabled": true
+          },
+          "corrupted": {
+            "value": false,
+            "twice": false,
+            "exact": false
+          },
+          "rarity": {
+            "value": "nonunique",
+            "disabled": false
+          },
+          "mirrored": {
+            "disabled": true,
+            "hidden": true
+          },
+          "fractured": {
+            "value": false
+          },
+          "itemLevel": {
+            "value": 75,
+            "max": 100,
+            "disabled": true
+          }
+        },
+        "stats": [
+          {
+            "tradeId": [
+              "enchant.stat_3086156145"
+            ],
+            "statRef": "Adds # Passive Skills",
+            "text": "Adds # Passive Skills",
+            "tag": "enchant",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "enchant",
+                    "tags": []
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Adds # Passive Skills",
+                        "better": -1,
+                        "matchers": [
+                          {
+                            "string": "Adds # Passive Skills"
+                          },
+                          {
+                            "string": "Adds 1 Passive Skill",
+                            "value": 1
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_3086156145"
+                            ],
+                            "enchant": [
+                              "enchant.stat_3086156145"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Adds # Passive Skills"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 11,
+                        "min": 11,
+                        "max": 11
+                      }
+                    },
+                    {
+                      "stat": {
+                        "ref": "# Added Passive Skills are Jewel Sockets",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "# Added Passive Skills are Jewel Sockets"
+                          },
+                          {
+                            "string": "1 Added Passive Skill is a Jewel Socket",
+                            "value": 1
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_4079888060"
+                            ],
+                            "fractured": [
+                              "fractured.stat_4079888060"
+                            ],
+                            "enchant": [
+                              "enchant.stat_4079888060"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "# Added Passive Skills are Jewel Sockets"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 2,
+                        "min": 2,
+                        "max": 2
+                      }
+                    },
+                    {
+                      "stat": {
+                        "ref": "Added Small Passive Skills grant: 12% increased Cold Damage",
+                        "better": 0,
+                        "matchers": [
+                          {
+                            "string": "Added Small Passive Skills grant: 12% increased Cold Damage"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "enchant": [
+                              "enchant.stat_3948993189|15"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Added Small Passive Skills grant: 12% increased Cold Damage"
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Adds # Passive Skills",
+                    "better": -1,
+                    "matchers": [
+                      {
+                        "string": "Adds # Passive Skills"
+                      },
+                      {
+                        "string": "Adds 1 Passive Skill",
+                        "value": 1
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_3086156145"
+                        ],
+                        "enchant": [
+                          "enchant.stat_3086156145"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Adds # Passive Skills"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 11,
+                    "min": 11,
+                    "max": 11
+                  }
+                },
+                "contributes": {
+                  "value": 11,
+                  "min": 11,
+                  "max": 11
+                }
+              }
+            ],
+            "roll": {
+              "value": 11,
+              "min": 11,
+              "default": {
+                "min": 11,
+                "max": 11
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": false
+          },
+          {
+            "tradeId": [
+              "enchant.stat_4079888060"
+            ],
+            "statRef": "# Added Passive Skills are Jewel Sockets",
+            "text": "# Added Passive Skills are Jewel Sockets",
+            "tag": "enchant",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "enchant",
+                    "tags": []
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Adds # Passive Skills",
+                        "better": -1,
+                        "matchers": [
+                          {
+                            "string": "Adds # Passive Skills"
+                          },
+                          {
+                            "string": "Adds 1 Passive Skill",
+                            "value": 1
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_3086156145"
+                            ],
+                            "enchant": [
+                              "enchant.stat_3086156145"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Adds # Passive Skills"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 11,
+                        "min": 11,
+                        "max": 11
+                      }
+                    },
+                    {
+                      "stat": {
+                        "ref": "# Added Passive Skills are Jewel Sockets",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "# Added Passive Skills are Jewel Sockets"
+                          },
+                          {
+                            "string": "1 Added Passive Skill is a Jewel Socket",
+                            "value": 1
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_4079888060"
+                            ],
+                            "fractured": [
+                              "fractured.stat_4079888060"
+                            ],
+                            "enchant": [
+                              "enchant.stat_4079888060"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "# Added Passive Skills are Jewel Sockets"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 2,
+                        "min": 2,
+                        "max": 2
+                      }
+                    },
+                    {
+                      "stat": {
+                        "ref": "Added Small Passive Skills grant: 12% increased Cold Damage",
+                        "better": 0,
+                        "matchers": [
+                          {
+                            "string": "Added Small Passive Skills grant: 12% increased Cold Damage"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "enchant": [
+                              "enchant.stat_3948993189|15"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Added Small Passive Skills grant: 12% increased Cold Damage"
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "# Added Passive Skills are Jewel Sockets",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "# Added Passive Skills are Jewel Sockets"
+                      },
+                      {
+                        "string": "1 Added Passive Skill is a Jewel Socket",
+                        "value": 1
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_4079888060"
+                        ],
+                        "fractured": [
+                          "fractured.stat_4079888060"
+                        ],
+                        "enchant": [
+                          "enchant.stat_4079888060"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "# Added Passive Skills are Jewel Sockets"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 2,
+                    "min": 2,
+                    "max": 2
+                  }
+                },
+                "contributes": {
+                  "value": 2,
+                  "min": 2,
+                  "max": 2
+                }
+              }
+            ],
+            "roll": {
+              "value": 2,
+              "min": 2,
+              "default": {
+                "min": 2,
+                "max": 2
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true,
+            "hidden": "filters.hide_const_roll"
+          },
+          {
+            "tradeId": [
+              "enchant.stat_3948993189|15"
+            ],
+            "statRef": "Added Small Passive Skills grant: 12% increased Cold Damage",
+            "text": "Added Small Passive Skills grant: 12% increased Cold Damage",
+            "tag": "enchant",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "enchant",
+                    "tags": []
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Adds # Passive Skills",
+                        "better": -1,
+                        "matchers": [
+                          {
+                            "string": "Adds # Passive Skills"
+                          },
+                          {
+                            "string": "Adds 1 Passive Skill",
+                            "value": 1
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_3086156145"
+                            ],
+                            "enchant": [
+                              "enchant.stat_3086156145"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Adds # Passive Skills"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 11,
+                        "min": 11,
+                        "max": 11
+                      }
+                    },
+                    {
+                      "stat": {
+                        "ref": "# Added Passive Skills are Jewel Sockets",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "# Added Passive Skills are Jewel Sockets"
+                          },
+                          {
+                            "string": "1 Added Passive Skill is a Jewel Socket",
+                            "value": 1
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_4079888060"
+                            ],
+                            "fractured": [
+                              "fractured.stat_4079888060"
+                            ],
+                            "enchant": [
+                              "enchant.stat_4079888060"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "# Added Passive Skills are Jewel Sockets"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 2,
+                        "min": 2,
+                        "max": 2
+                      }
+                    },
+                    {
+                      "stat": {
+                        "ref": "Added Small Passive Skills grant: 12% increased Cold Damage",
+                        "better": 0,
+                        "matchers": [
+                          {
+                            "string": "Added Small Passive Skills grant: 12% increased Cold Damage"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "enchant": [
+                              "enchant.stat_3948993189|15"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Added Small Passive Skills grant: 12% increased Cold Damage"
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Added Small Passive Skills grant: 12% increased Cold Damage",
+                    "better": 0,
+                    "matchers": [
+                      {
+                        "string": "Added Small Passive Skills grant: 12% increased Cold Damage"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "enchant": [
+                          "enchant.stat_3948993189|15"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Added Small Passive Skills grant: 12% increased Cold Damage"
+                  }
+                }
+              }
+            ],
+            "disabled": false
+          },
+          {
+            "tradeId": [
+              "explicit.stat_1678643716"
+            ],
+            "statRef": "1 Added Passive Skill is Widespread Destruction",
+            "text": "1 Added Passive Skill is Widespread Destruction",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "suffix",
+                    "name": "of Significance",
+                    "tier": 1,
+                    "tags": [
+                      "Damage",
+                      "Elemental"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "1 Added Passive Skill is Widespread Destruction",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "1 Added Passive Skill is Widespread Destruction"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_1678643716"
+                            ],
+                            "fractured": [
+                              "fractured.stat_1678643716"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "1 Added Passive Skill is Widespread Destruction"
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "1 Added Passive Skill is Widespread Destruction",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "1 Added Passive Skill is Widespread Destruction"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_1678643716"
+                        ],
+                        "fractured": [
+                          "fractured.stat_1678643716"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "1 Added Passive Skill is Widespread Destruction"
+                  }
+                }
+              }
+            ],
+            "disabled": true
+          }
+        ]
+      },
+      {
+        "id": "filters.preset_base_item",
+        "filters": {
+          "searchExact": {
+            "baseType": "Large Cluster Jewel",
+            "baseTypeTrade": "Large Cluster Jewel"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": null,
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": false
+          },
+          "searchRelaxed": {
+            "category": "Cluster Jewel",
+            "disabled": true
+          },
+          "corrupted": {
+            "value": false,
+            "twice": false,
+            "exact": false
+          },
+          "rarity": {
+            "value": "magic",
+            "disabled": true
+          },
+          "mirrored": {
+            "disabled": true,
+            "hidden": true
+          },
+          "split": {
+            "disabled": true,
+            "hidden": true
+          },
+          "fractured": {
+            "value": false
+          },
+          "itemLevel": {
+            "value": 75,
+            "max": 100,
+            "disabled": false
+          }
+        },
+        "stats": [
+          {
+            "tradeId": [
+              "enchant.stat_3086156145"
+            ],
+            "statRef": "Adds # Passive Skills",
+            "text": "Adds # Passive Skills",
+            "tag": "enchant",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "enchant",
+                    "tags": []
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Adds # Passive Skills",
+                        "better": -1,
+                        "matchers": [
+                          {
+                            "string": "Adds # Passive Skills"
+                          },
+                          {
+                            "string": "Adds 1 Passive Skill",
+                            "value": 1
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_3086156145"
+                            ],
+                            "enchant": [
+                              "enchant.stat_3086156145"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Adds # Passive Skills"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 11,
+                        "min": 11,
+                        "max": 11
+                      }
+                    },
+                    {
+                      "stat": {
+                        "ref": "# Added Passive Skills are Jewel Sockets",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "# Added Passive Skills are Jewel Sockets"
+                          },
+                          {
+                            "string": "1 Added Passive Skill is a Jewel Socket",
+                            "value": 1
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_4079888060"
+                            ],
+                            "fractured": [
+                              "fractured.stat_4079888060"
+                            ],
+                            "enchant": [
+                              "enchant.stat_4079888060"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "# Added Passive Skills are Jewel Sockets"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 2,
+                        "min": 2,
+                        "max": 2
+                      }
+                    },
+                    {
+                      "stat": {
+                        "ref": "Added Small Passive Skills grant: 12% increased Cold Damage",
+                        "better": 0,
+                        "matchers": [
+                          {
+                            "string": "Added Small Passive Skills grant: 12% increased Cold Damage"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "enchant": [
+                              "enchant.stat_3948993189|15"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Added Small Passive Skills grant: 12% increased Cold Damage"
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Adds # Passive Skills",
+                    "better": -1,
+                    "matchers": [
+                      {
+                        "string": "Adds # Passive Skills"
+                      },
+                      {
+                        "string": "Adds 1 Passive Skill",
+                        "value": 1
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_3086156145"
+                        ],
+                        "enchant": [
+                          "enchant.stat_3086156145"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Adds # Passive Skills"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 11,
+                    "min": 11,
+                    "max": 11
+                  }
+                },
+                "contributes": {
+                  "value": 11,
+                  "min": 11,
+                  "max": 11
+                }
+              }
+            ],
+            "roll": {
+              "value": 11,
+              "min": 11,
+              "default": {
+                "min": 11,
+                "max": 11
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": false
+          },
+          {
+            "tradeId": [
+              "enchant.stat_4079888060"
+            ],
+            "statRef": "# Added Passive Skills are Jewel Sockets",
+            "text": "# Added Passive Skills are Jewel Sockets",
+            "tag": "enchant",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "enchant",
+                    "tags": []
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Adds # Passive Skills",
+                        "better": -1,
+                        "matchers": [
+                          {
+                            "string": "Adds # Passive Skills"
+                          },
+                          {
+                            "string": "Adds 1 Passive Skill",
+                            "value": 1
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_3086156145"
+                            ],
+                            "enchant": [
+                              "enchant.stat_3086156145"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Adds # Passive Skills"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 11,
+                        "min": 11,
+                        "max": 11
+                      }
+                    },
+                    {
+                      "stat": {
+                        "ref": "# Added Passive Skills are Jewel Sockets",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "# Added Passive Skills are Jewel Sockets"
+                          },
+                          {
+                            "string": "1 Added Passive Skill is a Jewel Socket",
+                            "value": 1
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_4079888060"
+                            ],
+                            "fractured": [
+                              "fractured.stat_4079888060"
+                            ],
+                            "enchant": [
+                              "enchant.stat_4079888060"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "# Added Passive Skills are Jewel Sockets"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 2,
+                        "min": 2,
+                        "max": 2
+                      }
+                    },
+                    {
+                      "stat": {
+                        "ref": "Added Small Passive Skills grant: 12% increased Cold Damage",
+                        "better": 0,
+                        "matchers": [
+                          {
+                            "string": "Added Small Passive Skills grant: 12% increased Cold Damage"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "enchant": [
+                              "enchant.stat_3948993189|15"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Added Small Passive Skills grant: 12% increased Cold Damage"
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "# Added Passive Skills are Jewel Sockets",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "# Added Passive Skills are Jewel Sockets"
+                      },
+                      {
+                        "string": "1 Added Passive Skill is a Jewel Socket",
+                        "value": 1
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_4079888060"
+                        ],
+                        "fractured": [
+                          "fractured.stat_4079888060"
+                        ],
+                        "enchant": [
+                          "enchant.stat_4079888060"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "# Added Passive Skills are Jewel Sockets"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 2,
+                    "min": 2,
+                    "max": 2
+                  }
+                },
+                "contributes": {
+                  "value": 2,
+                  "min": 2,
+                  "max": 2
+                }
+              }
+            ],
+            "roll": {
+              "value": 2,
+              "min": 2,
+              "default": {
+                "min": 2,
+                "max": 2
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true,
+            "hidden": "filters.hide_const_roll"
+          },
+          {
+            "tradeId": [
+              "enchant.stat_3948993189|15"
+            ],
+            "statRef": "Added Small Passive Skills grant: 12% increased Cold Damage",
+            "text": "Added Small Passive Skills grant: 12% increased Cold Damage",
+            "tag": "enchant",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "enchant",
+                    "tags": []
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Adds # Passive Skills",
+                        "better": -1,
+                        "matchers": [
+                          {
+                            "string": "Adds # Passive Skills"
+                          },
+                          {
+                            "string": "Adds 1 Passive Skill",
+                            "value": 1
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_3086156145"
+                            ],
+                            "enchant": [
+                              "enchant.stat_3086156145"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Adds # Passive Skills"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 11,
+                        "min": 11,
+                        "max": 11
+                      }
+                    },
+                    {
+                      "stat": {
+                        "ref": "# Added Passive Skills are Jewel Sockets",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "# Added Passive Skills are Jewel Sockets"
+                          },
+                          {
+                            "string": "1 Added Passive Skill is a Jewel Socket",
+                            "value": 1
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_4079888060"
+                            ],
+                            "fractured": [
+                              "fractured.stat_4079888060"
+                            ],
+                            "enchant": [
+                              "enchant.stat_4079888060"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "# Added Passive Skills are Jewel Sockets"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 2,
+                        "min": 2,
+                        "max": 2
+                      }
+                    },
+                    {
+                      "stat": {
+                        "ref": "Added Small Passive Skills grant: 12% increased Cold Damage",
+                        "better": 0,
+                        "matchers": [
+                          {
+                            "string": "Added Small Passive Skills grant: 12% increased Cold Damage"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "enchant": [
+                              "enchant.stat_3948993189|15"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Added Small Passive Skills grant: 12% increased Cold Damage"
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Added Small Passive Skills grant: 12% increased Cold Damage",
+                    "better": 0,
+                    "matchers": [
+                      {
+                        "string": "Added Small Passive Skills grant: 12% increased Cold Damage"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "enchant": [
+                          "enchant.stat_3948993189|15"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Added Small Passive Skills grant: 12% increased Cold Damage"
+                  }
+                }
+              }
+            ],
+            "disabled": false
+          }
+        ]
+      }
+    ]
+  },
+  "tradeMode": "trade",
+  "tradeQuery": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "and",
+          "filters": [
+            {
+              "id": "enchant.stat_3086156145",
+              "value": {
+                "min": 11
+              },
+              "disabled": false
+            },
+            {
+              "id": "enchant.stat_4079888060",
+              "value": {
+                "min": 2
+              },
+              "disabled": true
+            },
+            {
+              "id": "enchant.stat_3948993189|15",
+              "value": {},
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1678643716",
+              "value": {},
+              "disabled": true
+            }
+          ]
+        }
+      ],
+      "filters": {
+        "type_filters": {
+          "filters": {
+            "rarity": {
+              "option": "nonunique"
+            }
+          }
+        },
+        "misc_filters": {
+          "filters": {
+            "corrupted": {
+              "option": "false"
+            },
+            "fractured_item": {
+              "option": "false"
+            },
+            "mirrored": {
+              "option": "false"
+            }
+          }
+        }
+      },
+      "type": "Large Cluster Jewel"
+    },
+    "sort": {
+      "price": "asc"
+    }
+  }
+}

@@ -1,0 +1,36 @@
+Item Class: One Hand Swords
+Rarity: Unique
+Foulborn Severed in Sleep
+Cutlass
+--------
+One Handed Sword
+Physical Damage: 13-53
+Critical Strike Chance: 5.00%
+Attacks per Second: 1.55
+Weapon Range: 1.1 metres
+--------
+Requirements:
+Level: 69
+Str: 55
+Dex: 79 (unmet)
+--------
+Sockets: W-W-W 
+--------
+Item Level: 75
+--------
+{ Implicit Modifier — Attack }
+40% increased Global Accuracy Rating
+--------
+{ Unique Modifier }
+Grants Level 25 ​Envy — Unscalable Value
+{ Unique Modifier }
+Minions have 60% chance to inflict Withered on Hit
+(Withered applies 6% increased Chaos Damage Taken, and can be inflicted up to 15 times)
+{ Unique Modifier }
+Minions have +5% to Critical Strike Multiplier per Withered Debuff on Enemy
+{ Foulborn Unique Modifier — Chaos, Minion }
+Minions have 25% chance to gain Unholy Might for 4 seconds on Kill
+(Unholy Might grants 100% of Physical Damage converted to Chaos Damage and 25% chance to apply Withered on Hit)
+--------
+His lucky thralls dream eternal,
+but we must crawl on our own.

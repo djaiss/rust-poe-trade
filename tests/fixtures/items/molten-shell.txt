@@ -1,0 +1,29 @@
+Item Class: Skill Gems
+Rarity: Gem
+Molten Shell
+--------
+Spell, AoE, Duration, Fire, Physical, Guard
+Level: 19
+Cost: 12 Mana
+Cooldown Time: 4.00 sec
+Cast Time: Instant
+--------
+Requirements:
+Level: 68
+Str: 151 (unmet)
+--------
+Applies a buff that adds to your armour, and can take some of the damage from hits for you before being depleted. When the buff expires or is depleted, the skill deals reflected damage to enemies around you based on the total damage that was taken from the buff. Shares a cooldown with other Guard skills.
+--------
+Base duration is 3.00 seconds
+This Skill's Cooldown does not recover during its effect
+75% of Damage from Hits is taken from the Buff before your Life or Energy Shield
+Buff can take Damage equal to 10% of your Armour, up to a maximum of 5000
+Reflects 2740% of Damage taken from Buff as Fire Damage when Buff expires or is depleted
+Buff grants +809 to Armour
+
+Additional Effects From Quality:
+0(0-20)% increased Skill Effect Duration
+--------
+Experience: 45,687,808/212,023,122
+--------
+Place into an item socket to gain this skill. Right click to remove from a socket.

@@ -1,0 +1,36 @@
+Item Class: Boots
+Rarity: Rare
+Behemoth Dash
+Soldier Boots
+--------
+Quality: +14% (augmented)
+Armour: 109 (augmented)
+Energy Shield: 22 (augmented)
+--------
+Requirements:
+Level: 64
+Str: 47
+Int: 47
+--------
+Sockets: W-W-W-W 
+--------
+Item Level: 84
+--------
+{ Searing Exarch Implicit Modifier (Lesser) — Elemental, Lightning, Ailment }
+34(33-35)% chance to Avoid being Shocked
+{ Eater of Worlds Implicit Modifier (Lesser) — Life }
+7% increased Life Regeneration rate
+--------
+{ Prefix Modifier "Stout" (Tier: 5) — Life }
++56(55-69) to maximum Life
+{ Master Crafted Prefix Modifier "Upgraded" — Speed }
+18(18-20)% increased Movement Speed
+8(8-12)% chance to gain Onslaught for 4 seconds on Kill
+{ Suffix Modifier "of the Maelstrom" (Tier: 3) — Elemental, Lightning, Resistance }
++38(36-41)% to Lightning Resistance
+{ Suffix Modifier "of the Troll" (Tier: 3) — Life }
+Regenerate 46.2(32.1-48) Life per second
+{ Suffix Modifier "of Bameth" (Tier: 1) — Chaos, Resistance }
++35(31-35)% to Chaos Resistance
+Searing Exarch Item
+Eater of Worlds Item

@@ -1,0 +1,84 @@
+{
+  "parsed": {
+    "ok": {
+      "category": "Currency",
+      "name": "Deafening Essence of Doubt",
+      "isUnidentified": false,
+      "newMods": [],
+      "statsByType": [],
+      "unknownModifiers": [],
+      "influences": [],
+      "info": {
+        "name": "Deafening Essence of Doubt",
+        "refName": "Deafening Essence of Doubt",
+        "namespace": "ITEM",
+        "tradeTag": "deafening-essence-of-doubt",
+        "exchangeable": true,
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXNzZW5jZS9Eb3VidDciLCJzY2FsZSI6MX1d/663b299868/Doubt7.png"
+      },
+      "infoVariants": [
+        {
+          "name": "Deafening Essence of Doubt",
+          "refName": "Deafening Essence of Doubt",
+          "namespace": "ITEM",
+          "tradeTag": "deafening-essence-of-doubt",
+          "exchangeable": true,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXNzZW5jZS9Eb3VidDciLCJzY2FsZSI6MX1d/663b299868/Doubt7.png"
+        }
+      ],
+      "rawText": "Item Class: Stackable Currency\nRarity: Currency\nDeafening Essence of Doubt\n--------\nStack Size: 1/10\n--------\nUpgrades a normal item to rare or reforges a rare item, guaranteeing one property\n\nQuiver: (481-600) to Accuracy Rating\nWeapon: (625-780) to Accuracy Rating\n\nBody Armour: (390-475) to Evasion Rating\nHelmet: (161-180) to Evasion Rating\nShield: (301-375) to Evasion Rating\nOther Armour: (121-135) to Evasion Rating\n\nAmulet: (32-33)% increased Evasion Rating\nOther Jewellery: (151-180) to Evasion Rating\n--------\nRight click this item then left click a normal or rare item to apply it.\n",
+      "stackSize": {
+        "value": 1,
+        "max": 10
+      }
+    }
+  },
+  "presets": {
+    "active": "filters.preset_exact",
+    "presets": [
+      {
+        "id": "filters.preset_exact",
+        "filters": {
+          "searchExact": {
+            "baseType": "Deafening Essence of Doubt",
+            "baseTypeTrade": "Deafening Essence of Doubt"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": "chaos_divine",
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": true
+          },
+          "stackSize": {
+            "value": 1,
+            "disabled": true
+          }
+        },
+        "stats": []
+      }
+    ]
+  },
+  "tradeMode": "bulk",
+  "tradeQuery": {
+    "engine": "new",
+    "query": {
+      "have": [
+        "divine",
+        "chaos"
+      ],
+      "want": [
+        "deafening-essence-of-doubt"
+      ],
+      "status": {
+        "option": "online"
+      }
+    },
+    "sort": {
+      "have": "asc"
+    }
+  }
+}

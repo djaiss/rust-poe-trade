@@ -62,7 +62,7 @@ appliquer l'alternative de `research.md` et mettre à jour `plan.md` avant de co
 
 - [X] T012 Écrire `tools/apt-oracle/generate.mjs` (avec `tools/apt-oracle/package.json`) qui charge le parser, `create-item-filters.ts`, `create-stat-filters.ts`, `create-presets.ts` et la construction des requêtes d'APT depuis un chemin donné, en remplaçant le `fetch` de `APT:renderer/src/assets/data/index.ts` par des lectures disque, et écrit un JSON par fixture dans `tests/fixtures/expected/` (research R11)
 - [ ] T013 [P] Rassembler au moins 100 textes d'objets copiés en jeu (uniques, rares, magiques, gemmes, monnaies, fragments, cartes, cartes divinatoires, objets corrompus, non identifiés, miroirs) dans `tests/fixtures/items/*.txt` (SC-002)
-- [ ] T014 Générer les résultats attendus avec `node tools/apt-oracle/generate.mjs ../awakened-poe-trade tests/fixtures` et les committer dans `tests/fixtures/expected/`
+- [X] T014 Générer les résultats attendus avec `node tools/apt-oracle/generate.mjs ../awakened-poe-trade tests/fixtures` et les committer dans `tests/fixtures/expected/`
 
 ### Intégration Hyprland (contracts/hyprland.md)
 

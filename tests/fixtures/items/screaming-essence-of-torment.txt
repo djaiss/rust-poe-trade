@@ -1,0 +1,22 @@
+Item Class: Stackable Currency
+Rarity: Currency
+Screaming Essence of Torment
+--------
+Stack Size: 3/10
+--------
+Upgrades a normal item to rare or reforges a rare item, guaranteeing one property
+
+Quiver: Adds (3-8) to (89-99) Lightning Damage to Attacks
+One Handed Weapon: Adds (2-11) to (132-139) Lightning Damage to Spells
+Two Handed Weapon: Adds (8-19) to (248-261) Lightning Damage to Spells
+
+Gloves: Adds (1-2) to (27-28) Lightning Damage to Attacks
+Body Armour: (7-8)% chance to Avoid Lightning Damage from Hits
+Shield: (7-8)% chance to Avoid Lightning Damage from Hits
+Other Armour: (47-50)% chance to Avoid being Shocked
+
+Belt: (47-50)% chance to Avoid being Shocked
+Other Jewellery: Adds (3-6) to (57-61) Lightning Damage to Attacks
+--------
+Right click this item then left click a normal or rare item to apply it.
+Shift click to unstack.

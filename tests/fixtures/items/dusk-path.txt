@@ -1,0 +1,29 @@
+Item Class: Maps
+Rarity: Rare
+Dusk Path
+Map (Tier 16)
+--------
+Atlas Drops: +68% (augmented)
+Item Rarity: +41% (augmented)
+Monster Pack Size: +26% (augmented)
+--------
+Item Level: 83
+--------
+Monster Level: 83
+--------
+{ Implicit Modifier }
+Area is influenced by The Elder — Unscalable Value
+Map is occupied by The Enslaver(...) — Unscalable Value
+--------
+{ Prefix Modifier "Emanant" (Tier: 1) }
+Area is inhabited by ranged monsters — Unscalable Value
+{ Prefix Modifier "Shocking" (Tier: 1) — Damage, Physical, Elemental, Lightning }
+Monsters deal 94(90-110)% extra Physical Damage as Lightning
+{ Suffix Modifier "of Drought" (Tier: 1) }
+Players gain 50% reduced Flask Charges
+{ Suffix Modifier "of Doubt" (Tier: 1) }
+Players have 60% reduced effect of Non-Curse Auras from Skills
+{ Suffix Modifier "of Giants" (Tier: 1) }
+Monsters have 100% increased Area of Effect
+--------
+Travel to a Map of this tier or lower by using this in a personal Map Device. Maps can only be used once. 

@@ -1,0 +1,115 @@
+{
+  "parsed": {
+    "ok": {
+      "category": "Gem",
+      "name": "Flame Wall",
+      "isUnidentified": false,
+      "newMods": [],
+      "statsByType": [],
+      "unknownModifiers": [],
+      "influences": [],
+      "info": {
+        "name": "Flame Wall",
+        "refName": "Flame Wall",
+        "namespace": "GEM",
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9GaXJld2FsbCIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/d3c69ec0a3/Firewall.png",
+        "gem": {
+          "maxLevel": 20
+        }
+      },
+      "infoVariants": [
+        {
+          "name": "Flame Wall",
+          "refName": "Flame Wall",
+          "namespace": "GEM",
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9GaXJld2FsbCIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/d3c69ec0a3/Firewall.png",
+          "gem": {
+            "maxLevel": 20
+          }
+        }
+      ],
+      "rawText": "Item Class: Skill Gems\nRarity: Gem\nFlame Wall\n--------\nSpell, AoE, Duration, Fire\nLevel: 21 (Max)\nCost: 17 Mana\nCast Time: 0.50 sec\n--------\nRequirements:\nLevel: 72\nInt: 159\n--------\nCreate a wall of fire for a duration, which deals burning damage to everything in its area. Each enemy that enters the wall also receives a secondary burning debuff which persists for a short duration after leaving the wall. Any projectiles fired through the wall by you and allies deal added fire damage and apply the wall's secondary debuff on hit.\n--------\nDeals 902 Base Fire Damage per second\nSecondary Debuff Deals 3006.6 Base Fire Damage per second\nBase duration is 5.00 seconds\nBase secondary duration is 2.05 seconds\nModifiers to Spell Damage apply to this Skill's Damage Over Time effect\nWall will be 6 meters long\nMaximum 3 Flame Walls at a time\nProjectiles which pass through the wall deal 83 to 125 Added Fire Damage\n\nAdditional Effects From Quality:\n+0(0-2) Maximum Flame Walls at a time\n--------\nPlace into an item socket to gain this skill. Right click to remove from a socket.\n--------\nCorrupted\n",
+      "gemLevel": 21,
+      "isCorrupted": {}
+    }
+  },
+  "presets": {
+    "active": "filters.preset_exact",
+    "presets": [
+      {
+        "id": "filters.preset_exact",
+        "filters": {
+          "searchExact": {
+            "baseType": "Flame Wall",
+            "baseTypeTrade": "Flame Wall"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": "chaos_divine",
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": true
+          },
+          "corrupted": {
+            "value": true,
+            "twice": false
+          },
+          "imbuedGem": {
+            "disabled": true
+          },
+          "gemLevel": {
+            "value": 21,
+            "disabled": false
+          }
+        },
+        "stats": []
+      }
+    ]
+  },
+  "tradeMode": "trade",
+  "tradeQuery": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "and",
+          "filters": []
+        }
+      ],
+      "filters": {
+        "trade_filters": {
+          "filters": {
+            "price": {
+              "option": "chaos_divine"
+            },
+            "collapse": {
+              "option": "true"
+            }
+          }
+        },
+        "misc_filters": {
+          "filters": {
+            "twice_corrupted": {
+              "option": "false"
+            },
+            "gem_imbued": {
+              "option": "false"
+            },
+            "gem_level": {
+              "min": 21
+            }
+          }
+        }
+      },
+      "type": "Flame Wall"
+    },
+    "sort": {
+      "price": "asc"
+    }
+  }
+}

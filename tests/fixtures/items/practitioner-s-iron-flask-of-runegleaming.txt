@@ -1,0 +1,26 @@
+Item Class: Utility Flasks
+Rarity: Magic
+Practitioner's Iron Flask of Runegleaming
+--------
+Quality: +20% (augmented)
+Lasts 4.80 (augmented) Seconds
+Consumes 31 (augmented) of 60 Charges on use
+Currently has 60 Charges
++200 to Ward
+--------
+Requirements:
+Level: 38
+--------
+Item Level: 77
+--------
+Used when Charges reach full (enchant)
+--------
+{ Implicit Modifier }
+Restores Ward on use
+--------
+{ Prefix Modifier "Practitioner's" (Tier: 3) }
+22(22-20)% reduced Charges per use
+{ Suffix Modifier "of Runegleaming" (Tier: 4) — Defences }
+21(19-21)% increased Ward during Effect
+--------
+Right click to drink. Can only hold charges while in belt. Refills as you kill monsters.

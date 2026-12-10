@@ -1,0 +1,29 @@
+Item Class: Wands
+Rarity: Rare
+Plague Needle
+Coiled Wand
+--------
+Wand
+Physical Damage: 18-55
+Critical Strike Chance: 8.00%
+Attacks per Second: 1.45
+--------
+Requirements:
+Level: 49
+Int: 158
+--------
+Sockets: W-B-W 
+--------
+Item Level: 44
+--------
+{ Implicit Modifier — Damage, Elemental, Lightning, Attack, Caster }
+Adds 1(1-2) to 22(22-24) Lightning Damage to Spells and Attacks
+--------
+{ Prefix Modifier "Frosted" (Tier: 9) — Damage, Elemental, Cold, Caster }
+Adds 2(1-2) to 2(2-3) Cold Damage to Spells
+{ Prefix Modifier "Professor's" (Tier: 5) — Damage, Caster }
+42(40-54)% increased Spell Damage
+{ Prefix Modifier "Cerulean" (Tier: 8) — Mana }
++76(70-79) to maximum Mana
+{ Suffix Modifier "of Expertise" (Tier: 5) — Caster, Speed }
+14(13-16)% increased Cast Speed

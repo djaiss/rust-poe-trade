@@ -1,0 +1,12 @@
+Item Class: Viscera
+Greater Bloodied Arm
+--------
+Upper Limb
+--------
+Item Level: 82
+--------
+{ Implicit Modifier }
+Bleeding Enemies you Kill Explode, dealing 2(2-3)% of
+their Maximum Life as Physical Damage
+--------
+Take this to the Wickerman in a town or hideout to attach it.

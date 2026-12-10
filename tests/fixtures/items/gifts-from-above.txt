@@ -1,0 +1,27 @@
+Item Class: Rings
+Rarity: Unique
+Gifts from Above
+Diamond Ring
+--------
+Requirements:
+Level: 28
+--------
+Item Level: 80
+--------
+{ Implicit Modifier — Critical }
+25(20-30)% increased Global Critical Strike Chance
+--------
+{ Unique Modifier — Critical }
+31(30-35)% increased Global Critical Strike Chance
+{ Unique Modifier }
+13(10-15)% increased Light Radius
+{ Unique Modifier — Critical, Drop }
++49(40-50)% to Rarity of Items Dropped by Enemies killed with a Critical Strike
+{ Unique Modifier — Critical }
+Trigger Level 10 ​Consecrate when you deal a Critical Strike — Unscalable Value
+{ Unique Modifier — Damage }
+50% increased Damage while on Consecrated Ground
+{ Unique Modifier }
++5% Chance to Block Attack Damage while on Consecrated Ground
+--------
+God blesses those who bless themselves.

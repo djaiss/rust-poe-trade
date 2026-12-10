@@ -1,0 +1,26 @@
+Item Class: Rings
+Rarity: Rare
+Vortex Loop
+Coral Ring
+--------
+Requirements:
+Level: 54
+--------
+Item Level: 74
+--------
+Your Chilling Towers freeze enemies for 0.2 seconds while they are affected by chilling beams (enchant)
+(Chill reduces Enemy Action Speed by 10%) (enchant)
+--------
+{ Implicit Modifier — Life }
++27(20-30) to maximum Life
+--------
+{ Prefix Modifier "Radiating" (Tier: 7) — Defences, Energy Shield }
++19(16-19) to maximum Energy Shield
+{ Master Crafted Prefix Modifier "Upgraded" (Rank: 3) — Life }
++46(41-55) to maximum Life
+{ Suffix Modifier "of the Yeti" (Tier: 5) — Elemental, Cold, Resistance }
++29(24-29)% to Cold Resistance
+{ Suffix Modifier "of the Furnace" (Tier: 4) — Elemental, Fire, Resistance }
++34(30-35)% to Fire Resistance
+{ Suffix Modifier "of Exile" (Tier: 2) — Chaos, Resistance }
++26(26-30)% to Chaos Resistance

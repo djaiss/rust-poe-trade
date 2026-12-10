@@ -1,0 +1,1080 @@
+{
+  "parsed": {
+    "ok": {
+      "rarity": "Magic",
+      "category": "Flask",
+      "name": "Iron Flask",
+      "isUnidentified": false,
+      "newMods": [
+        {
+          "info": {
+            "type": "enchant",
+            "tags": []
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Used when Charges reach full",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "Used when Charges reach full"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "enchant": [
+                      "enchant.stat_3287581721"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Used when Charges reach full"
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "implicit",
+            "tags": []
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Restores Ward on use",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "Restores Ward on use"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "implicit": [
+                      "implicit.stat_2451856207"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Restores Ward on use"
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "prefix",
+            "name": "Practitioner's",
+            "tier": 3,
+            "tags": []
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% increased Charges per use",
+                "better": -1,
+                "matchers": [
+                  {
+                    "string": "#% increased Charges per use"
+                  },
+                  {
+                    "string": "#% reduced Charges per use",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_388617051"
+                    ],
+                    "fractured": [
+                      "fractured.stat_388617051"
+                    ],
+                    "enchant": [
+                      "enchant.stat_388617051"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% reduced Charges per use",
+                "negate": true
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": -22,
+                "min": -22,
+                "max": -20
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "suffix",
+            "name": "of Runegleaming",
+            "tier": 4,
+            "tags": [
+              "Defences"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% increased Ward during Effect",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% increased Ward during Effect"
+                  },
+                  {
+                    "string": "#% reduced Ward during Effect",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_2891175306"
+                    ],
+                    "fractured": [
+                      "fractured.stat_2891175306"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% increased Ward during Effect"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 21,
+                "min": 19,
+                "max": 21
+              }
+            }
+          ]
+        }
+      ],
+      "statsByType": [
+        {
+          "stat": {
+            "ref": "Used when Charges reach full",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "Used when Charges reach full"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "enchant": [
+                  "enchant.stat_3287581721"
+                ]
+              }
+            }
+          },
+          "type": "enchant",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "enchant",
+                  "tags": []
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Used when Charges reach full",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "Used when Charges reach full"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "enchant": [
+                            "enchant.stat_3287581721"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Used when Charges reach full"
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Used when Charges reach full",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "Used when Charges reach full"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "enchant": [
+                        "enchant.stat_3287581721"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Used when Charges reach full"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Restores Ward on use",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "Restores Ward on use"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "implicit": [
+                  "implicit.stat_2451856207"
+                ]
+              }
+            }
+          },
+          "type": "implicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "implicit",
+                  "tags": []
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Restores Ward on use",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "Restores Ward on use"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "implicit": [
+                            "implicit.stat_2451856207"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Restores Ward on use"
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Restores Ward on use",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "Restores Ward on use"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "implicit": [
+                        "implicit.stat_2451856207"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Restores Ward on use"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "#% increased Charges per use",
+            "better": -1,
+            "matchers": [
+              {
+                "string": "#% increased Charges per use"
+              },
+              {
+                "string": "#% reduced Charges per use",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_388617051"
+                ],
+                "fractured": [
+                  "fractured.stat_388617051"
+                ],
+                "enchant": [
+                  "enchant.stat_388617051"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "prefix",
+                  "name": "Practitioner's",
+                  "tier": 3,
+                  "tags": []
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% increased Charges per use",
+                      "better": -1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Charges per use"
+                        },
+                        {
+                          "string": "#% reduced Charges per use",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_388617051"
+                          ],
+                          "fractured": [
+                            "fractured.stat_388617051"
+                          ],
+                          "enchant": [
+                            "enchant.stat_388617051"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% reduced Charges per use",
+                      "negate": true
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": -22,
+                      "min": -22,
+                      "max": -20
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% increased Charges per use",
+                  "better": -1,
+                  "matchers": [
+                    {
+                      "string": "#% increased Charges per use"
+                    },
+                    {
+                      "string": "#% reduced Charges per use",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_388617051"
+                      ],
+                      "fractured": [
+                        "fractured.stat_388617051"
+                      ],
+                      "enchant": [
+                        "enchant.stat_388617051"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% reduced Charges per use",
+                  "negate": true
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": -22,
+                  "min": -22,
+                  "max": -20
+                }
+              },
+              "contributes": {
+                "value": -22,
+                "min": -22,
+                "max": -20
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "#% increased Ward during Effect",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% increased Ward during Effect"
+              },
+              {
+                "string": "#% reduced Ward during Effect",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_2891175306"
+                ],
+                "fractured": [
+                  "fractured.stat_2891175306"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "suffix",
+                  "name": "of Runegleaming",
+                  "tier": 4,
+                  "tags": [
+                    "Defences"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% increased Ward during Effect",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Ward during Effect"
+                        },
+                        {
+                          "string": "#% reduced Ward during Effect",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_2891175306"
+                          ],
+                          "fractured": [
+                            "fractured.stat_2891175306"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased Ward during Effect"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 21,
+                      "min": 19,
+                      "max": 21
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% increased Ward during Effect",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% increased Ward during Effect"
+                    },
+                    {
+                      "string": "#% reduced Ward during Effect",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_2891175306"
+                      ],
+                      "fractured": [
+                        "fractured.stat_2891175306"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% increased Ward during Effect"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 21,
+                  "min": 19,
+                  "max": 21
+                }
+              },
+              "contributes": {
+                "value": 21,
+                "min": 19,
+                "max": 21
+              }
+            }
+          ]
+        }
+      ],
+      "unknownModifiers": [],
+      "influences": [],
+      "info": {
+        "name": "Iron Flask",
+        "refName": "Iron Flask",
+        "namespace": "ITEM",
+        "craftable": {
+          "category": "Flask"
+        },
+        "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvV2FyZGZsYXNrMDEiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjF9XQ/19bbf3a214/Wardflask01.png",
+        "h": 2
+      },
+      "infoVariants": [
+        {
+          "name": "Iron Flask",
+          "refName": "Iron Flask",
+          "namespace": "ITEM",
+          "craftable": {
+            "category": "Flask"
+          },
+          "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvV2FyZGZsYXNrMDEiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjF9XQ/19bbf3a214/Wardflask01.png",
+          "h": 2
+        }
+      ],
+      "rawText": "Item Class: Utility Flasks\nRarity: Magic\nPractitioner's Iron Flask of Runegleaming\n--------\nQuality: +20% (augmented)\nLasts 4.80 (augmented) Seconds\nConsumes 31 (augmented) of 60 Charges on use\nCurrently has 60 Charges\n+200 to Ward\n--------\nRequirements:\nLevel: 38\n--------\nItem Level: 77\n--------\nUsed when Charges reach full (enchant)\n--------\n{ Implicit Modifier }\nRestores Ward on use\n--------\n{ Prefix Modifier \"Practitioner's\" (Tier: 3) }\n22(22-20)% reduced Charges per use\n{ Suffix Modifier \"of Runegleaming\" (Tier: 4) — Defences }\n21(19-21)% increased Ward during Effect\n--------\nRight click to drink. Can only hold charges while in belt. Refills as you kill monsters.\n",
+      "itemLevel": 77,
+      "quality": 20
+    }
+  },
+  "presets": {
+    "active": "filters.preset_exact",
+    "presets": [
+      {
+        "id": "filters.preset_exact",
+        "filters": {
+          "searchExact": {
+            "baseType": "Iron Flask",
+            "baseTypeTrade": "Iron Flask"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": null,
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": false
+          },
+          "searchRelaxed": {
+            "category": "Flask",
+            "disabled": true
+          },
+          "quality": {
+            "value": 20,
+            "disabled": true
+          },
+          "corrupted": {
+            "value": false,
+            "twice": false,
+            "exact": false
+          },
+          "rarity": {
+            "value": "nonunique",
+            "disabled": false
+          },
+          "mirrored": {
+            "disabled": true,
+            "hidden": true
+          },
+          "split": {
+            "disabled": true,
+            "hidden": true
+          },
+          "fractured": {
+            "value": false
+          },
+          "itemLevel": {
+            "value": 77,
+            "disabled": true
+          }
+        },
+        "stats": [
+          {
+            "tradeId": [
+              "enchant.stat_3287581721"
+            ],
+            "statRef": "Used when Charges reach full",
+            "text": "Used when Charges reach full",
+            "tag": "enchant",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "enchant",
+                    "tags": []
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Used when Charges reach full",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "Used when Charges reach full"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "enchant": [
+                              "enchant.stat_3287581721"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Used when Charges reach full"
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Used when Charges reach full",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "Used when Charges reach full"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "enchant": [
+                          "enchant.stat_3287581721"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Used when Charges reach full"
+                  }
+                }
+              }
+            ],
+            "disabled": true,
+            "hidden": "hide_harvest_and_instilling"
+          },
+          {
+            "tradeId": [
+              "implicit.stat_2451856207"
+            ],
+            "statRef": "Restores Ward on use",
+            "text": "Restores Ward on use",
+            "tag": "implicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "implicit",
+                    "tags": []
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Restores Ward on use",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "Restores Ward on use"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "implicit": [
+                              "implicit.stat_2451856207"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Restores Ward on use"
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Restores Ward on use",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "Restores Ward on use"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "implicit": [
+                          "implicit.stat_2451856207"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Restores Ward on use"
+                  }
+                }
+              }
+            ],
+            "disabled": false
+          },
+          {
+            "tradeId": [
+              "explicit.stat_388617051"
+            ],
+            "statRef": "#% increased Charges per use",
+            "text": "#% reduced Charges per use",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "prefix",
+                    "name": "Practitioner's",
+                    "tier": 3,
+                    "tags": []
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% increased Charges per use",
+                        "better": -1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Charges per use"
+                          },
+                          {
+                            "string": "#% reduced Charges per use",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_388617051"
+                            ],
+                            "fractured": [
+                              "fractured.stat_388617051"
+                            ],
+                            "enchant": [
+                              "enchant.stat_388617051"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% reduced Charges per use",
+                        "negate": true
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": -22,
+                        "min": -22,
+                        "max": -20
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% increased Charges per use",
+                    "better": -1,
+                    "matchers": [
+                      {
+                        "string": "#% increased Charges per use"
+                      },
+                      {
+                        "string": "#% reduced Charges per use",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_388617051"
+                        ],
+                        "fractured": [
+                          "fractured.stat_388617051"
+                        ],
+                        "enchant": [
+                          "enchant.stat_388617051"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% reduced Charges per use",
+                    "negate": true
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": -22,
+                    "min": -22,
+                    "max": -20
+                  }
+                },
+                "contributes": {
+                  "value": -22,
+                  "min": -22,
+                  "max": -20
+                }
+              }
+            ],
+            "roll": {
+              "value": 22,
+              "min": 21,
+              "default": {
+                "min": 21,
+                "max": 22
+              },
+              "bounds": {
+                "min": 20,
+                "max": 22
+              },
+              "dp": false,
+              "isNegated": true,
+              "tradeInvert": true,
+              "goodness": 1
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "explicit.stat_2891175306"
+            ],
+            "statRef": "#% increased Ward during Effect",
+            "text": "#% increased Ward during Effect",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "suffix",
+                    "name": "of Runegleaming",
+                    "tier": 4,
+                    "tags": [
+                      "Defences"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% increased Ward during Effect",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Ward during Effect"
+                          },
+                          {
+                            "string": "#% reduced Ward during Effect",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_2891175306"
+                            ],
+                            "fractured": [
+                              "fractured.stat_2891175306"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Ward during Effect"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 21,
+                        "min": 19,
+                        "max": 21
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% increased Ward during Effect",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% increased Ward during Effect"
+                      },
+                      {
+                        "string": "#% reduced Ward during Effect",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_2891175306"
+                        ],
+                        "fractured": [
+                          "fractured.stat_2891175306"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% increased Ward during Effect"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 21,
+                    "min": 19,
+                    "max": 21
+                  }
+                },
+                "contributes": {
+                  "value": 21,
+                  "min": 19,
+                  "max": 21
+                }
+              }
+            ],
+            "roll": {
+              "value": 21,
+              "min": 20,
+              "default": {
+                "min": 20,
+                "max": 21
+              },
+              "bounds": {
+                "min": 19,
+                "max": 21
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true
+          }
+        ]
+      }
+    ]
+  },
+  "tradeMode": "trade",
+  "tradeQuery": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "and",
+          "filters": [
+            {
+              "id": "enchant.stat_3287581721",
+              "value": {},
+              "disabled": true
+            },
+            {
+              "id": "implicit.stat_2451856207",
+              "value": {},
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_388617051",
+              "value": {
+                "max": -21
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2891175306",
+              "value": {
+                "min": 20
+              },
+              "disabled": true
+            }
+          ]
+        }
+      ],
+      "filters": {
+        "type_filters": {
+          "filters": {
+            "rarity": {
+              "option": "nonunique"
+            }
+          }
+        },
+        "misc_filters": {
+          "filters": {
+            "corrupted": {
+              "option": "false"
+            },
+            "fractured_item": {
+              "option": "false"
+            },
+            "split": {
+              "option": "false"
+            },
+            "mirrored": {
+              "option": "false"
+            }
+          }
+        }
+      },
+      "type": "Iron Flask"
+    },
+    "sort": {
+      "price": "asc"
+    }
+  }
+}

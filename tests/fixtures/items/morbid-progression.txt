@@ -1,0 +1,38 @@
+Item Class: Maps
+Rarity: Rare
+Morbid Progression
+Blighted Map (Tier 14)
+--------
+Map Area: Mineral Pools
+Atlas Drops: +52% (augmented)
+Item Rarity: +31% (augmented)
+Monster Pack Size: +38% (augmented)
+--------
+Item Level: 83
+--------
+Monster Level: 81
+--------
+Blight Monsters spawn 60% faster (enchant)
+Lanes of Blight Encounters have 25% chance for an additional Reward Chest (enchant)
+Encounter duration is 100 seconds shorter (enchant)
+--------
+{ Implicit Modifier }
+Area is infested with Fungal Growths
+Can be Anointed up to 3 times — Unscalable Value
+Natural inhabitants of this area have been removed — Unscalable Value
+--------
+{ Prefix Modifier "Freezing" (Tier: 1) — Damage, Physical, Elemental, Cold }
+Monsters deal 90(90-110)% extra Physical Damage as Cold
+{ Prefix Modifier "Hexwarded" (Tier: 1) — Caster, Curse }
+60% less effect of Curses on Monsters
+{ Prefix Modifier "Conflagrating" (Tier: 1) — Elemental, Fire, Ailment }
+All Monster Damage from Hits always Ignites — Unscalable Value
+(Ignite deals Fire Damage over time, based on the base Fire Damage of the Skill, for 4 seconds)
+{ Suffix Modifier "of Miring" (Tier: 1) — Attack }
+Monsters have 50% increased Accuracy Rating
+Players have -20% to amount of Suppressed Spell Damage Prevented
+(40% of Damage from Suppressed Hits and Ailments they inflict is prevented)
+--------
+Travel to a Map of this tier or lower by using this in a personal Map Device. Maps can only be used once. 
+--------
+Corrupted

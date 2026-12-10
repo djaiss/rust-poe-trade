@@ -1,0 +1,1846 @@
+{
+  "parsed": {
+    "ok": {
+      "rarity": "Unique",
+      "category": "Helmet",
+      "name": "Cowl of the Thermophile",
+      "baseType": "Ezomyte Burgonet",
+      "isUnidentified": false,
+      "newMods": [
+        {
+          "info": {
+            "type": "explicit",
+            "tags": []
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Can have # additional Enchantment Modifiers",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "Can have # additional Enchantment Modifiers"
+                  },
+                  {
+                    "string": "Can have a second Enchantment Modifier",
+                    "value": 1
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_1135194732"
+                    ],
+                    "implicit": [
+                      "implicit.stat_1135194732"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Can have a second Enchantment Modifier",
+                "value": 1
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 1,
+                "min": 1,
+                "max": 1
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": [
+              "Attribute"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "+# to all Attributes",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "# to all Attributes"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_1379411836"
+                    ],
+                    "implicit": [
+                      "implicit.stat_1379411836"
+                    ],
+                    "fractured": [
+                      "fractured.stat_1379411836"
+                    ],
+                    "crafted": [
+                      "crafted.stat_1379411836"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "# to all Attributes"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 21,
+                "min": 20,
+                "max": 30
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": [
+              "Defences",
+              "Armour"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% increased Armour",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% increased Armour"
+                  },
+                  {
+                    "string": "#% reduced Armour",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_1062208444"
+                    ],
+                    "implicit": [
+                      "implicit.stat_1062208444"
+                    ],
+                    "fractured": [
+                      "fractured.stat_1062208444"
+                    ],
+                    "crafted": [
+                      "crafted.stat_1062208444"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% increased Armour"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 71,
+                "min": 60,
+                "max": 80
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": [
+              "Elemental",
+              "Fire",
+              "Resistance"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Fire Resistance is #%",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "Fire Resistance is #%"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_763311546"
+                    ],
+                    "implicit": [
+                      "implicit.stat_763311546"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Fire Resistance is #%"
+              },
+              "roll": {
+                "unscalable": true,
+                "dp": false,
+                "value": 75,
+                "min": 75,
+                "max": 75
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": [
+              "Elemental",
+              "Cold",
+              "Resistance"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% increased Cold Resistance",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% increased Cold Resistance"
+                  },
+                  {
+                    "string": "#% reduced Cold Resistance",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_4252311791"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% reduced Cold Resistance",
+                "negate": true
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": -51,
+                "min": -55,
+                "max": -50
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": [
+              "Elemental",
+              "Lightning",
+              "Resistance"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% increased Lightning Resistance",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% increased Lightning Resistance"
+                  },
+                  {
+                    "string": "#% reduced Lightning Resistance",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_2249211872"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% reduced Lightning Resistance",
+                "negate": true
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": -51,
+                "min": -55,
+                "max": -50
+              }
+            }
+          ]
+        }
+      ],
+      "statsByType": [
+        {
+          "stat": {
+            "ref": "Can have # additional Enchantment Modifiers",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "Can have # additional Enchantment Modifiers"
+              },
+              {
+                "string": "Can have a second Enchantment Modifier",
+                "value": 1
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_1135194732"
+                ],
+                "implicit": [
+                  "implicit.stat_1135194732"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": []
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Can have # additional Enchantment Modifiers",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "Can have # additional Enchantment Modifiers"
+                        },
+                        {
+                          "string": "Can have a second Enchantment Modifier",
+                          "value": 1
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_1135194732"
+                          ],
+                          "implicit": [
+                            "implicit.stat_1135194732"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Can have a second Enchantment Modifier",
+                      "value": 1
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 1,
+                      "min": 1,
+                      "max": 1
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Can have # additional Enchantment Modifiers",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "Can have # additional Enchantment Modifiers"
+                    },
+                    {
+                      "string": "Can have a second Enchantment Modifier",
+                      "value": 1
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_1135194732"
+                      ],
+                      "implicit": [
+                        "implicit.stat_1135194732"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Can have a second Enchantment Modifier",
+                  "value": 1
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 1,
+                  "min": 1,
+                  "max": 1
+                }
+              },
+              "contributes": {
+                "value": 1,
+                "min": 1,
+                "max": 1
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "+# to all Attributes",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "# to all Attributes"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_1379411836"
+                ],
+                "implicit": [
+                  "implicit.stat_1379411836"
+                ],
+                "fractured": [
+                  "fractured.stat_1379411836"
+                ],
+                "crafted": [
+                  "crafted.stat_1379411836"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": [
+                    "Attribute"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "+# to all Attributes",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "# to all Attributes"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_1379411836"
+                          ],
+                          "implicit": [
+                            "implicit.stat_1379411836"
+                          ],
+                          "fractured": [
+                            "fractured.stat_1379411836"
+                          ],
+                          "crafted": [
+                            "crafted.stat_1379411836"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "# to all Attributes"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 21,
+                      "min": 20,
+                      "max": 30
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "+# to all Attributes",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "# to all Attributes"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_1379411836"
+                      ],
+                      "implicit": [
+                        "implicit.stat_1379411836"
+                      ],
+                      "fractured": [
+                        "fractured.stat_1379411836"
+                      ],
+                      "crafted": [
+                        "crafted.stat_1379411836"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "# to all Attributes"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 21,
+                  "min": 20,
+                  "max": 30
+                }
+              },
+              "contributes": {
+                "value": 21,
+                "min": 20,
+                "max": 30
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "#% increased Armour",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% increased Armour"
+              },
+              {
+                "string": "#% reduced Armour",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_1062208444"
+                ],
+                "implicit": [
+                  "implicit.stat_1062208444"
+                ],
+                "fractured": [
+                  "fractured.stat_1062208444"
+                ],
+                "crafted": [
+                  "crafted.stat_1062208444"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": [
+                    "Defences",
+                    "Armour"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% increased Armour",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Armour"
+                        },
+                        {
+                          "string": "#% reduced Armour",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_1062208444"
+                          ],
+                          "implicit": [
+                            "implicit.stat_1062208444"
+                          ],
+                          "fractured": [
+                            "fractured.stat_1062208444"
+                          ],
+                          "crafted": [
+                            "crafted.stat_1062208444"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased Armour"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 71,
+                      "min": 60,
+                      "max": 80
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% increased Armour",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% increased Armour"
+                    },
+                    {
+                      "string": "#% reduced Armour",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_1062208444"
+                      ],
+                      "implicit": [
+                        "implicit.stat_1062208444"
+                      ],
+                      "fractured": [
+                        "fractured.stat_1062208444"
+                      ],
+                      "crafted": [
+                        "crafted.stat_1062208444"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% increased Armour"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 71,
+                  "min": 60,
+                  "max": 80
+                }
+              },
+              "contributes": {
+                "value": 71,
+                "min": 60,
+                "max": 80
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Fire Resistance is #%",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "Fire Resistance is #%"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_763311546"
+                ],
+                "implicit": [
+                  "implicit.stat_763311546"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": [
+                    "Elemental",
+                    "Fire",
+                    "Resistance"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Fire Resistance is #%",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "Fire Resistance is #%"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_763311546"
+                          ],
+                          "implicit": [
+                            "implicit.stat_763311546"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Fire Resistance is #%"
+                    },
+                    "roll": {
+                      "unscalable": true,
+                      "dp": false,
+                      "value": 75,
+                      "min": 75,
+                      "max": 75
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Fire Resistance is #%",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "Fire Resistance is #%"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_763311546"
+                      ],
+                      "implicit": [
+                        "implicit.stat_763311546"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Fire Resistance is #%"
+                },
+                "roll": {
+                  "unscalable": true,
+                  "dp": false,
+                  "value": 75,
+                  "min": 75,
+                  "max": 75
+                }
+              },
+              "contributes": {
+                "value": 75,
+                "min": 75,
+                "max": 75
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "#% increased Cold Resistance",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% increased Cold Resistance"
+              },
+              {
+                "string": "#% reduced Cold Resistance",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_4252311791"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": [
+                    "Elemental",
+                    "Cold",
+                    "Resistance"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% increased Cold Resistance",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Cold Resistance"
+                        },
+                        {
+                          "string": "#% reduced Cold Resistance",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_4252311791"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% reduced Cold Resistance",
+                      "negate": true
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": -51,
+                      "min": -55,
+                      "max": -50
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% increased Cold Resistance",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% increased Cold Resistance"
+                    },
+                    {
+                      "string": "#% reduced Cold Resistance",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_4252311791"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% reduced Cold Resistance",
+                  "negate": true
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": -51,
+                  "min": -55,
+                  "max": -50
+                }
+              },
+              "contributes": {
+                "value": -51,
+                "min": -55,
+                "max": -50
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "#% increased Lightning Resistance",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% increased Lightning Resistance"
+              },
+              {
+                "string": "#% reduced Lightning Resistance",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_2249211872"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": [
+                    "Elemental",
+                    "Lightning",
+                    "Resistance"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% increased Lightning Resistance",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Lightning Resistance"
+                        },
+                        {
+                          "string": "#% reduced Lightning Resistance",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_2249211872"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% reduced Lightning Resistance",
+                      "negate": true
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": -51,
+                      "min": -55,
+                      "max": -50
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% increased Lightning Resistance",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% increased Lightning Resistance"
+                    },
+                    {
+                      "string": "#% reduced Lightning Resistance",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_2249211872"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% reduced Lightning Resistance",
+                  "negate": true
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": -51,
+                  "min": -55,
+                  "max": -50
+                }
+              },
+              "contributes": {
+                "value": -51,
+                "min": -55,
+                "max": -50
+              }
+            }
+          ]
+        }
+      ],
+      "unknownModifiers": [],
+      "influences": [],
+      "info": {
+        "name": "Cowl of the Thermophile",
+        "refName": "Cowl of the Thermophile",
+        "namespace": "UNIQUE",
+        "unique": {
+          "base": "Ezomyte Burgonet",
+          "disenchantValue": 7.15
+        },
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL1N1cHBvcnRlcjFoZWxtZXRCIiwidyI6MiwiaCI6Miwic2NhbGUiOjF9XQ/3a31f05cd3/Supporter1helmetB.png"
+      },
+      "infoVariants": [
+        {
+          "name": "Cowl of the Thermophile",
+          "refName": "Cowl of the Thermophile",
+          "namespace": "UNIQUE",
+          "unique": {
+            "base": "Ezomyte Burgonet",
+            "disenchantValue": 7.15
+          },
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL1N1cHBvcnRlcjFoZWxtZXRCIiwidyI6MiwiaCI6Miwic2NhbGUiOjF9XQ/3a31f05cd3/Supporter1helmetB.png"
+        }
+      ],
+      "rawText": "Item Class: Helmets\nRarity: Unique\nCowl of the Thermophile\nEzomyte Burgonet\n--------\nArmour: 597 (augmented)\n--------\nRequirements:\nLevel: 60\nStr: 138 (unmet)\n--------\nSockets: W \n--------\nItem Level: 81\n--------\n{ Unique Modifier }\nCan have a second Enchantment Modifier\n{ Unique Modifier — Attribute }\n+21(20-30) to all Attributes\n(Attributes are Strength, Dexterity, and Intelligence)\n{ Unique Modifier — Defences, Armour }\n71(60-80)% increased Armour\n{ Unique Modifier — Elemental, Fire, Resistance }\nFire Resistance is 75% — Unscalable Value\n{ Unique Modifier — Elemental, Cold, Resistance }\n51(55-50)% reduced Cold Resistance\n{ Unique Modifier — Elemental, Lightning, Resistance }\n51(55-50)% reduced Lightning Resistance\n--------\nThe villagers seared the blight with fire, but it only spread like dancing flames.\n\nThis item can be anointed by Cassia\n",
+      "itemLevel": 81,
+      "armourAR": 597,
+      "sockets": {
+        "white": 1
+      },
+      "uniqueBase": {
+        "name": "Ezomyte Burgonet",
+        "refName": "Ezomyte Burgonet",
+        "namespace": "ITEM",
+        "craftable": {
+          "category": "Helmet"
+        },
+        "armour": {
+          "ar": [
+            346,
+            381
+          ]
+        },
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL0hlbG1ldFN0cjkiLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MX1d/b814dc309a/HelmetStr9.png",
+        "w": 2,
+        "h": 2
+      },
+      "dustEquivalent": 15193,
+      "basePercentile": 9
+    }
+  },
+  "presets": {
+    "active": "filters.preset_pseudo",
+    "presets": [
+      {
+        "id": "filters.preset_pseudo",
+        "filters": {
+          "searchExact": {
+            "name": "Cowl of the Thermophile",
+            "nameTrade": "Cowl of the Thermophile",
+            "baseTypeTrade": "Ezomyte Burgonet"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": null,
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": false
+          },
+          "corrupted": {
+            "value": false,
+            "twice": false,
+            "exact": false
+          },
+          "foulborn": {
+            "value": false
+          },
+          "vestigial": {
+            "value": false
+          }
+        },
+        "stats": [
+          {
+            "tradeId": [
+              "item.armour"
+            ],
+            "statRef": "Armour: #",
+            "text": "Armour: #",
+            "tag": "property",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": [
+                      "Defences",
+                      "Armour"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% increased Armour",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Armour"
+                          },
+                          {
+                            "string": "#% reduced Armour",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_1062208444"
+                            ],
+                            "implicit": [
+                              "implicit.stat_1062208444"
+                            ],
+                            "fractured": [
+                              "fractured.stat_1062208444"
+                            ],
+                            "crafted": [
+                              "crafted.stat_1062208444"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Armour"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 71,
+                        "min": 60,
+                        "max": 80
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% increased Armour",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% increased Armour"
+                      },
+                      {
+                        "string": "#% reduced Armour",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_1062208444"
+                        ],
+                        "implicit": [
+                          "implicit.stat_1062208444"
+                        ],
+                        "fractured": [
+                          "fractured.stat_1062208444"
+                        ],
+                        "crafted": [
+                          "crafted.stat_1062208444"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% increased Armour"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 71,
+                    "min": 60,
+                    "max": 80
+                  }
+                }
+              }
+            ],
+            "roll": {
+              "value": 716,
+              "min": 700,
+              "default": {
+                "min": 700,
+                "max": 733
+              },
+              "bounds": {
+                "min": 664,
+                "max": 823
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.3282904689863838
+            },
+            "disabled": false
+          },
+          {
+            "tradeId": [
+              "item.base_percentile"
+            ],
+            "statRef": "Base Percentile: #%",
+            "text": "Base Percentile: #%",
+            "tag": "property",
+            "sources": [],
+            "roll": {
+              "value": 9,
+              "min": 0,
+              "default": {
+                "min": 0,
+                "max": 19
+              },
+              "bounds": {
+                "min": 0,
+                "max": 100
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.09
+            },
+            "disabled": true,
+            "hidden": "hide_redundant"
+          },
+          {
+            "tradeId": [
+              "explicit.stat_1135194732"
+            ],
+            "statRef": "Can have # additional Enchantment Modifiers",
+            "text": "Can have a second Enchantment Modifier",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": []
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Can have # additional Enchantment Modifiers",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "Can have # additional Enchantment Modifiers"
+                          },
+                          {
+                            "string": "Can have a second Enchantment Modifier",
+                            "value": 1
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_1135194732"
+                            ],
+                            "implicit": [
+                              "implicit.stat_1135194732"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Can have a second Enchantment Modifier",
+                        "value": 1
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 1,
+                        "min": 1,
+                        "max": 1
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Can have # additional Enchantment Modifiers",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "Can have # additional Enchantment Modifiers"
+                      },
+                      {
+                        "string": "Can have a second Enchantment Modifier",
+                        "value": 1
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_1135194732"
+                        ],
+                        "implicit": [
+                          "implicit.stat_1135194732"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Can have a second Enchantment Modifier",
+                    "value": 1
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 1,
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                "contributes": {
+                  "value": 1,
+                  "min": 1,
+                  "max": 1
+                }
+              }
+            ],
+            "roll": {
+              "value": 1,
+              "default": {
+                "min": 1,
+                "max": 2
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true,
+            "hidden": "filters.hide_const_roll"
+          },
+          {
+            "tradeId": [
+              "explicit.stat_1379411836"
+            ],
+            "statRef": "+# to all Attributes",
+            "text": "# to all Attributes",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": [
+                      "Attribute"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "+# to all Attributes",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "# to all Attributes"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_1379411836"
+                            ],
+                            "implicit": [
+                              "implicit.stat_1379411836"
+                            ],
+                            "fractured": [
+                              "fractured.stat_1379411836"
+                            ],
+                            "crafted": [
+                              "crafted.stat_1379411836"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "# to all Attributes"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 21,
+                        "min": 20,
+                        "max": 30
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "+# to all Attributes",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "# to all Attributes"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_1379411836"
+                        ],
+                        "implicit": [
+                          "implicit.stat_1379411836"
+                        ],
+                        "fractured": [
+                          "fractured.stat_1379411836"
+                        ],
+                        "crafted": [
+                          "crafted.stat_1379411836"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "# to all Attributes"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 21,
+                    "min": 20,
+                    "max": 30
+                  }
+                },
+                "contributes": {
+                  "value": 21,
+                  "min": 20,
+                  "max": 30
+                }
+              }
+            ],
+            "roll": {
+              "value": 21,
+              "min": 20,
+              "default": {
+                "min": 20,
+                "max": 22
+              },
+              "bounds": {
+                "min": 20,
+                "max": 30
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.1
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "explicit.stat_763311546"
+            ],
+            "statRef": "Fire Resistance is #%",
+            "text": "Fire Resistance is #%",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": [
+                      "Elemental",
+                      "Fire",
+                      "Resistance"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Fire Resistance is #%",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "Fire Resistance is #%"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_763311546"
+                            ],
+                            "implicit": [
+                              "implicit.stat_763311546"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Fire Resistance is #%"
+                      },
+                      "roll": {
+                        "unscalable": true,
+                        "dp": false,
+                        "value": 75,
+                        "min": 75,
+                        "max": 75
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Fire Resistance is #%",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "Fire Resistance is #%"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_763311546"
+                        ],
+                        "implicit": [
+                          "implicit.stat_763311546"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Fire Resistance is #%"
+                  },
+                  "roll": {
+                    "unscalable": true,
+                    "dp": false,
+                    "value": 75,
+                    "min": 75,
+                    "max": 75
+                  }
+                },
+                "contributes": {
+                  "value": 75,
+                  "min": 75,
+                  "max": 75
+                }
+              }
+            ],
+            "roll": {
+              "value": 75,
+              "default": {
+                "min": 75,
+                "max": 75
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true,
+            "hidden": "filters.hide_const_roll"
+          },
+          {
+            "tradeId": [
+              "explicit.stat_4252311791"
+            ],
+            "statRef": "#% increased Cold Resistance",
+            "text": "#% reduced Cold Resistance",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": [
+                      "Elemental",
+                      "Cold",
+                      "Resistance"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% increased Cold Resistance",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Cold Resistance"
+                          },
+                          {
+                            "string": "#% reduced Cold Resistance",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_4252311791"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% reduced Cold Resistance",
+                        "negate": true
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": -51,
+                        "min": -55,
+                        "max": -50
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% increased Cold Resistance",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% increased Cold Resistance"
+                      },
+                      {
+                        "string": "#% reduced Cold Resistance",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_4252311791"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% reduced Cold Resistance",
+                    "negate": true
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": -51,
+                    "min": -55,
+                    "max": -50
+                  }
+                },
+                "contributes": {
+                  "value": -51,
+                  "min": -55,
+                  "max": -50
+                }
+              }
+            ],
+            "roll": {
+              "value": 51,
+              "max": 52,
+              "default": {
+                "min": 50,
+                "max": 52
+              },
+              "bounds": {
+                "min": 50,
+                "max": 55
+              },
+              "dp": false,
+              "isNegated": true,
+              "tradeInvert": true,
+              "goodness": 0.8
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "explicit.stat_2249211872"
+            ],
+            "statRef": "#% increased Lightning Resistance",
+            "text": "#% reduced Lightning Resistance",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": [
+                      "Elemental",
+                      "Lightning",
+                      "Resistance"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% increased Lightning Resistance",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Lightning Resistance"
+                          },
+                          {
+                            "string": "#% reduced Lightning Resistance",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_2249211872"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% reduced Lightning Resistance",
+                        "negate": true
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": -51,
+                        "min": -55,
+                        "max": -50
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% increased Lightning Resistance",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% increased Lightning Resistance"
+                      },
+                      {
+                        "string": "#% reduced Lightning Resistance",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_2249211872"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% reduced Lightning Resistance",
+                    "negate": true
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": -51,
+                    "min": -55,
+                    "max": -50
+                  }
+                },
+                "contributes": {
+                  "value": -51,
+                  "min": -55,
+                  "max": -50
+                }
+              }
+            ],
+            "roll": {
+              "value": 51,
+              "max": 52,
+              "default": {
+                "min": 50,
+                "max": 52
+              },
+              "bounds": {
+                "min": 50,
+                "max": 55
+              },
+              "dp": false,
+              "isNegated": true,
+              "tradeInvert": true,
+              "goodness": 0.8
+            },
+            "disabled": true
+          }
+        ]
+      }
+    ]
+  },
+  "tradeMode": "trade",
+  "tradeQuery": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "and",
+          "filters": [
+            {
+              "id": "explicit.stat_1135194732",
+              "value": {},
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1379411836",
+              "value": {
+                "min": 20
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_763311546",
+              "value": {},
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_4252311791",
+              "value": {
+                "min": -52
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2249211872",
+              "value": {
+                "min": -52
+              },
+              "disabled": true
+            }
+          ]
+        }
+      ],
+      "filters": {
+        "misc_filters": {
+          "filters": {
+            "corrupted": {
+              "option": "false"
+            },
+            "foulborn_item": {
+              "option": "false"
+            },
+            "vestigial": {
+              "option": "false"
+            }
+          }
+        },
+        "armour_filters": {
+          "filters": {
+            "ar": {
+              "min": 700
+            }
+          }
+        }
+      },
+      "name": "Cowl of the Thermophile",
+      "type": "Ezomyte Burgonet"
+    },
+    "sort": {
+      "price": "asc"
+    }
+  }
+}

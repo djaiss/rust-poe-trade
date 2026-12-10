@@ -1,0 +1,33 @@
+Item Class: Gloves
+Rarity: Rare
+Armageddon Palm
+Vaal Gauntlets
+--------
+Armour: 257 (augmented)
+--------
+Requirements:
+Level: 63
+Str: 100 (unmet)
+--------
+Sockets: W-W-W-W 
+--------
+Item Level: 75
+--------
+{ Searing Exarch Implicit Modifier (Lesser) — Damage, Minion }
+Minions deal 16(14-16)% increased Damage
+{ Eater of Worlds Implicit Modifier (Lesser) }
+7(6-7)% increased Blind Effect
+--------
+{ Prefix Modifier "Oyster's" (Tier: 2) — Life, Defences, Armour }
++23(20-32) to Armour
++20(18-23) to maximum Life
+{ Prefix Modifier "Burnished" (Tier: 3) — Damage, Physical, Attack }
+Adds 2(2-3) to 4(4-5) Physical Damage to Attacks
+{ Suffix Modifier "of the Tempest" (Tier: 4) — Elemental, Lightning, Resistance }
++35(30-35)% to Lightning Resistance
+{ Suffix Modifier "of the Penguin" (Tier: 6) — Elemental, Cold, Resistance }
++21(18-23)% to Cold Resistance
+{ Suffix Modifier "of the Drake" (Tier: 6) — Elemental, Fire, Resistance }
++22(18-23)% to Fire Resistance
+Searing Exarch Item
+Eater of Worlds Item

@@ -1,0 +1,1810 @@
+{
+  "parsed": {
+    "ok": {
+      "rarity": "Rare",
+      "category": "Wand",
+      "name": "Plague Needle",
+      "baseType": "Coiled Wand",
+      "isUnidentified": false,
+      "newMods": [
+        {
+          "info": {
+            "type": "implicit",
+            "tags": [
+              "Damage",
+              "Elemental",
+              "Lightning",
+              "Attack",
+              "Caster"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Adds # to # Lightning Damage to Spells and Attacks",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "Adds # to # Lightning Damage to Spells and Attacks"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_2885144362"
+                    ],
+                    "implicit": [
+                      "implicit.stat_2885144362"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Adds # to # Lightning Damage to Spells and Attacks"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 11.5,
+                "min": 11.5,
+                "max": 13
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "prefix",
+            "name": "Frosted",
+            "tier": 9,
+            "tags": [
+              "Damage",
+              "Elemental",
+              "Cold",
+              "Caster"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Adds # to # Cold Damage to Spells",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "Adds # to # Cold Damage to Spells"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "pseudo": [
+                      "pseudo.pseudo_adds_cold_damage_to_spells"
+                    ],
+                    "explicit": [
+                      "explicit.stat_2469416729"
+                    ],
+                    "implicit": [
+                      "implicit.stat_2469416729"
+                    ],
+                    "fractured": [
+                      "fractured.stat_2469416729"
+                    ],
+                    "crafted": [
+                      "crafted.stat_2469416729"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Adds # to # Cold Damage to Spells"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 2,
+                "min": 1.5,
+                "max": 2.5
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "prefix",
+            "name": "Professor's",
+            "tier": 5,
+            "tags": [
+              "Damage",
+              "Caster"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% increased Spell Damage",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% increased Spell Damage"
+                  },
+                  {
+                    "string": "#% reduced Spell Damage",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "pseudo": [
+                      "pseudo.pseudo_increased_spell_damage"
+                    ],
+                    "explicit": [
+                      "explicit.stat_2974417149"
+                    ],
+                    "implicit": [
+                      "implicit.stat_2974417149"
+                    ],
+                    "fractured": [
+                      "fractured.stat_2974417149"
+                    ],
+                    "enchant": [
+                      "enchant.stat_2974417149"
+                    ],
+                    "crafted": [
+                      "crafted.stat_2974417149"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% increased Spell Damage"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 42,
+                "min": 40,
+                "max": 54
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "prefix",
+            "name": "Cerulean",
+            "tier": 8,
+            "tags": [
+              "Mana"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "+# to maximum Mana",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "# to maximum Mana"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_1050105434"
+                    ],
+                    "implicit": [
+                      "implicit.stat_1050105434"
+                    ],
+                    "fractured": [
+                      "fractured.stat_1050105434"
+                    ],
+                    "crafted": [
+                      "crafted.stat_1050105434"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "# to maximum Mana"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 76,
+                "min": 70,
+                "max": 79
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "suffix",
+            "name": "of Expertise",
+            "tier": 5,
+            "tags": [
+              "Caster",
+              "Speed"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% increased Cast Speed",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% increased Cast Speed"
+                  },
+                  {
+                    "string": "#% reduced Cast Speed",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_2891184298"
+                    ],
+                    "implicit": [
+                      "implicit.stat_2891184298"
+                    ],
+                    "fractured": [
+                      "fractured.stat_2891184298"
+                    ],
+                    "enchant": [
+                      "enchant.stat_2891184298"
+                    ],
+                    "crafted": [
+                      "crafted.stat_2891184298"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% increased Cast Speed"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 14,
+                "min": 13,
+                "max": 16
+              }
+            }
+          ]
+        }
+      ],
+      "statsByType": [
+        {
+          "stat": {
+            "ref": "Adds # to # Lightning Damage to Spells and Attacks",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "Adds # to # Lightning Damage to Spells and Attacks"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_2885144362"
+                ],
+                "implicit": [
+                  "implicit.stat_2885144362"
+                ]
+              }
+            }
+          },
+          "type": "implicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "implicit",
+                  "tags": [
+                    "Damage",
+                    "Elemental",
+                    "Lightning",
+                    "Attack",
+                    "Caster"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Adds # to # Lightning Damage to Spells and Attacks",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "Adds # to # Lightning Damage to Spells and Attacks"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_2885144362"
+                          ],
+                          "implicit": [
+                            "implicit.stat_2885144362"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Adds # to # Lightning Damage to Spells and Attacks"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 11.5,
+                      "min": 11.5,
+                      "max": 13
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Adds # to # Lightning Damage to Spells and Attacks",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "Adds # to # Lightning Damage to Spells and Attacks"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_2885144362"
+                      ],
+                      "implicit": [
+                        "implicit.stat_2885144362"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Adds # to # Lightning Damage to Spells and Attacks"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 11.5,
+                  "min": 11.5,
+                  "max": 13
+                }
+              },
+              "contributes": {
+                "value": 11.5,
+                "min": 11.5,
+                "max": 13
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Adds # to # Cold Damage to Spells",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "Adds # to # Cold Damage to Spells"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "pseudo": [
+                  "pseudo.pseudo_adds_cold_damage_to_spells"
+                ],
+                "explicit": [
+                  "explicit.stat_2469416729"
+                ],
+                "implicit": [
+                  "implicit.stat_2469416729"
+                ],
+                "fractured": [
+                  "fractured.stat_2469416729"
+                ],
+                "crafted": [
+                  "crafted.stat_2469416729"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "prefix",
+                  "name": "Frosted",
+                  "tier": 9,
+                  "tags": [
+                    "Damage",
+                    "Elemental",
+                    "Cold",
+                    "Caster"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Adds # to # Cold Damage to Spells",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "Adds # to # Cold Damage to Spells"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "pseudo": [
+                            "pseudo.pseudo_adds_cold_damage_to_spells"
+                          ],
+                          "explicit": [
+                            "explicit.stat_2469416729"
+                          ],
+                          "implicit": [
+                            "implicit.stat_2469416729"
+                          ],
+                          "fractured": [
+                            "fractured.stat_2469416729"
+                          ],
+                          "crafted": [
+                            "crafted.stat_2469416729"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Adds # to # Cold Damage to Spells"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 2,
+                      "min": 1.5,
+                      "max": 2.5
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Adds # to # Cold Damage to Spells",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "Adds # to # Cold Damage to Spells"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "pseudo": [
+                        "pseudo.pseudo_adds_cold_damage_to_spells"
+                      ],
+                      "explicit": [
+                        "explicit.stat_2469416729"
+                      ],
+                      "implicit": [
+                        "implicit.stat_2469416729"
+                      ],
+                      "fractured": [
+                        "fractured.stat_2469416729"
+                      ],
+                      "crafted": [
+                        "crafted.stat_2469416729"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Adds # to # Cold Damage to Spells"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 2,
+                  "min": 1.5,
+                  "max": 2.5
+                }
+              },
+              "contributes": {
+                "value": 2,
+                "min": 1.5,
+                "max": 2.5
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "#% increased Spell Damage",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% increased Spell Damage"
+              },
+              {
+                "string": "#% reduced Spell Damage",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "pseudo": [
+                  "pseudo.pseudo_increased_spell_damage"
+                ],
+                "explicit": [
+                  "explicit.stat_2974417149"
+                ],
+                "implicit": [
+                  "implicit.stat_2974417149"
+                ],
+                "fractured": [
+                  "fractured.stat_2974417149"
+                ],
+                "enchant": [
+                  "enchant.stat_2974417149"
+                ],
+                "crafted": [
+                  "crafted.stat_2974417149"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "prefix",
+                  "name": "Professor's",
+                  "tier": 5,
+                  "tags": [
+                    "Damage",
+                    "Caster"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% increased Spell Damage",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Spell Damage"
+                        },
+                        {
+                          "string": "#% reduced Spell Damage",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "pseudo": [
+                            "pseudo.pseudo_increased_spell_damage"
+                          ],
+                          "explicit": [
+                            "explicit.stat_2974417149"
+                          ],
+                          "implicit": [
+                            "implicit.stat_2974417149"
+                          ],
+                          "fractured": [
+                            "fractured.stat_2974417149"
+                          ],
+                          "enchant": [
+                            "enchant.stat_2974417149"
+                          ],
+                          "crafted": [
+                            "crafted.stat_2974417149"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased Spell Damage"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 42,
+                      "min": 40,
+                      "max": 54
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% increased Spell Damage",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% increased Spell Damage"
+                    },
+                    {
+                      "string": "#% reduced Spell Damage",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "pseudo": [
+                        "pseudo.pseudo_increased_spell_damage"
+                      ],
+                      "explicit": [
+                        "explicit.stat_2974417149"
+                      ],
+                      "implicit": [
+                        "implicit.stat_2974417149"
+                      ],
+                      "fractured": [
+                        "fractured.stat_2974417149"
+                      ],
+                      "enchant": [
+                        "enchant.stat_2974417149"
+                      ],
+                      "crafted": [
+                        "crafted.stat_2974417149"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% increased Spell Damage"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 42,
+                  "min": 40,
+                  "max": 54
+                }
+              },
+              "contributes": {
+                "value": 42,
+                "min": 40,
+                "max": 54
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "+# to maximum Mana",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "# to maximum Mana"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_1050105434"
+                ],
+                "implicit": [
+                  "implicit.stat_1050105434"
+                ],
+                "fractured": [
+                  "fractured.stat_1050105434"
+                ],
+                "crafted": [
+                  "crafted.stat_1050105434"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "prefix",
+                  "name": "Cerulean",
+                  "tier": 8,
+                  "tags": [
+                    "Mana"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "+# to maximum Mana",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "# to maximum Mana"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_1050105434"
+                          ],
+                          "implicit": [
+                            "implicit.stat_1050105434"
+                          ],
+                          "fractured": [
+                            "fractured.stat_1050105434"
+                          ],
+                          "crafted": [
+                            "crafted.stat_1050105434"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "# to maximum Mana"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 76,
+                      "min": 70,
+                      "max": 79
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "+# to maximum Mana",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "# to maximum Mana"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_1050105434"
+                      ],
+                      "implicit": [
+                        "implicit.stat_1050105434"
+                      ],
+                      "fractured": [
+                        "fractured.stat_1050105434"
+                      ],
+                      "crafted": [
+                        "crafted.stat_1050105434"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "# to maximum Mana"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 76,
+                  "min": 70,
+                  "max": 79
+                }
+              },
+              "contributes": {
+                "value": 76,
+                "min": 70,
+                "max": 79
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "#% increased Cast Speed",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% increased Cast Speed"
+              },
+              {
+                "string": "#% reduced Cast Speed",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_2891184298"
+                ],
+                "implicit": [
+                  "implicit.stat_2891184298"
+                ],
+                "fractured": [
+                  "fractured.stat_2891184298"
+                ],
+                "enchant": [
+                  "enchant.stat_2891184298"
+                ],
+                "crafted": [
+                  "crafted.stat_2891184298"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "suffix",
+                  "name": "of Expertise",
+                  "tier": 5,
+                  "tags": [
+                    "Caster",
+                    "Speed"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% increased Cast Speed",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Cast Speed"
+                        },
+                        {
+                          "string": "#% reduced Cast Speed",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_2891184298"
+                          ],
+                          "implicit": [
+                            "implicit.stat_2891184298"
+                          ],
+                          "fractured": [
+                            "fractured.stat_2891184298"
+                          ],
+                          "enchant": [
+                            "enchant.stat_2891184298"
+                          ],
+                          "crafted": [
+                            "crafted.stat_2891184298"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased Cast Speed"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 14,
+                      "min": 13,
+                      "max": 16
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% increased Cast Speed",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% increased Cast Speed"
+                    },
+                    {
+                      "string": "#% reduced Cast Speed",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_2891184298"
+                      ],
+                      "implicit": [
+                        "implicit.stat_2891184298"
+                      ],
+                      "fractured": [
+                        "fractured.stat_2891184298"
+                      ],
+                      "enchant": [
+                        "enchant.stat_2891184298"
+                      ],
+                      "crafted": [
+                        "crafted.stat_2891184298"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% increased Cast Speed"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 14,
+                  "min": 13,
+                  "max": 16
+                }
+              },
+              "contributes": {
+                "value": 14,
+                "min": 13,
+                "max": 16
+              }
+            }
+          ]
+        }
+      ],
+      "unknownModifiers": [],
+      "influences": [],
+      "info": {
+        "name": "Coiled Wand",
+        "refName": "Coiled Wand",
+        "namespace": "ITEM",
+        "craftable": {
+          "category": "Wand"
+        },
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9XYW5kcy9XYW5kNSIsInciOjEsImgiOjMsInNjYWxlIjoxfV0/a28035d7c4/Wand5.png",
+        "h": 3
+      },
+      "infoVariants": [
+        {
+          "name": "Coiled Wand",
+          "refName": "Coiled Wand",
+          "namespace": "ITEM",
+          "craftable": {
+            "category": "Wand"
+          },
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9XYW5kcy9XYW5kNSIsInciOjEsImgiOjMsInNjYWxlIjoxfV0/a28035d7c4/Wand5.png",
+          "h": 3
+        }
+      ],
+      "rawText": "Item Class: Wands\nRarity: Rare\nPlague Needle\nCoiled Wand\n--------\nWand\nPhysical Damage: 18-55\nCritical Strike Chance: 8.00%\nAttacks per Second: 1.45\n--------\nRequirements:\nLevel: 49\nInt: 158\n--------\nSockets: W-B-W \n--------\nItem Level: 44\n--------\n{ Implicit Modifier — Damage, Elemental, Lightning, Attack, Caster }\nAdds 1(1-2) to 22(22-24) Lightning Damage to Spells and Attacks\n--------\n{ Prefix Modifier \"Frosted\" (Tier: 9) — Damage, Elemental, Cold, Caster }\nAdds 2(1-2) to 2(2-3) Cold Damage to Spells\n{ Prefix Modifier \"Professor's\" (Tier: 5) — Damage, Caster }\n42(40-54)% increased Spell Damage\n{ Prefix Modifier \"Cerulean\" (Tier: 8) — Mana }\n+76(70-79) to maximum Mana\n{ Suffix Modifier \"of Expertise\" (Tier: 5) — Caster, Speed }\n14(13-16)% increased Cast Speed\n",
+      "itemLevel": 44,
+      "weaponPHYSICAL": 36.5,
+      "weaponCRIT": 8,
+      "weaponAS": 1.45,
+      "sockets": {
+        "white": 2
+      }
+    }
+  },
+  "presets": {
+    "active": "filters.preset_pseudo",
+    "presets": [
+      {
+        "id": "filters.preset_pseudo",
+        "filters": {
+          "searchExact": {
+            "baseType": "Coiled Wand",
+            "baseTypeTrade": "Coiled Wand"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": null,
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": false
+          },
+          "searchRelaxed": {
+            "category": "Wand",
+            "disabled": false
+          },
+          "corrupted": {
+            "value": false,
+            "twice": false,
+            "exact": false
+          },
+          "rarity": {
+            "value": "nonunique",
+            "disabled": false
+          },
+          "mirrored": {
+            "disabled": true,
+            "hidden": true
+          },
+          "fractured": {
+            "value": false
+          },
+          "itemLevel": {
+            "value": 44,
+            "disabled": true
+          }
+        },
+        "stats": [
+          {
+            "tradeId": [
+              "item.physical_dps"
+            ],
+            "statRef": "Physical DPS: #",
+            "text": "Physical DPS: #",
+            "tag": "property",
+            "sources": [],
+            "roll": {
+              "value": 63,
+              "min": 63,
+              "default": {
+                "min": 63,
+                "max": 64
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "item.aps"
+            ],
+            "statRef": "Attacks per Second: #",
+            "text": "Attacks per Second: #",
+            "tag": "property",
+            "sources": [],
+            "roll": {
+              "value": 1.45,
+              "min": 1.45,
+              "default": {
+                "min": 1.45,
+                "max": 1.46
+              },
+              "dp": true,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "item.crit"
+            ],
+            "statRef": "Critical Strike Chance: #%",
+            "text": "Critical Strike Chance: #%",
+            "tag": "property",
+            "sources": [],
+            "roll": {
+              "value": 8,
+              "min": 8,
+              "default": {
+                "min": 8,
+                "max": 8
+              },
+              "dp": true,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "pseudo.pseudo_total_mana"
+            ],
+            "statRef": "+# total maximum Mana",
+            "text": "+# total maximum Mana ",
+            "tag": "pseudo",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "prefix",
+                    "name": "Cerulean",
+                    "tier": 8,
+                    "tags": [
+                      "Mana"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "+# to maximum Mana",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "# to maximum Mana"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_1050105434"
+                            ],
+                            "implicit": [
+                              "implicit.stat_1050105434"
+                            ],
+                            "fractured": [
+                              "fractured.stat_1050105434"
+                            ],
+                            "crafted": [
+                              "crafted.stat_1050105434"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "# to maximum Mana"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 76,
+                        "min": 70,
+                        "max": 79
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "+# to maximum Mana",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "# to maximum Mana"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_1050105434"
+                        ],
+                        "implicit": [
+                          "implicit.stat_1050105434"
+                        ],
+                        "fractured": [
+                          "fractured.stat_1050105434"
+                        ],
+                        "crafted": [
+                          "crafted.stat_1050105434"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "# to maximum Mana"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 76,
+                    "min": 70,
+                    "max": 79
+                  }
+                },
+                "contributes": {
+                  "value": 76,
+                  "min": 70,
+                  "max": 79
+                }
+              }
+            ],
+            "roll": {
+              "value": 76,
+              "min": 70,
+              "default": {
+                "min": 70,
+                "max": 79
+              },
+              "bounds": {
+                "min": 70,
+                "max": 79
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.6666666666666666
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "pseudo.pseudo_total_cast_speed"
+            ],
+            "statRef": "+#% total Cast Speed",
+            "text": "+#% total Cast Speed ",
+            "tag": "pseudo",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "suffix",
+                    "name": "of Expertise",
+                    "tier": 5,
+                    "tags": [
+                      "Caster",
+                      "Speed"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% increased Cast Speed",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Cast Speed"
+                          },
+                          {
+                            "string": "#% reduced Cast Speed",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_2891184298"
+                            ],
+                            "implicit": [
+                              "implicit.stat_2891184298"
+                            ],
+                            "fractured": [
+                              "fractured.stat_2891184298"
+                            ],
+                            "enchant": [
+                              "enchant.stat_2891184298"
+                            ],
+                            "crafted": [
+                              "crafted.stat_2891184298"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Cast Speed"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 14,
+                        "min": 13,
+                        "max": 16
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% increased Cast Speed",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% increased Cast Speed"
+                      },
+                      {
+                        "string": "#% reduced Cast Speed",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_2891184298"
+                        ],
+                        "implicit": [
+                          "implicit.stat_2891184298"
+                        ],
+                        "fractured": [
+                          "fractured.stat_2891184298"
+                        ],
+                        "enchant": [
+                          "enchant.stat_2891184298"
+                        ],
+                        "crafted": [
+                          "crafted.stat_2891184298"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% increased Cast Speed"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 14,
+                    "min": 13,
+                    "max": 16
+                  }
+                },
+                "contributes": {
+                  "value": 14,
+                  "min": 13,
+                  "max": 16
+                }
+              }
+            ],
+            "roll": {
+              "value": 14,
+              "min": 13,
+              "default": {
+                "min": 13,
+                "max": 16
+              },
+              "bounds": {
+                "min": 13,
+                "max": 16
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.3333333333333333
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "pseudo.pseudo_increased_spell_damage"
+            ],
+            "statRef": "#% increased Spell Damage",
+            "text": "#% increased Spell Damage",
+            "tag": "pseudo",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "prefix",
+                    "name": "Professor's",
+                    "tier": 5,
+                    "tags": [
+                      "Damage",
+                      "Caster"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% increased Spell Damage",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Spell Damage"
+                          },
+                          {
+                            "string": "#% reduced Spell Damage",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "pseudo": [
+                              "pseudo.pseudo_increased_spell_damage"
+                            ],
+                            "explicit": [
+                              "explicit.stat_2974417149"
+                            ],
+                            "implicit": [
+                              "implicit.stat_2974417149"
+                            ],
+                            "fractured": [
+                              "fractured.stat_2974417149"
+                            ],
+                            "enchant": [
+                              "enchant.stat_2974417149"
+                            ],
+                            "crafted": [
+                              "crafted.stat_2974417149"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Spell Damage"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 42,
+                        "min": 40,
+                        "max": 54
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% increased Spell Damage",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% increased Spell Damage"
+                      },
+                      {
+                        "string": "#% reduced Spell Damage",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "pseudo": [
+                          "pseudo.pseudo_increased_spell_damage"
+                        ],
+                        "explicit": [
+                          "explicit.stat_2974417149"
+                        ],
+                        "implicit": [
+                          "implicit.stat_2974417149"
+                        ],
+                        "fractured": [
+                          "fractured.stat_2974417149"
+                        ],
+                        "enchant": [
+                          "enchant.stat_2974417149"
+                        ],
+                        "crafted": [
+                          "crafted.stat_2974417149"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% increased Spell Damage"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 42,
+                    "min": 40,
+                    "max": 54
+                  }
+                },
+                "contributes": {
+                  "value": 42,
+                  "min": 40,
+                  "max": 54
+                }
+              }
+            ],
+            "roll": {
+              "value": 42,
+              "min": 40,
+              "default": {
+                "min": 40,
+                "max": 47
+              },
+              "bounds": {
+                "min": 40,
+                "max": 54
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.14285714285714285
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "implicit.stat_2885144362"
+            ],
+            "statRef": "Adds # to # Lightning Damage to Spells and Attacks",
+            "text": "Adds # to # Lightning Damage to Spells and Attacks",
+            "tag": "implicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "implicit",
+                    "tags": [
+                      "Damage",
+                      "Elemental",
+                      "Lightning",
+                      "Attack",
+                      "Caster"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Adds # to # Lightning Damage to Spells and Attacks",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "Adds # to # Lightning Damage to Spells and Attacks"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_2885144362"
+                            ],
+                            "implicit": [
+                              "implicit.stat_2885144362"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Adds # to # Lightning Damage to Spells and Attacks"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 11.5,
+                        "min": 11.5,
+                        "max": 13
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Adds # to # Lightning Damage to Spells and Attacks",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "Adds # to # Lightning Damage to Spells and Attacks"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_2885144362"
+                        ],
+                        "implicit": [
+                          "implicit.stat_2885144362"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Adds # to # Lightning Damage to Spells and Attacks"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 11.5,
+                    "min": 11.5,
+                    "max": 13
+                  }
+                },
+                "contributes": {
+                  "value": 11.5,
+                  "min": 11.5,
+                  "max": 13
+                }
+              }
+            ],
+            "roll": {
+              "value": 11,
+              "min": 11,
+              "default": {
+                "min": 11,
+                "max": 13
+              },
+              "bounds": {
+                "min": 11,
+                "max": 13
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "explicit.stat_2469416729"
+            ],
+            "statRef": "Adds # to # Cold Damage to Spells",
+            "text": "Adds # to # Cold Damage to Spells",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "prefix",
+                    "name": "Frosted",
+                    "tier": 9,
+                    "tags": [
+                      "Damage",
+                      "Elemental",
+                      "Cold",
+                      "Caster"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Adds # to # Cold Damage to Spells",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "Adds # to # Cold Damage to Spells"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "pseudo": [
+                              "pseudo.pseudo_adds_cold_damage_to_spells"
+                            ],
+                            "explicit": [
+                              "explicit.stat_2469416729"
+                            ],
+                            "implicit": [
+                              "implicit.stat_2469416729"
+                            ],
+                            "fractured": [
+                              "fractured.stat_2469416729"
+                            ],
+                            "crafted": [
+                              "crafted.stat_2469416729"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Adds # to # Cold Damage to Spells"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 2,
+                        "min": 1.5,
+                        "max": 2.5
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Adds # to # Cold Damage to Spells",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "Adds # to # Cold Damage to Spells"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "pseudo": [
+                          "pseudo.pseudo_adds_cold_damage_to_spells"
+                        ],
+                        "explicit": [
+                          "explicit.stat_2469416729"
+                        ],
+                        "implicit": [
+                          "implicit.stat_2469416729"
+                        ],
+                        "fractured": [
+                          "fractured.stat_2469416729"
+                        ],
+                        "crafted": [
+                          "crafted.stat_2469416729"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Adds # to # Cold Damage to Spells"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 2,
+                    "min": 1.5,
+                    "max": 2.5
+                  }
+                },
+                "contributes": {
+                  "value": 2,
+                  "min": 1.5,
+                  "max": 2.5
+                }
+              }
+            ],
+            "roll": {
+              "value": 2,
+              "min": 1,
+              "default": {
+                "min": 1,
+                "max": 3
+              },
+              "bounds": {
+                "min": 1,
+                "max": 3
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.5
+            },
+            "disabled": true
+          }
+        ]
+      }
+    ]
+  },
+  "tradeMode": "trade",
+  "tradeQuery": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "and",
+          "filters": [
+            {
+              "id": "pseudo.pseudo_total_mana",
+              "value": {
+                "min": 70
+              },
+              "disabled": true
+            },
+            {
+              "id": "pseudo.pseudo_total_cast_speed",
+              "value": {
+                "min": 13
+              },
+              "disabled": true
+            },
+            {
+              "id": "pseudo.pseudo_increased_spell_damage",
+              "value": {
+                "min": 40
+              },
+              "disabled": true
+            },
+            {
+              "id": "implicit.stat_2885144362",
+              "value": {
+                "min": 11
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2469416729",
+              "value": {
+                "min": 1
+              },
+              "disabled": true
+            }
+          ]
+        }
+      ],
+      "filters": {
+        "type_filters": {
+          "filters": {
+            "rarity": {
+              "option": "nonunique"
+            },
+            "category": {
+              "option": "weapon.wand"
+            }
+          }
+        },
+        "misc_filters": {
+          "filters": {
+            "corrupted": {
+              "option": "false"
+            },
+            "fractured_item": {
+              "option": "false"
+            },
+            "mirrored": {
+              "option": "false"
+            }
+          }
+        }
+      }
+    },
+    "sort": {
+      "price": "asc"
+    }
+  }
+}

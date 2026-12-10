@@ -1,0 +1,364 @@
+{
+  "parsed": {
+    "ok": {
+      "category": "Head Viscera",
+      "name": "Viscera",
+      "isUnidentified": false,
+      "newMods": [
+        {
+          "info": {
+            "type": "implicit",
+            "tags": []
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Raised Zombies deal #% increased Damage",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "Raised Zombies deal #% increased Damage"
+                  },
+                  {
+                    "string": "Raised Zombies deal #% reduced Damage",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "implicit": [
+                      "implicit.stat_2228518621"
+                    ],
+                    "enchant": [
+                      "enchant.stat_2228518621"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Raised Zombies deal #% increased Damage"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 42,
+                "min": 35,
+                "max": 50
+              }
+            }
+          ]
+        }
+      ],
+      "statsByType": [
+        {
+          "stat": {
+            "ref": "Raised Zombies deal #% increased Damage",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "Raised Zombies deal #% increased Damage"
+              },
+              {
+                "string": "Raised Zombies deal #% reduced Damage",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "implicit": [
+                  "implicit.stat_2228518621"
+                ],
+                "enchant": [
+                  "enchant.stat_2228518621"
+                ]
+              }
+            }
+          },
+          "type": "implicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "implicit",
+                  "tags": []
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Raised Zombies deal #% increased Damage",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "Raised Zombies deal #% increased Damage"
+                        },
+                        {
+                          "string": "Raised Zombies deal #% reduced Damage",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "implicit": [
+                            "implicit.stat_2228518621"
+                          ],
+                          "enchant": [
+                            "enchant.stat_2228518621"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Raised Zombies deal #% increased Damage"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 42,
+                      "min": 35,
+                      "max": 50
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Raised Zombies deal #% increased Damage",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "Raised Zombies deal #% increased Damage"
+                    },
+                    {
+                      "string": "Raised Zombies deal #% reduced Damage",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "implicit": [
+                        "implicit.stat_2228518621"
+                      ],
+                      "enchant": [
+                        "enchant.stat_2228518621"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Raised Zombies deal #% increased Damage"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 42,
+                  "min": 35,
+                  "max": 50
+                }
+              },
+              "contributes": {
+                "value": 42,
+                "min": 35,
+                "max": 50
+              }
+            }
+          ]
+        }
+      ],
+      "unknownModifiers": [],
+      "influences": [],
+      "info": {
+        "name": "Viscera",
+        "refName": "Viscera",
+        "namespace": "ITEM",
+        "icon": ""
+      },
+      "infoVariants": [
+        {
+          "name": "Viscera",
+          "refName": "Viscera",
+          "namespace": "ITEM",
+          "icon": ""
+        }
+      ],
+      "rawText": "Item Class: Viscera\nDessicated Head\n--------\nHead\n--------\nItem Level: 81\n--------\n{ Implicit Modifier }\nRaised Zombies deal 42(35-50)% increased Damage\n--------\nTake this to the Wickerman in a town or hideout to attach it.\n",
+      "itemLevel": 81
+    }
+  },
+  "presets": {
+    "active": "filters.preset_exact",
+    "presets": [
+      {
+        "id": "filters.preset_exact",
+        "filters": {
+          "searchExact": {
+            "category": "Head Viscera"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": "chaos_divine",
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": false
+          }
+        },
+        "stats": [
+          {
+            "tradeId": [
+              "implicit.stat_2228518621"
+            ],
+            "statRef": "Raised Zombies deal #% increased Damage",
+            "text": "Raised Zombies deal #% increased Damage",
+            "tag": "implicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "implicit",
+                    "tags": []
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Raised Zombies deal #% increased Damage",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "Raised Zombies deal #% increased Damage"
+                          },
+                          {
+                            "string": "Raised Zombies deal #% reduced Damage",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "implicit": [
+                              "implicit.stat_2228518621"
+                            ],
+                            "enchant": [
+                              "enchant.stat_2228518621"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Raised Zombies deal #% increased Damage"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 42,
+                        "min": 35,
+                        "max": 50
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Raised Zombies deal #% increased Damage",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "Raised Zombies deal #% increased Damage"
+                      },
+                      {
+                        "string": "Raised Zombies deal #% reduced Damage",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "implicit": [
+                          "implicit.stat_2228518621"
+                        ],
+                        "enchant": [
+                          "enchant.stat_2228518621"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Raised Zombies deal #% increased Damage"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 42,
+                    "min": 35,
+                    "max": 50
+                  }
+                },
+                "contributes": {
+                  "value": 42,
+                  "min": 35,
+                  "max": 50
+                }
+              }
+            ],
+            "roll": {
+              "value": 42,
+              "min": 42,
+              "default": {
+                "min": 42,
+                "max": 42
+              },
+              "bounds": {
+                "min": 35,
+                "max": 50
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.4666666666666667
+            },
+            "disabled": false
+          }
+        ]
+      }
+    ]
+  },
+  "tradeMode": "trade",
+  "tradeQuery": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "and",
+          "filters": [
+            {
+              "id": "implicit.stat_2228518621",
+              "value": {
+                "min": 42
+              },
+              "disabled": false
+            }
+          ]
+        }
+      ],
+      "filters": {
+        "trade_filters": {
+          "filters": {
+            "price": {
+              "option": "chaos_divine"
+            }
+          }
+        },
+        "type_filters": {
+          "filters": {
+            "category": {
+              "option": "viscera.head"
+            }
+          }
+        }
+      }
+    },
+    "sort": {
+      "price": "asc"
+    }
+  }
+}

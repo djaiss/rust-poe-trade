@@ -1,0 +1,12 @@
+Item Class: Viscera
+Mariner's Tricorne
+--------
+Head
+--------
+Item Level: 73
+--------
+{ Implicit Modifier }
+19(15-20)% chance to gain Phasing for 4 seconds on Kill
+(While you have Phasing, your movement is not blocked by Enemies)
+--------
+Take this to the Wickerman in a town or hideout to attach it.

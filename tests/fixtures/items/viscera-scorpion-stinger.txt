@@ -1,0 +1,11 @@
+Item Class: Viscera
+Scorpion Stinger
+--------
+Torso
+--------
+Item Level: 78
+--------
+{ Implicit Modifier }
+Poisons you inflict on non-Poisoned Enemies deal 84(75-100)% increased Damage
+--------
+Take this to the Wickerman in a town or hideout to attach it.

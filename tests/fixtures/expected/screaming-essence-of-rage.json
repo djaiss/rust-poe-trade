@@ -1,0 +1,84 @@
+{
+  "parsed": {
+    "ok": {
+      "category": "Currency",
+      "name": "Screaming Essence of Rage",
+      "isUnidentified": false,
+      "newMods": [],
+      "statsByType": [],
+      "unknownModifiers": [],
+      "influences": [],
+      "info": {
+        "name": "Screaming Essence of Rage",
+        "refName": "Screaming Essence of Rage",
+        "namespace": "ITEM",
+        "tradeTag": "screaming-essence-of-rage",
+        "exchangeable": true,
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXNzZW5jZS9SYWdlNSIsInNjYWxlIjoxfV0/e59a378e12/Rage5.png"
+      },
+      "infoVariants": [
+        {
+          "name": "Screaming Essence of Rage",
+          "refName": "Screaming Essence of Rage",
+          "namespace": "ITEM",
+          "tradeTag": "screaming-essence-of-rage",
+          "exchangeable": true,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXNzZW5jZS9SYWdlNSIsInNjYWxlIjoxfV0/e59a378e12/Rage5.png"
+        }
+      ],
+      "rawText": "Item Class: Stackable Currency\nRarity: Currency\nScreaming Essence of Rage\n--------\nStack Size: 1/10\n--------\nUpgrades a normal item to rare or reforges a rare item, guaranteeing one property\n\nOne Handed Weapon: Damage Penetrates 6% Fire Resistance\nTwo Handed Weapon: Damage Penetrates (11-12)% Fire Resistance\n\nOther Item: (33-37) to Strength\n--------\nRight click this item then left click a normal or rare item to apply it.\n",
+      "stackSize": {
+        "value": 1,
+        "max": 10
+      }
+    }
+  },
+  "presets": {
+    "active": "filters.preset_exact",
+    "presets": [
+      {
+        "id": "filters.preset_exact",
+        "filters": {
+          "searchExact": {
+            "baseType": "Screaming Essence of Rage",
+            "baseTypeTrade": "Screaming Essence of Rage"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": "chaos_divine",
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": true
+          },
+          "stackSize": {
+            "value": 1,
+            "disabled": true
+          }
+        },
+        "stats": []
+      }
+    ]
+  },
+  "tradeMode": "bulk",
+  "tradeQuery": {
+    "engine": "new",
+    "query": {
+      "have": [
+        "divine",
+        "chaos"
+      ],
+      "want": [
+        "screaming-essence-of-rage"
+      ],
+      "status": {
+        "option": "online"
+      }
+    },
+    "sort": {
+      "have": "asc"
+    }
+  }
+}

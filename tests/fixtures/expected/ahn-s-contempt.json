@@ -1,0 +1,2061 @@
+{
+  "parsed": {
+    "ok": {
+      "rarity": "Unique",
+      "category": "Helmet",
+      "name": "Ahn's Contempt",
+      "baseType": "Praetor Crown",
+      "isUnidentified": false,
+      "newMods": [
+        {
+          "info": {
+            "type": "explicit",
+            "tags": [
+              "Critical"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "You take #% reduced Extra Damage from Critical Strikes while you have no Power Charges",
+                "better": -1,
+                "matchers": [
+                  {
+                    "string": "You take #% increased Extra Damage from Critical Strikes while you have no Power Charges"
+                  },
+                  {
+                    "string": "You take #% reduced Extra Damage from Critical Strikes while you have no Power Charges",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_3544527742"
+                    ]
+                  },
+                  "inverted": true
+                }
+              },
+              "translation": {
+                "string": "You take #% reduced Extra Damage from Critical Strikes while you have no Power Charges",
+                "negate": true
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": -50,
+                "min": -50,
+                "max": -50
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": [
+              "Damage",
+              "Physical",
+              "Chaos"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Gain #% of Physical Damage as Extra Chaos Damage while at maximum Power Charges",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "Gain #% of Physical Damage as Extra Chaos Damage while at maximum Power Charges"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_3492297134"
+                    ],
+                    "implicit": [
+                      "implicit.stat_3492297134"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Gain #% of Physical Damage as Extra Chaos Damage while at maximum Power Charges"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 8,
+                "min": 8,
+                "max": 12
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": [
+              "Defences",
+              "Armour",
+              "Energy Shield"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% increased Armour and Energy Shield",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% increased Armour and Energy Shield"
+                  },
+                  {
+                    "string": "#% reduced Armour and Energy Shield",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_3321629045"
+                    ],
+                    "fractured": [
+                      "fractured.stat_3321629045"
+                    ],
+                    "crafted": [
+                      "crafted.stat_3321629045"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% increased Armour and Energy Shield"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 138,
+                "min": 60,
+                "max": 140
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": [
+              "Life"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "+# to maximum Life",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "# to maximum Life"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_3299347043"
+                    ],
+                    "implicit": [
+                      "implicit.stat_3299347043"
+                    ],
+                    "fractured": [
+                      "fractured.stat_3299347043"
+                    ],
+                    "crafted": [
+                      "crafted.stat_3299347043"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "# to maximum Life"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 69,
+                "min": 60,
+                "max": 70
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": [
+              "Attribute"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "+# to all Attributes",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "# to all Attributes"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_1379411836"
+                    ],
+                    "implicit": [
+                      "implicit.stat_1379411836"
+                    ],
+                    "fractured": [
+                      "fractured.stat_1379411836"
+                    ],
+                    "crafted": [
+                      "crafted.stat_1379411836"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "# to all Attributes"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 15,
+                "min": 15,
+                "max": 20
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": []
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "+# to Maximum Power Charges",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "# to Maximum Power Charges"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_227523295"
+                    ],
+                    "implicit": [
+                      "implicit.stat_227523295"
+                    ],
+                    "fractured": [
+                      "fractured.stat_227523295"
+                    ],
+                    "enchant": [
+                      "enchant.stat_227523295"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "# to Maximum Power Charges"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": -1,
+                "min": -1,
+                "max": -1
+              }
+            }
+          ]
+        }
+      ],
+      "statsByType": [
+        {
+          "stat": {
+            "ref": "You take #% reduced Extra Damage from Critical Strikes while you have no Power Charges",
+            "better": -1,
+            "matchers": [
+              {
+                "string": "You take #% increased Extra Damage from Critical Strikes while you have no Power Charges"
+              },
+              {
+                "string": "You take #% reduced Extra Damage from Critical Strikes while you have no Power Charges",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_3544527742"
+                ]
+              },
+              "inverted": true
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": [
+                    "Critical"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "You take #% reduced Extra Damage from Critical Strikes while you have no Power Charges",
+                      "better": -1,
+                      "matchers": [
+                        {
+                          "string": "You take #% increased Extra Damage from Critical Strikes while you have no Power Charges"
+                        },
+                        {
+                          "string": "You take #% reduced Extra Damage from Critical Strikes while you have no Power Charges",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_3544527742"
+                          ]
+                        },
+                        "inverted": true
+                      }
+                    },
+                    "translation": {
+                      "string": "You take #% reduced Extra Damage from Critical Strikes while you have no Power Charges",
+                      "negate": true
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": -50,
+                      "min": -50,
+                      "max": -50
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "You take #% reduced Extra Damage from Critical Strikes while you have no Power Charges",
+                  "better": -1,
+                  "matchers": [
+                    {
+                      "string": "You take #% increased Extra Damage from Critical Strikes while you have no Power Charges"
+                    },
+                    {
+                      "string": "You take #% reduced Extra Damage from Critical Strikes while you have no Power Charges",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_3544527742"
+                      ]
+                    },
+                    "inverted": true
+                  }
+                },
+                "translation": {
+                  "string": "You take #% reduced Extra Damage from Critical Strikes while you have no Power Charges",
+                  "negate": true
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": -50,
+                  "min": -50,
+                  "max": -50
+                }
+              },
+              "contributes": {
+                "value": -50,
+                "min": -50,
+                "max": -50
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Gain #% of Physical Damage as Extra Chaos Damage while at maximum Power Charges",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "Gain #% of Physical Damage as Extra Chaos Damage while at maximum Power Charges"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_3492297134"
+                ],
+                "implicit": [
+                  "implicit.stat_3492297134"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": [
+                    "Damage",
+                    "Physical",
+                    "Chaos"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Gain #% of Physical Damage as Extra Chaos Damage while at maximum Power Charges",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "Gain #% of Physical Damage as Extra Chaos Damage while at maximum Power Charges"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_3492297134"
+                          ],
+                          "implicit": [
+                            "implicit.stat_3492297134"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Gain #% of Physical Damage as Extra Chaos Damage while at maximum Power Charges"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 8,
+                      "min": 8,
+                      "max": 12
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Gain #% of Physical Damage as Extra Chaos Damage while at maximum Power Charges",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "Gain #% of Physical Damage as Extra Chaos Damage while at maximum Power Charges"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_3492297134"
+                      ],
+                      "implicit": [
+                        "implicit.stat_3492297134"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Gain #% of Physical Damage as Extra Chaos Damage while at maximum Power Charges"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 8,
+                  "min": 8,
+                  "max": 12
+                }
+              },
+              "contributes": {
+                "value": 8,
+                "min": 8,
+                "max": 12
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "#% increased Armour and Energy Shield",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% increased Armour and Energy Shield"
+              },
+              {
+                "string": "#% reduced Armour and Energy Shield",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_3321629045"
+                ],
+                "fractured": [
+                  "fractured.stat_3321629045"
+                ],
+                "crafted": [
+                  "crafted.stat_3321629045"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": [
+                    "Defences",
+                    "Armour",
+                    "Energy Shield"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% increased Armour and Energy Shield",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Armour and Energy Shield"
+                        },
+                        {
+                          "string": "#% reduced Armour and Energy Shield",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_3321629045"
+                          ],
+                          "fractured": [
+                            "fractured.stat_3321629045"
+                          ],
+                          "crafted": [
+                            "crafted.stat_3321629045"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased Armour and Energy Shield"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 138,
+                      "min": 60,
+                      "max": 140
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% increased Armour and Energy Shield",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% increased Armour and Energy Shield"
+                    },
+                    {
+                      "string": "#% reduced Armour and Energy Shield",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_3321629045"
+                      ],
+                      "fractured": [
+                        "fractured.stat_3321629045"
+                      ],
+                      "crafted": [
+                        "crafted.stat_3321629045"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% increased Armour and Energy Shield"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 138,
+                  "min": 60,
+                  "max": 140
+                }
+              },
+              "contributes": {
+                "value": 138,
+                "min": 60,
+                "max": 140
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "+# to maximum Life",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "# to maximum Life"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_3299347043"
+                ],
+                "implicit": [
+                  "implicit.stat_3299347043"
+                ],
+                "fractured": [
+                  "fractured.stat_3299347043"
+                ],
+                "crafted": [
+                  "crafted.stat_3299347043"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": [
+                    "Life"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "+# to maximum Life",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "# to maximum Life"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_3299347043"
+                          ],
+                          "implicit": [
+                            "implicit.stat_3299347043"
+                          ],
+                          "fractured": [
+                            "fractured.stat_3299347043"
+                          ],
+                          "crafted": [
+                            "crafted.stat_3299347043"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "# to maximum Life"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 69,
+                      "min": 60,
+                      "max": 70
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "+# to maximum Life",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "# to maximum Life"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_3299347043"
+                      ],
+                      "implicit": [
+                        "implicit.stat_3299347043"
+                      ],
+                      "fractured": [
+                        "fractured.stat_3299347043"
+                      ],
+                      "crafted": [
+                        "crafted.stat_3299347043"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "# to maximum Life"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 69,
+                  "min": 60,
+                  "max": 70
+                }
+              },
+              "contributes": {
+                "value": 69,
+                "min": 60,
+                "max": 70
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "+# to all Attributes",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "# to all Attributes"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_1379411836"
+                ],
+                "implicit": [
+                  "implicit.stat_1379411836"
+                ],
+                "fractured": [
+                  "fractured.stat_1379411836"
+                ],
+                "crafted": [
+                  "crafted.stat_1379411836"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": [
+                    "Attribute"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "+# to all Attributes",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "# to all Attributes"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_1379411836"
+                          ],
+                          "implicit": [
+                            "implicit.stat_1379411836"
+                          ],
+                          "fractured": [
+                            "fractured.stat_1379411836"
+                          ],
+                          "crafted": [
+                            "crafted.stat_1379411836"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "# to all Attributes"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 15,
+                      "min": 15,
+                      "max": 20
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "+# to all Attributes",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "# to all Attributes"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_1379411836"
+                      ],
+                      "implicit": [
+                        "implicit.stat_1379411836"
+                      ],
+                      "fractured": [
+                        "fractured.stat_1379411836"
+                      ],
+                      "crafted": [
+                        "crafted.stat_1379411836"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "# to all Attributes"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 15,
+                  "min": 15,
+                  "max": 20
+                }
+              },
+              "contributes": {
+                "value": 15,
+                "min": 15,
+                "max": 20
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "+# to Maximum Power Charges",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "# to Maximum Power Charges"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_227523295"
+                ],
+                "implicit": [
+                  "implicit.stat_227523295"
+                ],
+                "fractured": [
+                  "fractured.stat_227523295"
+                ],
+                "enchant": [
+                  "enchant.stat_227523295"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": []
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "+# to Maximum Power Charges",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "# to Maximum Power Charges"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_227523295"
+                          ],
+                          "implicit": [
+                            "implicit.stat_227523295"
+                          ],
+                          "fractured": [
+                            "fractured.stat_227523295"
+                          ],
+                          "enchant": [
+                            "enchant.stat_227523295"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "# to Maximum Power Charges"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": -1,
+                      "min": -1,
+                      "max": -1
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "+# to Maximum Power Charges",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "# to Maximum Power Charges"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_227523295"
+                      ],
+                      "implicit": [
+                        "implicit.stat_227523295"
+                      ],
+                      "fractured": [
+                        "fractured.stat_227523295"
+                      ],
+                      "enchant": [
+                        "enchant.stat_227523295"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "# to Maximum Power Charges"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": -1,
+                  "min": -1,
+                  "max": -1
+                }
+              },
+              "contributes": {
+                "value": -1,
+                "min": -1,
+                "max": -1
+              }
+            }
+          ]
+        }
+      ],
+      "unknownModifiers": [],
+      "influences": [],
+      "info": {
+        "name": "Ahn's Contempt",
+        "refName": "Ahn's Contempt",
+        "namespace": "UNIQUE",
+        "unique": {
+          "base": "Praetor Crown",
+          "disenchantValue": 9.06
+        },
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL0FobnNDb250ZW1wdCIsInciOjIsImgiOjIsInNjYWxlIjoxfV0/a946d28e48/AhnsContempt.png"
+      },
+      "infoVariants": [
+        {
+          "name": "Ahn's Contempt",
+          "refName": "Ahn's Contempt",
+          "namespace": "UNIQUE",
+          "unique": {
+            "base": "Praetor Crown",
+            "disenchantValue": 9.06
+          },
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL0FobnNDb250ZW1wdCIsInciOjIsImgiOjIsInNjYWxlIjoxfV0/a946d28e48/AhnsContempt.png"
+        }
+      ],
+      "rawText": "Item Class: Helmets\nRarity: Unique\nAhn's Contempt\nPraetor Crown\n--------\nArmour: 414 (augmented)\nEnergy Shield: 131 (augmented)\n--------\nRequirements:\nLevel: 68\nStr: 62\nInt: 91\n--------\nSockets: W-W-B-W \n--------\nItem Level: 76\n--------\n{ Unique Modifier — Critical }\nYou take 50% reduced Extra Damage from Critical Strikes while you have no Power Charges\n{ Unique Modifier — Damage, Physical, Chaos }\nGain 8(8-12)% of Physical Damage as Extra Chaos Damage while at maximum Power Charges\n{ Unique Modifier — Defences, Armour, Energy Shield }\n138(60-140)% increased Armour and Energy Shield\n{ Unique Modifier — Life }\n+69(60-70) to maximum Life\n{ Unique Modifier — Attribute }\n+15(15-20) to all Attributes\n(Attributes are Strength, Dexterity, and Intelligence)\n{ Unique Modifier }\n-1 to Maximum Power Charges\n--------\n\"To touch it is to be overwhelmed with the need to carve your name into history.\nA face no one remembers, yet once you have seen it, you will never forget.\"\n- Icius Perandus, Antiquities Collection, Item 48\n",
+      "itemLevel": 76,
+      "armourAR": 414,
+      "armourES": 131,
+      "sockets": {
+        "white": 3
+      },
+      "uniqueBase": {
+        "name": "Praetor Crown",
+        "refName": "Praetor Crown",
+        "namespace": "ITEM",
+        "craftable": {
+          "category": "Helmet"
+        },
+        "armour": {
+          "ar": [
+            161,
+            185
+          ],
+          "es": [
+            51,
+            58
+          ]
+        },
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL0hlbG1ldFN0ckludDEwIiwidyI6MiwiaCI6Miwic2NhbGUiOjF9XQ/6eed6bbe8e/HelmetStrInt10.png",
+        "w": 2,
+        "h": 2
+      },
+      "dustEquivalent": 13590,
+      "basePercentile": 54
+    }
+  },
+  "presets": {
+    "active": "filters.preset_pseudo",
+    "presets": [
+      {
+        "id": "filters.preset_pseudo",
+        "filters": {
+          "searchExact": {
+            "name": "Ahn's Contempt",
+            "nameTrade": "Ahn's Contempt",
+            "baseTypeTrade": "Praetor Crown"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": null,
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": false
+          },
+          "corrupted": {
+            "value": false,
+            "twice": false,
+            "exact": false
+          },
+          "foulborn": {
+            "value": false
+          },
+          "vestigial": {
+            "value": false
+          }
+        },
+        "stats": [
+          {
+            "tradeId": [
+              "item.armour"
+            ],
+            "statRef": "Armour: #",
+            "text": "Armour: #",
+            "tag": "property",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": [
+                      "Defences",
+                      "Armour",
+                      "Energy Shield"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% increased Armour and Energy Shield",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Armour and Energy Shield"
+                          },
+                          {
+                            "string": "#% reduced Armour and Energy Shield",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_3321629045"
+                            ],
+                            "fractured": [
+                              "fractured.stat_3321629045"
+                            ],
+                            "crafted": [
+                              "crafted.stat_3321629045"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Armour and Energy Shield"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 138,
+                        "min": 60,
+                        "max": 140
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% increased Armour and Energy Shield",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% increased Armour and Energy Shield"
+                      },
+                      {
+                        "string": "#% reduced Armour and Energy Shield",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_3321629045"
+                        ],
+                        "fractured": [
+                          "fractured.stat_3321629045"
+                        ],
+                        "crafted": [
+                          "crafted.stat_3321629045"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% increased Armour and Energy Shield"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 138,
+                    "min": 60,
+                    "max": 140
+                  }
+                }
+              }
+            ],
+            "roll": {
+              "value": 496,
+              "min": 474,
+              "default": {
+                "min": 474,
+                "max": 520
+              },
+              "bounds": {
+                "min": 309,
+                "max": 533
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.8390557939914168
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "item.energy_shield"
+            ],
+            "statRef": "Energy Shield: #",
+            "text": "Energy Shield: #",
+            "tag": "property",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": [
+                      "Defences",
+                      "Armour",
+                      "Energy Shield"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% increased Armour and Energy Shield",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Armour and Energy Shield"
+                          },
+                          {
+                            "string": "#% reduced Armour and Energy Shield",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_3321629045"
+                            ],
+                            "fractured": [
+                              "fractured.stat_3321629045"
+                            ],
+                            "crafted": [
+                              "crafted.stat_3321629045"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Armour and Energy Shield"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 138,
+                        "min": 60,
+                        "max": 140
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% increased Armour and Energy Shield",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% increased Armour and Energy Shield"
+                      },
+                      {
+                        "string": "#% reduced Armour and Energy Shield",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_3321629045"
+                        ],
+                        "fractured": [
+                          "fractured.stat_3321629045"
+                        ],
+                        "crafted": [
+                          "crafted.stat_3321629045"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% increased Armour and Energy Shield"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 138,
+                    "min": 60,
+                    "max": 140
+                  }
+                }
+              }
+            ],
+            "roll": {
+              "value": 157,
+              "min": 150,
+              "default": {
+                "min": 150,
+                "max": 165
+              },
+              "bounds": {
+                "min": 97,
+                "max": 168
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.8576388888888888
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "item.base_percentile"
+            ],
+            "statRef": "Base Percentile: #%",
+            "text": "Base Percentile: #%",
+            "tag": "property",
+            "sources": [],
+            "roll": {
+              "value": 54,
+              "min": 44,
+              "default": {
+                "min": 44,
+                "max": 64
+              },
+              "bounds": {
+                "min": 0,
+                "max": 100
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.54
+            },
+            "disabled": true,
+            "hidden": "hide_redundant"
+          },
+          {
+            "tradeId": [
+              "pseudo.pseudo_total_life"
+            ],
+            "statRef": "+# total maximum Life",
+            "text": "+# total maximum Life ",
+            "tag": "pseudo",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": [
+                      "Life"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "+# to maximum Life",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "# to maximum Life"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_3299347043"
+                            ],
+                            "implicit": [
+                              "implicit.stat_3299347043"
+                            ],
+                            "fractured": [
+                              "fractured.stat_3299347043"
+                            ],
+                            "crafted": [
+                              "crafted.stat_3299347043"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "# to maximum Life"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 69,
+                        "min": 60,
+                        "max": 70
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "+# to maximum Life",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "# to maximum Life"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_3299347043"
+                        ],
+                        "implicit": [
+                          "implicit.stat_3299347043"
+                        ],
+                        "fractured": [
+                          "fractured.stat_3299347043"
+                        ],
+                        "crafted": [
+                          "crafted.stat_3299347043"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "# to maximum Life"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 69,
+                    "min": 60,
+                    "max": 70
+                  }
+                },
+                "contributes": {
+                  "value": 69,
+                  "min": 60,
+                  "max": 70
+                }
+              },
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": [
+                      "Attribute"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "+# to all Attributes",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "# to all Attributes"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_1379411836"
+                            ],
+                            "implicit": [
+                              "implicit.stat_1379411836"
+                            ],
+                            "fractured": [
+                              "fractured.stat_1379411836"
+                            ],
+                            "crafted": [
+                              "crafted.stat_1379411836"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "# to all Attributes"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 15,
+                        "min": 15,
+                        "max": 20
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "+# to all Attributes",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "# to all Attributes"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_1379411836"
+                        ],
+                        "implicit": [
+                          "implicit.stat_1379411836"
+                        ],
+                        "fractured": [
+                          "fractured.stat_1379411836"
+                        ],
+                        "crafted": [
+                          "crafted.stat_1379411836"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "# to all Attributes"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 15,
+                    "min": 15,
+                    "max": 20
+                  }
+                },
+                "contributes": {
+                  "value": 7.5,
+                  "min": 7.5,
+                  "max": 10
+                }
+              }
+            ],
+            "roll": {
+              "value": 76,
+              "min": 75,
+              "default": {
+                "min": 75,
+                "max": 78
+              },
+              "bounds": {
+                "min": 67,
+                "max": 80
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.72
+            },
+            "disabled": false
+          },
+          {
+            "tradeId": [
+              "explicit.stat_3544527742"
+            ],
+            "statRef": "You take #% reduced Extra Damage from Critical Strikes while you have no Power Charges",
+            "text": "You take #% reduced Extra Damage from Critical Strikes while you have no Power Charges",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": [
+                      "Critical"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "You take #% reduced Extra Damage from Critical Strikes while you have no Power Charges",
+                        "better": -1,
+                        "matchers": [
+                          {
+                            "string": "You take #% increased Extra Damage from Critical Strikes while you have no Power Charges"
+                          },
+                          {
+                            "string": "You take #% reduced Extra Damage from Critical Strikes while you have no Power Charges",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_3544527742"
+                            ]
+                          },
+                          "inverted": true
+                        }
+                      },
+                      "translation": {
+                        "string": "You take #% reduced Extra Damage from Critical Strikes while you have no Power Charges",
+                        "negate": true
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": -50,
+                        "min": -50,
+                        "max": -50
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "You take #% reduced Extra Damage from Critical Strikes while you have no Power Charges",
+                    "better": -1,
+                    "matchers": [
+                      {
+                        "string": "You take #% increased Extra Damage from Critical Strikes while you have no Power Charges"
+                      },
+                      {
+                        "string": "You take #% reduced Extra Damage from Critical Strikes while you have no Power Charges",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_3544527742"
+                        ]
+                      },
+                      "inverted": true
+                    }
+                  },
+                  "translation": {
+                    "string": "You take #% reduced Extra Damage from Critical Strikes while you have no Power Charges",
+                    "negate": true
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": -50,
+                    "min": -50,
+                    "max": -50
+                  }
+                },
+                "contributes": {
+                  "value": -50,
+                  "min": -50,
+                  "max": -50
+                }
+              }
+            ],
+            "roll": {
+              "value": 50,
+              "default": {
+                "min": 50,
+                "max": 50
+              },
+              "dp": false,
+              "isNegated": true,
+              "tradeInvert": false,
+              "goodness": 1
+            },
+            "disabled": true,
+            "hidden": "filters.hide_const_roll"
+          },
+          {
+            "tradeId": [
+              "explicit.stat_3492297134"
+            ],
+            "statRef": "Gain #% of Physical Damage as Extra Chaos Damage while at maximum Power Charges",
+            "text": "Gain #% of Physical Damage as Extra Chaos Damage while at maximum Power Charges",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": [
+                      "Damage",
+                      "Physical",
+                      "Chaos"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Gain #% of Physical Damage as Extra Chaos Damage while at maximum Power Charges",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "Gain #% of Physical Damage as Extra Chaos Damage while at maximum Power Charges"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_3492297134"
+                            ],
+                            "implicit": [
+                              "implicit.stat_3492297134"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Gain #% of Physical Damage as Extra Chaos Damage while at maximum Power Charges"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 8,
+                        "min": 8,
+                        "max": 12
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Gain #% of Physical Damage as Extra Chaos Damage while at maximum Power Charges",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "Gain #% of Physical Damage as Extra Chaos Damage while at maximum Power Charges"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_3492297134"
+                        ],
+                        "implicit": [
+                          "implicit.stat_3492297134"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Gain #% of Physical Damage as Extra Chaos Damage while at maximum Power Charges"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 8,
+                    "min": 8,
+                    "max": 12
+                  }
+                },
+                "contributes": {
+                  "value": 8,
+                  "min": 8,
+                  "max": 12
+                }
+              }
+            ],
+            "roll": {
+              "value": 8,
+              "min": 8,
+              "default": {
+                "min": 8,
+                "max": 9
+              },
+              "bounds": {
+                "min": 8,
+                "max": 12
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "explicit.stat_1379411836"
+            ],
+            "statRef": "+# to all Attributes",
+            "text": "# to all Attributes",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": [
+                      "Attribute"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "+# to all Attributes",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "# to all Attributes"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_1379411836"
+                            ],
+                            "implicit": [
+                              "implicit.stat_1379411836"
+                            ],
+                            "fractured": [
+                              "fractured.stat_1379411836"
+                            ],
+                            "crafted": [
+                              "crafted.stat_1379411836"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "# to all Attributes"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 15,
+                        "min": 15,
+                        "max": 20
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "+# to all Attributes",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "# to all Attributes"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_1379411836"
+                        ],
+                        "implicit": [
+                          "implicit.stat_1379411836"
+                        ],
+                        "fractured": [
+                          "fractured.stat_1379411836"
+                        ],
+                        "crafted": [
+                          "crafted.stat_1379411836"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "# to all Attributes"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 15,
+                    "min": 15,
+                    "max": 20
+                  }
+                },
+                "contributes": {
+                  "value": 15,
+                  "min": 15,
+                  "max": 20
+                }
+              }
+            ],
+            "roll": {
+              "value": 15,
+              "min": 15,
+              "default": {
+                "min": 15,
+                "max": 16
+              },
+              "bounds": {
+                "min": 15,
+                "max": 20
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "explicit.stat_227523295"
+            ],
+            "statRef": "+# to Maximum Power Charges",
+            "text": "# to Maximum Power Charges",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": []
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "+# to Maximum Power Charges",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "# to Maximum Power Charges"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_227523295"
+                            ],
+                            "implicit": [
+                              "implicit.stat_227523295"
+                            ],
+                            "fractured": [
+                              "fractured.stat_227523295"
+                            ],
+                            "enchant": [
+                              "enchant.stat_227523295"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "# to Maximum Power Charges"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": -1,
+                        "min": -1,
+                        "max": -1
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "+# to Maximum Power Charges",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "# to Maximum Power Charges"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_227523295"
+                        ],
+                        "implicit": [
+                          "implicit.stat_227523295"
+                        ],
+                        "fractured": [
+                          "fractured.stat_227523295"
+                        ],
+                        "enchant": [
+                          "enchant.stat_227523295"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "# to Maximum Power Charges"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": -1,
+                    "min": -1,
+                    "max": -1
+                  }
+                },
+                "contributes": {
+                  "value": -1,
+                  "min": -1,
+                  "max": -1
+                }
+              }
+            ],
+            "roll": {
+              "value": -1,
+              "default": {
+                "min": -1,
+                "max": 0
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true,
+            "hidden": "filters.hide_const_roll"
+          }
+        ]
+      }
+    ]
+  },
+  "tradeMode": "trade",
+  "tradeQuery": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "and",
+          "filters": [
+            {
+              "id": "pseudo.pseudo_total_life",
+              "value": {
+                "min": 75
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3544527742",
+              "value": {},
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3492297134",
+              "value": {
+                "min": 8
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1379411836",
+              "value": {
+                "min": 15
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_227523295",
+              "value": {},
+              "disabled": true
+            }
+          ]
+        }
+      ],
+      "filters": {
+        "misc_filters": {
+          "filters": {
+            "corrupted": {
+              "option": "false"
+            },
+            "foulborn_item": {
+              "option": "false"
+            },
+            "vestigial": {
+              "option": "false"
+            }
+          }
+        }
+      },
+      "name": "Ahn's Contempt",
+      "type": "Praetor Crown"
+    },
+    "sort": {
+      "price": "asc"
+    }
+  }
+}

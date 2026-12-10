@@ -20,8 +20,8 @@ save() {
     trap 'rm -f "$tmp"' RETURN
     cat > "$tmp" # byte for byte, as the game copied it
     [[ $(head -c 11 "$tmp") == "Item Class:" ]] || return 0
-    # third line is the item name; turn it into a file name
-    name=$(sed -n 3p "$tmp" | tr -d '\r' | tr '[:upper:]' '[:lower:]' \
+    # the name follows the "Rarity:" line (Viscera have none: second line); make it a file name
+    name=$(awk 'NR == 2 && !/^Rarity:/ { print; exit } NR == 3 { print; exit }' "$tmp" | tr -d '\r' | tr '[:upper:]' '[:lower:]' \
         | sed -E 's/[^a-z0-9]+/-/g; s/^-|-$//g')
     file="$dir/${name:-item}.txt"
     n=2
