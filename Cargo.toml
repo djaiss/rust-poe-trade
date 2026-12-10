@@ -10,6 +10,12 @@ license = "MIT"
 repository = "https://github.com/djaiss/rust-poe-trade"
 
 [workspace.dependencies]
+# the crates of this workspace: a version is needed to publish them on crates.io
+poe-data = { path = "crates/poe-data", version = "0.1.0" }
+poe-parser = { path = "crates/poe-parser", version = "0.1.0" }
+poe-trade = { path = "crates/poe-trade", version = "0.1.0" }
+# `hypr` is taken on crates.io; the library keeps its name
+hypr = { package = "rpt-hypr", path = "crates/hypr", version = "0.1.0" }
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 thiserror = "2"

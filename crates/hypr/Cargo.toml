@@ -1,11 +1,17 @@
 [package]
-name = "hypr"
+name = "rpt-hypr"
 description = "Hyprland IPC, global shortcuts, input and clipboard"
 version.workspace = true
 edition.workspace = true
 rust-version.workspace = true
 license.workspace = true
 repository.workspace = true
+
+keywords = ["hyprland", "wayland", "ipc", "shortcuts"]
+categories = ["os::linux-apis"]
+
+[lib]
+name = "hypr"
 
 [dependencies]
 serde.workspace = true
