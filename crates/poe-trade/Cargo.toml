@@ -1,0 +1,13 @@
+[package]
+name = "poe-trade"
+description = "Trade filters, queries, rate limiting and price sources"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+
+[lints]
+workspace = true

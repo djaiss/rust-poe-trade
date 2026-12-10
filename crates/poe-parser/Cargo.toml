@@ -1,0 +1,13 @@
+[package]
+name = "poe-parser"
+description = "Port of the Awakened PoE Trade item parser"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+
+[lints]
+workspace = true

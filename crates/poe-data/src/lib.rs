@@ -1,0 +1,1 @@
+//! `poe-data` crate.

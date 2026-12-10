@@ -1,1 +1,17 @@
 .claude/settings.local.json
+
+# Rust
+/target/
+**/*.rs.bk
+*.prof*
+
+# Node (APT oracle tooling)
+tools/apt-oracle/node_modules/
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
+*.swp
+*.log
+.env*

@@ -30,12 +30,12 @@ reproduit le comportement du fichier cité (constitution, principe II).
 
 **Purpose**: workspace Cargo, outillage et qualité
 
-- [ ] T001 Installer la toolchain Rust ≥ 1.93 via `mise` et la fixer pour le projet dans `mise.toml` (research R12)
-- [ ] T002 Créer le workspace Cargo (édition 2024) avec les crates `poe-data`, `poe-parser`, `poe-trade`, `hypr`, `app` et le profil release `lto = "fat"`, `codegen-units = 1`, `opt-level = 3`, `panic = "abort"`, `strip = true` dans `Cargo.toml` et `crates/*/Cargo.toml` (plan, Project Structure)
-- [ ] T003 [P] Ajouter `rustfmt.toml`, `clippy.toml` et les lints du workspace (`[workspace.lints]`, `clippy::pedantic` en avertissement) dans `Cargo.toml`
-- [ ] T004 [P] Ajouter le workflow CI `cargo fmt --check`, `cargo clippy --all-targets -- -D warnings`, `cargo test --workspace` dans `.github/workflows/rust.yml` (job nommé `Rust`)
-- [ ] T005 [P] Compléter `.gitignore` avec `target/` et `tools/apt-oracle/node_modules/`
-- [ ] T006 [P] Copier `APT:renderer/public/data/en/{items.ndjson,stats.ndjson,client_strings.js}` et les index `*.index.bin` dans `crates/poe-data/data/en/`, avec la licence MIT d'APT et l'origine dans `crates/poe-data/data/NOTICE.md` (research R9)
+- [X] T001 Installer la toolchain Rust ≥ 1.93 via `mise` et la fixer pour le projet dans `mise.toml` (research R12)
+- [X] T002 Créer le workspace Cargo (édition 2024) avec les crates `poe-data`, `poe-parser`, `poe-trade`, `hypr`, `app` et le profil release `lto = "fat"`, `codegen-units = 1`, `opt-level = 3`, `panic = "abort"`, `strip = true` dans `Cargo.toml` et `crates/*/Cargo.toml` (plan, Project Structure)
+- [X] T003 [P] Ajouter `rustfmt.toml`, `clippy.toml` et les lints du workspace (`[workspace.lints]`, `clippy::pedantic` en avertissement) dans `Cargo.toml`
+- [X] T004 [P] Ajouter le workflow CI `cargo fmt --check`, `cargo clippy --all-targets -- -D warnings`, `cargo test --workspace` dans `.github/workflows/rust.yml` (job nommé `Rust`)
+- [X] T005 [P] Compléter `.gitignore` avec `target/` et `tools/apt-oracle/node_modules/`
+- [X] T006 [P] Copier `APT:renderer/public/data/en/{items.ndjson,stats.ndjson,client_strings.js}` (les index `*.index.bin` d'APT sont générés à son build et absents du dépôt ; `build.rs` construit les nôtres) dans `crates/poe-data/data/en/`, avec la licence MIT d'APT et l'origine dans `crates/poe-data/data/NOTICE.md` (research R9)
 
 ---
 
