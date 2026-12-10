@@ -1,20 +1,22 @@
 # rust-poe-trade
 
-A price checker for Path of Exile on Linux with Hyprland, ported from
-[Awakened PoE Trade](https://github.com/SnosMe/awakened-poe-trade) (APT).
+**Check the price of a Path of Exile item in one keystroke, on Linux.**
 
-Hover an item in the game and press `Ctrl + D`: a window opens next to the cursor with the
-item's filters and the listings of the official trade site, like in APT. It is written in Rust
-with no web view: it uses about 30 MB of memory and no CPU while waiting.
+Put your mouse over an item in the game, press `Ctrl + D`, and a window shows you what the item
+sells for on the official trade site.
 
-## Requirements
+It works like [Awakened PoE Trade](https://github.com/SnosMe/awakened-poe-trade), but it is made
+for Linux with Hyprland and stays light: about 30 MB of memory, nothing running while you play.
 
-- Linux with [Hyprland](https://hyprland.org) 0.56 or later (Lua configuration), for example
-  [Omarchy](https://omarchy.org). Other compositors and operating systems are not supported.
-- Path of Exile 1 (Steam, through Proton).
-- Rust 1.93 or later to build it.
+## What you need
 
-## Installation
+- Linux with **Hyprland** (for example **Omarchy**)
+- **Path of Exile 1**, in English, on Steam
+- **Rust**, to install it ([rustup.rs](https://rustup.rs))
+
+## Install
+
+Open a terminal and run:
 
 ```sh
 git clone https://github.com/djaiss/rust-poe-trade
@@ -22,72 +24,65 @@ cd rust-poe-trade
 cargo install --locked --path crates/app
 ```
 
-This installs `rust-poe-trade` in `~/.cargo/bin`.
+## Start it
 
-## Starting it with Hyprland
+Run this in a terminal, then launch the game:
 
-Add this to your Hyprland configuration so that it starts with your session:
-
-```lua
-hl.on("hyprland.start", function()
-  hl.exec_cmd("rust-poe-trade")
-end)
+```sh
+rust-poe-trade
 ```
 
-On Omarchy, add `o.launch_on_start("rust-poe-trade")` to `~/.config/hypr/autostart.lua`.
+Nothing appears: it waits in the background until you press the shortcut in the game.
 
-Or start it by hand from a terminal before launching the game. It shows nothing until you use a
-shortcut. Logs go to the terminal; use `RUST_LOG=rust_poe_trade=debug` for more detail.
+**To start it automatically** when you log in:
 
-The shortcuts are added to Hyprland while the game has the focus, and removed when it loses it,
-so they do not take `Ctrl + D` away from other applications.
+- On **Omarchy**, add this line to `~/.config/hypr/autostart.lua`:
 
-## Shortcuts
+  ```lua
+  o.launch_on_start("rust-poe-trade")
+  ```
 
-| Shortcut | Action |
-|----------|--------|
-| Hold `Ctrl`, press `D` | Price check the item under the cursor. Release `Ctrl` and move the mouse away to close the window. To use it, move the mouse into it while still holding `Ctrl`, or click in it; it then closes when the mouse leaves it. |
-| `Ctrl + Alt + D` | Price check in locked mode: the window stays open until you close it. |
-| `Escape` or `Ctrl + W` | Close the window. |
-| A click in the game | Close the window and give the focus back to the game. |
+- On **Hyprland**, add this to your configuration:
+
+  ```lua
+  hl.on("hyprland.start", function()
+    hl.exec_cmd("rust-poe-trade")
+  end)
+  ```
+
+## Use it
+
+| Press | What happens |
+|-------|--------------|
+| `Ctrl + D` | Shows the price of the item under your mouse. Let go of `Ctrl` and move the mouse away: the window closes. |
+| `Ctrl + Alt + D` | Same, but the window stays open until you close it. |
+| `Escape` | Closes the window. |
+
+To use the window opened with `Ctrl + D`, keep `Ctrl` held and move your mouse into it.
 
 In the window you can:
 
-- change the stats and item filters, then search again;
-- open the search on the trade site (`Trade ↗`);
-- see the poe.ninja price and its 7-day trend, and the divine/chaos rate in the title bar;
-- click the league name in the title bar to choose another league.
+- turn the item's stats on or off and search again;
+- see the poe.ninja price and whether it went up or down this week;
+- open the same search on the trade website with **Trade ↗**;
+- change the league by clicking its name at the top.
 
-## Configuration
+The shortcuts only work while the game is in front, so `Ctrl + D` still works normally in your
+other apps.
 
-The configuration is in `~/.config/rust-poe-trade/config.json`. On the first run it is imported
-from APT's configuration (`~/.config/awakened-poe-trade/apt-data/config.json`) if it exists, so
-your shortcuts and league carry over. It uses the same keys as APT, for example `hotkey`,
-`hotkeyHold`, `hotkeyLocked` and `leagueId`.
+## Settings
 
-## Differences with APT
+If you used Awakened PoE Trade before, your shortcuts and league are imported automatically the
+first time.
 
-- Linux and Hyprland only, and only the price check: no other widgets (map check, stash search,
-  item info, and so on), no settings window. Edit `config.json` instead.
-- English game client only.
-- The league list opens under the window's title bar instead of in the settings.
-- The small price trend chart is not drawn: the arrow and the percentage are shown.
-- The value of a stack is shown above the listings rather than below.
+Settings are saved in `~/.config/rust-poe-trade/config.json`.
 
-## Development
+## Not supported
 
-```sh
-cargo test --workspace
-cargo clippy --workspace --all-targets -- -D warnings
-```
-
-`RPT_DEBUG_ITEM=tests/fixtures/items/doom-song.txt cargo run -p rust-poe-trade` opens the window
-with an item text, without the game.
-
-The filters and trade requests are checked against APT itself: `tools/apt-oracle` runs APT's
-code on the item texts of `tests/fixtures/items` and records what it produces in
-`tests/fixtures/expected`, which the tests compare with.
+- Other systems than Linux with Hyprland
+- Path of Exile 2, or the game in another language than English
+- The other tools of Awakened PoE Trade (map check, stash search…): only the price check is here
 
 ## License
 
-MIT, like Awakened PoE Trade. See [LICENSE](LICENSE).
+MIT. See [LICENSE](LICENSE).
