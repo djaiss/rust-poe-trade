@@ -1,0 +1,21 @@
+{
+  "name": "apt-oracle",
+  "private": true,
+  "description": "Runs Awakened PoE Trade's own parser, filters and trade request builders to produce the expected results of rust-poe-trade's tests (constitution, principle V).",
+  "type": "module",
+  "scripts": {
+    "generate": "node generate.mjs"
+  },
+  "dependencies": {
+    "@sindresorhus/fnv1a": "^3.0.0",
+    "@vueuse/core": "^11.0.0",
+    "dot-prop": "9.x.x",
+    "esbuild": "^0.25.0",
+    "fast-deep-equal": "^3.1.3",
+    "fastest-levenshtein": "^1.0.16",
+    "luxon": "3.x.x",
+    "neverthrow": "^8.0.0",
+    "object-hash": "^3.0.0",
+    "vue": "3.2.37"
+  }
+}

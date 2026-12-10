@@ -234,3 +234,13 @@ Machine : Hyprland 0.56.2 (configuration Lua), écran DP-1 de 1440 px de haut, R
 `iced_layershell` en mode `daemon` (`StartMode::Background`, aucune surface au repos), écoute des
 événements Hyprland et des signaux sur deux threads : **RSS 7,0 Mo** (anonyme 1,5 Mo), **0 ms de
 CPU** sur 5 s (`tools/measure.sh`). Binaire release de 5,1 Mo.
+
+### Oracle APT (T012)
+
+`tools/apt-oracle/generate.mjs` assemble avec esbuild le code d'APT (parser, `createPresets`,
+`apiToSatisfySearch`, `createTradeRequest` des API trade et bulk) en remplaçant seulement
+`IPC.ts`, `Config.ts` et `Leagues.ts` par des bouchons (`tools/apt-oracle/stubs/`). Les fichiers de
+données sont lus dans la copie d'APT et ses index binaires sont recalculés en mémoire, sans rien
+écrire dans la copie. Sortie déterministe (deux exécutions identiques). Constat : APT ignore les
+sections de modificateurs qui ne sont pas au format avancé ; `Ctrl + C` produit ce format depuis
+PoE 3.29, ce qui confirme le choix de `send_shortcut` `CTRL + C`.

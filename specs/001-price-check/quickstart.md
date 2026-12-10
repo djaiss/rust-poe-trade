@@ -19,11 +19,15 @@ cargo test --workspace
 Attendu : les tests de `poe-parser` et `poe-trade` comparent leurs résultats aux fichiers de
 `tests/fixtures/expected/` et passent à 100 % (SC-002, SC-003).
 
-Régénérer l'oracle après ajout de fixtures :
+Régénérer l'oracle après ajout de fixtures (Node 20 ou plus) :
 
 ```sh
+npm ci --prefix tools/apt-oracle
 node tools/apt-oracle/generate.mjs ../awakened-poe-trade tests/fixtures
 ```
+
+Les fixtures sont des copies `Ctrl + C` faites en jeu : depuis PoE 3.29, elles sont toujours au
+format avancé (lignes `{ Prefix Modifier … }`), sans lequel APT ignore les modificateurs.
 
 Benchmarks (le parser ne doit pas régresser) :
 
