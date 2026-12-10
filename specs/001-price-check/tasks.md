@@ -72,8 +72,8 @@ appliquer l'alternative de `research.md` et mettre à jour `plan.md` avant de co
 
 ### Configuration (contracts/config.md)
 
-- [ ] T018 Écrire les tests de lecture, d'import depuis `~/.config/awakened-poe-trade/apt-data/config.json`, de valeurs par défaut et de conservation des champs inconnus dans `crates/app/tests/config.rs` (data-model.md `Config`, contracts/config.md)
-- [ ] T019 Implémenter `Config` (champs du contrat, défauts d'APT tirés de `APT:renderer/src/web/Config.ts` et `PriceCheckWindow.vue`, champs inconnus conservés via `serde_json::Value`, chemin XDG, import au premier lancement) dans `crates/app/src/config.rs`
+- [X] T018 Écrire les tests de lecture, d'import depuis `~/.config/awakened-poe-trade/apt-data/config.json`, de valeurs par défaut et de conservation des champs inconnus dans `crates/app/tests/config.rs` (data-model.md `Config`, contracts/config.md)
+- [X] T019 Implémenter `Config` (champs du contrat, défauts d'APT tirés de `APT:renderer/src/web/Config.ts` et `PriceCheckWindow.vue`, champs inconnus conservés via `serde_json::Value`, chemin XDG, import au premier lancement) dans `crates/app/src/config.rs`
 - [X] T020 [P] Implémenter la conversion des raccourcis au format APT (`"Ctrl + Alt + D"`) vers la syntaxe Hyprland (`"CTRL + ALT + D"`), avec tests, dans `crates/hypr/src/shortcut_format.rs` (contracts/config.md, « Format des raccourcis »)
 
 ### Application

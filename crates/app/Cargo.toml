@@ -7,11 +7,21 @@ rust-version.workspace = true
 license.workspace = true
 repository.workspace = true
 
+[lib]
+name = "rust_poe_trade"
+path = "src/lib.rs"
+
 [[bin]]
 name = "rust-poe-trade"
 path = "src/main.rs"
 
 [dependencies]
+serde_json.workspace = true
+thiserror.workspace = true
+tracing.workspace = true
+
+[dev-dependencies]
+tempfile = "3"
 
 [lints]
 workspace = true
