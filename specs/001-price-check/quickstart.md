@@ -72,3 +72,15 @@ couleurs, informations affichées).
 
 Attendu : RSS au repos < 50 Mo, CPU au repos 0 %, fenêtre affichée < 100 ms après le raccourci
 (horodatage dans les logs avec `RUST_LOG=rust_poe_trade=debug`).
+
+### Mesures (2026-12-10, build release, Hyprland 0.56, écran 3840 × 2160 à l'échelle 1,5)
+
+| Budget | Mesure | Résultat |
+|--------|--------|----------|
+| RSS au repos < 50 Mo | 28,8 Mo (anonyme 17,8 Mo), prix poe.ninja de la ligue chargés | ✅ |
+| CPU au repos 0 % | 0 ms de temps CPU sur 60 s (`tools/measure.sh 60`) | ✅ |
+| Démarrage < 500 ms | 3 ms du lancement au log `startup` (raccourcis enregistrés) | ✅ |
+| Fenêtre < 100 ms | 2,4 à 2,7 ms entre le texte de l'objet et la fenêtre ouverte (`RPT_DEBUG_ITEM`, sans l'attente du presse-papiers) | ✅ |
+
+Chargement en arrière-plan au démarrage : ligues en 0,2 s, prix poe.ninja (4,4 Mo de JSON) en
+0,3 à 0,45 s.

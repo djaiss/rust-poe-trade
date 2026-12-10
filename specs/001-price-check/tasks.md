@@ -186,7 +186,7 @@ ouvrir le lien (quickstart §3, scénarios 6 et 7).
 ### Implementation for User Story 3
 
 - [X] T062 [US3] Ajouter le mode verrouillé (raccourci `hotkeyLocked`, copie `CTRL ALT` + `C`, ouverture interactive, `lockedInitialSearch`) dans `crates/app/src/session.rs` et `crates/hypr/src/binds.rs` (data-model.md `PriceCheckSession.mode`)
-- [ ] T063 [P] [US3] Porter les contrôles de filtres modifiables (`APT:…/filters/FilterBtnNumeric.vue`, `FilterBtnLogical.vue`, `FilterModifier.vue`, `FilterModifierOptions.vue`, `FilterModifierTiers.vue`, `FilterModifierLinks.vue`, `FilterGroup.vue`, `UnknownModifier.vue`) dans `crates/app/src/ui/filters_edit.rs` (data-model.md `StatFilter.roll`, `StatFilter.option`, `StatFilter.disabled`, `StatFilter.not`) — fait : cases, min/max, boutons d'objet, groupes, stats cachées ; reste : options (`FilterModifierOptions`), tiers, liens, slider et `UnknownModifier`
+- [X] T063 [P] [US3] Porter les contrôles de filtres modifiables (`APT:…/filters/FilterBtnNumeric.vue`, `FilterBtnLogical.vue`, `FilterModifier.vue`, `FilterModifierOptions.vue`, `FilterModifierTiers.vue`, `FilterModifierLinks.vue`, `FilterGroup.vue`, `UnknownModifier.vue`) dans `crates/app/src/ui/filters_edit.rs` (data-model.md `StatFilter.roll`, `StatFilter.option`, `StatFilter.disabled`, `StatFilter.not`) — fait : cases, min/max, boutons d'objet, groupes, stats cachées ; puis options (`FilterModifierOptions`), tiers et `UnknownModifier` ; non portés : le slider de `FilterModifier.vue` et `FilterModifierLinks` (gemmes de mercenaire, affichage seulement)
 - [X] T064 [P] [US3] Porter le sélecteur de presets et le filtre en ligne (`APT:…/filters/FiltersBlock.vue`, `trade/OnlineFilter.vue`) dans `crates/app/src/ui/presets.rs`
 - [X] T065 [US3] Gérer l'état `Stale` et la relance de la recherche dans `crates/app/src/session.rs` (fait dans `price_check.rs` et `app.rs`, comme `doSearch` d'APT : résultats masqués, bouton Search) (data-model.md `SearchResult`, état `Stale`)
 - [X] T066 [P] [US3] Porter les liens vers le site officiel (`APT:…/trade/TradeLinks.vue`), ouverts avec `xdg-open`, dans `crates/app/src/ui/trade_links.rs` (bouton « Trade ↗ » de `checked_item.rs`, liens dans `poe-trade/src/client.rs`) (contracts/external-apis.md)
@@ -221,9 +221,9 @@ redémarrer, la ligue est conservée (quickstart §3, scénario 8).
 
 ## Phase 7: Polish & Cross-Cutting Concerns
 
-- [ ] T074 Vérifier les budgets du principe VI avec `tools/measure.sh` (RSS < 50 Mo et CPU 0 % au repos, fenêtre < 100 ms, démarrage < 500 ms) et consigner les mesures dans `specs/001-price-check/quickstart.md`
-- [ ] T075 [P] Écrire `README.md` (installation, lancement automatique avec Hyprland via `exec-once`, raccourcis, différences avec APT)
-- [ ] T076 [P] Supprimer le dossier `spikes/` une fois ses conclusions reportées dans `research.md`
+- [X] T074 Vérifier les budgets du principe VI avec `tools/measure.sh` (RSS < 50 Mo et CPU 0 % au repos, fenêtre < 100 ms, démarrage < 500 ms) et consigner les mesures dans `specs/001-price-check/quickstart.md`
+- [X] T075 [P] Écrire `README.md` (installation, lancement automatique avec Hyprland via `exec-once`, raccourcis, différences avec APT)
+- [X] T076 [P] Supprimer le dossier `spikes/` une fois ses conclusions reportées dans `research.md`
 - [ ] T077 Comparer visuellement la fenêtre avec celle d'APT sur les mêmes objets et corriger les écarts dans `crates/app/src/ui/`
 - [ ] T078 Dérouler entièrement `specs/001-price-check/quickstart.md` en jeu, y compris une session d'une heure (SC-004)
 

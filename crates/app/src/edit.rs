@@ -136,6 +136,8 @@ pub enum Edit {
     ToggleStat(StatPath),
     /// A stat's min or max field.
     StatBound(StatPath, Bound, String),
+    /// A choice of `FilterModifierOptions.vue`.
+    StatOption(StatPath, f64),
     /// An item filter button.
     ToggleItem(ItemFilter),
     /// A numeric item filter's field.
@@ -207,6 +209,24 @@ fn parse(text: &str) -> Result<Option<f64>, ()> {
         .ok_or(())
 }
 
+/// `handleOptionClick`: the current option toggles the stat, another selects it.
+fn select_option(stats: &mut [FilterOrGroup], path: StatPath, value: f64) -> Outcome {
+    let Some(stat) = stat_mut(stats, path) else {
+        return Outcome::None;
+    };
+    let Some(option) = stat.option.as_mut() else {
+        return Outcome::None;
+    };
+    #[allow(clippy::float_cmp, reason = "options are small integers")]
+    if option.value == value {
+        stat.disabled = !stat.disabled;
+    } else {
+        option.value = value;
+        stat.disabled = false;
+    }
+    Outcome::Stale
+}
+
 /// Applies an edit to the active preset; `presets` and `active` are those of the checked item.
 pub fn apply(
     presets: &mut [FilterPreset],
@@ -256,6 +276,7 @@ pub fn apply(
             stat.disabled = false;
             Outcome::Stale
         }
+        Edit::StatOption(path, value) => select_option(&mut preset.stats, path, value),
         Edit::ToggleItem(which) => match which.disabled_mut(filters) {
             Some(disabled) => {
                 *disabled = !*disabled;
