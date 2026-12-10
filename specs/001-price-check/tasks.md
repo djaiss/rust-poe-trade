@@ -122,7 +122,7 @@ en < 100 ms, jeu toujours focalisé, annonces affichées ; relâcher Ctrl et bou
 - [X] T038 [US1] Porter `APT:…/filters/create-presets.ts` et le choix du preset initial dans `crates/poe-trade/src/filters/presets.rs` (data-model.md `FilterPreset`)
 - [X] T039 [US1] Porter la construction de la requête de recherche classique et de la réponse (`createTradeRequest`, `requestTradeResultList`, `requestResults`, regroupement `collapseListings`) de `APT:…/trade/pathofexile-trade.ts` dans `crates/poe-trade/src/query/trade.rs` (data-model.md `SearchResult`, contracts/external-apis.md)
 - [X] T040 [US1] Porter `APT:…/trade/RateLimiter.ts` dans `crates/poe-trade/src/rate_limit.rs` (data-model.md `RateLimiterState`)
-- [ ] T041 [US1] Implémenter le client HTTP `ureq`/`rustls` (User-Agent générique, cache de session d'après `APT:…/trade/Cache.ts`, délai `apiLatencySeconds` d'après `artificial-slowdown.ts`, passage par le limiteur) dans `crates/poe-trade/src/client.rs` (contracts/external-apis.md)
+- [X] T041 [US1] Implémenter le client HTTP `ureq`/`rustls` (User-Agent générique, cache de session d'après `APT:…/trade/Cache.ts`, délai `apiLatencySeconds` d'après `artificial-slowdown.ts`, passage par le limiteur) dans `crates/poe-trade/src/client.rs` (contracts/external-apis.md)
 
 ### Implementation for User Story 1 — intégration système (hypr)
 
