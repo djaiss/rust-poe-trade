@@ -18,6 +18,7 @@ pub fn view<'a>(checked: &'a CheckedItem, prices: Option<&PriceDb>) -> Element<'
     }
     content = content.extend([
         filters_edit::view(
+            &checked.item,
             preset,
             &checked.presets.presets,
             &checked.presets.active,

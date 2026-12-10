@@ -7,7 +7,11 @@ use super::theme::{TEXT, TEXT_MUTED, TITLEBAR_BG, palette};
 use crate::edit::{Bound, Edit, EditState, InputKey, ItemFilter, StatPath};
 use iced::widget::{Column, Row, button, column, container, pick_list, row, text, text_input};
 use iced::{Alignment, Border, Element, Length, Padding};
-use poe_trade::filters::{FilterOrGroup, FilterPreset, GroupKind, ItemFilters, StatFilter};
+use poe_parser::ParsedItem;
+use poe_parser::item::ItemCategory;
+use poe_trade::filters::{
+    FilterOrGroup, FilterPreset, FilterTag, FilterTagExtra, GroupKind, ItemFilters, StatFilter,
+};
 use poe_trade::query::TradeMode;
 
 const INPUT_WIDTH: f32 = 52.0;
@@ -219,7 +223,12 @@ fn presets_row<'a>(presets: &'a [FilterPreset], active: &str) -> Option<Element<
 }
 
 /// `FilterModifier.vue`: checkbox, text, min and max.
-fn stat_row<'a>(stat: &StatFilter, path: StatPath, edits: &EditState) -> Element<'a, Action> {
+fn stat_row<'a>(
+    item: &ParsedItem,
+    stat: &StatFilter,
+    path: StatPath,
+    edits: &EditState,
+) -> Element<'a, Action> {
     let enabled = !stat.disabled;
     let color = if enabled { TEXT } else { TEXT_MUTED };
     let mark = if enabled { "■" } else { "□" };
@@ -244,6 +253,21 @@ fn stat_row<'a>(stat: &StatFilter, path: StatPath, edits: &EditState) -> Element
     .width(Length::Fill)
     .style(|_, _| button::Style::default());
     let mut r = row![toggle].spacing(4).align_y(Alignment::Center);
+    for (tier, color) in tier_tags(item, stat) {
+        r = r.push(text(tier).size(12).color(color));
+    }
+    if let (Some(options), Some(current)) = (roll_options(stat), stat.option.as_ref()) {
+        for &(label, value) in options {
+            #[allow(clippy::float_cmp, reason = "options are small integers")]
+            let checked = current.value == value && enabled;
+            r = r.push(chip(
+                label.into(),
+                checked,
+                edit(Edit::StatOption(path, value)),
+            ));
+        }
+        return r.into();
+    }
     if let Some(roll) = stat.roll.as_ref().filter(|_| stat.oils.is_none()) {
         r = r.push(field(
             &edits.input(InputKey::Stat(path, Bound::Min), roll.min),
@@ -259,7 +283,100 @@ fn stat_row<'a>(stat: &StatFilter, path: StatPath, edits: &EditState) -> Element
     r.into()
 }
 
-fn stats_list<'a>(stats: &[FilterOrGroup], edits: &EditState) -> Element<'a, Action> {
+/// `rollOptions` of `FilterModifier.vue`.
+fn roll_options(stat: &StatFilter) -> Option<&'static [(&'static str, f64)]> {
+    stat.option.as_ref()?;
+    if stat.tag == FilterTag::Extra(FilterTagExtra::MercenarySupport) {
+        // `SearchMode.Required`, `SearchMode.Optional`
+        return Some(&[("Req", 1.0), ("N-1", 0.0)]);
+    }
+    if stat
+        .trade_id
+        .as_ref()
+        .and_then(|ids| ids.first())
+        .map(String::as_str)
+        == Some("item.has_empty_modifier")
+    {
+        return Some(&[("Any", 0.0), ("Prefix", 1.0), ("Suffix", 2.0)]);
+    }
+    None
+}
+
+/// `FilterModifierTiers.vue`: "Tier 1" in white, "Tier 2" in gray, others in orange.
+fn tier_tags(item: &ParsedItem, stat: &StatFilter) -> Vec<(String, iced::Color)> {
+    let mut out: Vec<(f64, String, iced::Color)> = Vec::new();
+    if let Some(merc) = &stat.mercenary
+        && let Some(tier) = merc.tier
+    {
+        #[allow(clippy::float_cmp, reason = "tiers are small integers")]
+        let (label, color) = if tier == 4.0 {
+            ("Unique".to_owned(), palette::YELLOW_400)
+        } else if tier == 3.0 {
+            (format!("Tier {tier}"), TEXT)
+        } else if merc.max_tier == Some(true) {
+            (format!("Tier {tier}"), palette::GRAY_400)
+        } else {
+            (format!("Tier {tier}"), palette::ORANGE_400)
+        };
+        out.push((tier, label, color));
+    }
+    let main_tag = stat.tag == FilterTag::EXPLICIT
+        || stat.tag == FilterTag::PSEUDO
+        || stat.tag == FilterTag::PROPERTY;
+    let jewel = matches!(
+        item.category,
+        Some(
+            ItemCategory::Jewel
+                | ItemCategory::ClusterJewel
+                | ItemCategory::MemoryLine
+                | ItemCategory::Idol
+        )
+    );
+    for source in &stat.sources {
+        let Some(tier) = source.modifier.info.tier else {
+            continue;
+        };
+        if main_tag && !jewel {
+            #[allow(clippy::float_cmp, reason = "tiers are small integers")]
+            if tier == 1.0 {
+                out.push((tier, format!("Tier {tier}"), TEXT));
+            } else if tier == 2.0 {
+                out.push((tier, format!("Tier {tier}"), palette::GRAY_400));
+            }
+        } else if tier >= 2.0 {
+            out.push((tier, format!("Tier {tier}"), palette::ORANGE_400));
+        }
+    }
+    out.sort_by(|a, b| a.0.total_cmp(&b.0));
+    out.into_iter()
+        .map(|(_, label, color)| (label, color))
+        .collect()
+}
+
+/// `UnknownModifier.vue`.
+fn unknown_row<'a>(text_: &str, kind: &str) -> Element<'a, Action> {
+    column![
+        row![
+            text("⚠").color(palette::ORANGE_400),
+            text(text_.to_owned()).color(TEXT)
+        ]
+        .spacing(6),
+        row![
+            text(format!("{kind} — ")).size(12).color(palette::GRAY_600),
+            text("Not recognized modifier")
+                .size(12)
+                .color(palette::ORANGE_400)
+        ]
+    ]
+    .spacing(1)
+    .into()
+}
+
+fn stats_list<'a>(
+    item: &ParsedItem,
+    stats: &[FilterOrGroup],
+    edits: &EditState,
+) -> Element<'a, Action> {
     let mut list = Column::new().spacing(3);
     let mut shown = 0;
     for (index, entry) in stats.iter().enumerate() {
@@ -276,7 +393,7 @@ fn stats_list<'a>(stats: &[FilterOrGroup], edits: &EditState) -> Element<'a, Act
             member: None,
         };
         match entry {
-            FilterOrGroup::Filter(stat) => list = list.push(stat_row(stat, path, edits)),
+            FilterOrGroup::Filter(stat) => list = list.push(stat_row(item, stat, path, edits)),
             FilterOrGroup::Group(group) => {
                 let title = match group.group {
                     GroupKind::Not => "None of".to_owned(),
@@ -286,18 +403,28 @@ fn stats_list<'a>(stats: &[FilterOrGroup], edits: &EditState) -> Element<'a, Act
                 let mut meta = group.meta.clone();
                 meta.text = title;
                 meta.roll = None;
-                let mut inner = column![stat_row(&meta, path, edits)].spacing(3);
+                let mut inner = column![stat_row(item, &meta, path, edits)].spacing(3);
                 if !group.meta.disabled {
                     for (i, stat) in group.stats.iter().enumerate() {
                         let member = StatPath {
                             index,
                             member: Some(i),
                         };
-                        inner = inner.push(stat_row(stat, member, edits));
+                        inner = inner.push(stat_row(item, stat, member, edits));
                     }
                 }
                 list = list.push(container(inner).padding(Padding::from([2, 0])));
             }
+        }
+    }
+    if !edits.show_hidden {
+        for unknown in &item.unknown_modifiers {
+            shown += 1;
+            let kind = serde_json::to_value(unknown.mod_type)
+                .ok()
+                .and_then(|v| v.as_str().map(str::to_owned))
+                .unwrap_or_default();
+            list = list.push(unknown_row(&unknown.text, &kind));
         }
     }
     if shown == 0 {
@@ -309,6 +436,7 @@ fn stats_list<'a>(stats: &[FilterOrGroup], edits: &EditState) -> Element<'a, Act
 /// `FiltersBlock.vue`, editable.
 #[must_use]
 pub fn view<'a>(
+    item: &ParsedItem,
     preset: &'a FilterPreset,
     presets: &'a [FilterPreset],
     active: &str,
@@ -341,7 +469,7 @@ pub fn view<'a>(
             ));
         }
         block = block.push(
-            container(column![stats_list(stats, edits), footer].spacing(6))
+            container(column![stats_list(item, stats, edits), footer].spacing(6))
                 .padding(8)
                 .width(Length::Fill)
                 .style(|_| container::background(TITLEBAR_BG)),

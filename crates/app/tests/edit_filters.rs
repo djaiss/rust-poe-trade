@@ -190,3 +190,34 @@ fn percent_decode(s: &str) -> String {
     }
     String::from_utf8(out).expect("utf-8")
 }
+
+#[test]
+fn an_option_selects_then_toggles_the_stat() {
+    let mut checked = rare();
+    let index = checked
+        .active()
+        .stats
+        .iter()
+        .position(|s| matches!(s, FilterOrGroup::Filter(f) if f.option.is_some()))
+        .expect("the empty modifier stat");
+    let path = StatPath {
+        index,
+        member: None,
+    };
+    let stat = |c: &CheckedItem| match &c.active().stats[index] {
+        FilterOrGroup::Filter(f) => (f.option.as_ref().map(|o| o.value), f.disabled),
+        FilterOrGroup::Group(_) => unreachable!(),
+    };
+    let (before, _) = stat(&checked);
+    let other = if before == Some(2.0) { 1.0 } else { 2.0 };
+
+    // another option: selected and enabled
+    assert_eq!(
+        checked.apply_edit(Edit::StatOption(path, other)),
+        Outcome::Stale
+    );
+    assert_eq!(stat(&checked), (Some(other), false));
+    // the same option again: the stat toggles
+    checked.apply_edit(Edit::StatOption(path, other));
+    assert_eq!(stat(&checked), (Some(other), true));
+}
