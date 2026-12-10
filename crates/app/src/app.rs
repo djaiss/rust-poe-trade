@@ -100,6 +100,10 @@ impl App {
         }
     }
 
+    #[allow(
+        clippy::unused_self,
+        reason = "iced's view signature; the price check window fills it"
+    )]
     fn view(&self, _window: iced::window::Id) -> Element<'_, Message> {
         text("").into()
     }
