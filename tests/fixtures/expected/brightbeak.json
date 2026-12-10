@@ -1880,5 +1880,10 @@
     "sort": {
       "price": "asc"
     }
+  },
+  "detailsId": {
+    "ns": "UNIQUE",
+    "name": "Brightbeak",
+    "variant": "War Hammer"
   }
 }

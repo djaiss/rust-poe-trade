@@ -104,5 +104,10 @@
     "sort": {
       "price": "asc"
     }
+  },
+  "detailsId": {
+    "ns": "GEM",
+    "name": "Void Manipulation Support",
+    "variant": "20"
   }
 }

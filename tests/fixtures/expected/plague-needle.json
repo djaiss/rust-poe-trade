@@ -1806,5 +1806,10 @@
     "sort": {
       "price": "asc"
     }
+  },
+  "detailsId": {
+    "ns": "ITEM",
+    "name": "Coiled Wand",
+    "variant": "44"
   }
 }

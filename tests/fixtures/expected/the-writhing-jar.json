@@ -1400,5 +1400,9 @@
     "sort": {
       "price": "asc"
     }
+  },
+  "detailsId": {
+    "ns": "UNIQUE",
+    "name": "The Writhing Jar"
   }
 }

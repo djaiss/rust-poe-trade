@@ -109,5 +109,10 @@
     "sort": {
       "price": "asc"
     }
+  },
+  "detailsId": {
+    "ns": "GEM",
+    "name": "Charged Mines Support",
+    "variant": "1/20"
   }
 }

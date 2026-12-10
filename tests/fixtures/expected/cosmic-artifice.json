@@ -1077,5 +1077,10 @@
     "sort": {
       "price": "asc"
     }
+  },
+  "detailsId": {
+    "ns": "ITEM",
+    "name": "Shaper Guardian Map",
+    "variant": "T0, Atlas"
   }
 }

@@ -2269,5 +2269,10 @@
     "sort": {
       "price": "asc"
     }
+  },
+  "detailsId": {
+    "ns": "ITEM",
+    "name": "Coral Ring",
+    "variant": "74"
   }
 }

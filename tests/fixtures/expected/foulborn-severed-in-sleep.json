@@ -1485,5 +1485,10 @@
     "sort": {
       "price": "asc"
     }
+  },
+  "detailsId": {
+    "ns": "UNIQUE",
+    "name": "Severed in Sleep",
+    "variant": "Cutlass"
   }
 }

@@ -2280,5 +2280,10 @@
     "sort": {
       "price": "asc"
     }
+  },
+  "detailsId": {
+    "ns": "UNIQUE",
+    "name": "Chains of Command",
+    "variant": "Saintly Chainmail"
   }
 }

@@ -622,5 +622,10 @@
     "sort": {
       "price": "asc"
     }
+  },
+  "detailsId": {
+    "ns": "UNIQUE",
+    "name": "The Red Nightmare",
+    "variant": "Crimson Jewel"
   }
 }

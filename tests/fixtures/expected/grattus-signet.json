@@ -2028,5 +2028,10 @@
     "sort": {
       "price": "asc"
     }
+  },
+  "detailsId": {
+    "ns": "UNIQUE",
+    "name": "Grattus Signet",
+    "variant": "Diamond Ring"
   }
 }

@@ -111,5 +111,10 @@
     "sort": {
       "price": "asc"
     }
+  },
+  "detailsId": {
+    "ns": "GEM",
+    "name": "Stun Support",
+    "variant": "21c"
   }
 }

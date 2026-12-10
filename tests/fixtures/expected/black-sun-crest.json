@@ -1968,5 +1968,10 @@
     "sort": {
       "price": "asc"
     }
+  },
+  "detailsId": {
+    "ns": "UNIQUE",
+    "name": "Black Sun Crest",
+    "variant": "Lacquered Helmet"
   }
 }

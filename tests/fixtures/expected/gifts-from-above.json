@@ -2024,5 +2024,10 @@
     "sort": {
       "price": "asc"
     }
+  },
+  "detailsId": {
+    "ns": "UNIQUE",
+    "name": "Gifts from Above",
+    "variant": "Diamond Ring"
   }
 }

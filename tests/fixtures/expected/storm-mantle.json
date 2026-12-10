@@ -2007,5 +2007,10 @@
     "sort": {
       "price": "asc"
     }
+  },
+  "detailsId": {
+    "ns": "ITEM",
+    "name": "Full Scale Armour",
+    "variant": "38"
   }
 }

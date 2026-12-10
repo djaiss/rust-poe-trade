@@ -2764,5 +2764,10 @@
     "sort": {
       "price": "asc"
     }
+  },
+  "detailsId": {
+    "ns": "ITEM",
+    "name": "Ancient Gauntlets",
+    "variant": "84"
   }
 }

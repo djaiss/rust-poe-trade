@@ -1456,5 +1456,10 @@
     "sort": {
       "price": "asc"
     }
+  },
+  "detailsId": {
+    "ns": "ITEM",
+    "name": "Blighted Map",
+    "variant": "T13, Gen-24"
   }
 }

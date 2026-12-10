@@ -2084,5 +2084,10 @@
     "sort": {
       "price": "asc"
     }
+  },
+  "detailsId": {
+    "ns": "UNIQUE",
+    "name": "Ancient Skull",
+    "variant": "Bone Helmet"
   }
 }

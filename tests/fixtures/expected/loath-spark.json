@@ -2194,5 +2194,10 @@
     "sort": {
       "price": "asc"
     }
+  },
+  "detailsId": {
+    "ns": "ITEM",
+    "name": "Goliath Greaves",
+    "variant": "85"
   }
 }

@@ -2894,5 +2894,10 @@
     "sort": {
       "price": "asc"
     }
+  },
+  "detailsId": {
+    "ns": "ITEM",
+    "name": "Vaal Gauntlets",
+    "variant": "75"
   }
 }

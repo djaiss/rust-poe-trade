@@ -2542,5 +2542,10 @@
     "sort": {
       "price": "asc"
     }
+  },
+  "detailsId": {
+    "ns": "ITEM",
+    "name": "Convoking Wand",
+    "variant": "83"
   }
 }

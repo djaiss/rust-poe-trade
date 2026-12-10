@@ -1805,5 +1805,10 @@
     "sort": {
       "price": "asc"
     }
+  },
+  "detailsId": {
+    "ns": "UNIQUE",
+    "name": "Cameria's Maul",
+    "variant": "Gavel"
   }
 }

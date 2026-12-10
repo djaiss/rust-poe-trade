@@ -2594,5 +2594,10 @@
     "sort": {
       "price": "asc"
     }
+  },
+  "detailsId": {
+    "ns": "ITEM",
+    "name": "Crystal Wand",
+    "variant": "46"
   }
 }

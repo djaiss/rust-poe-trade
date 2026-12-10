@@ -81,5 +81,9 @@
     "sort": {
       "have": "asc"
     }
+  },
+  "detailsId": {
+    "ns": "ITEM",
+    "name": "Shrieking Essence of Anger"
   }
 }

@@ -2170,5 +2170,10 @@
     "sort": {
       "price": "asc"
     }
+  },
+  "detailsId": {
+    "ns": "ITEM",
+    "name": "Thorium Spirit Shield",
+    "variant": "85"
   }
 }

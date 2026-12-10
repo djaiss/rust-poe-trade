@@ -2025,5 +2025,10 @@
     "sort": {
       "price": "asc"
     }
+  },
+  "detailsId": {
+    "ns": "ITEM",
+    "name": "Shackled Boots",
+    "variant": "45"
   }
 }

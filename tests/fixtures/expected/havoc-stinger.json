@@ -1805,5 +1805,10 @@
     "sort": {
       "price": "asc"
     }
+  },
+  "detailsId": {
+    "ns": "ITEM",
+    "name": "Infernal Sword",
+    "variant": "84"
   }
 }

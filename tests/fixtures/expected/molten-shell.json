@@ -101,5 +101,10 @@
     "sort": {
       "price": "asc"
     }
+  },
+  "detailsId": {
+    "ns": "GEM",
+    "name": "Molten Shell",
+    "variant": "1"
   }
 }
