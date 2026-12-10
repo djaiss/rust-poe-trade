@@ -1719,5 +1719,10 @@
     "sort": {
       "price": "asc"
     }
+  },
+  "detailsId": {
+    "ns": "UNIQUE",
+    "name": "Clayshaper",
+    "variant": "Rock Breaker"
   }
 }

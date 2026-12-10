@@ -1894,5 +1894,10 @@
     "sort": {
       "price": "asc"
     }
+  },
+  "detailsId": {
+    "ns": "ITEM",
+    "name": "Chimerascale Gauntlets",
+    "variant": "80"
   }
 }

@@ -2057,5 +2057,10 @@
     "sort": {
       "price": "asc"
     }
+  },
+  "detailsId": {
+    "ns": "UNIQUE",
+    "name": "Ahn's Contempt",
+    "variant": "Praetor Crown"
   }
 }

@@ -996,5 +996,10 @@
     "sort": {
       "price": "asc"
     }
+  },
+  "detailsId": {
+    "ns": "ITEM",
+    "name": "Imperial Maul",
+    "variant": "86+"
   }
 }

@@ -1771,5 +1771,10 @@
     "sort": {
       "price": "asc"
     }
+  },
+  "detailsId": {
+    "ns": "UNIQUE",
+    "name": "Berek's Respite",
+    "variant": "Two-Stone Ring"
   }
 }

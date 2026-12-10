@@ -164,7 +164,7 @@ valeur de la pile (quickstart §3, scénario 5).
 - [X] T056 [US2] Porter `apiToSatisfySearch` et `tradeTag` de `APT:…/trade/common.ts` dans `crates/poe-trade/src/query/mode.rs` (fait dans `query/mod.rs` avec l'US1) (data-model.md `TradeMode`)
 - [X] T057 [US2] Porter la requête et la réponse d'échange en gros de `APT:…/trade/pathofexile-bulk.ts` dans `crates/poe-trade/src/query/bulk.rs` (data-model.md `SearchResult`, `BulkOffer`)
 - [X] T058 [P] [US2] Porter l'affichage des offres (`APT:…/trade/TradeBulk.vue`) dans `crates/app/src/ui/bulk.rs` (la ligne « market ratio » attend les prix poe.ninja de l'US4)
-- [ ] T059 [P] [US2] Porter la valeur de la pile (`APT:…/expected-value/StackValue.vue`) dans `crates/app/src/ui/stack_value.rs` (data-model.md `ParsedItem.stack_size`) : attend les prix poe.ninja (`usePoeninja`) de l'US4
+- [X] T059 [P] [US2] Porter la valeur de la pile (`APT:…/expected-value/StackValue.vue`) dans `crates/app/src/ui/stack_value.rs` (fait dans `ui/price_trend.rs`, au-dessus des résultats qui prennent la hauteur restante ; la ligne « market ratio » est dans `ui/bulk.rs`) (data-model.md `ParsedItem.stack_size`)
 - [X] T060 [US2] Brancher le choix Trade/Bulk et les vues correspondantes dans `crates/app/src/ui/checked_item.rs`
 
 **Checkpoint**: US1 et US2 fonctionnent indépendamment.
@@ -205,15 +205,15 @@ redémarrer, la ligue est conservée (quickstart §3, scénario 8).
 
 ### Tests for User Story 4 ⚠️
 
-- [ ] T068 [P] [US4] Tests de décodage des réponses `/api/leagues` et poe.ninja (fixtures JSON enregistrées) et du calcul du taux divine/chaos dans `crates/poe-trade/tests/prices.rs`
+- [X] T068 [P] [US4] Tests de décodage des réponses `/api/leagues` et poe.ninja (fixtures JSON enregistrées) et du calcul du taux divine/chaos dans `crates/poe-trade/tests/prices.rs` (`getDetailsId` comparé à l'oracle dans `tests/oracle.rs`)
 
 ### Implementation for User Story 4
 
-- [ ] T069 [P] [US4] Porter le chargement des ligues de `APT:renderer/src/web/background/Leagues.ts` dans `crates/poe-trade/src/leagues.rs` (data-model.md `League`)
-- [ ] T070 [P] [US4] Porter le chargement des prix poe.ninja et `getDetailsId` de `APT:renderer/src/web/background/Prices.ts` et `APT:…/trends/getDetailsId.ts` dans `crates/poe-trade/src/prices.rs` (data-model.md `PriceReference`)
-- [ ] T071 [US4] Ajouter le taux divine/chaos et son popover (`APT:…/PriceCheckWindow.vue`, `web/ui/ItemQuickPrice.vue`) dans `crates/app/src/ui/titlebar.rs`
-- [ ] T072 [US4] Porter la vue de tendance (`APT:…/trends/PriceTrend.vue`) dans `crates/app/src/ui/price_trend.rs`
-- [ ] T073 [US4] Ajouter la sélection de la ligue au clic sur le titre et sa sauvegarde dans `Config.leagueId` dans `crates/app/src/ui/league_select.rs` et `crates/app/src/config.rs` (data-model.md `League`, contracts/config.md `leagueId`)
+- [X] T069 [P] [US4] Porter le chargement des ligues de `APT:renderer/src/web/background/Leagues.ts` dans `crates/poe-trade/src/leagues.rs` (data-model.md `League`)
+- [X] T070 [P] [US4] Porter le chargement des prix poe.ninja et `getDetailsId` de `APT:renderer/src/web/background/Prices.ts` et `APT:…/trends/getDetailsId.ts` dans `crates/poe-trade/src/prices.rs` (data-model.md `PriceReference`)
+- [X] T071 [US4] Ajouter le taux divine/chaos et son popover (`APT:…/PriceCheckWindow.vue`, `web/ui/ItemQuickPrice.vue`) dans `crates/app/src/ui/titlebar.rs`
+- [X] T072 [US4] Porter la vue de tendance (`APT:…/trends/PriceTrend.vue`) dans `crates/app/src/ui/price_trend.rs` (flèche et variation ; la petite courbe n'est pas dessinée)
+- [X] T073 [US4] Ajouter la sélection de la ligue au clic sur le titre et sa sauvegarde dans `Config.leagueId` dans `crates/app/src/ui/league_select.rs` et `crates/app/src/config.rs` (liste sous la barre de titre dans `ui/titlebar.rs` ; APT ouvre ses réglages) (data-model.md `League`, contracts/config.md `leagueId`)
 
 **Checkpoint**: toutes les user stories fonctionnent indépendamment.
 

@@ -1222,5 +1222,10 @@
     "sort": {
       "price": "asc"
     }
+  },
+  "detailsId": {
+    "ns": "UNIQUE",
+    "name": "Crown of Thorns",
+    "variant": "Vine Circlet"
   }
 }

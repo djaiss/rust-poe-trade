@@ -3018,5 +3018,10 @@
     "sort": {
       "price": "asc"
     }
+  },
+  "detailsId": {
+    "ns": "ITEM",
+    "name": "Soldier Boots",
+    "variant": "84"
   }
 }

@@ -1478,5 +1478,10 @@
     "sort": {
       "price": "asc"
     }
+  },
+  "detailsId": {
+    "ns": "ITEM",
+    "name": "Cabalist Regalia",
+    "variant": "53"
   }
 }

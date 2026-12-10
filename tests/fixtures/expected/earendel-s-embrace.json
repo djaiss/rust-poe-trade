@@ -1830,5 +1830,10 @@
     "sort": {
       "price": "asc"
     }
+  },
+  "detailsId": {
+    "ns": "UNIQUE",
+    "name": "Earendel's Embrace",
+    "variant": "Grinning Fetish"
   }
 }

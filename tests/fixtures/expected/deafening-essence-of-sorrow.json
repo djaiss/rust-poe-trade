@@ -80,5 +80,9 @@
     "sort": {
       "have": "asc"
     }
+  },
+  "detailsId": {
+    "ns": "ITEM",
+    "name": "Deafening Essence of Sorrow"
   }
 }

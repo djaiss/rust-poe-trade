@@ -112,5 +112,10 @@
     "sort": {
       "price": "asc"
     }
+  },
+  "detailsId": {
+    "ns": "GEM",
+    "name": "Added Chaos Damage Support",
+    "variant": "20/20"
   }
 }

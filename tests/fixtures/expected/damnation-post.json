@@ -1578,5 +1578,10 @@
     "sort": {
       "price": "asc"
     }
+  },
+  "detailsId": {
+    "ns": "ITEM",
+    "name": "Military Staff",
+    "variant": "46"
   }
 }

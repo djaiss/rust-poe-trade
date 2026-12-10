@@ -1960,5 +1960,9 @@
     "sort": {
       "price": "asc"
     }
+  },
+  "detailsId": {
+    "ns": "ITEM",
+    "name": "Small Cluster Jewel"
   }
 }

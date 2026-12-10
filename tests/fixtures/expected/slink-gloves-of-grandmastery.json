@@ -508,5 +508,10 @@
     "sort": {
       "price": "asc"
     }
+  },
+  "detailsId": {
+    "ns": "ITEM",
+    "name": "Slink Gloves",
+    "variant": "81"
   }
 }

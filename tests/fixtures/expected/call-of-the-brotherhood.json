@@ -1899,5 +1899,10 @@
     "sort": {
       "price": "asc"
     }
+  },
+  "detailsId": {
+    "ns": "UNIQUE",
+    "name": "Call of the Brotherhood",
+    "variant": "Two-Stone Ring"
   }
 }

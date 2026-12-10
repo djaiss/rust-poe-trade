@@ -4,10 +4,11 @@
 //! shortcuts, cursor polls and signals arrive as [`External`] messages.
 
 use crate::config::Config;
+use crate::market::{Market, MarketEvent};
 use crate::price_check::{BulkResults, CheckedItem, Have, ItemError, NotReady, Search, parse_item};
 use crate::search::SearchEvent;
 use crate::session::{Effect, Input, Mode, Sessions};
-use crate::ui::{self, Action};
+use crate::ui::{self, Action, Panel};
 use hypr::binds::Binds;
 use hypr::global_shortcuts::{Shortcut, ShortcutEvent};
 use hypr::input::CopyMode;
@@ -23,6 +24,8 @@ use iced_layershell::reexport::IcedId;
 use iced_layershell::settings::{LayerShellSettings, Settings, StartMode};
 use iced_layershell::to_layer_message;
 use poe_trade::client::TradeClient;
+use poe_trade::leagues::League;
+use poe_trade::prices::PriceDb;
 use poe_trade::query::TradeMode;
 use std::sync::atomic::{AtomicU64, Ordering};
 use std::sync::{Arc, Mutex};
@@ -39,6 +42,8 @@ pub enum External {
     },
     /// `RPT_DEBUG_ITEM`: opens the window with this item text, without the game.
     DebugItem(String),
+    /// Leagues and prices loaded.
+    Market(MarketEvent),
     Shutdown,
 }
 
@@ -96,6 +101,13 @@ pub struct App {
     /// `RPT_DEBUG_ITEM`: only shows the window; no binds, no cursor tracking, no focus change,
     /// so a test run leaves the session of the player alone.
     inert: bool,
+    market: Option<Market>,
+    leagues: Vec<League>,
+    prices: Option<Arc<PriceDb>>,
+    /// The panel open under the title bar.
+    panel: Option<Panel>,
+    /// The mode of the item shown, to check it again in another league.
+    locked: bool,
 }
 
 /// Receiver of [`External`] events, taken once by the subscription. Hashes to a constant so
@@ -196,6 +208,23 @@ impl App {
                 }
             }
             Message::External(External::DebugItem(text)) => self.debug_item(text),
+            Message::External(External::Market(event)) => {
+                self.on_market(event);
+                Task::none()
+            }
+            Message::Ui(Action::OpenUrl(url)) => {
+                open_url(&url);
+                Task::none()
+            }
+            Message::Ui(Action::ToggleRate) => {
+                self.toggle_panel(Panel::Rate);
+                Task::none()
+            }
+            Message::Ui(Action::ToggleLeagues) => {
+                self.toggle_panel(Panel::Leagues);
+                Task::none()
+            }
+            Message::Ui(Action::SelectLeague(id)) => self.select_league(&id),
             Message::Copied(copy, text) => self.on_copied(&copy, text),
             Message::Ui(Action::Close) => {
                 let effect = self.sessions.handle(Input::CloseButton);
@@ -385,6 +414,11 @@ impl App {
         };
         let initial_search = matches!(&view, View::Item(c) if c.initial_search);
         self.view = Some(view);
+        self.locked = locked;
+        self.panel = None;
+        if let Some(market) = &self.market {
+            market.interest();
+        }
 
         let font_size = self.config.font_size();
         let session = self
@@ -683,8 +717,63 @@ impl App {
                 }
             }
         };
-        if let Err(e) = std::process::Command::new("xdg-open").arg(&url).spawn() {
-            tracing::warn!("cannot open {url}: {e}");
+        open_url(&url);
+    }
+
+    fn on_market(&mut self, event: MarketEvent) {
+        match event {
+            MarketEvent::Leagues { list, selected } => {
+                self.leagues = list;
+                if selected.as_deref() != self.config.league_id() {
+                    // `selectedId = …`: the configured league ended
+                    tracing::info!(league = ?selected, "league changed");
+                    self.config.set_league_id(selected.as_deref());
+                    if let Err(e) = self.config.save() {
+                        tracing::warn!("cannot save the configuration: {e}");
+                    }
+                }
+            }
+            MarketEvent::Prices(db) => self.prices = db,
+        }
+    }
+
+    fn toggle_panel(&mut self, panel: Panel) {
+        self.panel = (self.panel != Some(panel)).then_some(panel);
+    }
+
+    /// A league chosen in the list: saved, and the item shown is checked again in it.
+    fn select_league(&mut self, id: &str) -> Task<Message> {
+        self.panel = None;
+        if self.config.league_id() == Some(id) {
+            return Task::none();
+        }
+        self.config.set_league_id(Some(id));
+        if let Err(e) = self.config.save() {
+            tracing::warn!("cannot save the configuration: {e}");
+        }
+        self.prices = None;
+        if let Some(market) = &self.market {
+            market.select_league(id);
+        }
+        let Some(View::Item(checked)) = &self.view else {
+            return Task::none();
+        };
+        let settings = self.config.price_check();
+        match CheckedItem::new(checked.item.clone(), &settings, Some(id), self.locked) {
+            Ok(checked) => {
+                let search = checked.initial_search;
+                self.view = Some(View::Item(Box::new(checked)));
+                // results of the old league would no longer match
+                self.search_seq.fetch_add(1, Ordering::Relaxed);
+                if search {
+                    return self.start_search();
+                }
+                Task::none()
+            }
+            Err(e) => {
+                tracing::warn!("cannot check the item in {id}: {e:?}");
+                Task::none()
+            }
         }
     }
 
@@ -693,13 +782,27 @@ impl App {
             return column![].into();
         }
         let title = self.config.league_id().unwrap_or("rust-poe-trade");
+        let rate = self.prices.as_ref().and_then(|db| db.xchg_rate());
         let body: Element<'_, Action> = match &self.view {
-            Some(View::Item(checked)) => ui::checked_item::view(checked),
+            Some(View::Item(checked)) => ui::checked_item::view(checked, self.prices.as_deref()),
             Some(View::Error(e)) => ui::error::view(e.title(), e.help(), Some(&e.raw_text)),
             Some(View::Message(m)) => ui::error::view("rust-poe-trade", m, None),
             None => column![].into(),
         };
-        let content = column![ui::titlebar::view(title), body];
+        let mut content = column![ui::titlebar::view(title, rate)];
+        match (self.panel, rate) {
+            (Some(Panel::Rate), Some(rate)) => {
+                content = content.push(ui::titlebar::rate_panel(rate));
+            }
+            (Some(Panel::Leagues), _) => {
+                content = content.push(ui::titlebar::leagues_panel(
+                    &self.leagues,
+                    self.config.league_id(),
+                ));
+            }
+            _ => {}
+        }
+        let content = content.push(body);
         let window = container(mouse_area(content).on_press(Action::ClickInside))
             .width(Length::Fill)
             .height(Length::Fill)
@@ -718,6 +821,13 @@ impl App {
         if let Err(e) = self.binds.remove_all() {
             tracing::warn!("cannot remove the binds: {e}");
         }
+    }
+}
+
+/// Opens a page in the default browser.
+fn open_url(url: &str) {
+    if let Err(e) = std::process::Command::new("xdg-open").arg(url).spawn() {
+        tracing::warn!("cannot open {url}: {e}");
     }
 }
 
@@ -780,6 +890,11 @@ pub fn run(config: Config, hypr: Hyprland) -> Result<(), Error> {
         copying: false,
         released_at: None,
         inert: std::env::var_os("RPT_DEBUG_ITEM").is_some(),
+        market: None,
+        leagues: Vec::new(),
+        prices: None,
+        panel: None,
+        locked: false,
     };
     // the game may already have the focus
     let active: Option<String> = hypr
@@ -792,6 +907,13 @@ pub fn run(config: Config, hypr: Hyprland) -> Result<(), Error> {
     tracing::info!(game = ?app.game, ?active, game_focused, "startup");
     app.binds = binds;
     app.set_game_focused(game_focused);
+    let market_events = app.events.clone();
+    app.market = Some(Market::start(
+        app.config.league_id().map(str::to_owned),
+        move |event| {
+            let _ = market_events.send(External::Market(event));
+        },
+    ));
 
     let app = Mutex::new(Some(app));
     let result = daemon(

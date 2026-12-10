@@ -101,5 +101,10 @@
     "sort": {
       "price": "asc"
     }
+  },
+  "detailsId": {
+    "ns": "GEM",
+    "name": "Melee Splash Support",
+    "variant": "1"
   }
 }

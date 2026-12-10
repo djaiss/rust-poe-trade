@@ -2378,5 +2378,10 @@
     "sort": {
       "price": "asc"
     }
+  },
+  "detailsId": {
+    "ns": "ITEM",
+    "name": "Talon Axe",
+    "variant": "86+"
   }
 }

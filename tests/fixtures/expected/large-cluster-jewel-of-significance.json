@@ -1943,5 +1943,9 @@
     "sort": {
       "price": "asc"
     }
+  },
+  "detailsId": {
+    "ns": "ITEM",
+    "name": "Large Cluster Jewel"
   }
 }

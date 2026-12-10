@@ -1988,5 +1988,10 @@
     "sort": {
       "price": "asc"
     }
+  },
+  "detailsId": {
+    "ns": "ITEM",
+    "name": "Iron Staff",
+    "variant": "13"
   }
 }

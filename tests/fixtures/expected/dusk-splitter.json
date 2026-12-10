@@ -2733,5 +2733,10 @@
     "sort": {
       "price": "asc"
     }
+  },
+  "detailsId": {
+    "ns": "ITEM",
+    "name": "Fleshripper",
+    "variant": "83"
   }
 }

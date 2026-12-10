@@ -3104,5 +3104,10 @@
     "sort": {
       "price": "asc"
     }
+  },
+  "detailsId": {
+    "ns": "ITEM",
+    "name": "Runic Sabatons",
+    "variant": "82"
   }
 }

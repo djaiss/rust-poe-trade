@@ -3271,5 +3271,10 @@
     "sort": {
       "price": "asc"
     }
+  },
+  "detailsId": {
+    "ns": "ITEM",
+    "name": "Sage Gloves",
+    "variant": "85"
   }
 }

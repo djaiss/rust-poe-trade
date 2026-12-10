@@ -3124,5 +3124,10 @@
     "sort": {
       "price": "asc"
     }
+  },
+  "detailsId": {
+    "ns": "ITEM",
+    "name": "Nightmare Bascinet",
+    "variant": "72"
   }
 }

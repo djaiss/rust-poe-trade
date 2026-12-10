@@ -1845,5 +1845,10 @@
     "sort": {
       "price": "asc"
     }
+  },
+  "detailsId": {
+    "ns": "UNIQUE",
+    "name": "Berek's Pass",
+    "variant": "Two-Stone Ring"
   }
 }

@@ -2313,5 +2313,10 @@
     "sort": {
       "price": "asc"
     }
+  },
+  "detailsId": {
+    "ns": "ITEM",
+    "name": "Assassin's Garb",
+    "variant": "85"
   }
 }

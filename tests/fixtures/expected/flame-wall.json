@@ -111,5 +111,10 @@
     "sort": {
       "price": "asc"
     }
+  },
+  "detailsId": {
+    "ns": "GEM",
+    "name": "Flame Wall",
+    "variant": "21c"
   }
 }

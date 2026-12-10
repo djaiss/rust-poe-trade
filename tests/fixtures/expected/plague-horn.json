@@ -1670,5 +1670,10 @@
     "sort": {
       "price": "asc"
     }
+  },
+  "detailsId": {
+    "ns": "ITEM",
+    "name": "Vaal Mask",
+    "variant": "85"
   }
 }

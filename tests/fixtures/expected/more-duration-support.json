@@ -101,5 +101,10 @@
     "sort": {
       "price": "asc"
     }
+  },
+  "detailsId": {
+    "ns": "GEM",
+    "name": "More Duration Support",
+    "variant": "1"
   }
 }

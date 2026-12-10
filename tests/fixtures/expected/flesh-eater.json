@@ -2078,5 +2078,10 @@
     "sort": {
       "price": "asc"
     }
+  },
+  "detailsId": {
+    "ns": "UNIQUE",
+    "name": "Flesh-Eater",
+    "variant": "Dream Mace"
   }
 }

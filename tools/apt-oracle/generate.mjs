@@ -10,6 +10,7 @@
 //   tradeMode  — `apiToSatisfySearch` for the active preset ("trade" | "bulk")
 //   tradeQuery — the request body for the active preset (`createTradeRequest` of
 //                pathofexile-trade.ts, or of pathofexile-bulk.ts with APT's `have` currencies)
+//   detailsId  — `getDetailsId`: the poe.ninja entry of the item ({ ns, name, variant } or null)
 //
 // Nothing is written to the APT checkout: its data files are served through a `fetch`
 // replacement and its index files are computed in memory (port of make-index-files.mjs).
@@ -194,7 +195,8 @@ function expectedFor (text) {
   const tradeQuery = (tradeMode === 'bulk')
     ? aptCode.createBulkRequest(active.filters, item, bulkHave(item))
     : aptCode.createTradeRequest(active.filters, active.stats)
-  return plain({ parsed: { ok: item }, presets, tradeMode, tradeQuery })
+  const detailsId = aptCode.getDetailsId(item) ?? null
+  return plain({ parsed: { ok: item }, presets, tradeMode, tradeQuery, detailsId })
 }
 
 const itemsDir = path.join(fixtures, 'items')

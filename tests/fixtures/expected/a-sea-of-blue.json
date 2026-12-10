@@ -89,5 +89,9 @@
     "sort": {
       "price": "asc"
     }
+  },
+  "detailsId": {
+    "ns": "DIVINATION_CARD",
+    "name": "A Sea of Blue"
   }
 }

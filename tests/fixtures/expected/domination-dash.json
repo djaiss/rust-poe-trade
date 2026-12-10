@@ -2538,5 +2538,10 @@
     "sort": {
       "price": "asc"
     }
+  },
+  "detailsId": {
+    "ns": "ITEM",
+    "name": "Shagreen Boots",
+    "variant": "62"
   }
 }

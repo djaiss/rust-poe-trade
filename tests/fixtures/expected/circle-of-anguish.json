@@ -2177,5 +2177,10 @@
     "sort": {
       "price": "asc"
     }
+  },
+  "detailsId": {
+    "ns": "UNIQUE",
+    "name": "Circle of Anguish",
+    "variant": "Ruby Ring"
   }
 }

@@ -1,0 +1,252 @@
+{
+ "currencyOverviews": [
+  {
+   "type": "Currency",
+   "lines": [
+    {
+     "name": "Chaos Orb",
+     "chaos": 1,
+     "graph": [
+      -1.01,
+      -6.15,
+      -8.87,
+      -13.77,
+      -23.24,
+      -28.35,
+      -27.75
+     ]
+    },
+    {
+     "name": "Divine Orb",
+     "chaos": 245.5,
+     "graph": [
+      1.07,
+      6.56,
+      9.76,
+      16.02,
+      30.54,
+      39.61,
+      38.41
+     ]
+    },
+    {
+     "name": "Abrasive Catalyst",
+     "chaos": 0.4444,
+     "graph": [
+      -21.82,
+      -42.45,
+      -33.36,
+      -37.85,
+      -14.82,
+      74.06,
+      -24.7
+     ]
+    }
+   ]
+  }
+ ],
+ "itemOverviews": [
+  {
+   "type": "Currency",
+   "lines": [
+    {
+     "name": "Chaos Orb",
+     "chaos": 1,
+     "graph": [
+      -1.01,
+      -6.15,
+      -8.87,
+      -13.77,
+      -23.24,
+      -28.35,
+      -27.75
+     ]
+    },
+    {
+     "name": "Divine Orb",
+     "chaos": 245.5,
+     "graph": [
+      1.07,
+      6.56,
+      9.76,
+      16.02,
+      30.54,
+      39.61,
+      38.41
+     ]
+    },
+    {
+     "name": "Abrasive Catalyst",
+     "chaos": 0.4444,
+     "graph": [
+      -21.82,
+      -42.45,
+      -33.36,
+      -37.85,
+      -14.82,
+      74.06,
+      -24.7
+     ]
+    }
+   ]
+  },
+  {
+   "type": "DivinationCard",
+   "lines": [
+    {
+     "name": "A Chilling Wind",
+     "chaos": 10.81,
+     "graph": [
+      -5.16,
+      12.9,
+      -2.07,
+      -44.51,
+      42.71,
+      23.26,
+      -8.74
+     ]
+    },
+    {
+     "name": "Alone in the Darkness",
+     "chaos": 3.99,
+     "graph": [
+      -31.78,
+      -34.89,
+      19.03,
+      120.7,
+      311.5,
+      77.54,
+      100.9
+     ]
+    },
+    {
+     "name": "Arrogance of the Vaal",
+     "chaos": 9.53,
+     "graph": [
+      -24.09,
+      -0.39,
+      -19.53,
+      16.98,
+      10.7,
+      32.15,
+      25.87
+     ]
+    }
+   ]
+  },
+  {
+   "type": "Essence",
+   "lines": [
+    {
+     "name": "Deafening Essence of Doubt",
+     "chaos": 8.8,
+     "graph": [
+      -8.19,
+      -9.13,
+      -25.91,
+      -5.56,
+      -7.34,
+      -15.99,
+      7.44
+     ]
+    },
+    {
+     "name": "Deafening Essence of Fear",
+     "chaos": 8.03,
+     "graph": [
+      -6.6,
+      -2.69,
+      -16.53,
+      13.24,
+      2.26,
+      -9.96,
+      -3.64
+     ]
+    },
+    {
+     "name": "Deafening Essence of Greed",
+     "chaos": 8.22,
+     "graph": [
+      -7.17,
+      -3.12,
+      -21.46,
+      -3.66,
+      -7.55,
+      -12.77,
+      -0.27
+     ]
+    }
+   ]
+  },
+  {
+   "type": "UniqueArmour",
+   "lines": [
+    {
+     "name": "Stasis Prison",
+     "variant": "Carnal Armour, 6L",
+     "chaos": 376216,
+     "graph": []
+    },
+    {
+     "name": "Foulborn Dialla's Malefaction",
+     "variant": "Gem Level, Blue Requirements, Sage's Robe, 5L",
+     "chaos": 376216,
+     "graph": []
+    },
+    {
+     "name": "Foulborn The Squire",
+     "variant": "Gem Level, Elegant Round Shield",
+     "chaos": 353455,
+     "graph": [
+      0,
+      null,
+      15.55,
+      14.74,
+      9.9,
+      null,
+      null
+     ]
+    }
+   ]
+  },
+  {
+   "type": "SkillGem",
+   "lines": [
+    {
+     "name": "Vaal Storm Call",
+     "variant": "21/23c",
+     "chaos": 752432,
+     "graph": []
+    },
+    {
+     "name": "Awakened Enlighten Support",
+     "variant": "5c",
+     "chaos": 166204,
+     "graph": [
+      0,
+      4.83,
+      60.33,
+      37.8,
+      43.73,
+      50.49,
+      99.73
+     ]
+    },
+    {
+     "name": "Awakened Empower Support",
+     "variant": "5c",
+     "chaos": 157243,
+     "graph": [
+      0,
+      18.91,
+      27.58,
+      31.86,
+      46.23,
+      59.63,
+      116.2
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1575,5 +1575,10 @@
     "sort": {
       "price": "asc"
     }
+  },
+  "detailsId": {
+    "ns": "ITEM",
+    "name": "Fishscale Gauntlets",
+    "variant": "20"
   }
 }

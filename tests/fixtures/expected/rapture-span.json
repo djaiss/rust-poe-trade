@@ -3347,5 +3347,10 @@
     "sort": {
       "price": "asc"
     }
+  },
+  "detailsId": {
+    "ns": "ITEM",
+    "name": "Elegant Round Shield",
+    "variant": "80"
   }
 }

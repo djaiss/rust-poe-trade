@@ -1842,5 +1842,10 @@
     "sort": {
       "price": "asc"
     }
+  },
+  "detailsId": {
+    "ns": "UNIQUE",
+    "name": "Cowl of the Thermophile",
+    "variant": "Ezomyte Burgonet"
   }
 }

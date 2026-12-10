@@ -1667,5 +1667,10 @@
     "sort": {
       "price": "asc"
     }
+  },
+  "detailsId": {
+    "ns": "ITEM",
+    "name": "Map",
+    "variant": "T16, Gen-24"
   }
 }

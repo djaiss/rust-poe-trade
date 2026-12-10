@@ -1999,5 +1999,10 @@
     "sort": {
       "price": "asc"
     }
+  },
+  "detailsId": {
+    "ns": "UNIQUE",
+    "name": "Balefire",
+    "variant": "Opal Sceptre"
   }
 }

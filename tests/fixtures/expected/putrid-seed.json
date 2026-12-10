@@ -291,5 +291,10 @@
     "sort": {
       "price": "asc"
     }
+  },
+  "detailsId": {
+    "ns": "UNIQUE",
+    "name": "Putrid Seed",
+    "variant": "Mycelium Core"
   }
 }
