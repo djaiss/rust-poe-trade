@@ -78,9 +78,9 @@ appliquer l'alternative de `research.md` et mettre à jour `plan.md` avant de co
 
 ### Application
 
-- [ ] T021 Créer le squelette de l'application : point d'entrée, journalisation `tracing` (`RUST_LOG`), arrêt propre sur `SIGINT`/`SIGTERM`, boucle iced sans fenêtre visible au repos, dans `crates/app/src/main.rs`
-- [ ] T022 [P] Définir le thème reprenant la palette et la police d'APT (`APT:renderer/tailwind.config.js`, classes `gray-800`/`gray-900`, `fontSize`) dans `crates/app/src/ui/theme.rs`
-- [ ] T023 [P] Écrire `tools/measure.sh` qui relève la RSS (`/proc/<pid>/status`) et le CPU au repos pendant 60 s puis fenêtre ouverte (quickstart §4)
+- [X] T021 Créer le squelette de l'application : point d'entrée, journalisation `tracing` (`RUST_LOG`), arrêt propre sur `SIGINT`/`SIGTERM`, boucle iced sans fenêtre visible au repos, dans `crates/app/src/main.rs`
+- [X] T022 [P] Définir le thème reprenant la palette et la police d'APT (`APT:renderer/tailwind.config.js`, classes `gray-800`/`gray-900`, `fontSize`) dans `crates/app/src/ui/theme.rs`
+- [X] T023 [P] Écrire `tools/measure.sh` qui relève la RSS (`/proc/<pid>/status`) et le CPU au repos pendant 60 s puis fenêtre ouverte (quickstart §4)
 
 **Checkpoint**: spikes validés, données, oracle, IPC Hyprland, configuration et squelette prêts.
 

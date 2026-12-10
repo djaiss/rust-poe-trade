@@ -16,7 +16,12 @@ name = "rust-poe-trade"
 path = "src/main.rs"
 
 [dependencies]
+hypr = { path = "../hypr" }
+iced = { version = "0.14", default-features = false, features = ["tiny-skia", "wayland", "thread-pool", "crisp"] }
+iced_layershell = { version = "0.19", default-features = false }
 serde_json.workspace = true
+signal-hook = "0.4"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
 thiserror.workspace = true
 tracing.workspace = true
 

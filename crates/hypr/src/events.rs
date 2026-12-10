@@ -41,6 +41,7 @@ impl Hyprland {
             .spawn(move || {
                 for line in BufReader::new(stream).lines() {
                     let Ok(line) = line else { break };
+                    tracing::trace!(%line, "Hyprland event line");
                     if let Some(event) = parse(&line)
                         && !on_event(event)
                     {

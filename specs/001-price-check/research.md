@@ -228,3 +228,9 @@ Machine : Hyprland 0.56.2 (configuration Lua), écran DP-1 de 1440 px de haut, R
   toutes les 16 ms pendant la fenêtre rapide est négligeable.
 - La surface layer-shell est bien sur la couche `overlay` (niveau 3). Reste à vérifier son
   affichage au-dessus de PoE en plein écran (`spikes/ui-memory`).
+
+### Squelette de l'application (T021) : mesure au repos
+
+`iced_layershell` en mode `daemon` (`StartMode::Background`, aucune surface au repos), écoute des
+événements Hyprland et des signaux sur deux threads : **RSS 7,0 Mo** (anonyme 1,5 Mo), **0 ms de
+CPU** sur 5 s (`tools/measure.sh`). Binaire release de 5,1 Mo.
