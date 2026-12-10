@@ -116,16 +116,20 @@ impl std::fmt::Display for Conflict {
     }
 }
 
-/// The left and right keysyms of a hold modifier of APT (`hotkeyHold`).
+/// Release binds of a hold modifier of APT (`hotkeyHold`): `CTRL + Control_L`, because the
+/// modifier is still down when its key is released (as `bindr = SUPER, SUPER_L` in Hyprland).
 #[must_use]
 pub fn modifier_keysyms(hold: &str) -> Vec<String> {
-    let base = match hold {
-        "Ctrl" => "Control",
-        "Shift" => "Shift",
-        "Alt" => "Alt",
+    let (modifier, base) = match hold {
+        "Ctrl" => ("CTRL", "Control"),
+        "Shift" => ("SHIFT", "Shift"),
+        "Alt" => ("ALT", "Alt"),
         _ => return Vec::new(),
     };
-    vec![format!("{base}_L"), format!("{base}_R")]
+    vec![
+        format!("{modifier} + {base}_L"),
+        format!("{modifier} + {base}_R"),
+    ]
 }
 
 /// Adds and removes our binds.
@@ -340,14 +344,17 @@ mod tests {
         assert_eq!(
             take(&fake),
             [
-                r#"hl.bind("Control_L", hl.dsp.global("rust-poe-trade:hold-released"), { release = true, non_consuming = true })"#,
-                r#"hl.bind("Control_R", hl.dsp.global("rust-poe-trade:hold-released"), { release = true, non_consuming = true })"#,
+                r#"hl.bind("CTRL + Control_L", hl.dsp.global("rust-poe-trade:hold-released"), { release = true, non_consuming = true })"#,
+                r#"hl.bind("CTRL + Control_R", hl.dsp.global("rust-poe-trade:hold-released"), { release = true, non_consuming = true })"#,
             ]
         );
         b.set_holding(false).unwrap();
         assert_eq!(
             take(&fake),
-            [r#"hl.unbind("Control_L")"#, r#"hl.unbind("Control_R")"#]
+            [
+                r#"hl.unbind("CTRL + Control_L")"#,
+                r#"hl.unbind("CTRL + Control_R")"#
+            ]
         );
     }
 

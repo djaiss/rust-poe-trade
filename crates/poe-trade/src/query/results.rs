@@ -17,12 +17,14 @@ pub struct SearchResult {
 #[derive(Debug, Clone, PartialEq, Deserialize)]
 pub struct FetchResult {
     pub id: String,
+    #[serde(default)]
     pub item: FetchItem,
+    #[serde(default)]
     pub listing: Listing,
 }
 
-#[derive(Debug, Clone, PartialEq, Deserialize)]
-#[serde(rename_all = "camelCase")]
+#[derive(Debug, Clone, Default, PartialEq, Deserialize)]
+#[serde(default, rename_all = "camelCase")]
 pub struct FetchItem {
     pub ilvl: Option<f64>,
     pub stack_size: Option<f64>,
@@ -31,14 +33,17 @@ pub struct FetchItem {
     pub note: Option<String>,
 }
 
-#[derive(Debug, Clone, PartialEq, Deserialize)]
+#[derive(Debug, Clone, Default, PartialEq, Deserialize)]
+#[serde(default)]
 pub struct Property {
-    pub values: Vec<(String, f64)>,
+    /// `[text, display style]` pairs.
+    pub values: Vec<(String, serde_json::Value)>,
     #[serde(rename = "type")]
     pub kind: Option<u32>,
 }
 
-#[derive(Debug, Clone, PartialEq, Deserialize)]
+#[derive(Debug, Clone, Default, PartialEq, Deserialize)]
+#[serde(default)]
 pub struct Listing {
     pub indexed: String,
     pub price: Option<Price>,
@@ -52,15 +57,16 @@ pub struct Price {
     pub currency: String,
 }
 
-#[derive(Debug, Clone, PartialEq, Deserialize)]
-#[serde(rename_all = "camelCase")]
+#[derive(Debug, Clone, Default, PartialEq, Deserialize)]
+#[serde(default, rename_all = "camelCase")]
 pub struct Account {
     pub name: String,
     pub last_character_name: String,
     pub online: Option<Online>,
 }
 
-#[derive(Debug, Clone, PartialEq, Deserialize)]
+#[derive(Debug, Clone, Default, PartialEq, Deserialize)]
+#[serde(default)]
 pub struct Online {
     pub status: Option<String>,
 }
@@ -313,6 +319,18 @@ mod tests {
             account_status: AccountStatus::Online,
             ign: String::new(),
         }
+    }
+
+    #[test]
+    fn decodes_listings_with_missing_fields() {
+        // some accounts have no `lastCharacterName`; property values carry a style number
+        let json = r#"{ "id": "x", "item": { "properties": [{ "values": [["+20%", 1]], "type": 6 }] },
+            "listing": { "indexed": "2026-01-01T00:00:00Z", "account": { "name": "a" } } }"#;
+        let r: FetchResult = serde_json::from_str(json).expect("lenient");
+        let p = to_pricing_result(&r, "b", 0);
+        assert_eq!(p.ign, "");
+        assert_eq!(p.quality.as_deref(), Some("+20%"));
+        assert_eq!(p.price_currency, "no price");
     }
 
     #[test]

@@ -119,10 +119,10 @@ pub struct Session {
 }
 
 impl Session {
-    /// Whether the cursor must be polled (quick, non interactive window).
+    /// Whether the cursor must be polled: a quick window until a click in it.
     #[must_use]
     pub fn tracking(&self) -> bool {
-        self.tracker.is_some() && !self.interactive
+        self.tracker.is_some()
     }
 
     /// Whether the `hold-released` bind is needed.
@@ -140,7 +140,11 @@ impl Session {
                 };
                 match tracker.on_move(pos) {
                     None => Effect::None,
-                    Some(TrackAction::Activate) => self.activate(),
+                    Some(TrackAction::Activate) => {
+                        // still tracked: leaving the window gives the focus back to the game
+                        self.interactive = true;
+                        Effect::MakeInteractive
+                    }
                     Some(TrackAction::Close) => Effect::Close { focus_game: false },
                     Some(TrackAction::FocusGame) => Effect::Close { focus_game: true },
                 }
@@ -153,10 +157,13 @@ impl Session {
                 Effect::None
             }
             Input::ClickInside => {
+                // `handleMouseDown`: tracking ends, the window stays until closed
+                self.tracker = None;
                 if self.interactive {
                     Effect::None
                 } else {
-                    self.activate()
+                    self.interactive = true;
+                    Effect::MakeInteractive
                 }
             }
             Input::CloseKey | Input::CloseButton => Effect::Close { focus_game: true },
@@ -170,14 +177,6 @@ impl Session {
             }
             Input::OtherFocused => Effect::Close { focus_game: false },
         }
-    }
-
-    fn activate(&mut self) -> Effect {
-        self.interactive = true;
-        // APT keeps listening once the window is active only to hand the focus back when the
-        // cursor leaves; a click or a key gives it back here
-        self.tracker = None;
-        Effect::MakeInteractive
     }
 }
 

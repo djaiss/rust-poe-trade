@@ -23,7 +23,7 @@ Si `HYPRLAND_INSTANCE_SIGNATURE` est absent, l'application s'arrête avec un mes
 |---|---|---|
 | `rust-poe-trade:price-check` | price check rapide | `hl.bind("CTRL + D", hl.dsp.global("rust-poe-trade:price-check"))` |
 | `rust-poe-trade:price-check-locked` | price check verrouillé | `hl.bind("CTRL + ALT + D", hl.dsp.global("rust-poe-trade:price-check-locked"))` |
-| `rust-poe-trade:hold-released` | Ctrl relâché | `hl.bind("Control_L", hl.dsp.global("rust-poe-trade:hold-released"), { release = true, non_consuming = true })` (et `Control_R`) |
+| `rust-poe-trade:hold-released` | Ctrl relâché | `hl.bind("CTRL + Control_L", hl.dsp.global("rust-poe-trade:hold-released"), { release = true, non_consuming = true })` (et `Control_R`) : le modificateur est encore actif au relâchement de sa touche |
 
 Touches dérivées de la configuration (`contracts/config.md`).
 
@@ -32,7 +32,9 @@ Touches dérivées de la configuration (`contracts/config.md`).
 - `activewindowv2` vers la fenêtre du jeu → ajout des binds de price check.
 - `activewindowv2` vers une autre fenêtre que le jeu ou l'overlay → retrait des binds
   (`hl.unbind`).
-- Bind `hold-released` : ajouté à l'ouverture d'un price check rapide, retiré à sa fermeture.
+- Bind `hold-released` : présent tant que le jeu a le focus, comme les binds de price check
+  (non consommant : le jeu reçoit toujours la touche). L'ajouter à l'ouverture de la fenêtre
+  manquait les relâchements rapides de Ctrl ; un relâchement arrivé avant l'ouverture compte.
 - À l'arrêt de l'application (y compris sur `SIGINT`/`SIGTERM`), tous les binds ajoutés sont
   retirés. Les binds de l'utilisateur ne sont jamais modifiés ; en cas de conflit avec un bind
   existant, l'application l'affiche et n'ajoute pas le sien.

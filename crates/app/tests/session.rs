@@ -76,7 +76,14 @@ fn quick_becomes_interactive_when_entered_with_ctrl_held() {
     let inside = at(area.x + 10.0, 700.0);
     assert_eq!(s.handle(Input::Cursor(inside)), Effect::MakeInteractive);
     let session = s.current().unwrap();
-    assert!(session.interactive && !session.tracking());
+    assert!(session.interactive && session.tracking());
+    // leaving the window gives the focus back to the game, as APT
+    assert_eq!(
+        s.handle(Input::Cursor(at(area.x + area.width + 50.0, 700.0))),
+        Effect::Close { focus_game: true }
+    );
+    s.open(Mode::Quick, stash_item(), &game(), FONT);
+    assert_eq!(s.handle(Input::Cursor(inside)), Effect::MakeInteractive);
     // interactive: Escape closes and gives the focus back
     assert_eq!(
         s.handle(Input::CloseKey),
@@ -90,6 +97,7 @@ fn a_click_makes_quick_interactive() {
     s.open(Mode::Quick, stash_item(), &game(), FONT);
     s.handle(Input::HoldReleased);
     assert_eq!(s.handle(Input::ClickInside), Effect::MakeInteractive);
+    assert!(!s.current().unwrap().tracking(), "a click ends tracking");
     assert_eq!(s.handle(Input::ClickInside), Effect::None);
     // clicking the game closes an interactive window
     assert_eq!(

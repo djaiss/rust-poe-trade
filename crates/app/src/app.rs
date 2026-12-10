@@ -32,7 +32,12 @@ use std::time::Instant;
 pub enum External {
     Hyprland(hypr::Event),
     Shortcut(ShortcutEvent),
-    Cursor { generation: u64, pos: CursorPos },
+    Cursor {
+        generation: u64,
+        pos: CursorPos,
+    },
+    /// `RPT_DEBUG_ITEM`: opens the window with this item text, without the game.
+    DebugItem(String),
     Shutdown,
 }
 
@@ -81,6 +86,8 @@ pub struct App {
     poller: Option<CursorPoller>,
     events: std::sync::mpsc::Sender<External>,
     copying: bool,
+    /// Last release of the hold key: a release before the window opens still counts.
+    released_at: Option<Instant>,
 }
 
 /// Receiver of [`External`] events, taken once by the subscription. Hashes to a constant so
@@ -172,6 +179,7 @@ impl App {
             Message::External(External::Hyprland(event)) => self.on_hyprland(event),
             Message::External(External::Shortcut(event)) => self.on_shortcut(event),
             Message::External(External::Cursor { generation, pos }) => {
+                tracing::trace!(?pos, "cursor");
                 if self.sessions.is_current(generation) {
                     let effect = self.sessions.handle(Input::Cursor(pos));
                     self.apply(effect)
@@ -179,6 +187,7 @@ impl App {
                     Task::none()
                 }
             }
+            Message::External(External::DebugItem(text)) => self.debug_item(text),
             Message::Copied(copy, text) => self.on_copied(&copy, text),
             Message::Ui(Action::Close) => {
                 let effect = self.sessions.handle(Input::CloseButton);
@@ -248,8 +257,14 @@ impl App {
         }
     }
 
+    /// The price check binds and the `hold-released` binds exist while the game has the focus:
+    /// a release bind added only when the window opens would miss a quick release.
     fn set_game_focused(&mut self, focused: bool) {
-        match self.binds.set_game_focused(focused) {
+        let result = self.binds.set_game_focused(focused).and_then(|mut c| {
+            c.extend(self.binds.set_holding(focused)?);
+            Ok(c)
+        });
+        match result {
             Ok(conflicts) => report_conflicts(&conflicts),
             Err(e) => tracing::warn!("cannot update the binds: {e}"),
         }
@@ -263,6 +278,7 @@ impl App {
     }
 
     fn on_shortcut(&mut self, event: ShortcutEvent) -> Task<Message> {
+        tracing::debug!(?event, "shortcut");
         if !event.pressed {
             return Task::none();
         }
@@ -270,8 +286,8 @@ impl App {
             Shortcut::PriceCheck => Mode::Quick,
             Shortcut::PriceCheckLocked => Mode::Locked,
             Shortcut::HoldReleased => {
+                self.released_at = Some(Instant::now());
                 let effect = self.sessions.handle(Input::HoldReleased);
-                self.sync_hold_bind();
                 return self.apply(effect);
             }
         };
@@ -353,7 +369,9 @@ impl App {
             .open(copy.mode, copy.origin, &copy.game, font_size)
             .clone();
         self.current.store(session.generation, Ordering::Relaxed);
-        self.sync_hold_bind();
+        if self.released_at.is_some_and(|t| t > copy.pressed_at) {
+            let _ = self.sessions.handle(Input::HoldReleased);
+        }
         self.poller = None;
         if session.tracking() {
             self.start_poller(session.generation);
@@ -378,6 +396,42 @@ impl App {
         Task::batch(tasks)
     }
 
+    /// Opens a quick window for `text` as if the game had copied it at the cursor.
+    fn debug_item(&mut self, text: String) -> Task<Message> {
+        let Ok(origin) = self.hypr.cursor_pos() else {
+            return Task::none();
+        };
+        let monitors = self.hypr.monitors().unwrap_or_default();
+        let game = self.refresh_game().cloned();
+        let Some(monitor) = monitors
+            .iter()
+            .find(|m| game.as_ref().and_then(|g| g.monitor.as_ref()) == Some(&m.name))
+            .or_else(|| monitors.first())
+            .cloned()
+        else {
+            return Task::none();
+        };
+        let game = game.unwrap_or_else(|| GameWindow {
+            address: String::new(),
+            x: monitor.x,
+            y: monitor.y,
+            #[allow(clippy::cast_possible_truncation, reason = "screen sizes")]
+            width: (f64::from(monitor.width) / monitor.scale) as i32,
+            #[allow(clippy::cast_possible_truncation, reason = "screen sizes")]
+            height: (f64::from(monitor.height) / monitor.scale) as i32,
+            monitor: Some(monitor.name.clone()),
+        });
+        tracing::info!(?game, ?monitor, ?origin, "debug item");
+        let copy = Copy {
+            mode: Mode::Quick,
+            origin,
+            game,
+            monitor,
+            pressed_at: Instant::now(),
+        };
+        self.on_copied(&copy, Ok(text))
+    }
+
     fn start_poller(&mut self, generation: u64) {
         let events = self.events.clone();
         let current = Arc::clone(&self.current);
@@ -390,23 +444,20 @@ impl App {
         }
     }
 
-    fn sync_hold_bind(&mut self) {
-        let wanted = self
-            .sessions
-            .current()
-            .is_some_and(crate::session::Session::wants_hold_released);
-        match self.binds.set_holding(wanted) {
-            Ok(conflicts) => report_conflicts(&conflicts),
-            Err(e) => tracing::warn!("cannot update the hold-released binds: {e}"),
-        }
-    }
-
     fn apply(&mut self, effect: Effect) -> Task<Message> {
+        if effect != Effect::None {
+            tracing::debug!(?effect, "session effect");
+        }
         match effect {
             Effect::None => Task::none(),
             Effect::MakeInteractive => {
-                self.poller = None;
-                self.sync_hold_bind();
+                if !self
+                    .sessions
+                    .current()
+                    .is_some_and(crate::session::Session::tracking)
+                {
+                    self.poller = None;
+                }
                 self.window.map_or_else(Task::none, |id| {
                     Task::done(Message::KeyboardInteractivityChange {
                         id,
@@ -417,7 +468,6 @@ impl App {
             Effect::Close { focus_game } => {
                 self.poller = None;
                 self.current.store(0, Ordering::Relaxed);
-                self.sync_hold_bind();
                 self.view = None;
                 if focus_game
                     && let Some(game) = &self.game
@@ -575,6 +625,10 @@ pub enum Error {
 /// Runs the application until it is asked to stop.
 pub fn run(config: Config, hypr: Hyprland) -> Result<(), Error> {
     let (events, inbox) = start_external_sources(&hypr)?;
+    if let Some(path) = std::env::var_os("RPT_DEBUG_ITEM") {
+        let text = std::fs::read_to_string(path)?;
+        let _ = events.send(External::DebugItem(text));
+    }
     let settings = config.price_check();
     let quick = settings
         .hotkey
@@ -591,7 +645,7 @@ pub fn run(config: Config, hypr: Hyprland) -> Result<(), Error> {
         .as_deref()
         .map(hypr::shortcut_format::to_hyprland)
         .transpose()?;
-    let mut binds = Binds::new(hypr.clone(), quick, locked, &settings.hotkey_hold);
+    let binds = Binds::new(hypr.clone(), quick, locked, &settings.hotkey_hold);
     let font_size = config.font_size();
     let client = Arc::new(TradeClient::new(settings.api_latency_seconds));
 
@@ -608,6 +662,7 @@ pub fn run(config: Config, hypr: Hyprland) -> Result<(), Error> {
         poller: None,
         events,
         copying: false,
+        released_at: None,
     };
     // the game may already have the focus
     let active: Option<String> = hypr
@@ -617,11 +672,8 @@ pub fn run(config: Config, hypr: Hyprland) -> Result<(), Error> {
     let game_focused = app
         .refresh_game()
         .is_some_and(|g| Some(&g.address) == active.as_ref());
-    match binds.set_game_focused(game_focused) {
-        Ok(conflicts) => report_conflicts(&conflicts),
-        Err(e) => tracing::warn!("cannot add the binds: {e}"),
-    }
     app.binds = binds;
+    app.set_game_focused(game_focused);
 
     let app = Mutex::new(Some(app));
     let result = daemon(
