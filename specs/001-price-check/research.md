@@ -188,6 +188,10 @@ SC-003.
 
 ## Résultats des spikes (2026-12-10)
 
+Le code des spikes (`spikes/shortcut-copy`, `spikes/ui-memory`) a été supprimé une fois ces
+conclusions reportées ; il reste dans l'historique git. La copie en jeu et l'affichage au-dessus
+de PoE ont été validés ensuite par l'application elle-même (US1).
+
 Machine : Hyprland 0.56.2 (configuration Lua), écran DP-1 de 1440 px de haut, Rust 1.100.1.
 
 ### T007 — mémoire d'iced (R6) : ✅ validé
