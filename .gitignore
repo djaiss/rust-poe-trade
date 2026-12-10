@@ -1,7 +1,7 @@
 .claude/settings.local.json
 
 # Rust
-/target/
+target/
 **/*.rs.bk
 *.prof*
 

@@ -1,1 +1,0 @@
-{"rustc":11801783704926852642,"features":"[\"std\"]","declared_features":"[\"default\", \"std\"]","target":5507352189896084965,"profile":11693052761738602154,"path":17590561265383593280,"deps":[],"local":[{"CheckDepInfo":{"dep_info":"release/build/yazi/0bf49d66fc426b17/fingerprint/dep-lib-yazi","fingerprint":"mtime"}}],"rustflags":[],"config":9396254390672932401,"compile_kind":0}

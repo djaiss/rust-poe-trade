@@ -1,9 +1,0 @@
-/home/djaiss/code/rust-poe-trade/spikes/ui-memory/target/release/build/linebender_resource_handle/0f1e0c5a48ad97dc/out/linebender_resource_handle-0f1e0c5a48ad97dc.d: /home/djaiss/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/linebender_resource_handle-0.1.1/src/lib.rs /home/djaiss/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/linebender_resource_handle-0.1.1/src/blob.rs /home/djaiss/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/linebender_resource_handle-0.1.1/src/font.rs
-
-/home/djaiss/code/rust-poe-trade/spikes/ui-memory/target/release/build/linebender_resource_handle/0f1e0c5a48ad97dc/out/liblinebender_resource_handle-0f1e0c5a48ad97dc.rlib: /home/djaiss/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/linebender_resource_handle-0.1.1/src/lib.rs /home/djaiss/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/linebender_resource_handle-0.1.1/src/blob.rs /home/djaiss/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/linebender_resource_handle-0.1.1/src/font.rs
-
-/home/djaiss/code/rust-poe-trade/spikes/ui-memory/target/release/build/linebender_resource_handle/0f1e0c5a48ad97dc/out/liblinebender_resource_handle-0f1e0c5a48ad97dc.rmeta: /home/djaiss/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/linebender_resource_handle-0.1.1/src/lib.rs /home/djaiss/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/linebender_resource_handle-0.1.1/src/blob.rs /home/djaiss/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/linebender_resource_handle-0.1.1/src/font.rs
-
-/home/djaiss/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/linebender_resource_handle-0.1.1/src/lib.rs:
-/home/djaiss/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/linebender_resource_handle-0.1.1/src/blob.rs:
-/home/djaiss/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/linebender_resource_handle-0.1.1/src/font.rs:
