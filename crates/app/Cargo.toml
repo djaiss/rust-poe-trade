@@ -17,6 +17,8 @@ path = "src/main.rs"
 
 [dependencies]
 hypr = { path = "../hypr" }
+poe-parser = { path = "../poe-parser" }
+poe-trade = { path = "../poe-trade" }
 iced = { version = "0.14", default-features = false, features = ["tiny-skia", "wayland", "thread-pool", "crisp"] }
 iced_layershell = { version = "0.19", default-features = false }
 serde_json.workspace = true

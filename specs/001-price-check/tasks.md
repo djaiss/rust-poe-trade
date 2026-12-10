@@ -135,13 +135,13 @@ en < 100 ms, jeu toujours focalisé, annonces affichées ; relâcher Ctrl et bou
 ### Implementation for User Story 1 — fenêtre (app)
 
 - [X] T047 [US1] Implémenter la machine à états `PriceCheckSession` (mode rapide, interactif, fermeture, annulation de la recherche précédente) dans `crates/app/src/session.rs` (data-model.md `PriceCheckSession.mode`, `PriceCheckSession.interactive`, `PriceCheckSession.hold_released`, `PriceCheckSession.origin`, `PriceCheckSession.side`, `PriceCheckSession.area`)
-- [ ] T048 [US1] Implémenter la surface layer-shell du price check (couche `overlay`, sur l'écran de la fenêtre du jeu et non l'écran actif (spike T009), ancrage selon `side`, décalage du panneau, largeur 28,75 × `fontSize`, `keyboard_interactivity` `none` puis `on_demand`, retour du focus au jeu) dans `crates/app/src/ui/window.rs` (research R5)
-- [ ] T049 [P] [US1] Porter la barre de titre et la vue d'erreur (`APT:renderer/src/web/ui/AppTitlebar.vue`, `UiErrorBox.vue`, texte brut) dans `crates/app/src/ui/titlebar.rs` et `crates/app/src/ui/error.rs` (FR-014)
-- [ ] T050 [P] [US1] Porter l'affichage du nom de l'objet et des filtres en lecture (`APT:…/filters/FilterName.vue`, `FiltersBlock.vue`, `FilterModifier.vue`) dans `crates/app/src/ui/filters.rs`
-- [ ] T051 [P] [US1] Porter la liste des annonces (`APT:…/trade/TradeListing.vue` : prix, devise, ancienneté, total, regroupement) et l'état du limiteur (`RateLimiterState.vue`) dans `crates/app/src/ui/listing.rs`
-- [ ] T052 [US1] Assembler `CheckedItem` (ordre des blocs de `APT:…/CheckedItem.vue`, recherche initiale automatique selon `smartInitialSearch`) dans `crates/app/src/ui/checked_item.rs`
-- [ ] T053 [US1] Relier raccourci → copie → presse-papiers → analyse → fenêtre → recherche dans `crates/app/src/main.rs`, avec horodatage du délai raccourci → fenêtre dans les logs (SC-001)
-- [ ] T054 [US1] Gérer les cas limites de la spec (aucun objet copié, objet non échangeable, site indisponible, aucune annonce) dans `crates/app/src/ui/checked_item.rs` et `crates/app/src/session.rs`
+- [X] T048 [US1] Implémenter la surface layer-shell du price check (couche `overlay`, sur l'écran de la fenêtre du jeu et non l'écran actif (spike T009), ancrage selon `side`, décalage du panneau, largeur 28,75 × `fontSize`, `keyboard_interactivity` `none` puis `on_demand`, retour du focus au jeu) dans `crates/app/src/ui/window.rs` (research R5)
+- [X] T049 [P] [US1] Porter la barre de titre et la vue d'erreur (`APT:renderer/src/web/ui/AppTitlebar.vue`, `UiErrorBox.vue`, texte brut) dans `crates/app/src/ui/titlebar.rs` et `crates/app/src/ui/error.rs` (FR-014)
+- [X] T050 [P] [US1] Porter l'affichage du nom de l'objet et des filtres en lecture (`APT:…/filters/FilterName.vue`, `FiltersBlock.vue`, `FilterModifier.vue`) dans `crates/app/src/ui/filters.rs`
+- [X] T051 [P] [US1] Porter la liste des annonces (`APT:…/trade/TradeListing.vue` : prix, devise, ancienneté, total, regroupement) et l'état du limiteur (`RateLimiterState.vue`) dans `crates/app/src/ui/listing.rs`
+- [X] T052 [US1] Assembler `CheckedItem` (ordre des blocs de `APT:…/CheckedItem.vue`, recherche initiale automatique selon `smartInitialSearch`) dans `crates/app/src/ui/checked_item.rs`
+- [X] T053 [US1] Relier raccourci → copie → presse-papiers → analyse → fenêtre → recherche dans `crates/app/src/main.rs`, avec horodatage du délai raccourci → fenêtre dans les logs (SC-001)
+- [X] T054 [US1] Gérer les cas limites de la spec (aucun objet copié, objet non échangeable, site indisponible, aucune annonce) dans `crates/app/src/ui/checked_item.rs` et `crates/app/src/session.rs`
 
 **Checkpoint**: le price check rapide fonctionne seul en jeu (quickstart §3, scénarios 1 à 4 et 9).
 

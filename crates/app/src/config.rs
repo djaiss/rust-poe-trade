@@ -211,6 +211,12 @@ impl Config {
             .insert("leagueId".into(), league.map_or(Value::Null, Value::from));
     }
 
+    /// `accountName`: marks the user's own listings.
+    #[must_use]
+    pub fn account_name(&self) -> &str {
+        self.str_at("accountName").unwrap_or("")
+    }
+
     #[must_use]
     pub fn realm(&self) -> &str {
         self.str_at("realm").unwrap_or("pc-ggg")

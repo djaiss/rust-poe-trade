@@ -2180,6 +2180,8 @@ dependencies = [
  "hypr",
  "iced",
  "iced_layershell",
+ "poe-parser",
+ "poe-trade",
  "serde_json",
  "signal-hook",
  "tempfile",

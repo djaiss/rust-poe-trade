@@ -2,5 +2,7 @@
 
 pub mod app;
 pub mod config;
+pub mod price_check;
+pub mod search;
 pub mod session;
 pub mod ui;
