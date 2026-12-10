@@ -4,7 +4,7 @@
 //! shortcuts, cursor polls and signals arrive as [`External`] messages.
 
 use crate::config::Config;
-use crate::price_check::{CheckedItem, ItemError, NotReady, Search, parse_item};
+use crate::price_check::{BulkResults, CheckedItem, Have, ItemError, NotReady, Search, parse_item};
 use crate::search::SearchEvent;
 use crate::session::{Effect, Input, Mode, Sessions};
 use crate::ui::{self, Action};
@@ -23,6 +23,7 @@ use iced_layershell::reexport::IcedId;
 use iced_layershell::settings::{LayerShellSettings, Settings, StartMode};
 use iced_layershell::to_layer_message;
 use poe_trade::client::TradeClient;
+use poe_trade::query::TradeMode;
 use std::sync::atomic::{AtomicU64, Ordering};
 use std::sync::{Arc, Mutex};
 use std::time::Instant;
@@ -88,6 +89,9 @@ pub struct App {
     copying: bool,
     /// Last release of the hold key: a release before the window opens still counts.
     released_at: Option<Instant>,
+    /// `RPT_DEBUG_ITEM`: only shows the window; no binds, no cursor tracking, no focus change,
+    /// so a test run leaves the session of the player alone.
+    inert: bool,
 }
 
 /// Receiver of [`External`] events, taken once by the subscription. Hashes to a constant so
@@ -198,6 +202,7 @@ impl App {
                 self.apply(effect)
             }
             Message::Ui(Action::Search) => self.start_search(),
+            Message::Ui(Action::SelectHave(have)) => self.select_have(have),
             Message::Ui(Action::OpenTradeSite) => {
                 self.open_trade_site();
                 Task::none()
@@ -223,6 +228,9 @@ impl App {
     }
 
     fn on_hyprland(&mut self, event: hypr::Event) -> Task<Message> {
+        if self.inert {
+            return Task::none();
+        }
         match event {
             hypr::Event::ActiveWindow {
                 address: Some(address),
@@ -260,6 +268,9 @@ impl App {
     /// The price check binds and the `hold-released` binds exist while the game has the focus:
     /// a release bind added only when the window opens would miss a quick release.
     fn set_game_focused(&mut self, focused: bool) {
+        if self.inert {
+            return;
+        }
         let result = self.binds.set_game_focused(focused).and_then(|mut c| {
             c.extend(self.binds.set_holding(focused)?);
             Ok(c)
@@ -373,7 +384,7 @@ impl App {
             let _ = self.sessions.handle(Input::HoldReleased);
         }
         self.poller = None;
-        if session.tracking() {
+        if session.tracking() && !self.inert {
             self.start_poller(session.generation);
         }
 
@@ -470,6 +481,7 @@ impl App {
                 self.current.store(0, Ordering::Relaxed);
                 self.view = None;
                 if focus_game
+                    && !self.inert
                     && let Some(game) = &self.game
                     && let Err(e) = self.hypr.focus_window(&game.address)
                 {
@@ -491,6 +503,24 @@ impl App {
         };
         let generation = session.generation;
         let preset = checked.active();
+        let league = checked.league.clone();
+        let account = self.config.account_name().to_owned();
+        let client = Arc::clone(&self.client);
+        let current = Arc::clone(&self.current);
+        if checked.trade_mode == TradeMode::Bulk {
+            let have = poe_trade::query::bulk::have_for(&checked.item);
+            let body =
+                poe_trade::query::bulk::create_bulk_request(&preset.filters, &checked.item, &have);
+            checked.search = Search::Searching;
+            return spawn_search(generation, current, move |emit| {
+                emit(
+                    match crate::search::run_bulk(&client, &body, &league, &have, &account) {
+                        Ok(split) => SearchEvent::Bulk(split),
+                        Err(e) => SearchEvent::Failed(e),
+                    },
+                );
+            });
+        }
         let body =
             match poe_trade::query::trade::create_trade_request(&preset.filters, &preset.stats) {
                 Ok(body) => body,
@@ -501,37 +531,47 @@ impl App {
             };
         let collapse_merchant = preset.filters.trade.collapse_merchant;
         checked.search = Search::Searching;
+        spawn_search(generation, current, move |emit| {
+            crate::search::run(&client, &body, &league, &account, collapse_merchant, emit);
+        })
+    }
+
+    /// `selectedCurr` of `TradeBulk.vue`; a currency not loaded yet is asked for alone.
+    fn select_have(&mut self, have: Have) -> Task<Message> {
+        let Some(View::Item(checked)) = &mut self.view else {
+            return Task::none();
+        };
+        let Search::Bulk(results) = &mut checked.search else {
+            return Task::none();
+        };
+        results.selected = have;
+        if results.get(have).is_some() || results.loading {
+            return Task::none();
+        }
+        let Some(session) = self.sessions.current() else {
+            return Task::none();
+        };
+        results.loading = true;
+        let generation = session.generation;
+        let body = poe_trade::query::bulk::create_bulk_request(
+            &checked.active().filters,
+            &checked.item,
+            &[have.tag()],
+        );
         let league = checked.league.clone();
         let account = self.config.account_name().to_owned();
         let client = Arc::clone(&self.client);
-        let current = Arc::clone(&self.current);
-        Task::run(
-            iced::stream::channel(
-                16,
-                move |mut output: mpsc::Sender<SearchEvent>| async move {
-                    let (tx, mut rx) = mpsc::unbounded();
-                    std::thread::spawn(move || {
-                        crate::search::run(
-                            &client,
-                            &body,
-                            &league,
-                            &account,
-                            collapse_merchant,
-                            |event| {
-                                current.load(Ordering::Relaxed) == generation
-                                    && tx.unbounded_send(event).is_ok()
-                            },
-                        );
-                    });
-                    while let Some(event) = iced::futures::StreamExt::next(&mut rx).await {
-                        if output.send(event).await.is_err() {
-                            break;
-                        }
-                    }
-                },
-            ),
-            move |event| Message::Search { generation, event },
-        )
+        spawn_search(generation, Arc::clone(&self.current), move |emit| {
+            let event =
+                match crate::search::run_bulk(&client, &body, &league, &[have.tag()], &account) {
+                    Ok(mut split) => match split.pop().flatten() {
+                        Some(search) => SearchEvent::BulkLoaded(search),
+                        None => SearchEvent::Failed("no offers".into()),
+                    },
+                    Err(e) => SearchEvent::Failed(e),
+                };
+            emit(event);
+        })
     }
 
     fn on_search(&mut self, event: SearchEvent) {
@@ -557,6 +597,12 @@ impl App {
                 }
             }
             SearchEvent::Failed(message) => checked.search = Search::Failed(message),
+            SearchEvent::Bulk(split) => checked.search = Search::Bulk(BulkResults::new(split)),
+            SearchEvent::BulkLoaded(search) => {
+                if let Search::Bulk(results) = &mut checked.search {
+                    results.loaded(search);
+                }
+            }
         }
     }
 
@@ -564,10 +610,14 @@ impl App {
         let Some(View::Item(checked)) = &self.view else {
             return;
         };
-        let Search::Results { result, .. } = &checked.search else {
-            return;
+        let url = match &checked.search {
+            Search::Results { result, .. } => self.client.search_url(&checked.league, &result.id),
+            Search::Bulk(results) => match results.get(results.selected) {
+                Some(search) => self.client.exchange_url(&checked.league, &search.query_id),
+                None => return,
+            },
+            _ => return,
         };
-        let url = self.client.search_url(&checked.league, &result.id);
         if let Err(e) = std::process::Command::new("xdg-open").arg(&url).spawn() {
             tracing::warn!("cannot open {url}: {e}");
         }
@@ -663,6 +713,7 @@ pub fn run(config: Config, hypr: Hyprland) -> Result<(), Error> {
         events,
         copying: false,
         released_at: None,
+        inert: std::env::var_os("RPT_DEBUG_ITEM").is_some(),
     };
     // the game may already have the focus
     let active: Option<String> = hypr
@@ -703,4 +754,32 @@ pub fn run(config: Config, hypr: Hyprland) -> Result<(), Error> {
     Binds::new(hypr, None, None, "").remove_all().ok();
     result?;
     Ok(())
+}
+
+/// Runs a search on a thread; its events reach `update` while the window is still this session's.
+fn spawn_search(
+    generation: u64,
+    current: Arc<AtomicU64>,
+    search: impl FnOnce(&mut dyn FnMut(SearchEvent) -> bool) + Send + 'static,
+) -> Task<Message> {
+    Task::run(
+        iced::stream::channel(
+            16,
+            move |mut output: mpsc::Sender<SearchEvent>| async move {
+                let (tx, mut rx) = mpsc::unbounded();
+                std::thread::spawn(move || {
+                    search(&mut |event| {
+                        current.load(Ordering::Relaxed) == generation
+                            && tx.unbounded_send(event).is_ok()
+                    });
+                });
+                while let Some(event) = iced::futures::StreamExt::next(&mut rx).await {
+                    if output.send(event).await.is_err() {
+                        break;
+                    }
+                }
+            },
+        ),
+        move |event| Message::Search { generation, event },
+    )
 }

@@ -11,12 +11,22 @@ use poe_trade::filters::{FilterOrGroup, GroupKind, ItemFilters, SearchFilter, St
 /// A number as JavaScript prints it, at most 2 decimals.
 #[must_use]
 pub fn number(v: f64) -> String {
-    let rounded = (v * 100.0).round() / 100.0;
-    if rounded.fract() == 0.0 {
-        format!("{rounded:.0}")
+    number_dp(v, 2)
+}
+
+/// `Number(v.toFixed(dp))` as JavaScript prints it: no trailing zeros.
+#[must_use]
+pub fn number_dp(v: f64, dp: usize) -> String {
+    let s = format!("{v:.dp$}");
+    let s = if s.contains('.') {
+        s.trim_end_matches('0').trim_end_matches('.')
     } else {
-        let s = format!("{rounded:.2}");
-        s.trim_end_matches('0').to_owned()
+        &s
+    };
+    if s == "-0" {
+        "0".to_owned()
+    } else {
+        s.to_owned()
     }
 }
 
@@ -170,5 +180,7 @@ mod tests {
         assert_eq!(number(1.5), "1.5");
         assert_eq!(number(0.333), "0.33");
         assert_eq!(number(-3.0), "-3");
+        assert_eq!(number_dp(0.123_456, 4), "0.1235");
+        assert_eq!(number_dp(12.0, 1), "12");
     }
 }

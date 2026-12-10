@@ -1,7 +1,7 @@
 //! The checked item (`CheckedItem.vue`): name and filters, then the listings or the search button.
 
 use super::theme::TEXT_MUTED;
-use super::{Action, error, filters, listing};
+use super::{Action, bulk, error, filters, listing};
 use crate::price_check::{CheckedItem, Search};
 use iced::widget::{button, column, text};
 use iced::{Element, Length};
@@ -23,7 +23,11 @@ pub fn view(checked: &CheckedItem) -> Element<'_, Action> {
             .padding([4, 16])
             .into(),
         Search::Failed(message) => error::view("Trade site request failed", message, None),
+        Search::Searching if checked.trade_mode == TradeMode::Bulk => {
+            text("Searching…").color(TEXT_MUTED).into()
+        }
         Search::Searching | Search::Results { .. } => listing::view(checked),
+        Search::Bulk(results) => bulk::view(results),
     });
     content.padding(16).height(Length::Fill).into()
 }

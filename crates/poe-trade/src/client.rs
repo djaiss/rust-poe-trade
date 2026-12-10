@@ -5,6 +5,7 @@
 //! request, and refuses a search that would queue (`preventQueueCreation`). HTTP goes through
 //! [`Transport`], so tests run without the network.
 
+use crate::query::bulk::ExchangeResult;
 use crate::query::results::{FetchResult, PricingResult, SearchResult, to_pricing_result};
 use crate::rate_limit::{EndpointLimits, RetryAfter, prevent_queue_creation};
 use serde::Deserialize;
@@ -143,12 +144,14 @@ impl Transport for UreqTransport {
 struct Limits {
     search: EndpointLimits,
     fetch: EndpointLimits,
+    exchange: EndpointLimits,
 }
 
 #[derive(Debug, Clone, Copy)]
 enum Kind {
     Search,
     Fetch,
+    Exchange,
 }
 
 /// `TradeResponse<T>`: the answer, or `{ error: { message } }`.
@@ -177,6 +180,7 @@ pub struct TradeClient<T: Transport = UreqTransport, C: Clock = SystemClock> {
     limits: Mutex<Limits>,
     searches: Mutex<HashMap<String, (f64, SearchResult)>>,
     fetches: Mutex<HashMap<String, (f64, Vec<FetchResult>)>>,
+    exchanges: Mutex<HashMap<String, (f64, ExchangeResult)>>,
 }
 
 impl TradeClient {
@@ -202,6 +206,7 @@ impl<T: Transport, C: Clock> TradeClient<T, C> {
             limits: Mutex::default(),
             searches: Mutex::default(),
             fetches: Mutex::default(),
+            exchanges: Mutex::default(),
         }
     }
 
@@ -244,6 +249,48 @@ impl<T: Transport, C: Clock> TradeClient<T, C> {
         let response = self.send(Kind::Search, &request)?;
         let result: SearchResult = serde_json::from_str(&response)?;
         lock(&self.searches).insert(
+            key,
+            (self.clock.now_ms() + CACHE_TTL_S * 1000.0, result.clone()),
+        );
+        Ok(result)
+    }
+
+    /// The bulk exchange link of a search (`TradeLinks.vue`).
+    #[must_use]
+    pub fn exchange_url(&self, league: &str, query_id: &str) -> String {
+        format!(
+            "https://{}/trade/exchange/{}/{query_id}",
+            self.endpoint,
+            encode(league)
+        )
+    }
+
+    /// `requestTradeResultList` of `pathofexile-bulk.ts`: `POST /api/trade/exchange/{league}`.
+    ///
+    /// # Errors
+    ///
+    /// Rate limits, network, or the site's error message.
+    pub fn exchange(&self, body: &Value, league: &str) -> Result<ExchangeResult, Error> {
+        let key = serde_json::to_string(&(body, league))?;
+        if let Some(hit) = cached(&self.exchanges, &key, self.clock.now_ms()) {
+            return Ok(hit);
+        }
+        {
+            let limits = lock(&self.limits);
+            prevent_queue_creation(&[(1, &limits.exchange)], self.clock.now_ms())?;
+        }
+        let request = HttpRequest {
+            method: "POST",
+            url: format!(
+                "https://{}/api/trade/exchange/{}",
+                self.endpoint,
+                encode(league)
+            ),
+            body: Some(serde_json::to_string(body)?),
+        };
+        let response = self.send(Kind::Exchange, &request)?;
+        let result: ExchangeResult = serde_json::from_str(&response)?;
+        lock(&self.exchanges).insert(
             key,
             (self.clock.now_ms() + CACHE_TTL_S * 1000.0, result.clone()),
         );
@@ -344,6 +391,7 @@ fn endpoint(limits: &mut Limits, kind: Kind) -> &mut EndpointLimits {
     match kind {
         Kind::Search => &mut limits.search,
         Kind::Fetch => &mut limits.fetch,
+        Kind::Exchange => &mut limits.exchange,
     }
 }
 
@@ -357,7 +405,9 @@ fn cached<V: Clone>(cache: &Mutex<HashMap<String, (f64, V)>>, key: &str, now: f6
     cache.get(key).map(|(_, v)| v.clone())
 }
 
-fn unix_now() -> i64 {
+/// The current Unix time in seconds, for relative dates.
+#[must_use]
+pub fn unix_now() -> i64 {
     std::time::SystemTime::now()
         .duration_since(std::time::UNIX_EPOCH)
         .ok()

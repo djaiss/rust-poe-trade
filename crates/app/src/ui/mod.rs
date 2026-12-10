@@ -1,5 +1,6 @@
 //! User interface, port of the price check components of APT.
 
+pub mod bulk;
 pub mod checked_item;
 pub mod error;
 pub mod filters;
@@ -19,4 +20,6 @@ pub enum Action {
     Search,
     /// Open the search on the official trade site.
     OpenTradeSite,
+    /// Show the bulk offers in this currency.
+    SelectHave(crate::price_check::Have),
 }

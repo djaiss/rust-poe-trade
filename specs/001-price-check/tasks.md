@@ -157,15 +157,15 @@ valeur de la pile (quickstart §3, scénario 5).
 
 ### Tests for User Story 2 ⚠️
 
-- [ ] T055 [P] [US2] Test golden : choix du mode (`tradeMode`) et requête d'échange en gros comparés à l'oracle pour les fixtures empilables dans `crates/poe-trade/tests/oracle_bulk.rs`
+- [X] T055 [P] [US2] Test golden : choix du mode (`tradeMode`) et requête d'échange en gros comparés à l'oracle pour les fixtures empilables dans `crates/poe-trade/tests/oracle_bulk.rs` (fait dans `tests/oracle.rs`, avec la requête de trade : 29 fixtures bulk)
 
 ### Implementation for User Story 2
 
-- [ ] T056 [US2] Porter `apiToSatisfySearch` et `tradeTag` de `APT:…/trade/common.ts` dans `crates/poe-trade/src/query/mode.rs` (data-model.md `TradeMode`)
-- [ ] T057 [US2] Porter la requête et la réponse d'échange en gros de `APT:…/trade/pathofexile-bulk.ts` dans `crates/poe-trade/src/query/bulk.rs` (data-model.md `SearchResult`, `BulkOffer`)
-- [ ] T058 [P] [US2] Porter l'affichage des offres (`APT:…/trade/TradeBulk.vue`) dans `crates/app/src/ui/bulk.rs`
-- [ ] T059 [P] [US2] Porter la valeur de la pile (`APT:…/expected-value/StackValue.vue`) dans `crates/app/src/ui/stack_value.rs` (data-model.md `ParsedItem.stack_size`)
-- [ ] T060 [US2] Brancher le choix Trade/Bulk et les vues correspondantes dans `crates/app/src/ui/checked_item.rs`
+- [X] T056 [US2] Porter `apiToSatisfySearch` et `tradeTag` de `APT:…/trade/common.ts` dans `crates/poe-trade/src/query/mode.rs` (fait dans `query/mod.rs` avec l'US1) (data-model.md `TradeMode`)
+- [X] T057 [US2] Porter la requête et la réponse d'échange en gros de `APT:…/trade/pathofexile-bulk.ts` dans `crates/poe-trade/src/query/bulk.rs` (data-model.md `SearchResult`, `BulkOffer`)
+- [X] T058 [P] [US2] Porter l'affichage des offres (`APT:…/trade/TradeBulk.vue`) dans `crates/app/src/ui/bulk.rs` (la ligne « market ratio » attend les prix poe.ninja de l'US4)
+- [ ] T059 [P] [US2] Porter la valeur de la pile (`APT:…/expected-value/StackValue.vue`) dans `crates/app/src/ui/stack_value.rs` (data-model.md `ParsedItem.stack_size`) : attend les prix poe.ninja (`usePoeninja`) de l'US4
+- [X] T060 [US2] Brancher le choix Trade/Bulk et les vues correspondantes dans `crates/app/src/ui/checked_item.rs`
 
 **Checkpoint**: US1 et US2 fonctionnent indépendamment.
 

@@ -174,3 +174,34 @@ fn site_errors_and_retry_after() {
     assert_eq!(err.to_string(), "Retry after 60 seconds");
     assert_eq!(transport.sent.lock().expect("sent").len(), 1);
 }
+
+#[test]
+fn exchange_posts_to_the_bulk_api() {
+    let clock = FakeClock::default();
+    let body = json!({ "id": "X1", "total": 1, "result": { "k": {
+        "id": "k",
+        "listing": {
+            "indexed": "2026-01-01T00:00:00Z",
+            "offers": [{ "exchange": { "currency": "chaos", "amount": 5 },
+                         "item": { "amount": 10, "stock": 200 } }],
+            "account": { "name": "Seller", "online": { "status": "afk" } }
+        }
+    } } });
+    let transport = FakeTransport::new(&clock, vec![answer(200, &body, &[])]);
+    let client = TradeClient::with(&transport, &clock, 0.0);
+    let query = json!({ "engine": "new" });
+    let result = client.exchange(&query, "Standard").expect("exchange");
+    client.exchange(&query, "Standard").expect("cached");
+    assert_eq!(result.id, "X1");
+    assert_eq!(result.result[0].listing.offers[0].item.stock, 200.0);
+    let sent = transport.sent.lock().expect("sent");
+    assert_eq!(sent.len(), 1);
+    assert_eq!(
+        sent[0].1.url,
+        "https://www.pathofexile.com/api/trade/exchange/Standard"
+    );
+    assert_eq!(
+        client.exchange_url("Standard", "X1"),
+        "https://www.pathofexile.com/trade/exchange/Standard/X1"
+    );
+}

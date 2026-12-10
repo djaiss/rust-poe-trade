@@ -1,5 +1,6 @@
 //! Trade site requests (`renderer/src/web/price-check/trade/`).
 
+pub mod bulk;
 pub mod json;
 pub mod results;
 pub mod trade;

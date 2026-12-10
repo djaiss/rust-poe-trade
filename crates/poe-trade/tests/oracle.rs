@@ -2,6 +2,7 @@
 //! (`tests/fixtures/expected/*.json`, field `presets`) for every fixture.
 
 use poe_trade::filters::{CollapseListings, PresetOptions, create_presets};
+use poe_trade::query::bulk::{create_bulk_request, have_for};
 use poe_trade::query::trade::create_trade_request;
 use poe_trade::query::{TradeMode, api_to_satisfy_search};
 use serde_json::{Map, Value};
@@ -146,19 +147,20 @@ fn presets_and_query_match_apt() {
             ));
             continue;
         }
-        // the bulk exchange request belongs to US2
-        if mode == TradeMode::Trade {
-            let actual = normalize(match create_trade_request(&active.filters, &active.stats) {
+        let actual = normalize(if mode == TradeMode::Trade {
+            match create_trade_request(&active.filters, &active.stats) {
                 Ok(q) => q,
                 Err(e) => serde_json::json!({ "thrown": e.0 }),
-            });
-            if let Some(diff) = first_diff(
-                ".tradeQuery",
-                &actual,
-                &normalize(expected["tradeQuery"].clone()),
-            ) {
-                failures.push(format!("{name}: {diff}"));
             }
+        } else {
+            create_bulk_request(&active.filters, &item, &have_for(&item))
+        });
+        if let Some(diff) = first_diff(
+            ".tradeQuery",
+            &actual,
+            &normalize(expected["tradeQuery"].clone()),
+        ) {
+            failures.push(format!("{name}: {diff}"));
         }
     }
     assert!(

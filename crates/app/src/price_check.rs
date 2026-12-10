@@ -5,6 +5,7 @@ use crate::config::{CollapseListings, PriceCheckSettings};
 use poe_parser::{ItemCategory, ItemRarity, ParsedItem};
 use poe_trade::categories::category_trade_id;
 use poe_trade::filters::{FilterPreset, PresetOptions, Presets, create_presets};
+use poe_trade::query::bulk::BulkSearch;
 use poe_trade::query::results::{GroupedResult, PricingResult, SearchResult, group_results};
 use poe_trade::query::{TradeMode, api_to_satisfy_search};
 
@@ -70,8 +71,98 @@ pub enum Search {
         /// More pages are being fetched.
         fetching: bool,
     },
+    /// Bulk exchange offers, per currency.
+    Bulk(BulkResults),
     /// `UiErrorBox` "Trade site request failed".
     Failed(String),
+}
+
+/// The currency offered for the item.
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+pub enum Have {
+    Chaos,
+    Divine,
+}
+
+impl Have {
+    #[must_use]
+    pub fn tag(self) -> &'static str {
+        match self {
+            Self::Chaos => "chaos",
+            Self::Divine => "divine",
+        }
+    }
+
+    #[must_use]
+    pub fn from_tag(tag: &str) -> Option<Self> {
+        match tag {
+            "chaos" => Some(Self::Chaos),
+            "divine" => Some(Self::Divine),
+            _ => None,
+        }
+    }
+}
+
+/// `TradeBulk.vue`'s `result`: offers per currency (`None`: not loaded yet) and the tab shown.
+#[derive(Debug, Clone, PartialEq)]
+pub struct BulkResults {
+    pub chaos: Option<BulkSearch>,
+    pub divine: Option<BulkSearch>,
+    pub selected: Have,
+    /// A currency is being loaded on demand.
+    pub loading: bool,
+}
+
+impl BulkResults {
+    /// The first answer, and the tab with the most offers (`watch(result)`).
+    #[must_use]
+    pub fn new(searches: Vec<Option<BulkSearch>>) -> Self {
+        let mut results = Self {
+            chaos: None,
+            divine: None,
+            selected: Have::Chaos,
+            loading: false,
+        };
+        for search in searches.into_iter().flatten() {
+            results.set(search);
+        }
+        results.selected = match (&results.divine, &results.chaos) {
+            (Some(_), None) => Have::Divine,
+            (Some(d), Some(c)) if d.total > c.total => Have::Divine,
+            _ => Have::Chaos,
+        };
+        results
+    }
+
+    fn set(&mut self, search: BulkSearch) {
+        match Have::from_tag(&search.have_tag) {
+            Some(Have::Chaos) => self.chaos = Some(search),
+            Some(Have::Divine) => self.divine = Some(search),
+            None => {}
+        }
+    }
+
+    #[must_use]
+    pub fn get(&self, have: Have) -> Option<&BulkSearch> {
+        match have {
+            Have::Chaos => self.chaos.as_ref(),
+            Have::Divine => self.divine.as_ref(),
+        }
+    }
+
+    /// A currency loaded on demand: its exact total corrects the guess made for the other one.
+    pub fn loaded(&mut self, search: BulkSearch) {
+        let other = match Have::from_tag(&search.have_tag) {
+            Some(Have::Chaos) => &mut self.divine,
+            Some(Have::Divine) => &mut self.chaos,
+            None => return,
+        };
+        if let Some(other) = other {
+            other.total = other.total.saturating_sub(search.total);
+        }
+        self.loading = false;
+        self.set(search);
+    }
 }
 
 /// `CheckedItem.vue`.
@@ -225,6 +316,37 @@ mod tests {
         let item = parse_item(&fixture("ahn-s-contempt")).unwrap();
         let err = CheckedItem::new(item, &settings(), None, false).unwrap_err();
         assert_eq!(err, NotReady::NoLeague);
+    }
+
+    fn search(tag: &str, total: u64) -> BulkSearch {
+        BulkSearch {
+            query_id: "Q".into(),
+            have_tag: tag.into(),
+            total,
+            listed: Vec::new(),
+        }
+    }
+
+    #[test]
+    fn bulk_shows_the_currency_with_most_offers() {
+        let r = BulkResults::new(vec![Some(search("divine", 30)), Some(search("chaos", 12))]);
+        assert_eq!(r.selected, Have::Divine);
+        let r = BulkResults::new(vec![Some(search("divine", 30)), None]);
+        assert_eq!(r.selected, Have::Divine);
+        let mut r = BulkResults::new(vec![Some(search("divine", 3)), Some(search("chaos", 12))]);
+        assert_eq!(r.selected, Have::Chaos);
+        // loading chaos on demand fixes the divine guess
+        r.chaos = None;
+        r.loaded(search("chaos", 2));
+        assert_eq!(r.divine.as_ref().unwrap().total, 1);
+    }
+
+    #[test]
+    fn bulk_items_search_at_once() {
+        let item = parse_item(&fixture("abrasive-catalyst")).unwrap();
+        let checked = CheckedItem::new(item, &settings(), Some("Standard"), false).unwrap();
+        assert_eq!(checked.trade_mode, TradeMode::Bulk);
+        assert!(checked.initial_search);
     }
 
     #[test]

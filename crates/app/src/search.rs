@@ -1,7 +1,8 @@
 //! The search of `TradeListing.vue`'s `useTradeApi().search`: one search, the first two pages of
 //! listings, then more pages while too few distinct sellers are shown (`fetchMore`).
 
-use poe_trade::client::{Clock, TradeClient, Transport};
+use poe_trade::client::{Clock, TradeClient, Transport, unix_now};
+use poe_trade::query::bulk::{BulkSearch, split_by_have};
 use poe_trade::query::results::{
     FETCH_PAGE, PricingResult, SHOW_RESULTS, SearchResult, group_results, should_fetch_more,
 };
@@ -17,6 +18,22 @@ pub enum SearchEvent {
     /// No more pages will be fetched.
     Done,
     Failed(String),
+    /// The bulk exchange answered: offers per `have` currency (`None`: load on demand).
+    Bulk(Vec<Option<BulkSearch>>),
+    /// One currency loaded on demand.
+    BulkLoaded(BulkSearch),
+}
+
+/// `execBulkSearch`: one exchange request, its offers split by currency.
+pub fn run_bulk<T: Transport, C: Clock>(
+    client: &TradeClient<T, C>,
+    body: &Value,
+    league: &str,
+    have: &[&str],
+    account_name: &str,
+) -> Result<Vec<Option<BulkSearch>>, String> {
+    let result = client.exchange(body, league).map_err(|e| e.to_string())?;
+    Ok(split_by_have(&result, have, account_name, unix_now()))
 }
 
 /// Runs the search, calling `emit` at each step; stops early when `emit` returns `false` (the
