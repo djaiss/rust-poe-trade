@@ -3,3 +3,4 @@
 pub mod categories;
 pub mod filters;
 pub mod query;
+pub mod rate_limit;

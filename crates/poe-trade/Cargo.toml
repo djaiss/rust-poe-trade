@@ -12,6 +12,7 @@ poe-data = { path = "../poe-data" }
 poe-parser = { path = "../poe-parser" }
 serde.workspace = true
 serde_json.workspace = true
+thiserror.workspace = true
 
 [dev-dependencies]
 # exact float parsing of the expected JSON
