@@ -256,3 +256,12 @@ par `hl.unbind`.
 
 Constat annexe : un terminal hors session (tmux…) n'a pas `HYPRLAND_INSTANCE_SIGNATURE` ;
 `Hyprland::from_env` cherche alors l'instance qui répond dans `$XDG_RUNTIME_DIR/hypr`.
+
+### Overlay au-dessus de PoE en plein écran (T009) : validé
+
+PoE en plein écran (`fullscreen: 2`) sur HDMI-A-1, terminal sur DP-1 : la surface layer-shell de
+`spikes/ui-memory` (couche `overlay`, 460 px ancrée à droite) s'affiche par-dessus le jeu. Sans
+écran précisé, elle s'ouvre sur l'écran actif (celui du terminal) : la fenêtre de price check doit
+toujours viser l'écran du jeu (`StartMode::TargetScreen` / `OutputOption::OutputName` avec le nom
+du moniteur de la fenêtre PoE). Latence de `j/cursorpos` : 0,014 ms ; bind de relâchement de
+`Control_L` vérifié (voir plus haut).

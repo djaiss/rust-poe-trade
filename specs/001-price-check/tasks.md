@@ -51,7 +51,7 @@ appliquer l'alternative de `research.md` et mettre à jour `plan.md` avant de co
 
 - [X] T007 Spike R6 : binaire jetable `spikes/ui-memory/` affichant une surface `iced_layershell` (rendu logiciel, sans `wgpu`) avec une liste de 20 lignes ; mesurer la RSS au repos et fenêtre ouverte ; consigner versions et mesures dans `specs/001-price-check/research.md` (budget < 50 Mo au repos, sinon plan B)
 - [X] T008 [P] Spike R1/R3 : binaire jetable `spikes/shortcut-copy/` qui enregistre `rust-poe-trade:price-check` via `hyprland_global_shortcuts_manager_v1`, ajoute le bind `CTRL + D` par `hyprctl eval`, puis envoie `Ctrl + C` à PoE par `send_shortcut` et lit le presse-papiers ; consigner le résultat (et le passage éventuel à `uinput`) dans `specs/001-price-check/research.md`
-- [ ] T009 [P] Spike R2/R5 : dans `spikes/shortcut-copy/`, mesurer la latence de `j/cursorpos` sur le socket IPC, vérifier le bind de relâchement de `Control_L` et l'affichage d'une surface layer-shell `overlay` au-dessus de PoE en plein écran ; consigner dans `specs/001-price-check/research.md`
+- [X] T009 [P] Spike R2/R5 : dans `spikes/shortcut-copy/`, mesurer la latence de `j/cursorpos` sur le socket IPC, vérifier le bind de relâchement de `Control_L` et l'affichage d'une surface layer-shell `overlay` au-dessus de PoE en plein écran ; consigner dans `specs/001-price-check/research.md`
 
 ### Données du jeu
 
