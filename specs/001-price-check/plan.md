@@ -11,8 +11,8 @@ copient l'objet survolé, l'analysent comme le parser d'APT, et affichent une fe
 native avec filtres et résultats du site de trade officiel. Approche (voir
 [research.md](./research.md)) : raccourcis via les raccourcis globaux Hyprland ajoutés seulement
 quand le jeu a le focus, copie via `send_shortcut`, presse-papiers via `wlr-data-control`,
-fenêtre `layer-shell` rendue par `iced` en logiciel, données du jeu d'APT précompilées et
-embarquées. La logique d'APT (parser, filtres, requêtes) est portée dans des crates pures,
+fenêtre `layer-shell` rendue par `iced` en logiciel, données du jeu d'APT embarquées avec
+leurs index. La logique d'APT (parser, filtres, requêtes) est portée dans des crates pures,
 testées contre un oracle qui exécute le code d'APT.
 
 ## Technical Context
@@ -21,7 +21,7 @@ testées contre un oracle qui exécute le code d'APT.
 
 **Primary Dependencies**: `iced` (rendu logiciel) + `iced_layershell`, `wayland-client` /
 `wayland-protocols` (global shortcuts Hyprland), `wl-clipboard-rs`, `ureq` (`rustls`),
-`serde`/`serde_json`, `rkyv` (données embarquées), `regex`, `tracing`. Tests : `criterion`.
+`serde`/`serde_json`, données embarquées avec index fnv1a-32 (research R9), `regex`, `tracing`. Tests : `criterion`.
 Versions exactes fixées au spike R6.
 
 **Storage**: fichier JSON de configuration compatible APT (`contracts/config.md`) ; données du
@@ -92,7 +92,7 @@ specs/001-price-check/
 ```text
 Cargo.toml                  # workspace, profil release (LTO, codegen-units = 1, strip)
 crates/
-├── poe-data/               # données du jeu d'APT → index rkyv embarqués (build.rs)
+├── poe-data/               # données du jeu d'APT embarquées + index fnv1a-32 (build.rs)
 │   ├── build.rs
 │   ├── data/en/            # items.ndjson, stats.ndjson, client_strings (origine : APT, MIT)
 │   └── src/lib.rs

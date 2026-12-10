@@ -1,1 +1,2 @@
 msrv = "1.93"
+doc-valid-idents = ["PoE", "NDJSON", "FNV", "..", "Hyprland", "Wayland", "XWayland"]

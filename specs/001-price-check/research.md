@@ -142,16 +142,20 @@ dans la fenêtre. `User-Agent` générique identifiant l'outil, sans données pe
 
 ## R9. Données du jeu
 
-**Decision** : reprendre `renderer/public/data/en/{items,stats}.ndjson` et `client_strings.js`
-d'APT (avec mention d'origine et de licence MIT). Un `build.rs` les convertit à la compilation en
-index binaires compacts (`rkyv`, accès sans copie) embarqués dans l'exécutable. Les pages ne sont
-chargées en mémoire que quand elles sont lues.
+**Decision** (révisée pendant l'implémentation) : reprendre `renderer/public/data/en/{items,stats}.ndjson`
+et `client_strings.js` d'APT (avec mention d'origine et de licence MIT, `crates/poe-data/data/NOTICE.md`)
+et reproduire exactement la méthode d'APT : le texte NDJSON est embarqué dans le binaire
+(`include_str!`), et `build.rs` construit à la compilation les index fnv1a-32 (hash, position) de
+`make-index-files.mjs`. Une recherche fait une recherche dichotomique dans l'index, puis analyse
+une seule ligne JSON. `client_strings.js` est converti en structure Rust par `build.rs`.
 
-**Rationale** : charger les 4 Mo de NDJSON dans des `HashMap` coûterait 15 à 25 Mo de tas et du
-temps au démarrage ; l'accès sans copie garde le démarrage < 500 ms et la RSS basse.
+**Rationale** : identique à APT (mêmes index, même détection de collision), sans dépendance de
+plus ; les pages du binaire ne sont chargées en mémoire que quand elles sont lues, et seules les
+lignes consultées sont analysées.
 
-**Alternatives considered** : parser le NDJSON au démarrage (simple, mais RAM et temps) ;
-SQLite (dépendance lourde pour des lectures seules).
+**Alternatives considered** : `rkyv` (prévu initialement : plus de code pour un gain nul, la
+recherche par ligne étant déjà sans copie du texte) ; parser tout le NDJSON au démarrage
+(15 à 25 Mo de tas) ; SQLite (dépendance lourde pour des lectures seules).
 
 ## R10. Configuration
 

@@ -55,8 +55,8 @@ appliquer l'alternative de `research.md` et mettre à jour `plan.md` avant de co
 
 ### Données du jeu
 
-- [ ] T010 Écrire `crates/poe-data/build.rs` qui convertit `items.ndjson` et `stats.ndjson` en archives `rkyv` embarquées (bases d'objets, index par nom et par `refName`, stats et leurs traductions/matchers), d'après `APT:renderer/src/assets/data/index.ts` et `interfaces.ts`
-- [ ] T011 Exposer l'API de recherche sans copie (`item_by_name`, `item_by_ref`, `stat_by_ref`, `stats_by_matcher`, `client_string`) dans `crates/poe-data/src/lib.rs`, avec tests unitaires dans `crates/poe-data/src/lib.rs`
+- [X] T010 Écrire `crates/poe-data/build.rs` qui construit les index fnv1a-32 de `items.ndjson` et `stats.ndjson` (par nom, par `refName`, par `ref` de stat et par matcher) et convertit `client_strings.js`, d'après `APT:renderer/src/assets/make-index-files.mjs` (research R9)
+- [X] T011 Exposer l'API de recherche (`item_by_translated`, `item_by_ref`, `items_iter`, `stat_by_ref`, `stat_by_match_str`, `stats_iter`, `pseudo_stat_by_ref`, `CLIENT_STRINGS`), port de `APT:renderer/src/assets/data/index.ts`, dans `crates/poe-data/src/lib.rs`, avec tests unitaires dans `crates/poe-data/src/lib.rs`
 
 ### Oracle APT (principe V)
 
