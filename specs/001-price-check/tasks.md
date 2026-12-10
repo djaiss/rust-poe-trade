@@ -99,7 +99,7 @@ en < 100 ms, jeu toujours focalisé, annonces affichées ; relâcher Ctrl et bou
 ### Tests for User Story 1 ⚠️
 
 - [ ] T024 [P] [US1] Test golden : analyse de chaque fixture comparée à `tests/fixtures/expected/*.json` (champ `parsed`) dans `crates/poe-parser/tests/oracle.rs` (SC-002)
-- [ ] T025 [P] [US1] Test golden : filtres d'objet, filtres de stats, presets et requête de recherche classique comparés à l'oracle (champs `itemFilters`, `stats`, `presets`, `tradeQuery`) dans `crates/poe-trade/tests/oracle.rs` (SC-003)
+- [ ] T025 [P] [US1] Test golden : filtres d'objet, filtres de stats, presets et requête de recherche classique comparés à l'oracle (champs `presets` — filtres et stats de chaque preset, preset actif —, `tradeMode` et `tradeQuery` des fixtures en mode `trade` ; le mode `bulk` relève de US2) dans `crates/poe-trade/tests/oracle.rs` (SC-003)
 - [ ] T026 [P] [US1] Tests du limiteur de débit (règles lues dans `X-Rate-Limit-*`, attente imposée par `Retry-After`, aucune requête au-delà d'une règle) dans `crates/poe-trade/tests/rate_limit.rs`
 - [ ] T027 [P] [US1] Tests de la machine à états de la fenêtre rapide (transitions de data-model.md `PriceCheckSession`, seuil de 2,5 × `fontSize`) dans `crates/app/tests/session.rs`
 
@@ -109,7 +109,8 @@ en < 100 ms, jeu toujours focalisé, annonces affichées ; relâcher Ctrl et bou
 - [ ] T029 [P] [US1] Porter `APT:renderer/src/parser/stat-translations.ts` (correspondance des lignes de stats, valeurs, moyennes de rolls) dans `crates/poe-parser/src/stat_translations.rs`
 - [ ] T030 [P] [US1] Porter `APT:renderer/src/parser/advanced-mod-desc.ts` et `modifiers.ts` (en-têtes de mods avancés, types, tiers, `sumStatsByModType`) dans `crates/poe-parser/src/modifiers.rs` (data-model.md `ParsedItem.stats_by_type`)
 - [ ] T031 [P] [US1] Porter `APT:renderer/src/parser/magic-name.ts` et `calc-q20.ts` dans `crates/poe-parser/src/magic_name.rs` et `crates/poe-parser/src/calc_q20.rs` (data-model.md `ParsedItem.armour_*`, `ParsedItem.weapon_*`, `ParsedItem.base_percentile`)
-- [ ] T032 [US1] Porter `APT:renderer/src/parser/Parser.ts` (`parseClipboard` et tous les analyseurs de section) dans `crates/poe-parser/src/parser.rs`, avec `ParseError` et ses codes d'erreur, et le refus des Sentinel non uniques (data-model.md `ParsedItem.item_level`, `ParsedItem.quality`, `ParsedItem.sockets`, `ParsedItem.stack_size`, `ParsedItem.is_unidentified`, `ParsedItem.is_corrupted`, `ParsedItem.is_mirrored`, `ParsedItem.raw_text`)
+- [ ] T032a [US1] Porter la structure de `APT:renderer/src/parser/Parser.ts` : `parseClipboard`, découpage en sections, rareté, nom, type de base et catégorie (résolution via `poe-data`, variantes `infoVariants`), `ParseError` et ses codes d'erreur, dans `crates/poe-parser/src/parser.rs` (data-model.md `ParsedItem.raw_text`) ; le test golden T024 doit passer sur ces champs
+- [ ] T032b [US1] Porter les analyseurs de section restants de `Parser.ts` (propriétés d'armure et d'arme, cartes, Heist, gemmes, prérequis, niveau d'objet, qualité, châsses, piles, influences, corrompu/miroir/non identifié/fracturé/synthétisé, sections de modificateurs, refus des Sentinel non uniques) dans `crates/poe-parser/src/parser/sections.rs` (data-model.md `ParsedItem.item_level`, `ParsedItem.quality`, `ParsedItem.sockets`, `ParsedItem.stack_size`, `ParsedItem.is_unidentified`, `ParsedItem.is_corrupted`, `ParsedItem.is_mirrored`) ; T024 passe en entier
 - [ ] T033 [US1] Ajouter le benchmark `criterion` de l'analyse sur toutes les fixtures (< 1 ms par objet) dans `crates/poe-parser/benches/parse.rs`
 
 ### Implementation for User Story 1 — filtres et recherche (poe-trade)
@@ -125,16 +126,16 @@ en < 100 ms, jeu toujours focalisé, annonces affichées ; relâcher Ctrl et bou
 
 ### Implementation for User Story 1 — intégration système (hypr)
 
-- [ ] T042 [US1] Implémenter l'enregistrement des raccourcis globaux `rust-poe-trade:*` via le protocole `hyprland_global_shortcuts_manager_v1` (ou le portail, selon le spike T008) dans `crates/hypr/src/global_shortcuts.rs`
+- [ ] T042 [US1] Implémenter l'enregistrement des raccourcis globaux `rust-poe-trade:*` via le protocole `hyprland_global_shortcuts_manager_v1` (validé au spike T008) dans `crates/hypr/src/global_shortcuts.rs`
 - [ ] T043 [US1] Implémenter le cycle de vie des binds dynamiques (ajout quand le jeu a le focus, retrait sinon, retrait de tous à l'arrêt, détection d'un conflit avec un bind existant) dans `crates/hypr/src/binds.rs` (contracts/hyprland.md, « Cycle de vie des binds »)
-- [ ] T044 [P] [US1] Implémenter la copie de l'objet (`send_shortcut` `CTRL` + `C` vers la fenêtre du jeu, secours `uinput` si retenu au spike) dans `crates/hypr/src/input.rs` (contracts/hyprland.md, « Actions envoyées au jeu »)
+- [ ] T044 [P] [US1] Implémenter la copie de l'objet (`send_shortcut` `CTRL` + `C` vers la fenêtre du jeu ; pas de secours `uinput`, inutile d'après le spike T008) dans `crates/hypr/src/input.rs` (contracts/hyprland.md, « Actions envoyées au jeu »)
 - [ ] T045 [P] [US1] Implémenter la lecture du presse-papiers `wlr-data-control` avec attente d'un changement jusqu'à 500 ms dans `crates/hypr/src/clipboard.rs` (research R4)
 - [ ] T046 [US1] Implémenter le suivi du curseur (interrogation `j/cursorpos` toutes les 16 ms, active seulement pendant une session rapide non interactive) et le bind temporaire `hold-released` dans `crates/hypr/src/tracker.rs` (research R2)
 
 ### Implementation for User Story 1 — fenêtre (app)
 
 - [ ] T047 [US1] Implémenter la machine à états `PriceCheckSession` (mode rapide, interactif, fermeture, annulation de la recherche précédente) dans `crates/app/src/session.rs` (data-model.md `PriceCheckSession.mode`, `PriceCheckSession.interactive`, `PriceCheckSession.hold_released`, `PriceCheckSession.origin`, `PriceCheckSession.side`, `PriceCheckSession.area`)
-- [ ] T048 [US1] Implémenter la surface layer-shell du price check (couche `overlay`, ancrage selon `side`, décalage du panneau, largeur 28,75 × `fontSize`, `keyboard_interactivity` `none` puis `on_demand`, retour du focus au jeu) dans `crates/app/src/ui/window.rs` (research R5)
+- [ ] T048 [US1] Implémenter la surface layer-shell du price check (couche `overlay`, sur l'écran de la fenêtre du jeu et non l'écran actif (spike T009), ancrage selon `side`, décalage du panneau, largeur 28,75 × `fontSize`, `keyboard_interactivity` `none` puis `on_demand`, retour du focus au jeu) dans `crates/app/src/ui/window.rs` (research R5)
 - [ ] T049 [P] [US1] Porter la barre de titre et la vue d'erreur (`APT:renderer/src/web/ui/AppTitlebar.vue`, `UiErrorBox.vue`, texte brut) dans `crates/app/src/ui/titlebar.rs` et `crates/app/src/ui/error.rs` (FR-014)
 - [ ] T050 [P] [US1] Porter l'affichage du nom de l'objet et des filtres en lecture (`APT:…/filters/FilterName.vue`, `FiltersBlock.vue`, `FilterModifier.vue`) dans `crates/app/src/ui/filters.rs`
 - [ ] T051 [P] [US1] Porter la liste des annonces (`APT:…/trade/TradeListing.vue` : prix, devise, ancienneté, total, regroupement) et l'état du limiteur (`RateLimiterState.vue`) dans `crates/app/src/ui/listing.rs`
@@ -234,7 +235,7 @@ redémarrer, la ligue est conservée (quickstart §3, scénario 8).
 
 - **Setup (Phase 1)** : aucune dépendance.
 - **Foundational (Phase 2)** : après Setup ; bloque toutes les stories. Les spikes T007 à T009
-  passent en premier : leurs conclusions peuvent changer T042, T044 à T048.
+  passent en premier : leurs conclusions peuvent changer T042, T044 à T048. (Fait : T008 et T009 ont validé l'approche ; T042, T044 et T048 sont mis à jour en conséquence.)
 - **User Stories (Phase 3 à 6)** : après Foundational, dans l'ordre de priorité.
 - **Polish (Phase 7)** : après les stories voulues.
 
