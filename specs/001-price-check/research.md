@@ -265,3 +265,17 @@ PoE en plein écran (`fullscreen: 2`) sur HDMI-A-1, terminal sur DP-1 : la surfa
 toujours viser l'écran du jeu (`StartMode::TargetScreen` / `OutputOption::OutputName` avec le nom
 du moniteur de la fenêtre PoE). Latence de `j/cursorpos` : 0,014 ms ; bind de relâchement de
 `Control_L` vérifié (voir plus haut).
+
+### Price check rapide en jeu (US1) : validé (2026-12-10)
+
+- Le bind de relâchement doit porter le modificateur : `hl.bind("CTRL + Control_L", …, { release
+  = true, non_consuming = true })` (modmask 4). Sur `Control_L` seul, il ne se déclenche pas,
+  car CTRL est encore actif au relâchement de sa touche.
+- Ce bind existe tant que le jeu a le focus : l'ajouter à l'ouverture de la fenêtre manquait les
+  relâchements rapides de Ctrl. Un relâchement arrivé avant l'ouverture compte.
+- Comme APT, entrer dans la fenêtre avec Ctrl tenu la rend interactive sans arrêter le suivi :
+  en sortir rend le focus au jeu. Un clic dans la fenêtre arrête le suivi.
+- Le site de trade omet `lastCharacterName` pour certains comptes : le décodage des annonces
+  accepte les champs manquants.
+- `RPT_DEBUG_ITEM=<fichier>` ouvre la fenêtre avec ce texte d'objet, sans le jeu (capture avec
+  `grim -o <écran>`).
