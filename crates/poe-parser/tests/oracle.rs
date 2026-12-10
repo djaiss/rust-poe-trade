@@ -1,0 +1,123 @@
+//! Golden test: the parser must give APT's result (`tests/fixtures/expected/*.json`, field
+//! `parsed`) for every item text copied in game (`tests/fixtures/items/*.txt`).
+
+use serde_json::{Map, Value};
+use std::path::{Path, PathBuf};
+
+fn fixtures() -> PathBuf {
+    Path::new(env!("CARGO_MANIFEST_DIR")).join("../../tests/fixtures")
+}
+
+/// Database records by reference (as the parser serialises them) and numbers as `f64`.
+fn normalize(value: Value) -> Value {
+    match value {
+        Value::Object(map) => {
+            if let (Some(Value::String(ns)), Some(Value::String(r))) =
+                (map.get("namespace"), map.get("refName"))
+            {
+                return Value::String(format!("{ns}::{r}"));
+            }
+            if let (Some(Value::String(r)), Some(_)) = (map.get("ref"), map.get("matchers")) {
+                return Value::String(r.clone());
+            }
+            Value::Object(
+                map.into_iter()
+                    .map(|(k, v)| {
+                        let v = match (k.as_str(), v) {
+                            ("translation", Value::Object(t)) => {
+                                t.get("string").cloned().unwrap_or(Value::Null)
+                            }
+                            (_, v) => normalize(v),
+                        };
+                        (k, v)
+                    })
+                    .collect::<Map<_, _>>(),
+            )
+        }
+        Value::Array(a) => Value::Array(a.into_iter().map(normalize).collect()),
+        Value::Number(n) => n
+            .as_f64()
+            .and_then(serde_json::Number::from_f64)
+            .map_or(Value::Null, Value::Number),
+        v => v,
+    }
+}
+
+/// Path and values of the first difference.
+fn first_diff(path: &str, a: &Value, b: &Value) -> Option<String> {
+    match (a, b) {
+        (Value::Object(x), Value::Object(y)) => {
+            let mut keys: Vec<&String> = x.keys().chain(y.keys()).collect();
+            keys.sort();
+            keys.dedup();
+            keys.into_iter().find_map(|k| {
+                let (va, vb) = (
+                    x.get(k).unwrap_or(&Value::Null),
+                    y.get(k).unwrap_or(&Value::Null),
+                );
+                if x.contains_key(k) != y.contains_key(k) {
+                    return Some(format!("{path}.{k}: rust={va} apt={vb}"));
+                }
+                first_diff(&format!("{path}.{k}"), va, vb)
+            })
+        }
+        (Value::Array(x), Value::Array(y)) if x.len() == y.len() => x
+            .iter()
+            .zip(y)
+            .enumerate()
+            .find_map(|(i, (va, vb))| first_diff(&format!("{path}[{i}]"), va, vb)),
+        _ if a == b => None,
+        _ => {
+            let short = |v: &Value| {
+                let s = v.to_string();
+                if s.len() > 300 {
+                    format!("{}…", &s[..300])
+                } else {
+                    s
+                }
+            };
+            Some(format!("{path}: rust={} apt={}", short(a), short(b)))
+        }
+    }
+}
+
+#[test]
+fn parser_matches_apt() {
+    let dir = fixtures();
+    let mut names: Vec<PathBuf> = std::fs::read_dir(dir.join("items"))
+        .expect("fixtures")
+        .map(|e| e.expect("entry").path())
+        .filter(|p| p.extension().is_some_and(|e| e == "txt"))
+        .collect();
+    names.sort();
+    assert_ne!(names.len(), 0, "no fixtures");
+
+    let mut failures = Vec::new();
+    for path in &names {
+        let name = path
+            .file_stem()
+            .and_then(|s| s.to_str())
+            .unwrap_or_default();
+        let text = std::fs::read_to_string(path).expect("item text");
+        let expected: Value = serde_json::from_str(
+            &std::fs::read_to_string(dir.join("expected").join(format!("{name}.json")))
+                .expect("expected json, run tools/apt-oracle"),
+        )
+        .expect("valid json");
+        let expected = normalize(expected["parsed"].clone());
+        let actual = normalize(match poe_parser::parse_clipboard(&text) {
+            Ok(item) => serde_json::json!({ "ok": item }),
+            Err(e) => serde_json::json!({ "err": e.code() }),
+        });
+        if let Some(diff) = first_diff("", &actual, &expected) {
+            failures.push(format!("{name}: {diff}"));
+        }
+    }
+    assert!(
+        failures.is_empty(),
+        "{}/{} fixtures differ from APT:\n{}",
+        failures.len(),
+        names.len(),
+        failures.join("\n")
+    );
+}

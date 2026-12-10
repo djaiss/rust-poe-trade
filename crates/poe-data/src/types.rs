@@ -5,12 +5,13 @@ use serde::Deserialize;
 use std::collections::BTreeMap;
 
 /// `BaseType['namespace']`.
-#[derive(Debug, Clone, Copy, PartialEq, Eq, Hash, Deserialize)]
+#[derive(Debug, Clone, Copy, Default, PartialEq, Eq, Hash, Deserialize)]
 #[serde(rename_all = "SCREAMING_SNAKE_CASE")]
 pub enum Namespace {
     DivinationCard,
     CapturedBeast,
     Unique,
+    #[default]
     Item,
     Gem,
     Area,
@@ -33,7 +34,7 @@ impl Namespace {
 }
 
 /// `BaseType`: one line of `items.ndjson`.
-#[derive(Debug, Clone, PartialEq, Deserialize)]
+#[derive(Debug, Clone, Default, PartialEq, Deserialize)]
 #[serde(rename_all = "camelCase")]
 pub struct BaseType {
     pub name: String,

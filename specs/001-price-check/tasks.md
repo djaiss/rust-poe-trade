@@ -98,20 +98,20 @@ en < 100 ms, jeu toujours focalisé, annonces affichées ; relâcher Ctrl et bou
 
 ### Tests for User Story 1 ⚠️
 
-- [ ] T024 [P] [US1] Test golden : analyse de chaque fixture comparée à `tests/fixtures/expected/*.json` (champ `parsed`) dans `crates/poe-parser/tests/oracle.rs` (SC-002)
+- [X] T024 [P] [US1] Test golden : analyse de chaque fixture comparée à `tests/fixtures/expected/*.json` (champ `parsed`) dans `crates/poe-parser/tests/oracle.rs` (SC-002)
 - [ ] T025 [P] [US1] Test golden : filtres d'objet, filtres de stats, presets et requête de recherche classique comparés à l'oracle (champs `presets` — filtres et stats de chaque preset, preset actif —, `tradeMode` et `tradeQuery` des fixtures en mode `trade` ; le mode `bulk` relève de US2) dans `crates/poe-trade/tests/oracle.rs` (SC-003)
 - [ ] T026 [P] [US1] Tests du limiteur de débit (règles lues dans `X-Rate-Limit-*`, attente imposée par `Retry-After`, aucune requête au-delà d'une règle) dans `crates/poe-trade/tests/rate_limit.rs`
 - [ ] T027 [P] [US1] Tests de la machine à états de la fenêtre rapide (transitions de data-model.md `PriceCheckSession`, seuil de 2,5 × `fontSize`) dans `crates/app/tests/session.rs`
 
 ### Implementation for User Story 1 — analyse des objets (poe-parser)
 
-- [ ] T028 [P] [US1] Porter les types de `APT:renderer/src/parser/ParsedItem.ts` et `meta.ts` (`ItemRarity`, `ItemCategory`, `ItemInfluence`) dans `crates/poe-parser/src/item.rs` (data-model.md `ParsedItem.rarity`, `ParsedItem.category`, `ParsedItem.influences`)
-- [ ] T029 [P] [US1] Porter `APT:renderer/src/parser/stat-translations.ts` (correspondance des lignes de stats, valeurs, moyennes de rolls) dans `crates/poe-parser/src/stat_translations.rs`
-- [ ] T030 [P] [US1] Porter `APT:renderer/src/parser/advanced-mod-desc.ts` et `modifiers.ts` (en-têtes de mods avancés, types, tiers, `sumStatsByModType`) dans `crates/poe-parser/src/modifiers.rs` (data-model.md `ParsedItem.stats_by_type`)
-- [ ] T031 [P] [US1] Porter `APT:renderer/src/parser/magic-name.ts` et `calc-q20.ts` dans `crates/poe-parser/src/magic_name.rs` et `crates/poe-parser/src/calc_q20.rs` (data-model.md `ParsedItem.armour_*`, `ParsedItem.weapon_*`, `ParsedItem.base_percentile`)
-- [ ] T032a [US1] Porter la structure de `APT:renderer/src/parser/Parser.ts` : `parseClipboard`, découpage en sections, rareté, nom, type de base et catégorie (résolution via `poe-data`, variantes `infoVariants`), `ParseError` et ses codes d'erreur, dans `crates/poe-parser/src/parser.rs` (data-model.md `ParsedItem.raw_text`) ; le test golden T024 doit passer sur ces champs
-- [ ] T032b [US1] Porter les analyseurs de section restants de `Parser.ts` (propriétés d'armure et d'arme, cartes, Heist, gemmes, prérequis, niveau d'objet, qualité, châsses, piles, influences, corrompu/miroir/non identifié/fracturé/synthétisé, sections de modificateurs, refus des Sentinel non uniques) dans `crates/poe-parser/src/parser/sections.rs` (data-model.md `ParsedItem.item_level`, `ParsedItem.quality`, `ParsedItem.sockets`, `ParsedItem.stack_size`, `ParsedItem.is_unidentified`, `ParsedItem.is_corrupted`, `ParsedItem.is_mirrored`) ; T024 passe en entier
-- [ ] T033 [US1] Ajouter le benchmark `criterion` de l'analyse sur toutes les fixtures (< 1 ms par objet) dans `crates/poe-parser/benches/parse.rs`
+- [X] T028 [P] [US1] Porter les types de `APT:renderer/src/parser/ParsedItem.ts` et `meta.ts` (`ItemRarity`, `ItemCategory`, `ItemInfluence`) dans `crates/poe-parser/src/item.rs` (data-model.md `ParsedItem.rarity`, `ParsedItem.category`, `ParsedItem.influences`)
+- [X] T029 [P] [US1] Porter `APT:renderer/src/parser/stat-translations.ts` (correspondance des lignes de stats, valeurs, moyennes de rolls) dans `crates/poe-parser/src/stat_translations.rs`
+- [X] T030 [P] [US1] Porter `APT:renderer/src/parser/advanced-mod-desc.ts` et `modifiers.ts` (en-têtes de mods avancés, types, tiers, `sumStatsByModType`) dans `crates/poe-parser/src/modifiers.rs` (data-model.md `ParsedItem.stats_by_type`)
+- [X] T031 [P] [US1] Porter `APT:renderer/src/parser/magic-name.ts` et `calc-q20.ts` dans `crates/poe-parser/src/magic_name.rs` et `crates/poe-parser/src/calc_q20.rs` (data-model.md `ParsedItem.armour_*`, `ParsedItem.weapon_*`, `ParsedItem.base_percentile`)
+- [X] T032a [US1] Porter la structure de `APT:renderer/src/parser/Parser.ts` : `parseClipboard`, découpage en sections, rareté, nom, type de base et catégorie (résolution via `poe-data`, variantes `infoVariants`), `ParseError` et ses codes d'erreur, dans `crates/poe-parser/src/parser.rs` (data-model.md `ParsedItem.raw_text`) ; le test golden T024 doit passer sur ces champs
+- [X] T032b [US1] Porter les analyseurs de section restants de `Parser.ts` (propriétés d'armure et d'arme, cartes, Heist, gemmes, prérequis, niveau d'objet, qualité, châsses, piles, influences, corrompu/miroir/non identifié/fracturé/synthétisé, sections de modificateurs, refus des Sentinel non uniques) dans `crates/poe-parser/src/parser/sections.rs` (data-model.md `ParsedItem.item_level`, `ParsedItem.quality`, `ParsedItem.sockets`, `ParsedItem.stack_size`, `ParsedItem.is_unidentified`, `ParsedItem.is_corrupted`, `ParsedItem.is_mirrored`) ; T024 passe en entier
+- [X] T033 [US1] Ajouter le benchmark `criterion` de l'analyse sur toutes les fixtures (< 1 ms par objet) dans `crates/poe-parser/benches/parse.rs`
 
 ### Implementation for User Story 1 — filtres et recherche (poe-trade)
 

@@ -8,6 +8,19 @@ license.workspace = true
 repository.workspace = true
 
 [dependencies]
+poe-data = { path = "../poe-data" }
+regex = "1"
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+
+
+[dev-dependencies]
+criterion = { version = "0.7", default-features = false }
+
+[[bench]]
+name = "parse"
+harness = false
 
 [lints]
 workspace = true
