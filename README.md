@@ -19,10 +19,10 @@ for Linux with Hyprland and stays light: about 30 MB of memory, nothing running 
 Open a terminal and run:
 
 ```sh
-git clone https://github.com/djaiss/rust-poe-trade
-cd rust-poe-trade
-cargo install --locked --path crates/app
+cargo install --locked rust-poe-trade
 ```
+
+To update it later, run the same command again.
 
 ## Start it
 
