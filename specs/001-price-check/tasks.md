@@ -101,7 +101,7 @@ en < 100 ms, jeu toujours focalisé, annonces affichées ; relâcher Ctrl et bou
 - [X] T024 [P] [US1] Test golden : analyse de chaque fixture comparée à `tests/fixtures/expected/*.json` (champ `parsed`) dans `crates/poe-parser/tests/oracle.rs` (SC-002)
 - [X] T025 [P] [US1] Test golden : filtres d'objet, filtres de stats, presets et requête de recherche classique comparés à l'oracle (champs `presets` — filtres et stats de chaque preset, preset actif —, `tradeMode` et `tradeQuery` des fixtures en mode `trade` ; le mode `bulk` relève de US2) dans `crates/poe-trade/tests/oracle.rs` (SC-003)
 - [X] T026 [P] [US1] Tests du limiteur de débit (règles lues dans `X-Rate-Limit-*`, attente imposée par `Retry-After`, aucune requête au-delà d'une règle) dans `crates/poe-trade/tests/rate_limit.rs`
-- [ ] T027 [P] [US1] Tests de la machine à états de la fenêtre rapide (transitions de data-model.md `PriceCheckSession`, seuil de 2,5 × `fontSize`) dans `crates/app/tests/session.rs`
+- [X] T027 [P] [US1] Tests de la machine à états de la fenêtre rapide (transitions de data-model.md `PriceCheckSession`, seuil de 2,5 × `fontSize`) dans `crates/app/tests/session.rs`
 
 ### Implementation for User Story 1 — analyse des objets (poe-parser)
 
@@ -134,7 +134,7 @@ en < 100 ms, jeu toujours focalisé, annonces affichées ; relâcher Ctrl et bou
 
 ### Implementation for User Story 1 — fenêtre (app)
 
-- [ ] T047 [US1] Implémenter la machine à états `PriceCheckSession` (mode rapide, interactif, fermeture, annulation de la recherche précédente) dans `crates/app/src/session.rs` (data-model.md `PriceCheckSession.mode`, `PriceCheckSession.interactive`, `PriceCheckSession.hold_released`, `PriceCheckSession.origin`, `PriceCheckSession.side`, `PriceCheckSession.area`)
+- [X] T047 [US1] Implémenter la machine à états `PriceCheckSession` (mode rapide, interactif, fermeture, annulation de la recherche précédente) dans `crates/app/src/session.rs` (data-model.md `PriceCheckSession.mode`, `PriceCheckSession.interactive`, `PriceCheckSession.hold_released`, `PriceCheckSession.origin`, `PriceCheckSession.side`, `PriceCheckSession.area`)
 - [ ] T048 [US1] Implémenter la surface layer-shell du price check (couche `overlay`, sur l'écran de la fenêtre du jeu et non l'écran actif (spike T009), ancrage selon `side`, décalage du panneau, largeur 28,75 × `fontSize`, `keyboard_interactivity` `none` puis `on_demand`, retour du focus au jeu) dans `crates/app/src/ui/window.rs` (research R5)
 - [ ] T049 [P] [US1] Porter la barre de titre et la vue d'erreur (`APT:renderer/src/web/ui/AppTitlebar.vue`, `UiErrorBox.vue`, texte brut) dans `crates/app/src/ui/titlebar.rs` et `crates/app/src/ui/error.rs` (FR-014)
 - [ ] T050 [P] [US1] Porter l'affichage du nom de l'objet et des filtres en lecture (`APT:…/filters/FilterName.vue`, `FiltersBlock.vue`, `FilterModifier.vue`) dans `crates/app/src/ui/filters.rs`
