@@ -6,6 +6,8 @@ edition.workspace = true
 rust-version.workspace = true
 license.workspace = true
 repository.workspace = true
+keywords = ["path-of-exile", "poe"]
+categories = ["games"]
 
 [dependencies]
 serde.workspace = true
