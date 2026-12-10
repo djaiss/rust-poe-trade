@@ -6,10 +6,12 @@ edition.workspace = true
 rust-version.workspace = true
 license.workspace = true
 repository.workspace = true
+keywords = ["path-of-exile", "poe", "trade"]
+categories = ["games"]
 
 [dependencies]
-poe-data = { path = "../poe-data" }
-poe-parser = { path = "../poe-parser" }
+poe-data.workspace = true
+poe-parser.workspace = true
 serde.workspace = true
 serde_json = { workspace = true, features = ["preserve_order"] }
 thiserror.workspace = true

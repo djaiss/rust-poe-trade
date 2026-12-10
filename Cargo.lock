@@ -967,20 +967,6 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "6dbf3de79e51f3d586ab4cb9d5c3e2c14aa28ed23d180cf89b4df0454a69cc87"
 
 [[package]]
-name = "hypr"
-version = "0.1.0"
-dependencies = [
- "serde",
- "serde_json",
- "thiserror 2.0.21",
- "tracing",
- "wayland-backend",
- "wayland-client",
- "wayland-scanner",
- "wl-clipboard-rs",
-]
-
-[[package]]
 name = "iced"
 version = "0.14.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -2181,14 +2167,28 @@ dependencies = [
 ]
 
 [[package]]
+name = "rpt-hypr"
+version = "0.1.0"
+dependencies = [
+ "serde",
+ "serde_json",
+ "thiserror 2.0.21",
+ "tracing",
+ "wayland-backend",
+ "wayland-client",
+ "wayland-scanner",
+ "wl-clipboard-rs",
+]
+
+[[package]]
 name = "rust-poe-trade"
 version = "0.1.0"
 dependencies = [
- "hypr",
  "iced",
  "iced_layershell",
  "poe-parser",
  "poe-trade",
+ "rpt-hypr",
  "serde_json",
  "signal-hook",
  "tempfile",
