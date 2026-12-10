@@ -268,6 +268,7 @@ impl App {
     /// The price check binds and the `hold-released` binds exist while the game has the focus:
     /// a release bind added only when the window opens would miss a quick release.
     fn set_game_focused(&mut self, focused: bool) {
+        tracing::debug!(focused, inert = self.inert, "game focus");
         if self.inert {
             return;
         }
@@ -723,6 +724,7 @@ pub fn run(config: Config, hypr: Hyprland) -> Result<(), Error> {
     let game_focused = app
         .refresh_game()
         .is_some_and(|g| Some(&g.address) == active.as_ref());
+    tracing::info!(game = ?app.game, ?active, game_focused, "startup");
     app.binds = binds;
     app.set_game_focused(game_focused);
 
