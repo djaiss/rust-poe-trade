@@ -18,8 +18,9 @@ viser plusieurs plateformes diluerait l'effort sans bénéfice pour l'utilisateu
 
 ### II. Parité avec Awakened PoE Trade
 
-Awakened PoE Trade (APT), dont le code source est disponible localement dans
-`/home/djaiss/code/awakened-poe-trade`, est la référence fonctionnelle.
+Awakened PoE Trade (APT), dont le code source est sur
+[github.com/SnosMe/awakened-poe-trade](https://github.com/SnosMe/awakened-poe-trade), est la
+référence fonctionnelle.
 
 - Chaque fonctionnalité MUST reproduire le comportement d'APT : analyse du texte d'objet,
   construction des requêtes vers l'API de trade officielle, filtres, statistiques, widgets.
