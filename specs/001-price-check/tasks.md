@@ -126,11 +126,11 @@ en < 100 ms, jeu toujours focalisé, annonces affichées ; relâcher Ctrl et bou
 
 ### Implementation for User Story 1 — intégration système (hypr)
 
-- [ ] T042 [US1] Implémenter l'enregistrement des raccourcis globaux `rust-poe-trade:*` via le protocole `hyprland_global_shortcuts_manager_v1` (validé au spike T008) dans `crates/hypr/src/global_shortcuts.rs`
-- [ ] T043 [US1] Implémenter le cycle de vie des binds dynamiques (ajout quand le jeu a le focus, retrait sinon, retrait de tous à l'arrêt, détection d'un conflit avec un bind existant) dans `crates/hypr/src/binds.rs` (contracts/hyprland.md, « Cycle de vie des binds »)
-- [ ] T044 [P] [US1] Implémenter la copie de l'objet (`send_shortcut` `CTRL` + `C` vers la fenêtre du jeu ; pas de secours `uinput`, inutile d'après le spike T008) dans `crates/hypr/src/input.rs` (contracts/hyprland.md, « Actions envoyées au jeu »)
-- [ ] T045 [P] [US1] Implémenter la lecture du presse-papiers `wlr-data-control` avec attente d'un changement jusqu'à 500 ms dans `crates/hypr/src/clipboard.rs` (research R4)
-- [ ] T046 [US1] Implémenter le suivi du curseur (interrogation `j/cursorpos` toutes les 16 ms, active seulement pendant une session rapide non interactive) et le bind temporaire `hold-released` dans `crates/hypr/src/tracker.rs` (research R2)
+- [X] T042 [US1] Implémenter l'enregistrement des raccourcis globaux `rust-poe-trade:*` via le protocole `hyprland_global_shortcuts_manager_v1` (validé au spike T008) dans `crates/hypr/src/global_shortcuts.rs`
+- [X] T043 [US1] Implémenter le cycle de vie des binds dynamiques (ajout quand le jeu a le focus, retrait sinon, retrait de tous à l'arrêt, détection d'un conflit avec un bind existant) dans `crates/hypr/src/binds.rs` (contracts/hyprland.md, « Cycle de vie des binds »)
+- [X] T044 [P] [US1] Implémenter la copie de l'objet (`send_shortcut` `CTRL` + `C` vers la fenêtre du jeu ; pas de secours `uinput`, inutile d'après le spike T008) dans `crates/hypr/src/input.rs` (contracts/hyprland.md, « Actions envoyées au jeu »)
+- [X] T045 [P] [US1] Implémenter la lecture du presse-papiers `wlr-data-control` avec attente d'un changement jusqu'à 500 ms dans `crates/hypr/src/clipboard.rs` (research R4)
+- [X] T046 [US1] Implémenter le suivi du curseur (interrogation `j/cursorpos` toutes les 16 ms, active seulement pendant une session rapide non interactive) et le bind temporaire `hold-released` dans `crates/hypr/src/tracker.rs` (research R2)
 
 ### Implementation for User Story 1 — fenêtre (app)
 

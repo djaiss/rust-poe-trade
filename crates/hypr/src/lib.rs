@@ -2,10 +2,15 @@
 //!
 //! Talks to Hyprland's Unix sockets directly, without spawning `hyprctl`.
 
+pub mod binds;
+pub mod clipboard;
 pub mod events;
 pub mod game;
+pub mod global_shortcuts;
+pub mod input;
 pub mod ipc;
 pub mod shortcut_format;
+pub mod tracker;
 
 pub use events::Event;
 pub use game::GameWindow;
@@ -29,6 +34,10 @@ pub enum Error {
         command: String,
         source: serde_json::Error,
     },
+    #[error("Reading clipboard timed out")]
+    ClipboardTimeout,
+    #[error("Wayland: {0}")]
+    Wayland(String),
     #[error("unsupported shortcut `{0}`")]
     Shortcut(String),
 }
