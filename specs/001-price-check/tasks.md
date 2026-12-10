@@ -99,7 +99,7 @@ en < 100 ms, jeu toujours focalisé, annonces affichées ; relâcher Ctrl et bou
 ### Tests for User Story 1 ⚠️
 
 - [X] T024 [P] [US1] Test golden : analyse de chaque fixture comparée à `tests/fixtures/expected/*.json` (champ `parsed`) dans `crates/poe-parser/tests/oracle.rs` (SC-002)
-- [ ] T025 [P] [US1] Test golden : filtres d'objet, filtres de stats, presets et requête de recherche classique comparés à l'oracle (champs `presets` — filtres et stats de chaque preset, preset actif —, `tradeMode` et `tradeQuery` des fixtures en mode `trade` ; le mode `bulk` relève de US2) dans `crates/poe-trade/tests/oracle.rs` (SC-003)
+- [X] T025 [P] [US1] Test golden : filtres d'objet, filtres de stats, presets et requête de recherche classique comparés à l'oracle (champs `presets` — filtres et stats de chaque preset, preset actif —, `tradeMode` et `tradeQuery` des fixtures en mode `trade` ; le mode `bulk` relève de US2) dans `crates/poe-trade/tests/oracle.rs` (SC-003)
 - [ ] T026 [P] [US1] Tests du limiteur de débit (règles lues dans `X-Rate-Limit-*`, attente imposée par `Retry-After`, aucune requête au-delà d'une règle) dans `crates/poe-trade/tests/rate_limit.rs`
 - [ ] T027 [P] [US1] Tests de la machine à états de la fenêtre rapide (transitions de data-model.md `PriceCheckSession`, seuil de 2,5 × `fontSize`) dans `crates/app/tests/session.rs`
 
@@ -120,7 +120,7 @@ en < 100 ms, jeu toujours focalisé, annonces affichées ; relâcher Ctrl et bou
 - [X] T036 [US1] Porter `APT:…/filters/create-stat-filters.ts` et `util.ts`, avec la plage `searchStatRange` (défaut 10 %) dans `crates/poe-trade/src/filters/stat_filters.rs` (data-model.md `StatFilter.roll`)
 - [X] T037 [US1] Porter `APT:…/filters/pseudo/*.ts` dans `crates/poe-trade/src/filters/pseudo/` (un module par fichier APT)
 - [X] T038 [US1] Porter `APT:…/filters/create-presets.ts` et le choix du preset initial dans `crates/poe-trade/src/filters/presets.rs` (data-model.md `FilterPreset`)
-- [ ] T039 [US1] Porter la construction de la requête de recherche classique et de la réponse (`createTradeRequest`, `requestTradeResultList`, `requestResults`, regroupement `collapseListings`) de `APT:…/trade/pathofexile-trade.ts` dans `crates/poe-trade/src/query/trade.rs` (data-model.md `SearchResult`, contracts/external-apis.md)
+- [X] T039 [US1] Porter la construction de la requête de recherche classique et de la réponse (`createTradeRequest`, `requestTradeResultList`, `requestResults`, regroupement `collapseListings`) de `APT:…/trade/pathofexile-trade.ts` dans `crates/poe-trade/src/query/trade.rs` (data-model.md `SearchResult`, contracts/external-apis.md)
 - [ ] T040 [US1] Porter `APT:…/trade/RateLimiter.ts` dans `crates/poe-trade/src/rate_limit.rs` (data-model.md `RateLimiterState`)
 - [ ] T041 [US1] Implémenter le client HTTP `ureq`/`rustls` (User-Agent générique, cache de session d'après `APT:…/trade/Cache.ts`, délai `apiLatencySeconds` d'après `artificial-slowdown.ts`, passage par le limiteur) dans `crates/poe-trade/src/client.rs` (contracts/external-apis.md)
 

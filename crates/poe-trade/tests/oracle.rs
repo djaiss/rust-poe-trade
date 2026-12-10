@@ -2,6 +2,8 @@
 //! (`tests/fixtures/expected/*.json`, field `presets`) for every fixture.
 
 use poe_trade::filters::{CollapseListings, PresetOptions, create_presets};
+use poe_trade::query::trade::create_trade_request;
+use poe_trade::query::{TradeMode, api_to_satisfy_search};
 use serde_json::{Map, Value};
 use std::path::{Path, PathBuf};
 
@@ -96,7 +98,7 @@ fn first_diff(path: &str, a: &Value, b: &Value) -> Option<String> {
 }
 
 #[test]
-fn presets_match_apt() {
+fn presets_and_query_match_apt() {
     let dir = fixtures();
     let mut names: Vec<PathBuf> = std::fs::read_dir(dir.join("items"))
         .expect("fixtures")
@@ -122,13 +124,41 @@ fn presets_match_apt() {
         let Ok(item) = poe_parser::parse_clipboard(&text) else {
             continue;
         };
-        let expected = normalize(expected["presets"].clone());
-        let actual = normalize(match create_presets(&item, &opts) {
+        let presets = create_presets(&item, &opts);
+        let actual = normalize(match &presets {
             Ok(p) => serde_json::to_value(p).expect("serializable"),
             Err(e) => serde_json::json!({ "thrown": e.0 }),
         });
-        if let Some(diff) = first_diff("", &actual, &expected) {
+        if let Some(diff) = first_diff(".presets", &actual, &normalize(expected["presets"].clone()))
+        {
             failures.push(format!("{name}: {diff}"));
+            continue;
+        }
+        let Ok(presets) = presets else { continue };
+        let active = presets.active().expect("active preset");
+
+        let mode = api_to_satisfy_search(&item, &active.stats, &active.filters);
+        if expected["tradeMode"] != mode.as_str() {
+            failures.push(format!(
+                "{name}: .tradeMode: rust={} apt={}",
+                mode.as_str(),
+                expected["tradeMode"]
+            ));
+            continue;
+        }
+        // the bulk exchange request belongs to US2
+        if mode == TradeMode::Trade {
+            let actual = normalize(match create_trade_request(&active.filters, &active.stats) {
+                Ok(q) => q,
+                Err(e) => serde_json::json!({ "thrown": e.0 }),
+            });
+            if let Some(diff) = first_diff(
+                ".tradeQuery",
+                &actual,
+                &normalize(expected["tradeQuery"].clone()),
+            ) {
+                failures.push(format!("{name}: {diff}"));
+            }
         }
     }
     assert!(
