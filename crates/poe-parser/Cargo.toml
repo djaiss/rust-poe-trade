@@ -16,6 +16,8 @@ thiserror.workspace = true
 
 
 [dev-dependencies]
+# exact float parsing of the expected JSON
+serde_json = { workspace = true, features = ["float_roundtrip"] }
 criterion = { version = "0.7", default-features = false }
 
 [[bench]]

@@ -115,11 +115,11 @@ en < 100 ms, jeu toujours focalisé, annonces affichées ; relâcher Ctrl et bou
 
 ### Implementation for User Story 1 — filtres et recherche (poe-trade)
 
-- [ ] T034 [P] [US1] Porter `APT:renderer/src/web/price-check/filters/interfaces.ts` dans `crates/poe-trade/src/filters/types.rs` (data-model.md `ItemFilters`, `StatFilter.trade_id`, `StatFilter.tag`, `StatFilter.roll`, `StatFilter.option`, `StatFilter.disabled`, `StatFilter.not`)
-- [ ] T035 [US1] Porter `APT:…/filters/create-item-filters.ts` dans `crates/poe-trade/src/filters/item_filters.rs` (data-model.md `ItemFilters`)
-- [ ] T036 [US1] Porter `APT:…/filters/create-stat-filters.ts` et `util.ts`, avec la plage `searchStatRange` (défaut 10 %) dans `crates/poe-trade/src/filters/stat_filters.rs` (data-model.md `StatFilter.roll`)
-- [ ] T037 [US1] Porter `APT:…/filters/pseudo/*.ts` dans `crates/poe-trade/src/filters/pseudo/` (un module par fichier APT)
-- [ ] T038 [US1] Porter `APT:…/filters/create-presets.ts` et le choix du preset initial dans `crates/poe-trade/src/filters/presets.rs` (data-model.md `FilterPreset`)
+- [X] T034 [P] [US1] Porter `APT:renderer/src/web/price-check/filters/interfaces.ts` dans `crates/poe-trade/src/filters/types.rs` (data-model.md `ItemFilters`, `StatFilter.trade_id`, `StatFilter.tag`, `StatFilter.roll`, `StatFilter.option`, `StatFilter.disabled`, `StatFilter.not`)
+- [X] T035 [US1] Porter `APT:…/filters/create-item-filters.ts` dans `crates/poe-trade/src/filters/item_filters.rs` (data-model.md `ItemFilters`)
+- [X] T036 [US1] Porter `APT:…/filters/create-stat-filters.ts` et `util.ts`, avec la plage `searchStatRange` (défaut 10 %) dans `crates/poe-trade/src/filters/stat_filters.rs` (data-model.md `StatFilter.roll`)
+- [X] T037 [US1] Porter `APT:…/filters/pseudo/*.ts` dans `crates/poe-trade/src/filters/pseudo/` (un module par fichier APT)
+- [X] T038 [US1] Porter `APT:…/filters/create-presets.ts` et le choix du preset initial dans `crates/poe-trade/src/filters/presets.rs` (data-model.md `FilterPreset`)
 - [ ] T039 [US1] Porter la construction de la requête de recherche classique et de la réponse (`createTradeRequest`, `requestTradeResultList`, `requestResults`, regroupement `collapseListings`) de `APT:…/trade/pathofexile-trade.ts` dans `crates/poe-trade/src/query/trade.rs` (data-model.md `SearchResult`, contracts/external-apis.md)
 - [ ] T040 [US1] Porter `APT:…/trade/RateLimiter.ts` dans `crates/poe-trade/src/rate_limit.rs` (data-model.md `RateLimiterState`)
 - [ ] T041 [US1] Implémenter le client HTTP `ureq`/`rustls` (User-Agent générique, cache de session d'après `APT:…/trade/Cache.ts`, délai `apiLatencySeconds` d'après `artificial-slowdown.ts`, passage par le limiteur) dans `crates/poe-trade/src/client.rs` (contracts/external-apis.md)

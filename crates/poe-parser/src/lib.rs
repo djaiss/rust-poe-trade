@@ -3,7 +3,7 @@
 
 pub mod calc_q20;
 pub mod item;
-mod js;
+pub mod js;
 pub mod magic_name;
 pub mod modifiers;
 pub mod parser;

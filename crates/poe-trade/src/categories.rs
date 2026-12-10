@@ -1,0 +1,57 @@
+//! `CATEGORY_TO_TRADE_ID` of `renderer/src/web/price-check/trade/pathofexile-trade.ts`.
+
+use poe_parser::ItemCategory as C;
+
+/// Trade site category of an item category, when the site has one.
+#[must_use]
+pub fn category_trade_id(category: C) -> Option<&'static str> {
+    Some(match category {
+        C::Map => "map",
+        C::AbyssJewel => "jewel.abyss",
+        C::Amulet => "accessory.amulet",
+        C::Belt => "accessory.belt",
+        C::BodyArmour => "armour.chest",
+        C::Boots => "armour.boots",
+        C::Bow => "weapon.bow",
+        C::Claw => "weapon.claw",
+        C::Dagger => "weapon.dagger",
+        C::FishingRod => "weapon.rod",
+        C::Flask => "flask",
+        C::Gloves => "armour.gloves",
+        C::Helmet => "armour.helmet",
+        C::Jewel => "jewel",
+        C::OneHandedAxe => "weapon.oneaxe",
+        C::OneHandedMace => "weapon.onemace",
+        C::OneHandedSword => "weapon.onesword",
+        C::Quiver => "armour.quiver",
+        C::Ring => "accessory.ring",
+        C::RuneDagger => "weapon.runedagger",
+        C::Sceptre => "weapon.sceptre",
+        C::Shield => "armour.shield",
+        C::Staff => "weapon.staff",
+        C::TwoHandedAxe => "weapon.twoaxe",
+        C::TwoHandedMace => "weapon.twomace",
+        C::TwoHandedSword => "weapon.twosword",
+        C::Wand => "weapon.wand",
+        C::Warstaff => "weapon.warstaff",
+        C::ClusterJewel => "jewel.cluster",
+        C::HeistBlueprint => "heistmission.blueprint",
+        C::HeistContract => "heistmission.contract",
+        C::HeistTool => "heistequipment.heisttool",
+        C::HeistBrooch => "heistequipment.heistreward",
+        C::HeistGear => "heistequipment.heistweapon",
+        C::HeistCloak => "heistequipment.heistutility",
+        C::Trinket => "accessory.trinket",
+        C::SanctumRelic => "sanctum.relic",
+        C::Tincture => "tincture",
+        C::Charm => "azmeri.charm",
+        C::Idol => "idol",
+        C::Graft => "graft",
+        C::Chart => "chart",
+        C::HeadViscera => "viscera.head",
+        C::TorsoViscera => "viscera.body",
+        C::LowerLimbViscera => "viscera.leg",
+        C::UpperLimbViscera => "viscera.arm",
+        _ => return None,
+    })
+}

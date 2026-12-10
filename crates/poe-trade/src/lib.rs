@@ -1,1 +1,4 @@
-//! `poe-trade` crate.
+//! Port of Awakened PoE Trade's price check logic: filters, presets and trade queries.
+
+pub mod categories;
+pub mod filters;

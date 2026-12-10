@@ -1810,6 +1810,12 @@ dependencies = [
 [[package]]
 name = "poe-trade"
 version = "0.1.0"
+dependencies = [
+ "poe-data",
+ "poe-parser",
+ "serde",
+ "serde_json",
+]
 
 [[package]]
 name = "polling"
