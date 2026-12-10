@@ -255,6 +255,29 @@ impl<T: Transport, C: Clock> TradeClient<T, C> {
         Ok(result)
     }
 
+    /// `makeTradeLink` of `CheckedItem.vue`: the search on the site, before any request.
+    #[must_use]
+    pub fn search_link(&self, league: &str, body: &Value) -> String {
+        format!(
+            "https://{}/trade/search/{}?q={}",
+            self.endpoint,
+            encode(league),
+            encode(&body.to_string())
+        )
+    }
+
+    /// `makeTradeLink` of `TradeBulk.vue`: `{ exchange: body.query }`.
+    #[must_use]
+    pub fn exchange_link(&self, league: &str, body: &Value) -> String {
+        let query = serde_json::json!({ "exchange": body.get("query") });
+        format!(
+            "https://{}/trade/exchange/{}?q={}",
+            self.endpoint,
+            encode(league),
+            encode(&query.to_string())
+        )
+    }
+
     /// The bulk exchange link of a search (`TradeLinks.vue`).
     #[must_use]
     pub fn exchange_url(&self, league: &str, query_id: &str) -> String {

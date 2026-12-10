@@ -2,6 +2,7 @@
 //! (APT's `PriceCheckWindow.vue` item handling and `CheckedItem.vue`).
 
 use crate::config::{CollapseListings, PriceCheckSettings};
+use crate::edit::{Edit, EditState, Outcome};
 use poe_parser::{ItemCategory, ItemRarity, ParsedItem};
 use poe_trade::categories::category_trade_id;
 use poe_trade::filters::{FilterPreset, PresetOptions, Presets, create_presets};
@@ -175,6 +176,8 @@ pub struct CheckedItem {
     pub search: Search,
     /// Whether the search starts at once.
     pub initial_search: bool,
+    /// Fields being typed, hidden stats shown.
+    pub edit: EditState,
     collapse_merchant: bool,
 }
 
@@ -232,8 +235,31 @@ impl CheckedItem {
             league: league.to_owned(),
             search: Search::Idle,
             initial_search,
+            edit: EditState::default(),
             collapse_merchant,
         })
+    }
+
+    /// A change of the player; the results are hidden when they no longer match the filters.
+    pub fn apply_edit(&mut self, edit: Edit) -> Outcome {
+        let outcome = crate::edit::apply(
+            &mut self.presets.presets,
+            &mut self.presets.active,
+            &mut self.edit,
+            edit,
+        );
+        if outcome != Outcome::None {
+            let active = self.active();
+            let mode = api_to_satisfy_search(&self.item, &active.stats, &active.filters);
+            let collapse = active.filters.trade.collapse_merchant;
+            self.trade_mode = mode;
+            self.collapse_merchant = collapse;
+        }
+        if outcome == Outcome::Stale {
+            // `doSearch = false`: the player presses Search again
+            self.search = Search::Idle;
+        }
+        outcome
     }
 
     #[must_use]

@@ -31,7 +31,8 @@ pub fn number_dp(v: f64, dp: usize) -> String {
 }
 
 /// `searchRelaxed` when enabled, else `searchExact`.
-fn active_search(filters: &ItemFilters) -> &SearchFilter {
+#[must_use]
+pub fn active_search(filters: &ItemFilters) -> &SearchFilter {
     match &filters.search_relaxed {
         Some(relaxed) if relaxed.disabled != Some(true) => relaxed,
         _ => &filters.search_exact,
@@ -55,7 +56,9 @@ pub fn label(filters: &ItemFilters) -> String {
     "??? Report if you see this text".to_owned()
 }
 
-fn name_row(filters: &ItemFilters) -> Element<'_, Action> {
+/// `FilterName.vue`: the searched name and the corruption.
+#[must_use]
+pub fn name_row(filters: &ItemFilters) -> Element<'_, Action> {
     let mut r = row![
         container(text(label(filters)))
             .padding(Padding::from([0, 8]))

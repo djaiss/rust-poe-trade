@@ -62,6 +62,8 @@ pub enum Message {
     Key(keyboard::Event),
     Search {
         generation: u64,
+        /// Which search of the window: an edit of the filters outdates the running one.
+        seq: u64,
         event: SearchEvent,
     },
 }
@@ -81,6 +83,8 @@ pub struct App {
     sessions: Sessions,
     /// Generation of the open window, read by background searches and cursor polls.
     current: Arc<AtomicU64>,
+    /// The search shown; bumped by a new search and by an edit that hides the results.
+    search_seq: Arc<AtomicU64>,
     window: Option<IcedId>,
     view: Option<View>,
     game: Option<GameWindow>,
@@ -203,6 +207,7 @@ impl App {
             }
             Message::Ui(Action::Search) => self.start_search(),
             Message::Ui(Action::SelectHave(have)) => self.select_have(have),
+            Message::Ui(Action::Edit(edit)) => self.on_edit(edit),
             Message::Ui(Action::OpenTradeSite) => {
                 self.open_trade_site();
                 Task::none()
@@ -217,8 +222,14 @@ impl App {
                     Task::none()
                 }
             }
-            Message::Search { generation, event } => {
-                if self.sessions.is_current(generation) {
+            Message::Search {
+                generation,
+                seq,
+                event,
+            } => {
+                if self.sessions.is_current(generation)
+                    && seq == self.search_seq.load(Ordering::Relaxed)
+                {
                     self.on_search(event);
                 }
                 Task::none()
@@ -496,6 +507,8 @@ impl App {
     }
 
     fn start_search(&mut self) -> Task<Message> {
+        let seq = self.search_seq.fetch_add(1, Ordering::Relaxed) + 1;
+        let seqs = Arc::clone(&self.search_seq);
         let Some(View::Item(checked)) = &mut self.view else {
             return Task::none();
         };
@@ -513,7 +526,7 @@ impl App {
             let body =
                 poe_trade::query::bulk::create_bulk_request(&preset.filters, &checked.item, &have);
             checked.search = Search::Searching;
-            return spawn_search(generation, current, move |emit| {
+            return spawn_search(generation, seq, current, seqs, move |emit| {
                 emit(
                     match crate::search::run_bulk(&client, &body, &league, &have, &account) {
                         Ok(split) => SearchEvent::Bulk(split),
@@ -532,7 +545,7 @@ impl App {
             };
         let collapse_merchant = preset.filters.trade.collapse_merchant;
         checked.search = Search::Searching;
-        spawn_search(generation, current, move |emit| {
+        spawn_search(generation, seq, current, seqs, move |emit| {
             crate::search::run(&client, &body, &league, &account, collapse_merchant, emit);
         })
     }
@@ -562,17 +575,42 @@ impl App {
         let league = checked.league.clone();
         let account = self.config.account_name().to_owned();
         let client = Arc::clone(&self.client);
-        spawn_search(generation, Arc::clone(&self.current), move |emit| {
-            let event =
-                match crate::search::run_bulk(&client, &body, &league, &[have.tag()], &account) {
-                    Ok(mut split) => match split.pop().flatten() {
-                        Some(search) => SearchEvent::BulkLoaded(search),
-                        None => SearchEvent::Failed("no offers".into()),
-                    },
-                    Err(e) => SearchEvent::Failed(e),
-                };
-            emit(event);
-        })
+        let seq = self.search_seq.load(Ordering::Relaxed);
+        let seqs = Arc::clone(&self.search_seq);
+        spawn_search(
+            generation,
+            seq,
+            Arc::clone(&self.current),
+            seqs,
+            move |emit| {
+                let event =
+                    match crate::search::run_bulk(&client, &body, &league, &[have.tag()], &account)
+                    {
+                        Ok(mut split) => match split.pop().flatten() {
+                            Some(search) => SearchEvent::BulkLoaded(search),
+                            None => SearchEvent::Failed("no offers".into()),
+                        },
+                        Err(e) => SearchEvent::Failed(e),
+                    };
+                emit(event);
+            },
+        )
+    }
+
+    /// A change of the filters: hide outdated results, or search again for a trade filter.
+    fn on_edit(&mut self, edit: crate::edit::Edit) -> Task<Message> {
+        let Some(View::Item(checked)) = &mut self.view else {
+            return Task::none();
+        };
+        match checked.apply_edit(edit) {
+            crate::edit::Outcome::None => Task::none(),
+            crate::edit::Outcome::Stale => {
+                // results of a running search would no longer match
+                self.search_seq.fetch_add(1, Ordering::Relaxed);
+                Task::none()
+            }
+            crate::edit::Outcome::Research => self.start_search(),
+        }
     }
 
     fn on_search(&mut self, event: SearchEvent) {
@@ -617,7 +655,33 @@ impl App {
                 Some(search) => self.client.exchange_url(&checked.league, &search.query_id),
                 None => return,
             },
-            _ => return,
+            _ => {
+                // `makeTradeLink`: the current filters, not searched yet
+                let preset = checked.active();
+                if checked.trade_mode == TradeMode::Bulk {
+                    let have = match checked.item.info.ref_name.as_str() {
+                        "Divine Orb" => vec!["chaos"],
+                        _ => vec!["divine"],
+                    };
+                    let body = poe_trade::query::bulk::create_bulk_request(
+                        &preset.filters,
+                        &checked.item,
+                        &have,
+                    );
+                    self.client.exchange_link(&checked.league, &body)
+                } else {
+                    match poe_trade::query::trade::create_trade_request(
+                        &preset.filters,
+                        &preset.stats,
+                    ) {
+                        Ok(body) => self.client.search_link(&checked.league, &body),
+                        Err(e) => {
+                            tracing::warn!("cannot build the trade link: {}", e.0);
+                            return;
+                        }
+                    }
+                }
+            }
         };
         if let Err(e) = std::process::Command::new("xdg-open").arg(&url).spawn() {
             tracing::warn!("cannot open {url}: {e}");
@@ -707,6 +771,7 @@ pub fn run(config: Config, hypr: Hyprland) -> Result<(), Error> {
         client,
         sessions: Sessions::default(),
         current: Arc::new(AtomicU64::new(0)),
+        search_seq: Arc::new(AtomicU64::new(0)),
         window: None,
         view: None,
         game: None,
@@ -761,7 +826,9 @@ pub fn run(config: Config, hypr: Hyprland) -> Result<(), Error> {
 /// Runs a search on a thread; its events reach `update` while the window is still this session's.
 fn spawn_search(
     generation: u64,
+    seq: u64,
     current: Arc<AtomicU64>,
+    seqs: Arc<AtomicU64>,
     search: impl FnOnce(&mut dyn FnMut(SearchEvent) -> bool) + Send + 'static,
 ) -> Task<Message> {
     Task::run(
@@ -772,6 +839,7 @@ fn spawn_search(
                 std::thread::spawn(move || {
                     search(&mut |event| {
                         current.load(Ordering::Relaxed) == generation
+                            && seqs.load(Ordering::Relaxed) == seq
                             && tx.unbounded_send(event).is_ok()
                     });
                 });
@@ -782,6 +850,10 @@ fn spawn_search(
                 }
             },
         ),
-        move |event| Message::Search { generation, event },
+        move |event| Message::Search {
+            generation,
+            seq,
+            event,
+        },
     )
 }

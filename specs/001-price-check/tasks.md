@@ -181,16 +181,16 @@ ouvrir le lien (quickstart §3, scénarios 6 et 7).
 
 ### Tests for User Story 3 ⚠️
 
-- [ ] T061 [P] [US3] Tests : modifier un filtre passe la recherche à l'état `Stale` ; la requête régénérée reflète les filtres modifiés ; le lien vers le site correspond à la requête, dans `crates/poe-trade/tests/edit_filters.rs`
+- [X] T061 [P] [US3] Tests : modifier un filtre passe la recherche à l'état `Stale` ; la requête régénérée reflète les filtres modifiés ; le lien vers le site correspond à la requête, dans `crates/poe-trade/tests/edit_filters.rs` (fait dans `crates/app/tests/edit_filters.rs` : l'édition vit dans `crates/app/src/edit.rs`)
 
 ### Implementation for User Story 3
 
-- [ ] T062 [US3] Ajouter le mode verrouillé (raccourci `hotkeyLocked`, copie `CTRL ALT` + `C`, ouverture interactive, `lockedInitialSearch`) dans `crates/app/src/session.rs` et `crates/hypr/src/binds.rs` (data-model.md `PriceCheckSession.mode`)
-- [ ] T063 [P] [US3] Porter les contrôles de filtres modifiables (`APT:…/filters/FilterBtnNumeric.vue`, `FilterBtnLogical.vue`, `FilterModifier.vue`, `FilterModifierOptions.vue`, `FilterModifierTiers.vue`, `FilterModifierLinks.vue`, `FilterGroup.vue`, `UnknownModifier.vue`) dans `crates/app/src/ui/filters_edit.rs` (data-model.md `StatFilter.roll`, `StatFilter.option`, `StatFilter.disabled`, `StatFilter.not`)
-- [ ] T064 [P] [US3] Porter le sélecteur de presets et le filtre en ligne (`APT:…/filters/FiltersBlock.vue`, `trade/OnlineFilter.vue`) dans `crates/app/src/ui/presets.rs`
-- [ ] T065 [US3] Gérer l'état `Stale` et la relance de la recherche dans `crates/app/src/session.rs` (data-model.md `SearchResult`, état `Stale`)
-- [ ] T066 [P] [US3] Porter les liens vers le site officiel (`APT:…/trade/TradeLinks.vue`), ouverts avec `xdg-open`, dans `crates/app/src/ui/trade_links.rs` (contracts/external-apis.md)
-- [ ] T067 [US3] Gérer Échap, `Ctrl + W` et le clic sur le jeu (retour du focus et fermeture) dans `crates/app/src/ui/window.rs` (APT `main/src/windowing/OverlayWindow.ts`)
+- [X] T062 [US3] Ajouter le mode verrouillé (raccourci `hotkeyLocked`, copie `CTRL ALT` + `C`, ouverture interactive, `lockedInitialSearch`) dans `crates/app/src/session.rs` et `crates/hypr/src/binds.rs` (data-model.md `PriceCheckSession.mode`)
+- [ ] T063 [P] [US3] Porter les contrôles de filtres modifiables (`APT:…/filters/FilterBtnNumeric.vue`, `FilterBtnLogical.vue`, `FilterModifier.vue`, `FilterModifierOptions.vue`, `FilterModifierTiers.vue`, `FilterModifierLinks.vue`, `FilterGroup.vue`, `UnknownModifier.vue`) dans `crates/app/src/ui/filters_edit.rs` (data-model.md `StatFilter.roll`, `StatFilter.option`, `StatFilter.disabled`, `StatFilter.not`) — fait : cases, min/max, boutons d'objet, groupes, stats cachées ; reste : options (`FilterModifierOptions`), tiers, liens, slider et `UnknownModifier`
+- [X] T064 [P] [US3] Porter le sélecteur de presets et le filtre en ligne (`APT:…/filters/FiltersBlock.vue`, `trade/OnlineFilter.vue`) dans `crates/app/src/ui/presets.rs`
+- [X] T065 [US3] Gérer l'état `Stale` et la relance de la recherche dans `crates/app/src/session.rs` (fait dans `price_check.rs` et `app.rs`, comme `doSearch` d'APT : résultats masqués, bouton Search) (data-model.md `SearchResult`, état `Stale`)
+- [X] T066 [P] [US3] Porter les liens vers le site officiel (`APT:…/trade/TradeLinks.vue`), ouverts avec `xdg-open`, dans `crates/app/src/ui/trade_links.rs` (bouton « Trade ↗ » de `checked_item.rs`, liens dans `poe-trade/src/client.rs`) (contracts/external-apis.md)
+- [X] T067 [US3] Gérer Échap, `Ctrl + W` et le clic sur le jeu (retour du focus et fermeture) dans `crates/app/src/ui/window.rs` (APT `main/src/windowing/OverlayWindow.ts`)
 
 **Checkpoint**: US1, US2 et US3 fonctionnent indépendamment.
 

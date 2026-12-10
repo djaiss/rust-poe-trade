@@ -205,3 +205,18 @@ fn exchange_posts_to_the_bulk_api() {
         "https://www.pathofexile.com/trade/exchange/Standard/X1"
     );
 }
+
+#[test]
+fn links_carry_the_query() {
+    let clock = FakeClock::default();
+    let transport = FakeTransport::new(&clock, vec![]);
+    let client = TradeClient::with(&transport, &clock, 0.0);
+    let body = json!({ "query": { "status": { "option": "online" } } });
+    assert_eq!(
+        client.search_link("Hardcore Covens", &body),
+        "https://www.pathofexile.com/trade/search/Hardcore%20Covens?q=%7B%22query%22%3A%7B%22status%22%3A%7B%22option%22%3A%22online%22%7D%7D%7D"
+    );
+    assert!(client.exchange_link("Covens", &body).starts_with(
+        "https://www.pathofexile.com/trade/exchange/Covens?q=%7B%22exchange%22%3A%7B%22status"
+    ));
+}
