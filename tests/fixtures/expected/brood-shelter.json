@@ -1,0 +1,3128 @@
+{
+  "parsed": {
+    "ok": {
+      "rarity": "Rare",
+      "category": "Helmet",
+      "name": "Brood Shelter",
+      "baseType": "Nightmare Bascinet",
+      "isUnidentified": false,
+      "newMods": [
+        {
+          "info": {
+            "type": "fractured",
+            "generation": "prefix",
+            "mechanic": "explicit-veiled",
+            "name": "Chosen",
+            "tier": 1,
+            "tags": [
+              "Gem"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "+# to Level of Socketed Projectile Gems",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "# to Level of Socketed Projectile Gems"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_2176571093"
+                    ],
+                    "implicit": [
+                      "implicit.stat_2176571093"
+                    ],
+                    "fractured": [
+                      "fractured.stat_2176571093"
+                    ],
+                    "crafted": [
+                      "crafted.stat_2176571093"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "# to Level of Socketed Projectile Gems"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 2,
+                "min": 2,
+                "max": 2
+              }
+            },
+            {
+              "stat": {
+                "ref": "Projectiles Pierce # additional Targets",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "Projectiles Pierce # additional Targets"
+                  },
+                  {
+                    "string": "Projectiles Pierce an additional Target",
+                    "value": 1
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_2067062068"
+                    ],
+                    "implicit": [
+                      "implicit.stat_2067062068"
+                    ],
+                    "fractured": [
+                      "fractured.stat_2067062068"
+                    ],
+                    "enchant": [
+                      "enchant.stat_2067062068"
+                    ],
+                    "crafted": [
+                      "crafted.stat_2067062068"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Projectiles Pierce an additional Target",
+                "value": 1
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 1,
+                "min": 1,
+                "max": 1
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "prefix",
+            "name": "Stalwart",
+            "tier": 7,
+            "tags": [
+              "Life"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "+# to maximum Life",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "# to maximum Life"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_3299347043"
+                    ],
+                    "implicit": [
+                      "implicit.stat_3299347043"
+                    ],
+                    "fractured": [
+                      "fractured.stat_3299347043"
+                    ],
+                    "crafted": [
+                      "crafted.stat_3299347043"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "# to maximum Life"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 44,
+                "min": 40,
+                "max": 54
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "suffix",
+            "name": "of the Cloud",
+            "tier": 8,
+            "tags": [
+              "Elemental",
+              "Lightning",
+              "Resistance"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "+#% to Lightning Resistance",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% to Lightning Resistance"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_1671376347"
+                    ],
+                    "implicit": [
+                      "implicit.stat_1671376347"
+                    ],
+                    "fractured": [
+                      "fractured.stat_1671376347"
+                    ],
+                    "crafted": [
+                      "crafted.stat_1671376347"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% to Lightning Resistance"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 10,
+                "min": 6,
+                "max": 11
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "suffix",
+            "name": "of the Volcano",
+            "tier": 3,
+            "tags": [
+              "Elemental",
+              "Fire",
+              "Resistance"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "+#% to Fire Resistance",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% to Fire Resistance"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_3372524247"
+                    ],
+                    "implicit": [
+                      "implicit.stat_3372524247"
+                    ],
+                    "fractured": [
+                      "fractured.stat_3372524247"
+                    ],
+                    "crafted": [
+                      "crafted.stat_3372524247"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% to Fire Resistance"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 37,
+                "min": 36,
+                "max": 41
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "suffix",
+            "name": "of the Lizard",
+            "tier": 8,
+            "tags": [
+              "Life"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Regenerate # Life per second",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "Regenerate # Life per second"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_3325883026"
+                    ],
+                    "implicit": [
+                      "implicit.stat_3325883026"
+                    ],
+                    "fractured": [
+                      "fractured.stat_3325883026"
+                    ],
+                    "crafted": [
+                      "crafted.stat_3325883026"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Regenerate # Life per second"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": true,
+                "value": 2.1,
+                "min": 2.1,
+                "max": 8
+              }
+            }
+          ]
+        }
+      ],
+      "statsByType": [
+        {
+          "stat": {
+            "ref": "+# to Level of Socketed Projectile Gems",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "# to Level of Socketed Projectile Gems"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_2176571093"
+                ],
+                "implicit": [
+                  "implicit.stat_2176571093"
+                ],
+                "fractured": [
+                  "fractured.stat_2176571093"
+                ],
+                "crafted": [
+                  "crafted.stat_2176571093"
+                ]
+              }
+            }
+          },
+          "type": "fractured",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "fractured",
+                  "generation": "prefix",
+                  "mechanic": "explicit-veiled",
+                  "name": "Chosen",
+                  "tier": 1,
+                  "tags": [
+                    "Gem"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "+# to Level of Socketed Projectile Gems",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "# to Level of Socketed Projectile Gems"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_2176571093"
+                          ],
+                          "implicit": [
+                            "implicit.stat_2176571093"
+                          ],
+                          "fractured": [
+                            "fractured.stat_2176571093"
+                          ],
+                          "crafted": [
+                            "crafted.stat_2176571093"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "# to Level of Socketed Projectile Gems"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 2,
+                      "min": 2,
+                      "max": 2
+                    }
+                  },
+                  {
+                    "stat": {
+                      "ref": "Projectiles Pierce # additional Targets",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "Projectiles Pierce # additional Targets"
+                        },
+                        {
+                          "string": "Projectiles Pierce an additional Target",
+                          "value": 1
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_2067062068"
+                          ],
+                          "implicit": [
+                            "implicit.stat_2067062068"
+                          ],
+                          "fractured": [
+                            "fractured.stat_2067062068"
+                          ],
+                          "enchant": [
+                            "enchant.stat_2067062068"
+                          ],
+                          "crafted": [
+                            "crafted.stat_2067062068"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Projectiles Pierce an additional Target",
+                      "value": 1
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 1,
+                      "min": 1,
+                      "max": 1
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "+# to Level of Socketed Projectile Gems",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "# to Level of Socketed Projectile Gems"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_2176571093"
+                      ],
+                      "implicit": [
+                        "implicit.stat_2176571093"
+                      ],
+                      "fractured": [
+                        "fractured.stat_2176571093"
+                      ],
+                      "crafted": [
+                        "crafted.stat_2176571093"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "# to Level of Socketed Projectile Gems"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 2,
+                  "min": 2,
+                  "max": 2
+                }
+              },
+              "contributes": {
+                "value": 2,
+                "min": 2,
+                "max": 2
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Projectiles Pierce # additional Targets",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "Projectiles Pierce # additional Targets"
+              },
+              {
+                "string": "Projectiles Pierce an additional Target",
+                "value": 1
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_2067062068"
+                ],
+                "implicit": [
+                  "implicit.stat_2067062068"
+                ],
+                "fractured": [
+                  "fractured.stat_2067062068"
+                ],
+                "enchant": [
+                  "enchant.stat_2067062068"
+                ],
+                "crafted": [
+                  "crafted.stat_2067062068"
+                ]
+              }
+            }
+          },
+          "type": "fractured",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "fractured",
+                  "generation": "prefix",
+                  "mechanic": "explicit-veiled",
+                  "name": "Chosen",
+                  "tier": 1,
+                  "tags": [
+                    "Gem"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "+# to Level of Socketed Projectile Gems",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "# to Level of Socketed Projectile Gems"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_2176571093"
+                          ],
+                          "implicit": [
+                            "implicit.stat_2176571093"
+                          ],
+                          "fractured": [
+                            "fractured.stat_2176571093"
+                          ],
+                          "crafted": [
+                            "crafted.stat_2176571093"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "# to Level of Socketed Projectile Gems"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 2,
+                      "min": 2,
+                      "max": 2
+                    }
+                  },
+                  {
+                    "stat": {
+                      "ref": "Projectiles Pierce # additional Targets",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "Projectiles Pierce # additional Targets"
+                        },
+                        {
+                          "string": "Projectiles Pierce an additional Target",
+                          "value": 1
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_2067062068"
+                          ],
+                          "implicit": [
+                            "implicit.stat_2067062068"
+                          ],
+                          "fractured": [
+                            "fractured.stat_2067062068"
+                          ],
+                          "enchant": [
+                            "enchant.stat_2067062068"
+                          ],
+                          "crafted": [
+                            "crafted.stat_2067062068"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Projectiles Pierce an additional Target",
+                      "value": 1
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 1,
+                      "min": 1,
+                      "max": 1
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Projectiles Pierce # additional Targets",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "Projectiles Pierce # additional Targets"
+                    },
+                    {
+                      "string": "Projectiles Pierce an additional Target",
+                      "value": 1
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_2067062068"
+                      ],
+                      "implicit": [
+                        "implicit.stat_2067062068"
+                      ],
+                      "fractured": [
+                        "fractured.stat_2067062068"
+                      ],
+                      "enchant": [
+                        "enchant.stat_2067062068"
+                      ],
+                      "crafted": [
+                        "crafted.stat_2067062068"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Projectiles Pierce an additional Target",
+                  "value": 1
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 1,
+                  "min": 1,
+                  "max": 1
+                }
+              },
+              "contributes": {
+                "value": 1,
+                "min": 1,
+                "max": 1
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "+# to maximum Life",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "# to maximum Life"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_3299347043"
+                ],
+                "implicit": [
+                  "implicit.stat_3299347043"
+                ],
+                "fractured": [
+                  "fractured.stat_3299347043"
+                ],
+                "crafted": [
+                  "crafted.stat_3299347043"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "prefix",
+                  "name": "Stalwart",
+                  "tier": 7,
+                  "tags": [
+                    "Life"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "+# to maximum Life",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "# to maximum Life"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_3299347043"
+                          ],
+                          "implicit": [
+                            "implicit.stat_3299347043"
+                          ],
+                          "fractured": [
+                            "fractured.stat_3299347043"
+                          ],
+                          "crafted": [
+                            "crafted.stat_3299347043"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "# to maximum Life"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 44,
+                      "min": 40,
+                      "max": 54
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "+# to maximum Life",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "# to maximum Life"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_3299347043"
+                      ],
+                      "implicit": [
+                        "implicit.stat_3299347043"
+                      ],
+                      "fractured": [
+                        "fractured.stat_3299347043"
+                      ],
+                      "crafted": [
+                        "crafted.stat_3299347043"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "# to maximum Life"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 44,
+                  "min": 40,
+                  "max": 54
+                }
+              },
+              "contributes": {
+                "value": 44,
+                "min": 40,
+                "max": 54
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "+#% to Lightning Resistance",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% to Lightning Resistance"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_1671376347"
+                ],
+                "implicit": [
+                  "implicit.stat_1671376347"
+                ],
+                "fractured": [
+                  "fractured.stat_1671376347"
+                ],
+                "crafted": [
+                  "crafted.stat_1671376347"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "suffix",
+                  "name": "of the Cloud",
+                  "tier": 8,
+                  "tags": [
+                    "Elemental",
+                    "Lightning",
+                    "Resistance"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "+#% to Lightning Resistance",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% to Lightning Resistance"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_1671376347"
+                          ],
+                          "implicit": [
+                            "implicit.stat_1671376347"
+                          ],
+                          "fractured": [
+                            "fractured.stat_1671376347"
+                          ],
+                          "crafted": [
+                            "crafted.stat_1671376347"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% to Lightning Resistance"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 10,
+                      "min": 6,
+                      "max": 11
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "+#% to Lightning Resistance",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% to Lightning Resistance"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_1671376347"
+                      ],
+                      "implicit": [
+                        "implicit.stat_1671376347"
+                      ],
+                      "fractured": [
+                        "fractured.stat_1671376347"
+                      ],
+                      "crafted": [
+                        "crafted.stat_1671376347"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% to Lightning Resistance"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 10,
+                  "min": 6,
+                  "max": 11
+                }
+              },
+              "contributes": {
+                "value": 10,
+                "min": 6,
+                "max": 11
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "+#% to Fire Resistance",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% to Fire Resistance"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_3372524247"
+                ],
+                "implicit": [
+                  "implicit.stat_3372524247"
+                ],
+                "fractured": [
+                  "fractured.stat_3372524247"
+                ],
+                "crafted": [
+                  "crafted.stat_3372524247"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "suffix",
+                  "name": "of the Volcano",
+                  "tier": 3,
+                  "tags": [
+                    "Elemental",
+                    "Fire",
+                    "Resistance"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "+#% to Fire Resistance",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% to Fire Resistance"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_3372524247"
+                          ],
+                          "implicit": [
+                            "implicit.stat_3372524247"
+                          ],
+                          "fractured": [
+                            "fractured.stat_3372524247"
+                          ],
+                          "crafted": [
+                            "crafted.stat_3372524247"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% to Fire Resistance"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 37,
+                      "min": 36,
+                      "max": 41
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "+#% to Fire Resistance",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% to Fire Resistance"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_3372524247"
+                      ],
+                      "implicit": [
+                        "implicit.stat_3372524247"
+                      ],
+                      "fractured": [
+                        "fractured.stat_3372524247"
+                      ],
+                      "crafted": [
+                        "crafted.stat_3372524247"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% to Fire Resistance"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 37,
+                  "min": 36,
+                  "max": 41
+                }
+              },
+              "contributes": {
+                "value": 37,
+                "min": 36,
+                "max": 41
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Regenerate # Life per second",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "Regenerate # Life per second"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_3325883026"
+                ],
+                "implicit": [
+                  "implicit.stat_3325883026"
+                ],
+                "fractured": [
+                  "fractured.stat_3325883026"
+                ],
+                "crafted": [
+                  "crafted.stat_3325883026"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "suffix",
+                  "name": "of the Lizard",
+                  "tier": 8,
+                  "tags": [
+                    "Life"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Regenerate # Life per second",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "Regenerate # Life per second"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_3325883026"
+                          ],
+                          "implicit": [
+                            "implicit.stat_3325883026"
+                          ],
+                          "fractured": [
+                            "fractured.stat_3325883026"
+                          ],
+                          "crafted": [
+                            "crafted.stat_3325883026"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Regenerate # Life per second"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": true,
+                      "value": 2.1,
+                      "min": 2.1,
+                      "max": 8
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Regenerate # Life per second",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "Regenerate # Life per second"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_3325883026"
+                      ],
+                      "implicit": [
+                        "implicit.stat_3325883026"
+                      ],
+                      "fractured": [
+                        "fractured.stat_3325883026"
+                      ],
+                      "crafted": [
+                        "crafted.stat_3325883026"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Regenerate # Life per second"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": true,
+                  "value": 2.1,
+                  "min": 2.1,
+                  "max": 8
+                }
+              },
+              "contributes": {
+                "value": 2.1,
+                "min": 2.1,
+                "max": 8
+              }
+            }
+          ]
+        }
+      ],
+      "unknownModifiers": [],
+      "influences": [],
+      "info": {
+        "name": "Nightmare Bascinet",
+        "refName": "Nightmare Bascinet",
+        "namespace": "ITEM",
+        "craftable": {
+          "category": "Helmet"
+        },
+        "armour": {
+          "ar": [
+            162,
+            187
+          ],
+          "ev": [
+            233,
+            268
+          ]
+        },
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL0hlbG1ldFN0ckRleDEwIiwidyI6MiwiaCI6Miwic2NhbGUiOjF9XQ/4c9ea10e7c/HelmetStrDex10.png",
+        "w": 2,
+        "h": 2
+      },
+      "infoVariants": [
+        {
+          "name": "Nightmare Bascinet",
+          "refName": "Nightmare Bascinet",
+          "namespace": "ITEM",
+          "craftable": {
+            "category": "Helmet"
+          },
+          "armour": {
+            "ar": [
+              162,
+              187
+            ],
+            "ev": [
+              233,
+              268
+            ]
+          },
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL0hlbG1ldFN0ckRleDEwIiwidyI6MiwiaCI6Miwic2NhbGUiOjF9XQ/4c9ea10e7c/HelmetStrDex10.png",
+          "w": 2,
+          "h": 2
+        }
+      ],
+      "rawText": "Item Class: Helmets\nRarity: Rare\nBrood Shelter\nNightmare Bascinet\n--------\nArmour: 165\nEvasion Rating: 238\n--------\nRequirements:\nLevel: 67\nStr: 62\nDex: 85 (unmet)\n--------\nSockets: W-W \n--------\nItem Level: 72\n--------\n{ Fractured Prefix Modifier \"Chosen\" (Tier: 1) — Gem }\n+2 to Level of Socketed Projectile Gems\nProjectiles Pierce an additional Target\n{ Prefix Modifier \"Stalwart\" (Tier: 7) — Life }\n+44(40-54) to maximum Life\n{ Suffix Modifier \"of the Cloud\" (Tier: 8) — Elemental, Lightning, Resistance }\n+10(6-11)% to Lightning Resistance\n{ Suffix Modifier \"of the Volcano\" (Tier: 3) — Elemental, Fire, Resistance }\n+37(36-41)% to Fire Resistance\n{ Suffix Modifier \"of the Lizard\" (Tier: 8) — Life }\nRegenerate 2.1(2.1-8) Life per second\n--------\nFractured Item\n",
+      "itemLevel": 72,
+      "armourAR": 165,
+      "armourEV": 238,
+      "sockets": {
+        "white": 2
+      },
+      "isFractured": true,
+      "basePercentile": 12
+    }
+  },
+  "presets": {
+    "active": "filters.preset_pseudo",
+    "presets": [
+      {
+        "id": "filters.preset_pseudo",
+        "filters": {
+          "searchExact": {
+            "baseType": "Nightmare Bascinet",
+            "baseTypeTrade": "Nightmare Bascinet"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": null,
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": false
+          },
+          "searchRelaxed": {
+            "category": "Helmet",
+            "disabled": false
+          },
+          "corrupted": {
+            "value": false,
+            "twice": false,
+            "exact": false
+          },
+          "rarity": {
+            "value": "nonunique",
+            "disabled": false
+          },
+          "mirrored": {
+            "disabled": true,
+            "hidden": true
+          },
+          "itemLevel": {
+            "value": 72,
+            "disabled": true
+          }
+        },
+        "stats": [
+          {
+            "tradeId": [
+              "item.armour"
+            ],
+            "statRef": "Armour: #",
+            "text": "Armour: #",
+            "tag": "property",
+            "sources": [],
+            "roll": {
+              "value": 198,
+              "min": 194,
+              "default": {
+                "min": 194,
+                "max": 218
+              },
+              "bounds": {
+                "min": 194,
+                "max": 225
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.11999999999999982
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "item.evasion_rating"
+            ],
+            "statRef": "Evasion Rating: #",
+            "text": "Evasion Rating: #",
+            "tag": "property",
+            "sources": [],
+            "roll": {
+              "value": 285,
+              "min": 279,
+              "default": {
+                "min": 279,
+                "max": 315
+              },
+              "bounds": {
+                "min": 279,
+                "max": 322
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.14285714285714285
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "pseudo.pseudo_total_elemental_resistance"
+            ],
+            "statRef": "+#% total Elemental Resistance",
+            "text": "+#% total Elemental Resistance ",
+            "tag": "pseudo",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "suffix",
+                    "name": "of the Cloud",
+                    "tier": 8,
+                    "tags": [
+                      "Elemental",
+                      "Lightning",
+                      "Resistance"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "+#% to Lightning Resistance",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% to Lightning Resistance"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_1671376347"
+                            ],
+                            "implicit": [
+                              "implicit.stat_1671376347"
+                            ],
+                            "fractured": [
+                              "fractured.stat_1671376347"
+                            ],
+                            "crafted": [
+                              "crafted.stat_1671376347"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% to Lightning Resistance"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 10,
+                        "min": 6,
+                        "max": 11
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "+#% to Lightning Resistance",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% to Lightning Resistance"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_1671376347"
+                        ],
+                        "implicit": [
+                          "implicit.stat_1671376347"
+                        ],
+                        "fractured": [
+                          "fractured.stat_1671376347"
+                        ],
+                        "crafted": [
+                          "crafted.stat_1671376347"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% to Lightning Resistance"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 10,
+                    "min": 6,
+                    "max": 11
+                  }
+                },
+                "contributes": {
+                  "value": 10,
+                  "min": 6,
+                  "max": 11
+                }
+              },
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "suffix",
+                    "name": "of the Volcano",
+                    "tier": 3,
+                    "tags": [
+                      "Elemental",
+                      "Fire",
+                      "Resistance"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "+#% to Fire Resistance",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% to Fire Resistance"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_3372524247"
+                            ],
+                            "implicit": [
+                              "implicit.stat_3372524247"
+                            ],
+                            "fractured": [
+                              "fractured.stat_3372524247"
+                            ],
+                            "crafted": [
+                              "crafted.stat_3372524247"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% to Fire Resistance"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 37,
+                        "min": 36,
+                        "max": 41
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "+#% to Fire Resistance",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% to Fire Resistance"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_3372524247"
+                        ],
+                        "implicit": [
+                          "implicit.stat_3372524247"
+                        ],
+                        "fractured": [
+                          "fractured.stat_3372524247"
+                        ],
+                        "crafted": [
+                          "crafted.stat_3372524247"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% to Fire Resistance"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 37,
+                    "min": 36,
+                    "max": 41
+                  }
+                },
+                "contributes": {
+                  "value": 37,
+                  "min": 36,
+                  "max": 41
+                }
+              }
+            ],
+            "roll": {
+              "value": 47,
+              "min": 42,
+              "default": {
+                "min": 42,
+                "max": 52
+              },
+              "bounds": {
+                "min": 42,
+                "max": 52
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.5
+            },
+            "disabled": false
+          },
+          {
+            "tradeId": [
+              "pseudo.pseudo_total_fire_resistance"
+            ],
+            "statRef": "+#% total to Fire Resistance",
+            "text": "+#% total to Fire Resistance ",
+            "tag": "pseudo",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "suffix",
+                    "name": "of the Volcano",
+                    "tier": 3,
+                    "tags": [
+                      "Elemental",
+                      "Fire",
+                      "Resistance"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "+#% to Fire Resistance",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% to Fire Resistance"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_3372524247"
+                            ],
+                            "implicit": [
+                              "implicit.stat_3372524247"
+                            ],
+                            "fractured": [
+                              "fractured.stat_3372524247"
+                            ],
+                            "crafted": [
+                              "crafted.stat_3372524247"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% to Fire Resistance"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 37,
+                        "min": 36,
+                        "max": 41
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "+#% to Fire Resistance",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% to Fire Resistance"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_3372524247"
+                        ],
+                        "implicit": [
+                          "implicit.stat_3372524247"
+                        ],
+                        "fractured": [
+                          "fractured.stat_3372524247"
+                        ],
+                        "crafted": [
+                          "crafted.stat_3372524247"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% to Fire Resistance"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 37,
+                    "min": 36,
+                    "max": 41
+                  }
+                },
+                "contributes": {
+                  "value": 37,
+                  "min": 36,
+                  "max": 41
+                }
+              }
+            ],
+            "roll": {
+              "value": 37,
+              "min": 36,
+              "default": {
+                "min": 36,
+                "max": 41
+              },
+              "bounds": {
+                "min": 36,
+                "max": 41
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.2
+            },
+            "disabled": true,
+            "hidden": "filters.hide_ele_res"
+          },
+          {
+            "tradeId": [
+              "pseudo.pseudo_total_life"
+            ],
+            "statRef": "+# total maximum Life",
+            "text": "+# total maximum Life ",
+            "tag": "pseudo",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "prefix",
+                    "name": "Stalwart",
+                    "tier": 7,
+                    "tags": [
+                      "Life"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "+# to maximum Life",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "# to maximum Life"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_3299347043"
+                            ],
+                            "implicit": [
+                              "implicit.stat_3299347043"
+                            ],
+                            "fractured": [
+                              "fractured.stat_3299347043"
+                            ],
+                            "crafted": [
+                              "crafted.stat_3299347043"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "# to maximum Life"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 44,
+                        "min": 40,
+                        "max": 54
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "+# to maximum Life",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "# to maximum Life"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_3299347043"
+                        ],
+                        "implicit": [
+                          "implicit.stat_3299347043"
+                        ],
+                        "fractured": [
+                          "fractured.stat_3299347043"
+                        ],
+                        "crafted": [
+                          "crafted.stat_3299347043"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "# to maximum Life"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 44,
+                    "min": 40,
+                    "max": 54
+                  }
+                },
+                "contributes": {
+                  "value": 44,
+                  "min": 40,
+                  "max": 54
+                }
+              }
+            ],
+            "roll": {
+              "value": 44,
+              "min": 40,
+              "default": {
+                "min": 40,
+                "max": 49
+              },
+              "bounds": {
+                "min": 40,
+                "max": 54
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.2857142857142857
+            },
+            "disabled": false
+          },
+          {
+            "tradeId": [
+              "pseudo.pseudo_total_life_regen"
+            ],
+            "statRef": "# Life Regenerated per Second",
+            "text": "# Life Regenerated per Second ",
+            "tag": "pseudo",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "suffix",
+                    "name": "of the Lizard",
+                    "tier": 8,
+                    "tags": [
+                      "Life"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Regenerate # Life per second",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "Regenerate # Life per second"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_3325883026"
+                            ],
+                            "implicit": [
+                              "implicit.stat_3325883026"
+                            ],
+                            "fractured": [
+                              "fractured.stat_3325883026"
+                            ],
+                            "crafted": [
+                              "crafted.stat_3325883026"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Regenerate # Life per second"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": true,
+                        "value": 2.1,
+                        "min": 2.1,
+                        "max": 8
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Regenerate # Life per second",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "Regenerate # Life per second"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_3325883026"
+                        ],
+                        "implicit": [
+                          "implicit.stat_3325883026"
+                        ],
+                        "fractured": [
+                          "fractured.stat_3325883026"
+                        ],
+                        "crafted": [
+                          "crafted.stat_3325883026"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Regenerate # Life per second"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": true,
+                    "value": 2.1,
+                    "min": 2.1,
+                    "max": 8
+                  }
+                },
+                "contributes": {
+                  "value": 2.1,
+                  "min": 2.1,
+                  "max": 8
+                }
+              }
+            ],
+            "roll": {
+              "value": 2,
+              "min": 2,
+              "default": {
+                "min": 2,
+                "max": 3
+              },
+              "bounds": {
+                "min": 2,
+                "max": 8
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "explicit.stat_2176571093"
+            ],
+            "statRef": "+# to Level of Socketed Projectile Gems",
+            "text": "# to Level of Socketed Projectile Gems",
+            "tag": "explicit-veiled",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "fractured",
+                    "generation": "prefix",
+                    "mechanic": "explicit-veiled",
+                    "name": "Chosen",
+                    "tier": 1,
+                    "tags": [
+                      "Gem"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "+# to Level of Socketed Projectile Gems",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "# to Level of Socketed Projectile Gems"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_2176571093"
+                            ],
+                            "implicit": [
+                              "implicit.stat_2176571093"
+                            ],
+                            "fractured": [
+                              "fractured.stat_2176571093"
+                            ],
+                            "crafted": [
+                              "crafted.stat_2176571093"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "# to Level of Socketed Projectile Gems"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 2,
+                        "min": 2,
+                        "max": 2
+                      }
+                    },
+                    {
+                      "stat": {
+                        "ref": "Projectiles Pierce # additional Targets",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "Projectiles Pierce # additional Targets"
+                          },
+                          {
+                            "string": "Projectiles Pierce an additional Target",
+                            "value": 1
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_2067062068"
+                            ],
+                            "implicit": [
+                              "implicit.stat_2067062068"
+                            ],
+                            "fractured": [
+                              "fractured.stat_2067062068"
+                            ],
+                            "enchant": [
+                              "enchant.stat_2067062068"
+                            ],
+                            "crafted": [
+                              "crafted.stat_2067062068"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Projectiles Pierce an additional Target",
+                        "value": 1
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 1,
+                        "min": 1,
+                        "max": 1
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "+# to Level of Socketed Projectile Gems",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "# to Level of Socketed Projectile Gems"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_2176571093"
+                        ],
+                        "implicit": [
+                          "implicit.stat_2176571093"
+                        ],
+                        "fractured": [
+                          "fractured.stat_2176571093"
+                        ],
+                        "crafted": [
+                          "crafted.stat_2176571093"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "# to Level of Socketed Projectile Gems"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 2,
+                    "min": 2,
+                    "max": 2
+                  }
+                },
+                "contributes": {
+                  "value": 2,
+                  "min": 2,
+                  "max": 2
+                }
+              }
+            ],
+            "roll": {
+              "value": 2,
+              "min": 2,
+              "default": {
+                "min": 2,
+                "max": 2
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "explicit.stat_2067062068"
+            ],
+            "statRef": "Projectiles Pierce # additional Targets",
+            "text": "Projectiles Pierce an additional Target",
+            "tag": "explicit-veiled",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "fractured",
+                    "generation": "prefix",
+                    "mechanic": "explicit-veiled",
+                    "name": "Chosen",
+                    "tier": 1,
+                    "tags": [
+                      "Gem"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "+# to Level of Socketed Projectile Gems",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "# to Level of Socketed Projectile Gems"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_2176571093"
+                            ],
+                            "implicit": [
+                              "implicit.stat_2176571093"
+                            ],
+                            "fractured": [
+                              "fractured.stat_2176571093"
+                            ],
+                            "crafted": [
+                              "crafted.stat_2176571093"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "# to Level of Socketed Projectile Gems"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 2,
+                        "min": 2,
+                        "max": 2
+                      }
+                    },
+                    {
+                      "stat": {
+                        "ref": "Projectiles Pierce # additional Targets",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "Projectiles Pierce # additional Targets"
+                          },
+                          {
+                            "string": "Projectiles Pierce an additional Target",
+                            "value": 1
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_2067062068"
+                            ],
+                            "implicit": [
+                              "implicit.stat_2067062068"
+                            ],
+                            "fractured": [
+                              "fractured.stat_2067062068"
+                            ],
+                            "enchant": [
+                              "enchant.stat_2067062068"
+                            ],
+                            "crafted": [
+                              "crafted.stat_2067062068"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Projectiles Pierce an additional Target",
+                        "value": 1
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 1,
+                        "min": 1,
+                        "max": 1
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Projectiles Pierce # additional Targets",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "Projectiles Pierce # additional Targets"
+                      },
+                      {
+                        "string": "Projectiles Pierce an additional Target",
+                        "value": 1
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_2067062068"
+                        ],
+                        "implicit": [
+                          "implicit.stat_2067062068"
+                        ],
+                        "fractured": [
+                          "fractured.stat_2067062068"
+                        ],
+                        "enchant": [
+                          "enchant.stat_2067062068"
+                        ],
+                        "crafted": [
+                          "crafted.stat_2067062068"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Projectiles Pierce an additional Target",
+                    "value": 1
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 1,
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                "contributes": {
+                  "value": 1,
+                  "min": 1,
+                  "max": 1
+                }
+              }
+            ],
+            "roll": {
+              "value": 1,
+              "min": 1,
+              "default": {
+                "min": 1,
+                "max": 2
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "fractured.stat_2176571093"
+            ],
+            "statRef": "+# to Level of Socketed Projectile Gems",
+            "text": "# to Level of Socketed Projectile Gems",
+            "tag": "fractured",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "fractured",
+                    "generation": "prefix",
+                    "mechanic": "explicit-veiled",
+                    "name": "Chosen",
+                    "tier": 1,
+                    "tags": [
+                      "Gem"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "+# to Level of Socketed Projectile Gems",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "# to Level of Socketed Projectile Gems"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_2176571093"
+                            ],
+                            "implicit": [
+                              "implicit.stat_2176571093"
+                            ],
+                            "fractured": [
+                              "fractured.stat_2176571093"
+                            ],
+                            "crafted": [
+                              "crafted.stat_2176571093"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "# to Level of Socketed Projectile Gems"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 2,
+                        "min": 2,
+                        "max": 2
+                      }
+                    },
+                    {
+                      "stat": {
+                        "ref": "Projectiles Pierce # additional Targets",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "Projectiles Pierce # additional Targets"
+                          },
+                          {
+                            "string": "Projectiles Pierce an additional Target",
+                            "value": 1
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_2067062068"
+                            ],
+                            "implicit": [
+                              "implicit.stat_2067062068"
+                            ],
+                            "fractured": [
+                              "fractured.stat_2067062068"
+                            ],
+                            "enchant": [
+                              "enchant.stat_2067062068"
+                            ],
+                            "crafted": [
+                              "crafted.stat_2067062068"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Projectiles Pierce an additional Target",
+                        "value": 1
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 1,
+                        "min": 1,
+                        "max": 1
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "+# to Level of Socketed Projectile Gems",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "# to Level of Socketed Projectile Gems"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_2176571093"
+                        ],
+                        "implicit": [
+                          "implicit.stat_2176571093"
+                        ],
+                        "fractured": [
+                          "fractured.stat_2176571093"
+                        ],
+                        "crafted": [
+                          "crafted.stat_2176571093"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "# to Level of Socketed Projectile Gems"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 2,
+                    "min": 2,
+                    "max": 2
+                  }
+                },
+                "contributes": {
+                  "value": 2,
+                  "min": 2,
+                  "max": 2
+                }
+              }
+            ],
+            "roll": {
+              "value": 2,
+              "min": 2,
+              "default": {
+                "min": 2,
+                "max": 2
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true,
+            "hidden": "filters.hide_for_crafting"
+          },
+          {
+            "tradeId": [
+              "fractured.stat_2067062068"
+            ],
+            "statRef": "Projectiles Pierce # additional Targets",
+            "text": "Projectiles Pierce an additional Target",
+            "tag": "fractured",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "fractured",
+                    "generation": "prefix",
+                    "mechanic": "explicit-veiled",
+                    "name": "Chosen",
+                    "tier": 1,
+                    "tags": [
+                      "Gem"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "+# to Level of Socketed Projectile Gems",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "# to Level of Socketed Projectile Gems"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_2176571093"
+                            ],
+                            "implicit": [
+                              "implicit.stat_2176571093"
+                            ],
+                            "fractured": [
+                              "fractured.stat_2176571093"
+                            ],
+                            "crafted": [
+                              "crafted.stat_2176571093"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "# to Level of Socketed Projectile Gems"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 2,
+                        "min": 2,
+                        "max": 2
+                      }
+                    },
+                    {
+                      "stat": {
+                        "ref": "Projectiles Pierce # additional Targets",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "Projectiles Pierce # additional Targets"
+                          },
+                          {
+                            "string": "Projectiles Pierce an additional Target",
+                            "value": 1
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_2067062068"
+                            ],
+                            "implicit": [
+                              "implicit.stat_2067062068"
+                            ],
+                            "fractured": [
+                              "fractured.stat_2067062068"
+                            ],
+                            "enchant": [
+                              "enchant.stat_2067062068"
+                            ],
+                            "crafted": [
+                              "crafted.stat_2067062068"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Projectiles Pierce an additional Target",
+                        "value": 1
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 1,
+                        "min": 1,
+                        "max": 1
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Projectiles Pierce # additional Targets",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "Projectiles Pierce # additional Targets"
+                      },
+                      {
+                        "string": "Projectiles Pierce an additional Target",
+                        "value": 1
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_2067062068"
+                        ],
+                        "implicit": [
+                          "implicit.stat_2067062068"
+                        ],
+                        "fractured": [
+                          "fractured.stat_2067062068"
+                        ],
+                        "enchant": [
+                          "enchant.stat_2067062068"
+                        ],
+                        "crafted": [
+                          "crafted.stat_2067062068"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Projectiles Pierce an additional Target",
+                    "value": 1
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 1,
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                "contributes": {
+                  "value": 1,
+                  "min": 1,
+                  "max": 1
+                }
+              }
+            ],
+            "roll": {
+              "value": 1,
+              "min": 1,
+              "default": {
+                "min": 1,
+                "max": 2
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true,
+            "hidden": "filters.hide_for_crafting"
+          },
+          {
+            "tradeId": [
+              "item.has_empty_modifier"
+            ],
+            "text": "1 Empty or Crafted Modifier",
+            "statRef": "1 Empty or Crafted Modifier",
+            "disabled": true,
+            "hidden": "filters.hide_empty_mod",
+            "tag": "pseudo",
+            "sources": [],
+            "option": {
+              "value": 1
+            }
+          }
+        ]
+      },
+      {
+        "id": "filters.preset_base_item",
+        "filters": {
+          "searchExact": {
+            "baseType": "Nightmare Bascinet",
+            "baseTypeTrade": "Nightmare Bascinet"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": null,
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": false
+          },
+          "searchRelaxed": {
+            "category": "Helmet",
+            "disabled": true
+          },
+          "corrupted": {
+            "value": false,
+            "twice": false,
+            "exact": false
+          },
+          "rarity": {
+            "value": "nonunique",
+            "disabled": false
+          },
+          "mirrored": {
+            "disabled": true,
+            "hidden": true
+          },
+          "itemLevel": {
+            "value": 72,
+            "disabled": false
+          }
+        },
+        "stats": [
+          {
+            "tradeId": [
+              "item.base_percentile"
+            ],
+            "statRef": "Base Percentile: #%",
+            "text": "Base Percentile: #%",
+            "tag": "property",
+            "sources": [],
+            "roll": {
+              "value": 12,
+              "min": 11,
+              "default": {
+                "min": 11,
+                "max": 13
+              },
+              "bounds": {
+                "min": 0,
+                "max": 100
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.12
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "fractured.stat_2176571093"
+            ],
+            "statRef": "+# to Level of Socketed Projectile Gems",
+            "text": "# to Level of Socketed Projectile Gems",
+            "tag": "fractured",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "fractured",
+                    "generation": "prefix",
+                    "mechanic": "explicit-veiled",
+                    "name": "Chosen",
+                    "tier": 1,
+                    "tags": [
+                      "Gem"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "+# to Level of Socketed Projectile Gems",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "# to Level of Socketed Projectile Gems"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_2176571093"
+                            ],
+                            "implicit": [
+                              "implicit.stat_2176571093"
+                            ],
+                            "fractured": [
+                              "fractured.stat_2176571093"
+                            ],
+                            "crafted": [
+                              "crafted.stat_2176571093"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "# to Level of Socketed Projectile Gems"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 2,
+                        "min": 2,
+                        "max": 2
+                      }
+                    },
+                    {
+                      "stat": {
+                        "ref": "Projectiles Pierce # additional Targets",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "Projectiles Pierce # additional Targets"
+                          },
+                          {
+                            "string": "Projectiles Pierce an additional Target",
+                            "value": 1
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_2067062068"
+                            ],
+                            "implicit": [
+                              "implicit.stat_2067062068"
+                            ],
+                            "fractured": [
+                              "fractured.stat_2067062068"
+                            ],
+                            "enchant": [
+                              "enchant.stat_2067062068"
+                            ],
+                            "crafted": [
+                              "crafted.stat_2067062068"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Projectiles Pierce an additional Target",
+                        "value": 1
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 1,
+                        "min": 1,
+                        "max": 1
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "+# to Level of Socketed Projectile Gems",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "# to Level of Socketed Projectile Gems"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_2176571093"
+                        ],
+                        "implicit": [
+                          "implicit.stat_2176571093"
+                        ],
+                        "fractured": [
+                          "fractured.stat_2176571093"
+                        ],
+                        "crafted": [
+                          "crafted.stat_2176571093"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "# to Level of Socketed Projectile Gems"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 2,
+                    "min": 2,
+                    "max": 2
+                  }
+                },
+                "contributes": {
+                  "value": 2,
+                  "min": 2,
+                  "max": 2
+                }
+              }
+            ],
+            "roll": {
+              "value": 2,
+              "min": 2,
+              "default": {
+                "min": 2,
+                "max": 2
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": false
+          },
+          {
+            "tradeId": [
+              "fractured.stat_2067062068"
+            ],
+            "statRef": "Projectiles Pierce # additional Targets",
+            "text": "Projectiles Pierce an additional Target",
+            "tag": "fractured",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "fractured",
+                    "generation": "prefix",
+                    "mechanic": "explicit-veiled",
+                    "name": "Chosen",
+                    "tier": 1,
+                    "tags": [
+                      "Gem"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "+# to Level of Socketed Projectile Gems",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "# to Level of Socketed Projectile Gems"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_2176571093"
+                            ],
+                            "implicit": [
+                              "implicit.stat_2176571093"
+                            ],
+                            "fractured": [
+                              "fractured.stat_2176571093"
+                            ],
+                            "crafted": [
+                              "crafted.stat_2176571093"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "# to Level of Socketed Projectile Gems"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 2,
+                        "min": 2,
+                        "max": 2
+                      }
+                    },
+                    {
+                      "stat": {
+                        "ref": "Projectiles Pierce # additional Targets",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "Projectiles Pierce # additional Targets"
+                          },
+                          {
+                            "string": "Projectiles Pierce an additional Target",
+                            "value": 1
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_2067062068"
+                            ],
+                            "implicit": [
+                              "implicit.stat_2067062068"
+                            ],
+                            "fractured": [
+                              "fractured.stat_2067062068"
+                            ],
+                            "enchant": [
+                              "enchant.stat_2067062068"
+                            ],
+                            "crafted": [
+                              "crafted.stat_2067062068"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Projectiles Pierce an additional Target",
+                        "value": 1
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 1,
+                        "min": 1,
+                        "max": 1
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Projectiles Pierce # additional Targets",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "Projectiles Pierce # additional Targets"
+                      },
+                      {
+                        "string": "Projectiles Pierce an additional Target",
+                        "value": 1
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_2067062068"
+                        ],
+                        "implicit": [
+                          "implicit.stat_2067062068"
+                        ],
+                        "fractured": [
+                          "fractured.stat_2067062068"
+                        ],
+                        "enchant": [
+                          "enchant.stat_2067062068"
+                        ],
+                        "crafted": [
+                          "crafted.stat_2067062068"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Projectiles Pierce an additional Target",
+                    "value": 1
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 1,
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                "contributes": {
+                  "value": 1,
+                  "min": 1,
+                  "max": 1
+                }
+              }
+            ],
+            "roll": {
+              "value": 1,
+              "min": 1,
+              "default": {
+                "min": 1,
+                "max": 2
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": false
+          }
+        ]
+      }
+    ]
+  },
+  "tradeMode": "trade",
+  "tradeQuery": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "and",
+          "filters": [
+            {
+              "id": "pseudo.pseudo_total_elemental_resistance",
+              "value": {
+                "min": 42
+              },
+              "disabled": false
+            },
+            {
+              "id": "pseudo.pseudo_total_fire_resistance",
+              "value": {
+                "min": 36
+              },
+              "disabled": true
+            },
+            {
+              "id": "pseudo.pseudo_total_life",
+              "value": {
+                "min": 40
+              },
+              "disabled": false
+            },
+            {
+              "id": "pseudo.pseudo_total_life_regen",
+              "value": {
+                "min": 2
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2176571093",
+              "value": {
+                "min": 2
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2067062068",
+              "value": {
+                "min": 1
+              },
+              "disabled": true
+            },
+            {
+              "id": "fractured.stat_2176571093",
+              "value": {
+                "min": 2
+              },
+              "disabled": true
+            },
+            {
+              "id": "fractured.stat_2067062068",
+              "value": {
+                "min": 1
+              },
+              "disabled": true
+            }
+          ]
+        },
+        {
+          "type": "count",
+          "value": {
+            "min": 1,
+            "max": 1
+          },
+          "disabled": true,
+          "filters": [
+            {
+              "id": "pseudo.pseudo_number_of_empty_prefix_mods",
+              "value": {
+                "min": 1,
+                "max": 1
+              },
+              "disabled": true
+            },
+            {
+              "id": "pseudo.pseudo_number_of_crafted_prefix_mods",
+              "value": {
+                "min": 1
+              },
+              "disabled": true
+            }
+          ]
+        },
+        {
+          "type": "count",
+          "value": {
+            "min": 1,
+            "max": 1
+          },
+          "disabled": true,
+          "filters": [
+            {
+              "id": "pseudo.pseudo_number_of_empty_prefix_mods",
+              "value": {
+                "min": 1,
+                "max": 1
+              },
+              "disabled": true
+            },
+            {
+              "id": "pseudo.pseudo_number_of_affix_mods",
+              "value": {
+                "min": 6
+              },
+              "disabled": true
+            }
+          ]
+        }
+      ],
+      "filters": {
+        "type_filters": {
+          "filters": {
+            "rarity": {
+              "option": "nonunique"
+            },
+            "category": {
+              "option": "armour.helmet"
+            }
+          }
+        },
+        "misc_filters": {
+          "filters": {
+            "corrupted": {
+              "option": "false"
+            },
+            "mirrored": {
+              "option": "false"
+            }
+          }
+        }
+      }
+    },
+    "sort": {
+      "price": "asc"
+    }
+  }
+}

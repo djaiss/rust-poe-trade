@@ -1,0 +1,2048 @@
+{
+  "parsed": {
+    "ok": {
+      "rarity": "Rare",
+      "category": "Boots",
+      "name": "Rift Slippers",
+      "baseType": "Silk Slippers",
+      "isUnidentified": false,
+      "newMods": [
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "prefix",
+            "name": "Sprinter's",
+            "tier": 5,
+            "tags": [
+              "Speed"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% increased Movement Speed",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% increased Movement Speed"
+                  },
+                  {
+                    "string": "#% reduced Movement Speed",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "pseudo": [
+                      "pseudo.pseudo_increased_movement_speed"
+                    ],
+                    "explicit": [
+                      "explicit.stat_2250533757"
+                    ],
+                    "implicit": [
+                      "implicit.stat_2250533757"
+                    ],
+                    "fractured": [
+                      "fractured.stat_2250533757"
+                    ],
+                    "enchant": [
+                      "enchant.stat_2250533757"
+                    ],
+                    "crafted": [
+                      "crafted.stat_2250533757"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% increased Movement Speed"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 15,
+                "min": 15,
+                "max": 15
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "prefix",
+            "name": "Beryl",
+            "tier": 12,
+            "tags": [
+              "Mana"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "+# to maximum Mana",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "# to maximum Mana"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_1050105434"
+                    ],
+                    "implicit": [
+                      "implicit.stat_1050105434"
+                    ],
+                    "fractured": [
+                      "fractured.stat_1050105434"
+                    ],
+                    "crafted": [
+                      "crafted.stat_1050105434"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "# to maximum Mana"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 15,
+                "min": 15,
+                "max": 19
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "suffix",
+            "name": "of the Student",
+            "tier": 8,
+            "tags": [
+              "Attribute"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "+# to Intelligence",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "# to Intelligence"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_328541901"
+                    ],
+                    "implicit": [
+                      "implicit.stat_328541901"
+                    ],
+                    "fractured": [
+                      "fractured.stat_328541901"
+                    ],
+                    "crafted": [
+                      "crafted.stat_328541901"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "# to Intelligence"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 17,
+                "min": 13,
+                "max": 17
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "suffix",
+            "name": "of the Inuit",
+            "tier": 8,
+            "tags": [
+              "Elemental",
+              "Cold",
+              "Resistance"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "+#% to Cold Resistance",
+                "better": 1,
+                "fromAreaMods": "yes",
+                "matchers": [
+                  {
+                    "string": "#% to Cold Resistance"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_4220027924"
+                    ],
+                    "implicit": [
+                      "implicit.stat_4220027924"
+                    ],
+                    "fractured": [
+                      "fractured.stat_4220027924"
+                    ],
+                    "crafted": [
+                      "crafted.stat_4220027924"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% to Cold Resistance"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 6,
+                "min": 6,
+                "max": 11
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "suffix",
+            "name": "of Thick Skin",
+            "tier": 6,
+            "tags": []
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% increased Stun and Block Recovery",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% increased Stun and Block Recovery"
+                  },
+                  {
+                    "string": "#% reduced Stun and Block Recovery",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_2511217560"
+                    ],
+                    "implicit": [
+                      "implicit.stat_2511217560"
+                    ],
+                    "fractured": [
+                      "fractured.stat_2511217560"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% increased Stun and Block Recovery"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 13,
+                "min": 11,
+                "max": 13
+              }
+            }
+          ]
+        }
+      ],
+      "statsByType": [
+        {
+          "stat": {
+            "ref": "#% increased Movement Speed",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% increased Movement Speed"
+              },
+              {
+                "string": "#% reduced Movement Speed",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "pseudo": [
+                  "pseudo.pseudo_increased_movement_speed"
+                ],
+                "explicit": [
+                  "explicit.stat_2250533757"
+                ],
+                "implicit": [
+                  "implicit.stat_2250533757"
+                ],
+                "fractured": [
+                  "fractured.stat_2250533757"
+                ],
+                "enchant": [
+                  "enchant.stat_2250533757"
+                ],
+                "crafted": [
+                  "crafted.stat_2250533757"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "prefix",
+                  "name": "Sprinter's",
+                  "tier": 5,
+                  "tags": [
+                    "Speed"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% increased Movement Speed",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Movement Speed"
+                        },
+                        {
+                          "string": "#% reduced Movement Speed",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "pseudo": [
+                            "pseudo.pseudo_increased_movement_speed"
+                          ],
+                          "explicit": [
+                            "explicit.stat_2250533757"
+                          ],
+                          "implicit": [
+                            "implicit.stat_2250533757"
+                          ],
+                          "fractured": [
+                            "fractured.stat_2250533757"
+                          ],
+                          "enchant": [
+                            "enchant.stat_2250533757"
+                          ],
+                          "crafted": [
+                            "crafted.stat_2250533757"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased Movement Speed"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 15,
+                      "min": 15,
+                      "max": 15
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% increased Movement Speed",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% increased Movement Speed"
+                    },
+                    {
+                      "string": "#% reduced Movement Speed",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "pseudo": [
+                        "pseudo.pseudo_increased_movement_speed"
+                      ],
+                      "explicit": [
+                        "explicit.stat_2250533757"
+                      ],
+                      "implicit": [
+                        "implicit.stat_2250533757"
+                      ],
+                      "fractured": [
+                        "fractured.stat_2250533757"
+                      ],
+                      "enchant": [
+                        "enchant.stat_2250533757"
+                      ],
+                      "crafted": [
+                        "crafted.stat_2250533757"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% increased Movement Speed"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 15,
+                  "min": 15,
+                  "max": 15
+                }
+              },
+              "contributes": {
+                "value": 15,
+                "min": 15,
+                "max": 15
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "+# to maximum Mana",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "# to maximum Mana"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_1050105434"
+                ],
+                "implicit": [
+                  "implicit.stat_1050105434"
+                ],
+                "fractured": [
+                  "fractured.stat_1050105434"
+                ],
+                "crafted": [
+                  "crafted.stat_1050105434"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "prefix",
+                  "name": "Beryl",
+                  "tier": 12,
+                  "tags": [
+                    "Mana"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "+# to maximum Mana",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "# to maximum Mana"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_1050105434"
+                          ],
+                          "implicit": [
+                            "implicit.stat_1050105434"
+                          ],
+                          "fractured": [
+                            "fractured.stat_1050105434"
+                          ],
+                          "crafted": [
+                            "crafted.stat_1050105434"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "# to maximum Mana"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 15,
+                      "min": 15,
+                      "max": 19
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "+# to maximum Mana",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "# to maximum Mana"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_1050105434"
+                      ],
+                      "implicit": [
+                        "implicit.stat_1050105434"
+                      ],
+                      "fractured": [
+                        "fractured.stat_1050105434"
+                      ],
+                      "crafted": [
+                        "crafted.stat_1050105434"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "# to maximum Mana"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 15,
+                  "min": 15,
+                  "max": 19
+                }
+              },
+              "contributes": {
+                "value": 15,
+                "min": 15,
+                "max": 19
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "+# to Intelligence",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "# to Intelligence"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_328541901"
+                ],
+                "implicit": [
+                  "implicit.stat_328541901"
+                ],
+                "fractured": [
+                  "fractured.stat_328541901"
+                ],
+                "crafted": [
+                  "crafted.stat_328541901"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "suffix",
+                  "name": "of the Student",
+                  "tier": 8,
+                  "tags": [
+                    "Attribute"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "+# to Intelligence",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "# to Intelligence"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_328541901"
+                          ],
+                          "implicit": [
+                            "implicit.stat_328541901"
+                          ],
+                          "fractured": [
+                            "fractured.stat_328541901"
+                          ],
+                          "crafted": [
+                            "crafted.stat_328541901"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "# to Intelligence"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 17,
+                      "min": 13,
+                      "max": 17
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "+# to Intelligence",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "# to Intelligence"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_328541901"
+                      ],
+                      "implicit": [
+                        "implicit.stat_328541901"
+                      ],
+                      "fractured": [
+                        "fractured.stat_328541901"
+                      ],
+                      "crafted": [
+                        "crafted.stat_328541901"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "# to Intelligence"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 17,
+                  "min": 13,
+                  "max": 17
+                }
+              },
+              "contributes": {
+                "value": 17,
+                "min": 13,
+                "max": 17
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "+#% to Cold Resistance",
+            "better": 1,
+            "fromAreaMods": "yes",
+            "matchers": [
+              {
+                "string": "#% to Cold Resistance"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_4220027924"
+                ],
+                "implicit": [
+                  "implicit.stat_4220027924"
+                ],
+                "fractured": [
+                  "fractured.stat_4220027924"
+                ],
+                "crafted": [
+                  "crafted.stat_4220027924"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "suffix",
+                  "name": "of the Inuit",
+                  "tier": 8,
+                  "tags": [
+                    "Elemental",
+                    "Cold",
+                    "Resistance"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "+#% to Cold Resistance",
+                      "better": 1,
+                      "fromAreaMods": "yes",
+                      "matchers": [
+                        {
+                          "string": "#% to Cold Resistance"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_4220027924"
+                          ],
+                          "implicit": [
+                            "implicit.stat_4220027924"
+                          ],
+                          "fractured": [
+                            "fractured.stat_4220027924"
+                          ],
+                          "crafted": [
+                            "crafted.stat_4220027924"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% to Cold Resistance"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 6,
+                      "min": 6,
+                      "max": 11
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "+#% to Cold Resistance",
+                  "better": 1,
+                  "fromAreaMods": "yes",
+                  "matchers": [
+                    {
+                      "string": "#% to Cold Resistance"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_4220027924"
+                      ],
+                      "implicit": [
+                        "implicit.stat_4220027924"
+                      ],
+                      "fractured": [
+                        "fractured.stat_4220027924"
+                      ],
+                      "crafted": [
+                        "crafted.stat_4220027924"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% to Cold Resistance"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 6,
+                  "min": 6,
+                  "max": 11
+                }
+              },
+              "contributes": {
+                "value": 6,
+                "min": 6,
+                "max": 11
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "#% increased Stun and Block Recovery",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% increased Stun and Block Recovery"
+              },
+              {
+                "string": "#% reduced Stun and Block Recovery",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_2511217560"
+                ],
+                "implicit": [
+                  "implicit.stat_2511217560"
+                ],
+                "fractured": [
+                  "fractured.stat_2511217560"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "suffix",
+                  "name": "of Thick Skin",
+                  "tier": 6,
+                  "tags": []
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% increased Stun and Block Recovery",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Stun and Block Recovery"
+                        },
+                        {
+                          "string": "#% reduced Stun and Block Recovery",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_2511217560"
+                          ],
+                          "implicit": [
+                            "implicit.stat_2511217560"
+                          ],
+                          "fractured": [
+                            "fractured.stat_2511217560"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased Stun and Block Recovery"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 13,
+                      "min": 11,
+                      "max": 13
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% increased Stun and Block Recovery",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% increased Stun and Block Recovery"
+                    },
+                    {
+                      "string": "#% reduced Stun and Block Recovery",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_2511217560"
+                      ],
+                      "implicit": [
+                        "implicit.stat_2511217560"
+                      ],
+                      "fractured": [
+                        "fractured.stat_2511217560"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% increased Stun and Block Recovery"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 13,
+                  "min": 11,
+                  "max": 13
+                }
+              },
+              "contributes": {
+                "value": 13,
+                "min": 11,
+                "max": 13
+              }
+            }
+          ]
+        }
+      ],
+      "unknownModifiers": [],
+      "influences": [],
+      "info": {
+        "name": "Silk Slippers",
+        "refName": "Silk Slippers",
+        "namespace": "ITEM",
+        "craftable": {
+          "category": "Boots"
+        },
+        "armour": {
+          "es": [
+            17,
+            21
+          ]
+        },
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb290cy9Cb290c0ludDMiLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MX1d/036cf97e61/BootsInt3.png",
+        "w": 2,
+        "h": 2
+      },
+      "infoVariants": [
+        {
+          "name": "Silk Slippers",
+          "refName": "Silk Slippers",
+          "namespace": "ITEM",
+          "craftable": {
+            "category": "Boots"
+          },
+          "armour": {
+            "es": [
+              17,
+              21
+            ]
+          },
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb290cy9Cb290c0ludDMiLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MX1d/036cf97e61/BootsInt3.png",
+          "w": 2,
+          "h": 2
+        }
+      ],
+      "rawText": "Item Class: Boots\nRarity: Rare\nRift Slippers\nSilk Slippers\n--------\nEnergy Shield: 20\n--------\nRequirements:\nLevel: 22\nInt: 42\n--------\nSockets: W W-W \n--------\nItem Level: 22\n--------\n{ Prefix Modifier \"Sprinter's\" (Tier: 5) — Speed }\n15% increased Movement Speed\n{ Prefix Modifier \"Beryl\" (Tier: 12) — Mana }\n+15(15-19) to maximum Mana\n{ Suffix Modifier \"of the Student\" (Tier: 8) — Attribute }\n+17(13-17) to Intelligence\n{ Suffix Modifier \"of the Inuit\" (Tier: 8) — Elemental, Cold, Resistance }\n+6(6-11)% to Cold Resistance\n{ Suffix Modifier \"of Thick Skin\" (Tier: 6) }\n13(11-13)% increased Stun and Block Recovery\n",
+      "itemLevel": 22,
+      "armourES": 20,
+      "sockets": {
+        "white": 3
+      },
+      "basePercentile": 75
+    }
+  },
+  "presets": {
+    "active": "filters.preset_pseudo",
+    "presets": [
+      {
+        "id": "filters.preset_pseudo",
+        "filters": {
+          "searchExact": {
+            "baseType": "Silk Slippers",
+            "baseTypeTrade": "Silk Slippers"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": null,
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": false
+          },
+          "searchRelaxed": {
+            "category": "Boots",
+            "disabled": false
+          },
+          "corrupted": {
+            "value": false,
+            "twice": false,
+            "exact": false
+          },
+          "rarity": {
+            "value": "nonunique",
+            "disabled": false
+          },
+          "mirrored": {
+            "disabled": true,
+            "hidden": true
+          },
+          "fractured": {
+            "value": false
+          },
+          "itemLevel": {
+            "value": 22,
+            "disabled": true
+          }
+        },
+        "stats": [
+          {
+            "tradeId": [
+              "item.energy_shield"
+            ],
+            "statRef": "Energy Shield: #",
+            "text": "Energy Shield: #",
+            "tag": "property",
+            "sources": [],
+            "roll": {
+              "value": 24,
+              "min": 21,
+              "default": {
+                "min": 21,
+                "max": 26
+              },
+              "bounds": {
+                "min": 20,
+                "max": 26
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.7500000000000002
+            },
+            "disabled": false
+          },
+          {
+            "tradeId": [
+              "pseudo.pseudo_total_elemental_resistance"
+            ],
+            "statRef": "+#% total Elemental Resistance",
+            "text": "+#% total Elemental Resistance ",
+            "tag": "pseudo",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "suffix",
+                    "name": "of the Inuit",
+                    "tier": 8,
+                    "tags": [
+                      "Elemental",
+                      "Cold",
+                      "Resistance"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "+#% to Cold Resistance",
+                        "better": 1,
+                        "fromAreaMods": "yes",
+                        "matchers": [
+                          {
+                            "string": "#% to Cold Resistance"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_4220027924"
+                            ],
+                            "implicit": [
+                              "implicit.stat_4220027924"
+                            ],
+                            "fractured": [
+                              "fractured.stat_4220027924"
+                            ],
+                            "crafted": [
+                              "crafted.stat_4220027924"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% to Cold Resistance"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 6,
+                        "min": 6,
+                        "max": 11
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "+#% to Cold Resistance",
+                    "better": 1,
+                    "fromAreaMods": "yes",
+                    "matchers": [
+                      {
+                        "string": "#% to Cold Resistance"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_4220027924"
+                        ],
+                        "implicit": [
+                          "implicit.stat_4220027924"
+                        ],
+                        "fractured": [
+                          "fractured.stat_4220027924"
+                        ],
+                        "crafted": [
+                          "crafted.stat_4220027924"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% to Cold Resistance"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 6,
+                    "min": 6,
+                    "max": 11
+                  }
+                },
+                "contributes": {
+                  "value": 6,
+                  "min": 6,
+                  "max": 11
+                }
+              }
+            ],
+            "roll": {
+              "value": 6,
+              "min": 6,
+              "default": {
+                "min": 6,
+                "max": 7
+              },
+              "bounds": {
+                "min": 6,
+                "max": 11
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0
+            },
+            "disabled": false
+          },
+          {
+            "tradeId": [
+              "pseudo.pseudo_total_cold_resistance"
+            ],
+            "statRef": "+#% total to Cold Resistance",
+            "text": "+#% total to Cold Resistance ",
+            "tag": "pseudo",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "suffix",
+                    "name": "of the Inuit",
+                    "tier": 8,
+                    "tags": [
+                      "Elemental",
+                      "Cold",
+                      "Resistance"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "+#% to Cold Resistance",
+                        "better": 1,
+                        "fromAreaMods": "yes",
+                        "matchers": [
+                          {
+                            "string": "#% to Cold Resistance"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_4220027924"
+                            ],
+                            "implicit": [
+                              "implicit.stat_4220027924"
+                            ],
+                            "fractured": [
+                              "fractured.stat_4220027924"
+                            ],
+                            "crafted": [
+                              "crafted.stat_4220027924"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% to Cold Resistance"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 6,
+                        "min": 6,
+                        "max": 11
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "+#% to Cold Resistance",
+                    "better": 1,
+                    "fromAreaMods": "yes",
+                    "matchers": [
+                      {
+                        "string": "#% to Cold Resistance"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_4220027924"
+                        ],
+                        "implicit": [
+                          "implicit.stat_4220027924"
+                        ],
+                        "fractured": [
+                          "fractured.stat_4220027924"
+                        ],
+                        "crafted": [
+                          "crafted.stat_4220027924"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% to Cold Resistance"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 6,
+                    "min": 6,
+                    "max": 11
+                  }
+                },
+                "contributes": {
+                  "value": 6,
+                  "min": 6,
+                  "max": 11
+                }
+              }
+            ],
+            "roll": {
+              "value": 6,
+              "min": 6,
+              "default": {
+                "min": 6,
+                "max": 7
+              },
+              "bounds": {
+                "min": 6,
+                "max": 11
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0
+            },
+            "disabled": true,
+            "hidden": "filters.hide_ele_res"
+          },
+          {
+            "tradeId": [
+              "pseudo.pseudo_total_intelligence"
+            ],
+            "statRef": "+# total to Intelligence",
+            "text": "+# total to Intelligence ",
+            "tag": "pseudo",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "suffix",
+                    "name": "of the Student",
+                    "tier": 8,
+                    "tags": [
+                      "Attribute"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "+# to Intelligence",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "# to Intelligence"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_328541901"
+                            ],
+                            "implicit": [
+                              "implicit.stat_328541901"
+                            ],
+                            "fractured": [
+                              "fractured.stat_328541901"
+                            ],
+                            "crafted": [
+                              "crafted.stat_328541901"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "# to Intelligence"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 17,
+                        "min": 13,
+                        "max": 17
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "+# to Intelligence",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "# to Intelligence"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_328541901"
+                        ],
+                        "implicit": [
+                          "implicit.stat_328541901"
+                        ],
+                        "fractured": [
+                          "fractured.stat_328541901"
+                        ],
+                        "crafted": [
+                          "crafted.stat_328541901"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "# to Intelligence"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 17,
+                    "min": 13,
+                    "max": 17
+                  }
+                },
+                "contributes": {
+                  "value": 17,
+                  "min": 13,
+                  "max": 17
+                }
+              }
+            ],
+            "roll": {
+              "value": 17,
+              "min": 15,
+              "default": {
+                "min": 15,
+                "max": 17
+              },
+              "bounds": {
+                "min": 13,
+                "max": 17
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "pseudo.pseudo_total_mana"
+            ],
+            "statRef": "+# total maximum Mana",
+            "text": "+# total maximum Mana ",
+            "tag": "pseudo",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "prefix",
+                    "name": "Beryl",
+                    "tier": 12,
+                    "tags": [
+                      "Mana"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "+# to maximum Mana",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "# to maximum Mana"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_1050105434"
+                            ],
+                            "implicit": [
+                              "implicit.stat_1050105434"
+                            ],
+                            "fractured": [
+                              "fractured.stat_1050105434"
+                            ],
+                            "crafted": [
+                              "crafted.stat_1050105434"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "# to maximum Mana"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 15,
+                        "min": 15,
+                        "max": 19
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "+# to maximum Mana",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "# to maximum Mana"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_1050105434"
+                        ],
+                        "implicit": [
+                          "implicit.stat_1050105434"
+                        ],
+                        "fractured": [
+                          "fractured.stat_1050105434"
+                        ],
+                        "crafted": [
+                          "crafted.stat_1050105434"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "# to maximum Mana"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 15,
+                    "min": 15,
+                    "max": 19
+                  }
+                },
+                "contributes": {
+                  "value": 15,
+                  "min": 15,
+                  "max": 19
+                }
+              },
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "suffix",
+                    "name": "of the Student",
+                    "tier": 8,
+                    "tags": [
+                      "Attribute"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "+# to Intelligence",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "# to Intelligence"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_328541901"
+                            ],
+                            "implicit": [
+                              "implicit.stat_328541901"
+                            ],
+                            "fractured": [
+                              "fractured.stat_328541901"
+                            ],
+                            "crafted": [
+                              "crafted.stat_328541901"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "# to Intelligence"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 17,
+                        "min": 13,
+                        "max": 17
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "+# to Intelligence",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "# to Intelligence"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_328541901"
+                        ],
+                        "implicit": [
+                          "implicit.stat_328541901"
+                        ],
+                        "fractured": [
+                          "fractured.stat_328541901"
+                        ],
+                        "crafted": [
+                          "crafted.stat_328541901"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "# to Intelligence"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 17,
+                    "min": 13,
+                    "max": 17
+                  }
+                },
+                "contributes": {
+                  "value": 8.5,
+                  "min": 6.5,
+                  "max": 8.5
+                }
+              }
+            ],
+            "roll": {
+              "value": 23,
+              "min": 21,
+              "default": {
+                "min": 21,
+                "max": 26
+              },
+              "bounds": {
+                "min": 21,
+                "max": 28
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.3333333333333333
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "pseudo.pseudo_increased_movement_speed"
+            ],
+            "statRef": "#% increased Movement Speed",
+            "text": "#% increased Movement Speed",
+            "tag": "pseudo",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "prefix",
+                    "name": "Sprinter's",
+                    "tier": 5,
+                    "tags": [
+                      "Speed"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% increased Movement Speed",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Movement Speed"
+                          },
+                          {
+                            "string": "#% reduced Movement Speed",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "pseudo": [
+                              "pseudo.pseudo_increased_movement_speed"
+                            ],
+                            "explicit": [
+                              "explicit.stat_2250533757"
+                            ],
+                            "implicit": [
+                              "implicit.stat_2250533757"
+                            ],
+                            "fractured": [
+                              "fractured.stat_2250533757"
+                            ],
+                            "enchant": [
+                              "enchant.stat_2250533757"
+                            ],
+                            "crafted": [
+                              "crafted.stat_2250533757"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Movement Speed"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 15,
+                        "min": 15,
+                        "max": 15
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% increased Movement Speed",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% increased Movement Speed"
+                      },
+                      {
+                        "string": "#% reduced Movement Speed",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "pseudo": [
+                          "pseudo.pseudo_increased_movement_speed"
+                        ],
+                        "explicit": [
+                          "explicit.stat_2250533757"
+                        ],
+                        "implicit": [
+                          "implicit.stat_2250533757"
+                        ],
+                        "fractured": [
+                          "fractured.stat_2250533757"
+                        ],
+                        "enchant": [
+                          "enchant.stat_2250533757"
+                        ],
+                        "crafted": [
+                          "crafted.stat_2250533757"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% increased Movement Speed"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 15,
+                    "min": 15,
+                    "max": 15
+                  }
+                },
+                "contributes": {
+                  "value": 15,
+                  "min": 15,
+                  "max": 15
+                }
+              }
+            ],
+            "roll": {
+              "value": 15,
+              "min": 15,
+              "default": {
+                "min": 15,
+                "max": 15
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "explicit.stat_2511217560"
+            ],
+            "statRef": "#% increased Stun and Block Recovery",
+            "text": "#% increased Stun and Block Recovery",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "suffix",
+                    "name": "of Thick Skin",
+                    "tier": 6,
+                    "tags": []
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% increased Stun and Block Recovery",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Stun and Block Recovery"
+                          },
+                          {
+                            "string": "#% reduced Stun and Block Recovery",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_2511217560"
+                            ],
+                            "implicit": [
+                              "implicit.stat_2511217560"
+                            ],
+                            "fractured": [
+                              "fractured.stat_2511217560"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Stun and Block Recovery"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 13,
+                        "min": 11,
+                        "max": 13
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% increased Stun and Block Recovery",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% increased Stun and Block Recovery"
+                      },
+                      {
+                        "string": "#% reduced Stun and Block Recovery",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_2511217560"
+                        ],
+                        "implicit": [
+                          "implicit.stat_2511217560"
+                        ],
+                        "fractured": [
+                          "fractured.stat_2511217560"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% increased Stun and Block Recovery"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 13,
+                    "min": 11,
+                    "max": 13
+                  }
+                },
+                "contributes": {
+                  "value": 13,
+                  "min": 11,
+                  "max": 13
+                }
+              }
+            ],
+            "roll": {
+              "value": 13,
+              "min": 11,
+              "default": {
+                "min": 11,
+                "max": 13
+              },
+              "bounds": {
+                "min": 11,
+                "max": 13
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "item.has_empty_modifier"
+            ],
+            "text": "1 Empty or Crafted Modifier",
+            "statRef": "1 Empty or Crafted Modifier",
+            "disabled": true,
+            "hidden": "filters.hide_empty_mod",
+            "tag": "pseudo",
+            "sources": [],
+            "option": {
+              "value": 1
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "tradeMode": "trade",
+  "tradeQuery": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "and",
+          "filters": [
+            {
+              "id": "pseudo.pseudo_total_elemental_resistance",
+              "value": {
+                "min": 6
+              },
+              "disabled": false
+            },
+            {
+              "id": "pseudo.pseudo_total_cold_resistance",
+              "value": {
+                "min": 6
+              },
+              "disabled": true
+            },
+            {
+              "id": "pseudo.pseudo_total_intelligence",
+              "value": {
+                "min": 15
+              },
+              "disabled": true
+            },
+            {
+              "id": "pseudo.pseudo_total_mana",
+              "value": {
+                "min": 21
+              },
+              "disabled": true
+            },
+            {
+              "id": "pseudo.pseudo_increased_movement_speed",
+              "value": {
+                "min": 15
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2511217560",
+              "value": {
+                "min": 11
+              },
+              "disabled": true
+            }
+          ]
+        },
+        {
+          "type": "count",
+          "value": {
+            "min": 1,
+            "max": 1
+          },
+          "disabled": true,
+          "filters": [
+            {
+              "id": "pseudo.pseudo_number_of_empty_prefix_mods",
+              "value": {
+                "min": 1,
+                "max": 1
+              },
+              "disabled": true
+            },
+            {
+              "id": "pseudo.pseudo_number_of_crafted_prefix_mods",
+              "value": {
+                "min": 1
+              },
+              "disabled": true
+            }
+          ]
+        },
+        {
+          "type": "count",
+          "value": {
+            "min": 1,
+            "max": 1
+          },
+          "disabled": true,
+          "filters": [
+            {
+              "id": "pseudo.pseudo_number_of_empty_prefix_mods",
+              "value": {
+                "min": 1,
+                "max": 1
+              },
+              "disabled": true
+            },
+            {
+              "id": "pseudo.pseudo_number_of_affix_mods",
+              "value": {
+                "min": 6
+              },
+              "disabled": true
+            }
+          ]
+        }
+      ],
+      "filters": {
+        "type_filters": {
+          "filters": {
+            "rarity": {
+              "option": "nonunique"
+            },
+            "category": {
+              "option": "armour.boots"
+            }
+          }
+        },
+        "misc_filters": {
+          "filters": {
+            "corrupted": {
+              "option": "false"
+            },
+            "fractured_item": {
+              "option": "false"
+            },
+            "mirrored": {
+              "option": "false"
+            }
+          }
+        },
+        "armour_filters": {
+          "filters": {
+            "es": {
+              "min": 21
+            }
+          }
+        }
+      }
+    },
+    "sort": {
+      "price": "asc"
+    }
+  }
+}

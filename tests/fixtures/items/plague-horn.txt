@@ -1,0 +1,25 @@
+Item Class: Helmets
+Rarity: Rare
+Plague Horn
+Vaal Mask
+--------
+Evasion Rating: 384 (augmented)
+Energy Shield: 69 (augmented)
+--------
+Requirements:
+Level: 62
+Dex: 79 (unmet)
+Int: 72
+--------
+Sockets: G-W-W-W 
+--------
+Item Level: 85
+--------
+{ Prefix Modifier "Evanescent" (Tier: 3) — Defences, Evasion, Energy Shield }
+76(68-79)% increased Evasion and Energy Shield
+{ Prefix Modifier "Virile" (Tier: 3) — Life }
++111(100-114) to maximum Life
+{ Suffix Modifier "of the Lightning" (Tier: 2) — Elemental, Lightning, Resistance }
++43(42-45)% to Lightning Resistance
+{ Suffix Modifier "of the Walrus" (Tier: 4) — Elemental, Cold, Resistance }
++30(30-35)% to Cold Resistance

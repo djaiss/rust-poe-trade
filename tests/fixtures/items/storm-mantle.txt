@@ -1,0 +1,27 @@
+Item Class: Body Armours
+Rarity: Rare
+Storm Mantle
+Full Scale Armour
+--------
+Armour: 234 (augmented)
+Evasion Rating: 234 (augmented)
+--------
+Requirements:
+Level: 28
+Str: 35 (augmented)
+Dex: 35 (augmented) (unmet)
+--------
+Sockets: W W-W-W-W 
+--------
+Item Level: 38
+--------
+{ Prefix Modifier "Armadillo's" (Tier: 4) — Defences, Armour, Evasion }
+26(21-26)% increased Armour and Evasion
+10(10-11)% increased Stun and Block Recovery
+{ Prefix Modifier "Scrapper's" (Tier: 8) — Defences, Armour, Evasion }
+24(15-26)% increased Armour and Evasion
+{ Prefix Modifier "Stalwart" (Tier: 10) — Life }
++49(40-54) to maximum Life
+{ Suffix Modifier "of the Worthy" (Tier: 2) }
+18% reduced Attribute Requirements
+(Attributes are Strength, Dexterity, and Intelligence)

@@ -1,0 +1,23 @@
+Item Class: Body Armours
+Rarity: Rare
+Dusk Keep
+Cabalist Regalia
+--------
+Energy Shield: 96 (augmented)
+--------
+Requirements:
+Level: 35
+Int: 99
+--------
+Sockets: W-W-W-W-W W 
+--------
+Item Level: 53
+--------
+{ Prefix Modifier "Glimmering" (Tier: 10) — Defences, Energy Shield }
++11(6-11) to maximum Energy Shield
+{ Suffix Modifier "of the Inuit" (Tier: 8) — Elemental, Cold, Resistance }
++6(6-11)% to Cold Resistance
+{ Suffix Modifier "of the Whelpling" (Tier: 8) — Elemental, Fire, Resistance }
++7(6-11)% to Fire Resistance
+{ Suffix Modifier "of the Hydra" (Tier: 7) — Life }
+Regenerate 25.5(24.1-32) Life per second

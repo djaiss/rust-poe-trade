@@ -1,0 +1,23 @@
+Item Class: Gloves
+Rarity: Rare
+Dire Knuckle
+Fishscale Gauntlets
+--------
+Armour: 11
+Evasion Rating: 11
+--------
+Requirements:
+Level: 16
+--------
+Sockets: W-W W 
+--------
+Item Level: 20
+--------
+{ Prefix Modifier "Smoking" (Tier: 4) — Damage, Elemental, Fire, Attack }
+Adds 6(5-7) to 11(11-13) Fire Damage to Attacks
+{ Prefix Modifier "Sanguine" (Tier: 7) — Life }
++39(25-39) to maximum Life
+{ Suffix Modifier "of the Squall" (Tier: 7) — Elemental, Lightning, Resistance }
++12(12-17)% to Lightning Resistance
+{ Suffix Modifier "of Plunder" (Tier: 2) — Drop }
++8(6-10)% to Item Rarity

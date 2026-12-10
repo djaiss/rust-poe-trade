@@ -1,0 +1,1582 @@
+{
+  "parsed": {
+    "ok": {
+      "rarity": "Rare",
+      "category": "Warstaff",
+      "name": "Damnation Post",
+      "baseType": "Military Staff",
+      "isUnidentified": false,
+      "newMods": [
+        {
+          "info": {
+            "type": "implicit",
+            "tags": []
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% Chance to Block Attack Damage",
+                "better": 1,
+                "fromAreaMods": "yes",
+                "matchers": [
+                  {
+                    "string": "#% Chance to Block Attack Damage"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_2530372417",
+                      "explicit.stat_1702195217"
+                    ],
+                    "implicit": [
+                      "implicit.stat_2530372417",
+                      "implicit.stat_1702195217"
+                    ],
+                    "fractured": [
+                      "fractured.stat_2530372417",
+                      "fractured.stat_1702195217"
+                    ],
+                    "crafted": [
+                      "crafted.stat_2530372417",
+                      "crafted.stat_1702195217"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% Chance to Block Attack Damage"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 22,
+                "min": 22,
+                "max": 22
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "prefix",
+            "name": "Polished",
+            "tier": 7,
+            "tags": [
+              "Damage",
+              "Physical",
+              "Attack"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Adds # to # Physical Damage",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "Adds # to # Physical Damage"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "pseudo": [
+                      "pseudo.pseudo_adds_physical_damage"
+                    ],
+                    "explicit": [
+                      "explicit.stat_1940865751"
+                    ],
+                    "implicit": [
+                      "implicit.stat_1940865751"
+                    ],
+                    "fractured": [
+                      "fractured.stat_1940865751"
+                    ],
+                    "crafted": [
+                      "crafted.stat_1940865751"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Adds # to # Physical Damage"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 17.5,
+                "min": 15.5,
+                "max": 19
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "crafted",
+            "generation": "prefix",
+            "name": "Upgraded",
+            "rank": 1,
+            "tags": [
+              "Damage",
+              "Physical",
+              "Attack"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% increased Physical Damage",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "No Physical Damage",
+                    "value": -100
+                  },
+                  {
+                    "string": "#% increased Physical Damage"
+                  },
+                  {
+                    "string": "#% reduced Physical Damage",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_1509134228"
+                    ],
+                    "implicit": [
+                      "implicit.stat_1509134228"
+                    ],
+                    "fractured": [
+                      "fractured.stat_1509134228"
+                    ],
+                    "enchant": [
+                      "enchant.stat_1509134228"
+                    ],
+                    "crafted": [
+                      "crafted.stat_1509134228"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% increased Physical Damage"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 48,
+                "min": 40,
+                "max": 59
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "suffix",
+            "name": "of Puncturing",
+            "tier": 3,
+            "tags": [
+              "Attack",
+              "Critical"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% increased Critical Strike Chance",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% increased Critical Strike Chance"
+                  },
+                  {
+                    "string": "#% reduced Critical Strike Chance",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_2375316951"
+                    ],
+                    "implicit": [
+                      "implicit.stat_2375316951"
+                    ],
+                    "fractured": [
+                      "fractured.stat_2375316951"
+                    ],
+                    "enchant": [
+                      "enchant.stat_2375316951"
+                    ],
+                    "crafted": [
+                      "crafted.stat_2375316951"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% increased Critical Strike Chance"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 28,
+                "min": 25,
+                "max": 29
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "suffix",
+            "name": "of the Ardent",
+            "tier": 3,
+            "tags": [
+              "Damage",
+              "Elemental",
+              "Fire"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "+#% to Fire Damage over Time Multiplier",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% to Fire Damage over Time Multiplier"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_3382807662"
+                    ],
+                    "implicit": [
+                      "implicit.stat_3382807662"
+                    ],
+                    "fractured": [
+                      "fractured.stat_3382807662"
+                    ],
+                    "crafted": [
+                      "crafted.stat_3382807662"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% to Fire Damage over Time Multiplier"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 55,
+                "min": 46,
+                "max": 55
+              }
+            }
+          ]
+        }
+      ],
+      "statsByType": [
+        {
+          "stat": {
+            "ref": "#% Chance to Block Attack Damage",
+            "better": 1,
+            "fromAreaMods": "yes",
+            "matchers": [
+              {
+                "string": "#% Chance to Block Attack Damage"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_2530372417",
+                  "explicit.stat_1702195217"
+                ],
+                "implicit": [
+                  "implicit.stat_2530372417",
+                  "implicit.stat_1702195217"
+                ],
+                "fractured": [
+                  "fractured.stat_2530372417",
+                  "fractured.stat_1702195217"
+                ],
+                "crafted": [
+                  "crafted.stat_2530372417",
+                  "crafted.stat_1702195217"
+                ]
+              }
+            }
+          },
+          "type": "implicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "implicit",
+                  "tags": []
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% Chance to Block Attack Damage",
+                      "better": 1,
+                      "fromAreaMods": "yes",
+                      "matchers": [
+                        {
+                          "string": "#% Chance to Block Attack Damage"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_2530372417",
+                            "explicit.stat_1702195217"
+                          ],
+                          "implicit": [
+                            "implicit.stat_2530372417",
+                            "implicit.stat_1702195217"
+                          ],
+                          "fractured": [
+                            "fractured.stat_2530372417",
+                            "fractured.stat_1702195217"
+                          ],
+                          "crafted": [
+                            "crafted.stat_2530372417",
+                            "crafted.stat_1702195217"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% Chance to Block Attack Damage"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 22,
+                      "min": 22,
+                      "max": 22
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% Chance to Block Attack Damage",
+                  "better": 1,
+                  "fromAreaMods": "yes",
+                  "matchers": [
+                    {
+                      "string": "#% Chance to Block Attack Damage"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_2530372417",
+                        "explicit.stat_1702195217"
+                      ],
+                      "implicit": [
+                        "implicit.stat_2530372417",
+                        "implicit.stat_1702195217"
+                      ],
+                      "fractured": [
+                        "fractured.stat_2530372417",
+                        "fractured.stat_1702195217"
+                      ],
+                      "crafted": [
+                        "crafted.stat_2530372417",
+                        "crafted.stat_1702195217"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% Chance to Block Attack Damage"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 22,
+                  "min": 22,
+                  "max": 22
+                }
+              },
+              "contributes": {
+                "value": 22,
+                "min": 22,
+                "max": 22
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Adds # to # Physical Damage",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "Adds # to # Physical Damage"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "pseudo": [
+                  "pseudo.pseudo_adds_physical_damage"
+                ],
+                "explicit": [
+                  "explicit.stat_1940865751"
+                ],
+                "implicit": [
+                  "implicit.stat_1940865751"
+                ],
+                "fractured": [
+                  "fractured.stat_1940865751"
+                ],
+                "crafted": [
+                  "crafted.stat_1940865751"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "prefix",
+                  "name": "Polished",
+                  "tier": 7,
+                  "tags": [
+                    "Damage",
+                    "Physical",
+                    "Attack"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Adds # to # Physical Damage",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "Adds # to # Physical Damage"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "pseudo": [
+                            "pseudo.pseudo_adds_physical_damage"
+                          ],
+                          "explicit": [
+                            "explicit.stat_1940865751"
+                          ],
+                          "implicit": [
+                            "implicit.stat_1940865751"
+                          ],
+                          "fractured": [
+                            "fractured.stat_1940865751"
+                          ],
+                          "crafted": [
+                            "crafted.stat_1940865751"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Adds # to # Physical Damage"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 17.5,
+                      "min": 15.5,
+                      "max": 19
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Adds # to # Physical Damage",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "Adds # to # Physical Damage"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "pseudo": [
+                        "pseudo.pseudo_adds_physical_damage"
+                      ],
+                      "explicit": [
+                        "explicit.stat_1940865751"
+                      ],
+                      "implicit": [
+                        "implicit.stat_1940865751"
+                      ],
+                      "fractured": [
+                        "fractured.stat_1940865751"
+                      ],
+                      "crafted": [
+                        "crafted.stat_1940865751"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Adds # to # Physical Damage"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 17.5,
+                  "min": 15.5,
+                  "max": 19
+                }
+              },
+              "contributes": {
+                "value": 17.5,
+                "min": 15.5,
+                "max": 19
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "#% increased Physical Damage",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "No Physical Damage",
+                "value": -100
+              },
+              {
+                "string": "#% increased Physical Damage"
+              },
+              {
+                "string": "#% reduced Physical Damage",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_1509134228"
+                ],
+                "implicit": [
+                  "implicit.stat_1509134228"
+                ],
+                "fractured": [
+                  "fractured.stat_1509134228"
+                ],
+                "enchant": [
+                  "enchant.stat_1509134228"
+                ],
+                "crafted": [
+                  "crafted.stat_1509134228"
+                ]
+              }
+            }
+          },
+          "type": "crafted",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "crafted",
+                  "generation": "prefix",
+                  "name": "Upgraded",
+                  "rank": 1,
+                  "tags": [
+                    "Damage",
+                    "Physical",
+                    "Attack"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% increased Physical Damage",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "No Physical Damage",
+                          "value": -100
+                        },
+                        {
+                          "string": "#% increased Physical Damage"
+                        },
+                        {
+                          "string": "#% reduced Physical Damage",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_1509134228"
+                          ],
+                          "implicit": [
+                            "implicit.stat_1509134228"
+                          ],
+                          "fractured": [
+                            "fractured.stat_1509134228"
+                          ],
+                          "enchant": [
+                            "enchant.stat_1509134228"
+                          ],
+                          "crafted": [
+                            "crafted.stat_1509134228"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased Physical Damage"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 48,
+                      "min": 40,
+                      "max": 59
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% increased Physical Damage",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "No Physical Damage",
+                      "value": -100
+                    },
+                    {
+                      "string": "#% increased Physical Damage"
+                    },
+                    {
+                      "string": "#% reduced Physical Damage",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_1509134228"
+                      ],
+                      "implicit": [
+                        "implicit.stat_1509134228"
+                      ],
+                      "fractured": [
+                        "fractured.stat_1509134228"
+                      ],
+                      "enchant": [
+                        "enchant.stat_1509134228"
+                      ],
+                      "crafted": [
+                        "crafted.stat_1509134228"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% increased Physical Damage"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 48,
+                  "min": 40,
+                  "max": 59
+                }
+              },
+              "contributes": {
+                "value": 48,
+                "min": 40,
+                "max": 59
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "#% increased Critical Strike Chance",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% increased Critical Strike Chance"
+              },
+              {
+                "string": "#% reduced Critical Strike Chance",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_2375316951"
+                ],
+                "implicit": [
+                  "implicit.stat_2375316951"
+                ],
+                "fractured": [
+                  "fractured.stat_2375316951"
+                ],
+                "enchant": [
+                  "enchant.stat_2375316951"
+                ],
+                "crafted": [
+                  "crafted.stat_2375316951"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "suffix",
+                  "name": "of Puncturing",
+                  "tier": 3,
+                  "tags": [
+                    "Attack",
+                    "Critical"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% increased Critical Strike Chance",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Critical Strike Chance"
+                        },
+                        {
+                          "string": "#% reduced Critical Strike Chance",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_2375316951"
+                          ],
+                          "implicit": [
+                            "implicit.stat_2375316951"
+                          ],
+                          "fractured": [
+                            "fractured.stat_2375316951"
+                          ],
+                          "enchant": [
+                            "enchant.stat_2375316951"
+                          ],
+                          "crafted": [
+                            "crafted.stat_2375316951"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased Critical Strike Chance"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 28,
+                      "min": 25,
+                      "max": 29
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% increased Critical Strike Chance",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% increased Critical Strike Chance"
+                    },
+                    {
+                      "string": "#% reduced Critical Strike Chance",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_2375316951"
+                      ],
+                      "implicit": [
+                        "implicit.stat_2375316951"
+                      ],
+                      "fractured": [
+                        "fractured.stat_2375316951"
+                      ],
+                      "enchant": [
+                        "enchant.stat_2375316951"
+                      ],
+                      "crafted": [
+                        "crafted.stat_2375316951"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% increased Critical Strike Chance"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 28,
+                  "min": 25,
+                  "max": 29
+                }
+              },
+              "contributes": {
+                "value": 28,
+                "min": 25,
+                "max": 29
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "+#% to Fire Damage over Time Multiplier",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% to Fire Damage over Time Multiplier"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_3382807662"
+                ],
+                "implicit": [
+                  "implicit.stat_3382807662"
+                ],
+                "fractured": [
+                  "fractured.stat_3382807662"
+                ],
+                "crafted": [
+                  "crafted.stat_3382807662"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "suffix",
+                  "name": "of the Ardent",
+                  "tier": 3,
+                  "tags": [
+                    "Damage",
+                    "Elemental",
+                    "Fire"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "+#% to Fire Damage over Time Multiplier",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% to Fire Damage over Time Multiplier"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_3382807662"
+                          ],
+                          "implicit": [
+                            "implicit.stat_3382807662"
+                          ],
+                          "fractured": [
+                            "fractured.stat_3382807662"
+                          ],
+                          "crafted": [
+                            "crafted.stat_3382807662"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% to Fire Damage over Time Multiplier"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 55,
+                      "min": 46,
+                      "max": 55
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "+#% to Fire Damage over Time Multiplier",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% to Fire Damage over Time Multiplier"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_3382807662"
+                      ],
+                      "implicit": [
+                        "implicit.stat_3382807662"
+                      ],
+                      "fractured": [
+                        "fractured.stat_3382807662"
+                      ],
+                      "crafted": [
+                        "crafted.stat_3382807662"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% to Fire Damage over Time Multiplier"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 55,
+                  "min": 46,
+                  "max": 55
+                }
+              },
+              "contributes": {
+                "value": 55,
+                "min": 46,
+                "max": 55
+              }
+            }
+          ]
+        }
+      ],
+      "unknownModifiers": [],
+      "influences": [],
+      "info": {
+        "name": "Military Staff",
+        "refName": "Military Staff",
+        "namespace": "ITEM",
+        "craftable": {
+          "category": "Warstaff"
+        },
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9TdGF2ZXMvU3RhZmY0IiwidyI6MiwiaCI6NCwic2NhbGUiOjF9XQ/85c22bd16b/Staff4.png",
+        "w": 2,
+        "h": 4
+      },
+      "infoVariants": [
+        {
+          "name": "Military Staff",
+          "refName": "Military Staff",
+          "namespace": "ITEM",
+          "craftable": {
+            "category": "Warstaff"
+          },
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9TdGF2ZXMvU3RhZmY0IiwidyI6MiwiaCI6NCwic2NhbGUiOjF9XQ/85c22bd16b/Staff4.png",
+          "w": 2,
+          "h": 4
+        }
+      ],
+      "rawText": "Item Class: Warstaves\nRarity: Rare\nDamnation Post\nMilitary Staff\n--------\nWarstaff\nPhysical Damage: 73-204 (augmented)\nCritical Strike Chance: 10.11% (augmented)\nAttacks per Second: 1.25\nWeapon Range: 1.3 metres\n--------\nRequirements:\nLevel: 41\nStr: 72\nInt: 72\n--------\nSockets: W-W \n--------\nItem Level: 46\n--------\n{ Implicit Modifier }\n+22% Chance to Block Attack Damage\n--------\n{ Prefix Modifier \"Polished\" (Tier: 7) — Damage, Physical, Attack }\nAdds 11(10-13) to 24(21-25) Physical Damage\n{ Master Crafted Prefix Modifier \"Upgraded\" (Rank: 1) — Damage, Physical, Attack }\n48(40-59)% increased Physical Damage\n{ Suffix Modifier \"of Puncturing\" (Tier: 3) — Attack, Critical }\n28(25-29)% increased Critical Strike Chance\n{ Suffix Modifier \"of the Ardent\" (Tier: 3) — Damage, Elemental, Fire }\n+55(46-55)% to Fire Damage over Time Multiplier\n",
+      "itemLevel": 46,
+      "weaponPHYSICAL": 138.5,
+      "weaponCRIT": 10.11,
+      "weaponAS": 1.25,
+      "sockets": {
+        "white": 2
+      }
+    }
+  },
+  "presets": {
+    "active": "filters.preset_pseudo",
+    "presets": [
+      {
+        "id": "filters.preset_pseudo",
+        "filters": {
+          "searchExact": {
+            "baseType": "Military Staff",
+            "baseTypeTrade": "Military Staff"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": null,
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": false
+          },
+          "searchRelaxed": {
+            "category": "Warstaff",
+            "disabled": false
+          },
+          "corrupted": {
+            "value": false,
+            "twice": false,
+            "exact": false
+          },
+          "rarity": {
+            "value": "nonunique",
+            "disabled": false
+          },
+          "mirrored": {
+            "disabled": true,
+            "hidden": true
+          },
+          "fractured": {
+            "value": false
+          },
+          "itemLevel": {
+            "value": 46,
+            "disabled": true
+          }
+        },
+        "stats": [
+          {
+            "tradeId": [
+              "item.physical_dps"
+            ],
+            "statRef": "Physical DPS: #",
+            "text": "Physical DPS: #",
+            "tag": "property",
+            "sources": [],
+            "roll": {
+              "value": 207,
+              "min": 192,
+              "default": {
+                "min": 192,
+                "max": 227
+              },
+              "bounds": {
+                "min": 192,
+                "max": 227
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.44791225344819513
+            },
+            "disabled": false
+          },
+          {
+            "tradeId": [
+              "item.aps"
+            ],
+            "statRef": "Attacks per Second: #",
+            "text": "Attacks per Second: #",
+            "tag": "property",
+            "sources": [],
+            "roll": {
+              "value": 1.25,
+              "min": 1.25,
+              "default": {
+                "min": 1.25,
+                "max": 1.26
+              },
+              "dp": true,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "item.crit"
+            ],
+            "statRef": "Critical Strike Chance: #%",
+            "text": "Critical Strike Chance: #%",
+            "tag": "property",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "suffix",
+                    "name": "of Puncturing",
+                    "tier": 3,
+                    "tags": [
+                      "Attack",
+                      "Critical"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% increased Critical Strike Chance",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Critical Strike Chance"
+                          },
+                          {
+                            "string": "#% reduced Critical Strike Chance",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_2375316951"
+                            ],
+                            "implicit": [
+                              "implicit.stat_2375316951"
+                            ],
+                            "fractured": [
+                              "fractured.stat_2375316951"
+                            ],
+                            "enchant": [
+                              "enchant.stat_2375316951"
+                            ],
+                            "crafted": [
+                              "crafted.stat_2375316951"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Critical Strike Chance"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 28,
+                        "min": 25,
+                        "max": 29
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% increased Critical Strike Chance",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% increased Critical Strike Chance"
+                      },
+                      {
+                        "string": "#% reduced Critical Strike Chance",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_2375316951"
+                        ],
+                        "implicit": [
+                          "implicit.stat_2375316951"
+                        ],
+                        "fractured": [
+                          "fractured.stat_2375316951"
+                        ],
+                        "enchant": [
+                          "enchant.stat_2375316951"
+                        ],
+                        "crafted": [
+                          "crafted.stat_2375316951"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% increased Critical Strike Chance"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 28,
+                    "min": 25,
+                    "max": 29
+                  }
+                },
+                "contributes": {
+                  "value": 2.2115625,
+                  "min": 1.9746093749999998,
+                  "max": 2.2905468749999995
+                }
+              }
+            ],
+            "roll": {
+              "value": 10,
+              "min": 9.8,
+              "default": {
+                "min": 9.8,
+                "max": 11
+              },
+              "bounds": {
+                "min": 9.8,
+                "max": 11
+              },
+              "dp": true,
+              "isNegated": false,
+              "goodness": 0.7500000000000028
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "implicit.stat_2530372417",
+              "implicit.stat_1702195217"
+            ],
+            "statRef": "#% Chance to Block Attack Damage",
+            "text": "#% Chance to Block Attack Damage",
+            "tag": "implicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "implicit",
+                    "tags": []
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% Chance to Block Attack Damage",
+                        "better": 1,
+                        "fromAreaMods": "yes",
+                        "matchers": [
+                          {
+                            "string": "#% Chance to Block Attack Damage"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_2530372417",
+                              "explicit.stat_1702195217"
+                            ],
+                            "implicit": [
+                              "implicit.stat_2530372417",
+                              "implicit.stat_1702195217"
+                            ],
+                            "fractured": [
+                              "fractured.stat_2530372417",
+                              "fractured.stat_1702195217"
+                            ],
+                            "crafted": [
+                              "crafted.stat_2530372417",
+                              "crafted.stat_1702195217"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% Chance to Block Attack Damage"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 22,
+                        "min": 22,
+                        "max": 22
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% Chance to Block Attack Damage",
+                    "better": 1,
+                    "fromAreaMods": "yes",
+                    "matchers": [
+                      {
+                        "string": "#% Chance to Block Attack Damage"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_2530372417",
+                          "explicit.stat_1702195217"
+                        ],
+                        "implicit": [
+                          "implicit.stat_2530372417",
+                          "implicit.stat_1702195217"
+                        ],
+                        "fractured": [
+                          "fractured.stat_2530372417",
+                          "fractured.stat_1702195217"
+                        ],
+                        "crafted": [
+                          "crafted.stat_2530372417",
+                          "crafted.stat_1702195217"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% Chance to Block Attack Damage"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 22,
+                    "min": 22,
+                    "max": 22
+                  }
+                },
+                "contributes": {
+                  "value": 22,
+                  "min": 22,
+                  "max": 22
+                }
+              }
+            ],
+            "roll": {
+              "value": 22,
+              "min": 22,
+              "default": {
+                "min": 22,
+                "max": 22
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "explicit.stat_3382807662"
+            ],
+            "statRef": "+#% to Fire Damage over Time Multiplier",
+            "text": "#% to Fire Damage over Time Multiplier",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "suffix",
+                    "name": "of the Ardent",
+                    "tier": 3,
+                    "tags": [
+                      "Damage",
+                      "Elemental",
+                      "Fire"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "+#% to Fire Damage over Time Multiplier",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% to Fire Damage over Time Multiplier"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_3382807662"
+                            ],
+                            "implicit": [
+                              "implicit.stat_3382807662"
+                            ],
+                            "fractured": [
+                              "fractured.stat_3382807662"
+                            ],
+                            "crafted": [
+                              "crafted.stat_3382807662"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% to Fire Damage over Time Multiplier"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 55,
+                        "min": 46,
+                        "max": 55
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "+#% to Fire Damage over Time Multiplier",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% to Fire Damage over Time Multiplier"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_3382807662"
+                        ],
+                        "implicit": [
+                          "implicit.stat_3382807662"
+                        ],
+                        "fractured": [
+                          "fractured.stat_3382807662"
+                        ],
+                        "crafted": [
+                          "crafted.stat_3382807662"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% to Fire Damage over Time Multiplier"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 55,
+                    "min": 46,
+                    "max": 55
+                  }
+                },
+                "contributes": {
+                  "value": 55,
+                  "min": 46,
+                  "max": 55
+                }
+              }
+            ],
+            "roll": {
+              "value": 55,
+              "min": 49,
+              "default": {
+                "min": 49,
+                "max": 55
+              },
+              "bounds": {
+                "min": 46,
+                "max": 55
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true
+          }
+        ]
+      }
+    ]
+  },
+  "tradeMode": "trade",
+  "tradeQuery": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "and",
+          "filters": [
+            {
+              "id": "explicit.stat_3382807662",
+              "value": {
+                "min": 49
+              },
+              "disabled": true
+            }
+          ]
+        },
+        {
+          "type": "count",
+          "value": {
+            "min": 1
+          },
+          "disabled": true,
+          "filters": [
+            {
+              "id": "implicit.stat_2530372417",
+              "value": {
+                "min": 22
+              },
+              "disabled": true
+            },
+            {
+              "id": "implicit.stat_1702195217",
+              "value": {
+                "min": 22
+              },
+              "disabled": true
+            }
+          ]
+        }
+      ],
+      "filters": {
+        "type_filters": {
+          "filters": {
+            "rarity": {
+              "option": "nonunique"
+            },
+            "category": {
+              "option": "weapon.warstaff"
+            }
+          }
+        },
+        "misc_filters": {
+          "filters": {
+            "corrupted": {
+              "option": "false"
+            },
+            "fractured_item": {
+              "option": "false"
+            },
+            "mirrored": {
+              "option": "false"
+            }
+          }
+        },
+        "weapon_filters": {
+          "filters": {
+            "pdps": {
+              "min": 192
+            }
+          }
+        }
+      }
+    },
+    "sort": {
+      "price": "asc"
+    }
+  }
+}

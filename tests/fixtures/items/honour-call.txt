@@ -1,0 +1,32 @@
+Item Class: Wands
+Rarity: Rare
+Honour Call
+Crystal Wand
+--------
+Wand
+Physical Damage: 24-45
+Critical Strike Chance: 8.00%
+Attacks per Second: 1.45
+--------
+Requirements:
+Level: 45
+Int: 146
+--------
+Sockets: W B-W 
+--------
+Item Level: 46
+--------
+{ Implicit Modifier — Damage, Elemental, Cold, Attack, Caster }
+Adds 5(4-8) to 12(10-12) Cold Damage to Spells and Attacks
+--------
+{ Prefix Modifier "Thunderhand's" (Tier: 1) — Elemental, Lightning, Caster, Gem }
++1 to Level of all Lightning Spell Skill Gems
+{ Master Crafted Prefix Modifier "Upgraded" (Rank: 1) — Damage, Elemental, Lightning }
+30(25-34)% increased Lightning Damage
+{ Suffix Modifier "of Success" (Tier: 6) — Life }
+Gain 8(7-10) Life per Enemy Killed
+{ Suffix Modifier "of Radiance" (Tier: 3) — Attack }
+17(16-20)% increased Global Accuracy Rating
+12(10-15)% increased Light Radius
+{ Suffix Modifier "of Calamity" (Tier: 3) — Caster, Critical }
+76(70-79)% increased Spell Critical Strike Chance

@@ -1,0 +1,1898 @@
+{
+  "parsed": {
+    "ok": {
+      "rarity": "Rare",
+      "category": "Gloves",
+      "name": "Grim Vise",
+      "baseType": "Chimerascale Gauntlets",
+      "isUnidentified": false,
+      "newMods": [
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "prefix",
+            "name": "Fawn's",
+            "tier": 1,
+            "tags": [
+              "Life",
+              "Defences",
+              "Evasion"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "+# to Evasion Rating",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "# to Evasion Rating"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_53045048"
+                    ],
+                    "implicit": [
+                      "implicit.stat_53045048"
+                    ],
+                    "fractured": [
+                      "fractured.stat_53045048"
+                    ],
+                    "crafted": [
+                      "crafted.stat_53045048"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "# to Evasion Rating"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 23,
+                "min": 21,
+                "max": 42
+              }
+            },
+            {
+              "stat": {
+                "ref": "+# to maximum Life",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "# to maximum Life"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_3299347043"
+                    ],
+                    "implicit": [
+                      "implicit.stat_3299347043"
+                    ],
+                    "fractured": [
+                      "fractured.stat_3299347043"
+                    ],
+                    "crafted": [
+                      "crafted.stat_3299347043"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "# to maximum Life"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 25,
+                "min": 24,
+                "max": 28
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "prefix",
+            "name": "Robust",
+            "tier": 4,
+            "tags": [
+              "Life"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "+# to maximum Life",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "# to maximum Life"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_3299347043"
+                    ],
+                    "implicit": [
+                      "implicit.stat_3299347043"
+                    ],
+                    "fractured": [
+                      "fractured.stat_3299347043"
+                    ],
+                    "crafted": [
+                      "crafted.stat_3299347043"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "# to maximum Life"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 84,
+                "min": 70,
+                "max": 84
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "suffix",
+            "name": "of Ryslatha",
+            "tier": 2,
+            "tags": [
+              "Life"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Regenerate # Life per second",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "Regenerate # Life per second"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_3325883026"
+                    ],
+                    "implicit": [
+                      "implicit.stat_3325883026"
+                    ],
+                    "fractured": [
+                      "fractured.stat_3325883026"
+                    ],
+                    "crafted": [
+                      "crafted.stat_3325883026"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Regenerate # Life per second"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": true,
+                "value": 56.3,
+                "min": 48.1,
+                "max": 64
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "suffix",
+            "name": "of the Furnace",
+            "tier": 4,
+            "tags": [
+              "Elemental",
+              "Fire",
+              "Resistance"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "+#% to Fire Resistance",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% to Fire Resistance"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_3372524247"
+                    ],
+                    "implicit": [
+                      "implicit.stat_3372524247"
+                    ],
+                    "fractured": [
+                      "fractured.stat_3372524247"
+                    ],
+                    "crafted": [
+                      "crafted.stat_3372524247"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% to Fire Resistance"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 31,
+                "min": 30,
+                "max": 35
+              }
+            }
+          ]
+        }
+      ],
+      "statsByType": [
+        {
+          "stat": {
+            "ref": "+# to Evasion Rating",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "# to Evasion Rating"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_53045048"
+                ],
+                "implicit": [
+                  "implicit.stat_53045048"
+                ],
+                "fractured": [
+                  "fractured.stat_53045048"
+                ],
+                "crafted": [
+                  "crafted.stat_53045048"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "prefix",
+                  "name": "Fawn's",
+                  "tier": 1,
+                  "tags": [
+                    "Life",
+                    "Defences",
+                    "Evasion"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "+# to Evasion Rating",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "# to Evasion Rating"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_53045048"
+                          ],
+                          "implicit": [
+                            "implicit.stat_53045048"
+                          ],
+                          "fractured": [
+                            "fractured.stat_53045048"
+                          ],
+                          "crafted": [
+                            "crafted.stat_53045048"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "# to Evasion Rating"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 23,
+                      "min": 21,
+                      "max": 42
+                    }
+                  },
+                  {
+                    "stat": {
+                      "ref": "+# to maximum Life",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "# to maximum Life"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_3299347043"
+                          ],
+                          "implicit": [
+                            "implicit.stat_3299347043"
+                          ],
+                          "fractured": [
+                            "fractured.stat_3299347043"
+                          ],
+                          "crafted": [
+                            "crafted.stat_3299347043"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "# to maximum Life"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 25,
+                      "min": 24,
+                      "max": 28
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "+# to Evasion Rating",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "# to Evasion Rating"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_53045048"
+                      ],
+                      "implicit": [
+                        "implicit.stat_53045048"
+                      ],
+                      "fractured": [
+                        "fractured.stat_53045048"
+                      ],
+                      "crafted": [
+                        "crafted.stat_53045048"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "# to Evasion Rating"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 23,
+                  "min": 21,
+                  "max": 42
+                }
+              },
+              "contributes": {
+                "value": 23,
+                "min": 21,
+                "max": 42
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "+# to maximum Life",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "# to maximum Life"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_3299347043"
+                ],
+                "implicit": [
+                  "implicit.stat_3299347043"
+                ],
+                "fractured": [
+                  "fractured.stat_3299347043"
+                ],
+                "crafted": [
+                  "crafted.stat_3299347043"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "prefix",
+                  "name": "Fawn's",
+                  "tier": 1,
+                  "tags": [
+                    "Life",
+                    "Defences",
+                    "Evasion"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "+# to Evasion Rating",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "# to Evasion Rating"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_53045048"
+                          ],
+                          "implicit": [
+                            "implicit.stat_53045048"
+                          ],
+                          "fractured": [
+                            "fractured.stat_53045048"
+                          ],
+                          "crafted": [
+                            "crafted.stat_53045048"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "# to Evasion Rating"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 23,
+                      "min": 21,
+                      "max": 42
+                    }
+                  },
+                  {
+                    "stat": {
+                      "ref": "+# to maximum Life",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "# to maximum Life"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_3299347043"
+                          ],
+                          "implicit": [
+                            "implicit.stat_3299347043"
+                          ],
+                          "fractured": [
+                            "fractured.stat_3299347043"
+                          ],
+                          "crafted": [
+                            "crafted.stat_3299347043"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "# to maximum Life"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 25,
+                      "min": 24,
+                      "max": 28
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "+# to maximum Life",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "# to maximum Life"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_3299347043"
+                      ],
+                      "implicit": [
+                        "implicit.stat_3299347043"
+                      ],
+                      "fractured": [
+                        "fractured.stat_3299347043"
+                      ],
+                      "crafted": [
+                        "crafted.stat_3299347043"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "# to maximum Life"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 25,
+                  "min": 24,
+                  "max": 28
+                }
+              },
+              "contributes": {
+                "value": 25,
+                "min": 24,
+                "max": 28
+              }
+            },
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "prefix",
+                  "name": "Robust",
+                  "tier": 4,
+                  "tags": [
+                    "Life"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "+# to maximum Life",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "# to maximum Life"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_3299347043"
+                          ],
+                          "implicit": [
+                            "implicit.stat_3299347043"
+                          ],
+                          "fractured": [
+                            "fractured.stat_3299347043"
+                          ],
+                          "crafted": [
+                            "crafted.stat_3299347043"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "# to maximum Life"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 84,
+                      "min": 70,
+                      "max": 84
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "+# to maximum Life",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "# to maximum Life"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_3299347043"
+                      ],
+                      "implicit": [
+                        "implicit.stat_3299347043"
+                      ],
+                      "fractured": [
+                        "fractured.stat_3299347043"
+                      ],
+                      "crafted": [
+                        "crafted.stat_3299347043"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "# to maximum Life"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 84,
+                  "min": 70,
+                  "max": 84
+                }
+              },
+              "contributes": {
+                "value": 84,
+                "min": 70,
+                "max": 84
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Regenerate # Life per second",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "Regenerate # Life per second"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_3325883026"
+                ],
+                "implicit": [
+                  "implicit.stat_3325883026"
+                ],
+                "fractured": [
+                  "fractured.stat_3325883026"
+                ],
+                "crafted": [
+                  "crafted.stat_3325883026"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "suffix",
+                  "name": "of Ryslatha",
+                  "tier": 2,
+                  "tags": [
+                    "Life"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Regenerate # Life per second",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "Regenerate # Life per second"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_3325883026"
+                          ],
+                          "implicit": [
+                            "implicit.stat_3325883026"
+                          ],
+                          "fractured": [
+                            "fractured.stat_3325883026"
+                          ],
+                          "crafted": [
+                            "crafted.stat_3325883026"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Regenerate # Life per second"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": true,
+                      "value": 56.3,
+                      "min": 48.1,
+                      "max": 64
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Regenerate # Life per second",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "Regenerate # Life per second"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_3325883026"
+                      ],
+                      "implicit": [
+                        "implicit.stat_3325883026"
+                      ],
+                      "fractured": [
+                        "fractured.stat_3325883026"
+                      ],
+                      "crafted": [
+                        "crafted.stat_3325883026"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Regenerate # Life per second"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": true,
+                  "value": 56.3,
+                  "min": 48.1,
+                  "max": 64
+                }
+              },
+              "contributes": {
+                "value": 56.3,
+                "min": 48.1,
+                "max": 64
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "+#% to Fire Resistance",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% to Fire Resistance"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_3372524247"
+                ],
+                "implicit": [
+                  "implicit.stat_3372524247"
+                ],
+                "fractured": [
+                  "fractured.stat_3372524247"
+                ],
+                "crafted": [
+                  "crafted.stat_3372524247"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "suffix",
+                  "name": "of the Furnace",
+                  "tier": 4,
+                  "tags": [
+                    "Elemental",
+                    "Fire",
+                    "Resistance"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "+#% to Fire Resistance",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% to Fire Resistance"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_3372524247"
+                          ],
+                          "implicit": [
+                            "implicit.stat_3372524247"
+                          ],
+                          "fractured": [
+                            "fractured.stat_3372524247"
+                          ],
+                          "crafted": [
+                            "crafted.stat_3372524247"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% to Fire Resistance"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 31,
+                      "min": 30,
+                      "max": 35
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "+#% to Fire Resistance",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% to Fire Resistance"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_3372524247"
+                      ],
+                      "implicit": [
+                        "implicit.stat_3372524247"
+                      ],
+                      "fractured": [
+                        "fractured.stat_3372524247"
+                      ],
+                      "crafted": [
+                        "crafted.stat_3372524247"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% to Fire Resistance"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 31,
+                  "min": 30,
+                  "max": 35
+                }
+              },
+              "contributes": {
+                "value": 31,
+                "min": 30,
+                "max": 35
+              }
+            }
+          ]
+        }
+      ],
+      "unknownModifiers": [],
+      "influences": [],
+      "info": {
+        "name": "Chimerascale Gauntlets",
+        "refName": "Chimerascale Gauntlets",
+        "namespace": "ITEM",
+        "craftable": {
+          "category": "Gloves"
+        },
+        "armour": {
+          "ar": [
+            176,
+            203
+          ],
+          "ev": [
+            176,
+            203
+          ]
+        },
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9HbG92ZXMvR2xvdmVzU3RyRGV4MiIsInciOjIsImgiOjIsInNjYWxlIjoxfV0/0bb5dd1e50/GlovesStrDex2.png",
+        "w": 2,
+        "h": 2
+      },
+      "infoVariants": [
+        {
+          "name": "Chimerascale Gauntlets",
+          "refName": "Chimerascale Gauntlets",
+          "namespace": "ITEM",
+          "craftable": {
+            "category": "Gloves"
+          },
+          "armour": {
+            "ar": [
+              176,
+              203
+            ],
+            "ev": [
+              176,
+              203
+            ]
+          },
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9HbG92ZXMvR2xvdmVzU3RyRGV4MiIsInciOjIsImgiOjIsInNjYWxlIjoxfV0/0bb5dd1e50/GlovesStrDex2.png",
+          "w": 2,
+          "h": 2
+        }
+      ],
+      "rawText": "Item Class: Gloves\nRarity: Rare\nGrim Vise\nChimerascale Gauntlets\n--------\nArmour: 178\nEvasion Rating: 201 (augmented)\n--------\nRequirements:\nLevel: 78\nStr: 70\nDex: 70 (unmet)\n--------\nSockets: W-W-W \n--------\nItem Level: 80\n--------\n{ Prefix Modifier \"Fawn's\" (Tier: 1) — Life, Defences, Evasion }\n+23(21-42) to Evasion Rating\n+25(24-28) to maximum Life\n{ Prefix Modifier \"Robust\" (Tier: 4) — Life }\n+84(70-84) to maximum Life\n{ Suffix Modifier \"of Ryslatha\" (Tier: 2) — Life }\nRegenerate 56.3(48.1-64) Life per second\n{ Suffix Modifier \"of the Furnace\" (Tier: 4) — Elemental, Fire, Resistance }\n+31(30-35)% to Fire Resistance\n",
+      "itemLevel": 80,
+      "armourAR": 178,
+      "armourEV": 201,
+      "sockets": {
+        "white": 3
+      },
+      "basePercentile": 7
+    }
+  },
+  "presets": {
+    "active": "filters.preset_pseudo",
+    "presets": [
+      {
+        "id": "filters.preset_pseudo",
+        "filters": {
+          "searchExact": {
+            "baseType": "Chimerascale Gauntlets",
+            "baseTypeTrade": "Chimerascale Gauntlets"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": null,
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": false
+          },
+          "searchRelaxed": {
+            "category": "Gloves",
+            "disabled": false
+          },
+          "corrupted": {
+            "value": false,
+            "twice": false,
+            "exact": false
+          },
+          "rarity": {
+            "value": "nonunique",
+            "disabled": false
+          },
+          "mirrored": {
+            "disabled": true,
+            "hidden": true
+          },
+          "fractured": {
+            "value": false
+          },
+          "itemLevel": {
+            "value": 80,
+            "disabled": true
+          }
+        },
+        "stats": [
+          {
+            "tradeId": [
+              "item.armour"
+            ],
+            "statRef": "Armour: #",
+            "text": "Armour: #",
+            "tag": "property",
+            "sources": [],
+            "roll": {
+              "value": 213,
+              "min": 211,
+              "default": {
+                "min": 211,
+                "max": 235
+              },
+              "bounds": {
+                "min": 211,
+                "max": 244
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.07407407407407424
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "item.evasion_rating"
+            ],
+            "statRef": "Evasion Rating: #",
+            "text": "Evasion Rating: #",
+            "tag": "property",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "prefix",
+                    "name": "Fawn's",
+                    "tier": 1,
+                    "tags": [
+                      "Life",
+                      "Defences",
+                      "Evasion"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "+# to Evasion Rating",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "# to Evasion Rating"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_53045048"
+                            ],
+                            "implicit": [
+                              "implicit.stat_53045048"
+                            ],
+                            "fractured": [
+                              "fractured.stat_53045048"
+                            ],
+                            "crafted": [
+                              "crafted.stat_53045048"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "# to Evasion Rating"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 23,
+                        "min": 21,
+                        "max": 42
+                      }
+                    },
+                    {
+                      "stat": {
+                        "ref": "+# to maximum Life",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "# to maximum Life"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_3299347043"
+                            ],
+                            "implicit": [
+                              "implicit.stat_3299347043"
+                            ],
+                            "fractured": [
+                              "fractured.stat_3299347043"
+                            ],
+                            "crafted": [
+                              "crafted.stat_3299347043"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "# to maximum Life"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 25,
+                        "min": 24,
+                        "max": 28
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "+# to Evasion Rating",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "# to Evasion Rating"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_53045048"
+                        ],
+                        "implicit": [
+                          "implicit.stat_53045048"
+                        ],
+                        "fractured": [
+                          "fractured.stat_53045048"
+                        ],
+                        "crafted": [
+                          "crafted.stat_53045048"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "# to Evasion Rating"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 23,
+                    "min": 21,
+                    "max": 42
+                  }
+                }
+              }
+            ],
+            "roll": {
+              "value": 241,
+              "min": 236,
+              "default": {
+                "min": 236,
+                "max": 266
+              },
+              "bounds": {
+                "min": 236,
+                "max": 294
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.0833333333333335
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "pseudo.pseudo_total_elemental_resistance"
+            ],
+            "statRef": "+#% total Elemental Resistance",
+            "text": "+#% total Elemental Resistance ",
+            "tag": "pseudo",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "suffix",
+                    "name": "of the Furnace",
+                    "tier": 4,
+                    "tags": [
+                      "Elemental",
+                      "Fire",
+                      "Resistance"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "+#% to Fire Resistance",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% to Fire Resistance"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_3372524247"
+                            ],
+                            "implicit": [
+                              "implicit.stat_3372524247"
+                            ],
+                            "fractured": [
+                              "fractured.stat_3372524247"
+                            ],
+                            "crafted": [
+                              "crafted.stat_3372524247"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% to Fire Resistance"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 31,
+                        "min": 30,
+                        "max": 35
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "+#% to Fire Resistance",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% to Fire Resistance"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_3372524247"
+                        ],
+                        "implicit": [
+                          "implicit.stat_3372524247"
+                        ],
+                        "fractured": [
+                          "fractured.stat_3372524247"
+                        ],
+                        "crafted": [
+                          "crafted.stat_3372524247"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% to Fire Resistance"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 31,
+                    "min": 30,
+                    "max": 35
+                  }
+                },
+                "contributes": {
+                  "value": 31,
+                  "min": 30,
+                  "max": 35
+                }
+              }
+            ],
+            "roll": {
+              "value": 31,
+              "min": 30,
+              "default": {
+                "min": 30,
+                "max": 35
+              },
+              "bounds": {
+                "min": 30,
+                "max": 35
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.2
+            },
+            "disabled": false
+          },
+          {
+            "tradeId": [
+              "pseudo.pseudo_total_fire_resistance"
+            ],
+            "statRef": "+#% total to Fire Resistance",
+            "text": "+#% total to Fire Resistance ",
+            "tag": "pseudo",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "suffix",
+                    "name": "of the Furnace",
+                    "tier": 4,
+                    "tags": [
+                      "Elemental",
+                      "Fire",
+                      "Resistance"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "+#% to Fire Resistance",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% to Fire Resistance"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_3372524247"
+                            ],
+                            "implicit": [
+                              "implicit.stat_3372524247"
+                            ],
+                            "fractured": [
+                              "fractured.stat_3372524247"
+                            ],
+                            "crafted": [
+                              "crafted.stat_3372524247"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% to Fire Resistance"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 31,
+                        "min": 30,
+                        "max": 35
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "+#% to Fire Resistance",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% to Fire Resistance"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_3372524247"
+                        ],
+                        "implicit": [
+                          "implicit.stat_3372524247"
+                        ],
+                        "fractured": [
+                          "fractured.stat_3372524247"
+                        ],
+                        "crafted": [
+                          "crafted.stat_3372524247"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% to Fire Resistance"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 31,
+                    "min": 30,
+                    "max": 35
+                  }
+                },
+                "contributes": {
+                  "value": 31,
+                  "min": 30,
+                  "max": 35
+                }
+              }
+            ],
+            "roll": {
+              "value": 31,
+              "min": 30,
+              "default": {
+                "min": 30,
+                "max": 35
+              },
+              "bounds": {
+                "min": 30,
+                "max": 35
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.2
+            },
+            "disabled": true,
+            "hidden": "filters.hide_ele_res"
+          },
+          {
+            "tradeId": [
+              "pseudo.pseudo_total_life"
+            ],
+            "statRef": "+# total maximum Life",
+            "text": "+# total maximum Life ",
+            "tag": "pseudo",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "prefix",
+                    "name": "Fawn's",
+                    "tier": 1,
+                    "tags": [
+                      "Life",
+                      "Defences",
+                      "Evasion"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "+# to Evasion Rating",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "# to Evasion Rating"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_53045048"
+                            ],
+                            "implicit": [
+                              "implicit.stat_53045048"
+                            ],
+                            "fractured": [
+                              "fractured.stat_53045048"
+                            ],
+                            "crafted": [
+                              "crafted.stat_53045048"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "# to Evasion Rating"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 23,
+                        "min": 21,
+                        "max": 42
+                      }
+                    },
+                    {
+                      "stat": {
+                        "ref": "+# to maximum Life",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "# to maximum Life"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_3299347043"
+                            ],
+                            "implicit": [
+                              "implicit.stat_3299347043"
+                            ],
+                            "fractured": [
+                              "fractured.stat_3299347043"
+                            ],
+                            "crafted": [
+                              "crafted.stat_3299347043"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "# to maximum Life"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 25,
+                        "min": 24,
+                        "max": 28
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "+# to maximum Life",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "# to maximum Life"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_3299347043"
+                        ],
+                        "implicit": [
+                          "implicit.stat_3299347043"
+                        ],
+                        "fractured": [
+                          "fractured.stat_3299347043"
+                        ],
+                        "crafted": [
+                          "crafted.stat_3299347043"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "# to maximum Life"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 25,
+                    "min": 24,
+                    "max": 28
+                  }
+                },
+                "contributes": {
+                  "value": 25,
+                  "min": 24,
+                  "max": 28
+                }
+              },
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "prefix",
+                    "name": "Robust",
+                    "tier": 4,
+                    "tags": [
+                      "Life"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "+# to maximum Life",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "# to maximum Life"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_3299347043"
+                            ],
+                            "implicit": [
+                              "implicit.stat_3299347043"
+                            ],
+                            "fractured": [
+                              "fractured.stat_3299347043"
+                            ],
+                            "crafted": [
+                              "crafted.stat_3299347043"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "# to maximum Life"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 84,
+                        "min": 70,
+                        "max": 84
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "+# to maximum Life",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "# to maximum Life"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_3299347043"
+                        ],
+                        "implicit": [
+                          "implicit.stat_3299347043"
+                        ],
+                        "fractured": [
+                          "fractured.stat_3299347043"
+                        ],
+                        "crafted": [
+                          "crafted.stat_3299347043"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "# to maximum Life"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 84,
+                    "min": 70,
+                    "max": 84
+                  }
+                },
+                "contributes": {
+                  "value": 84,
+                  "min": 70,
+                  "max": 84
+                }
+              }
+            ],
+            "roll": {
+              "value": 109,
+              "min": 98,
+              "default": {
+                "min": 98,
+                "max": 112
+              },
+              "bounds": {
+                "min": 94,
+                "max": 112
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.8333333333333334
+            },
+            "disabled": false
+          },
+          {
+            "tradeId": [
+              "pseudo.pseudo_total_life_regen"
+            ],
+            "statRef": "# Life Regenerated per Second",
+            "text": "# Life Regenerated per Second ",
+            "tag": "pseudo",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "suffix",
+                    "name": "of Ryslatha",
+                    "tier": 2,
+                    "tags": [
+                      "Life"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Regenerate # Life per second",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "Regenerate # Life per second"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_3325883026"
+                            ],
+                            "implicit": [
+                              "implicit.stat_3325883026"
+                            ],
+                            "fractured": [
+                              "fractured.stat_3325883026"
+                            ],
+                            "crafted": [
+                              "crafted.stat_3325883026"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Regenerate # Life per second"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": true,
+                        "value": 56.3,
+                        "min": 48.1,
+                        "max": 64
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Regenerate # Life per second",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "Regenerate # Life per second"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_3325883026"
+                        ],
+                        "implicit": [
+                          "implicit.stat_3325883026"
+                        ],
+                        "fractured": [
+                          "fractured.stat_3325883026"
+                        ],
+                        "crafted": [
+                          "crafted.stat_3325883026"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Regenerate # Life per second"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": true,
+                    "value": 56.3,
+                    "min": 48.1,
+                    "max": 64
+                  }
+                },
+                "contributes": {
+                  "value": 56.3,
+                  "min": 48.1,
+                  "max": 64
+                }
+              }
+            ],
+            "roll": {
+              "value": 56,
+              "min": 50,
+              "default": {
+                "min": 50,
+                "max": 62
+              },
+              "bounds": {
+                "min": 48,
+                "max": 64
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.5157232704402513
+            },
+            "disabled": true
+          }
+        ]
+      }
+    ]
+  },
+  "tradeMode": "trade",
+  "tradeQuery": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "and",
+          "filters": [
+            {
+              "id": "pseudo.pseudo_total_elemental_resistance",
+              "value": {
+                "min": 30
+              },
+              "disabled": false
+            },
+            {
+              "id": "pseudo.pseudo_total_fire_resistance",
+              "value": {
+                "min": 30
+              },
+              "disabled": true
+            },
+            {
+              "id": "pseudo.pseudo_total_life",
+              "value": {
+                "min": 98
+              },
+              "disabled": false
+            },
+            {
+              "id": "pseudo.pseudo_total_life_regen",
+              "value": {
+                "min": 50
+              },
+              "disabled": true
+            }
+          ]
+        }
+      ],
+      "filters": {
+        "type_filters": {
+          "filters": {
+            "rarity": {
+              "option": "nonunique"
+            },
+            "category": {
+              "option": "armour.gloves"
+            }
+          }
+        },
+        "misc_filters": {
+          "filters": {
+            "corrupted": {
+              "option": "false"
+            },
+            "fractured_item": {
+              "option": "false"
+            },
+            "mirrored": {
+              "option": "false"
+            }
+          }
+        }
+      }
+    },
+    "sort": {
+      "price": "asc"
+    }
+  }
+}

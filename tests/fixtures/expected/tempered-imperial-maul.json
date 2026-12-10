@@ -1,0 +1,1000 @@
+{
+  "parsed": {
+    "ok": {
+      "rarity": "Magic",
+      "category": "Two-Handed Mace",
+      "name": "Imperial Maul",
+      "isUnidentified": false,
+      "newMods": [
+        {
+          "info": {
+            "type": "implicit",
+            "tags": [
+              "Attribute"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% increased Strength",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% increased Strength"
+                  },
+                  {
+                    "string": "#% reduced Strength",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_734614379"
+                    ],
+                    "implicit": [
+                      "implicit.stat_734614379"
+                    ],
+                    "fractured": [
+                      "fractured.stat_734614379"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% increased Strength"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 10,
+                "min": 10,
+                "max": 10
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "prefix",
+            "name": "Tempered",
+            "tier": 2,
+            "tags": [
+              "Damage",
+              "Physical",
+              "Attack"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Adds # to # Physical Damage",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "Adds # to # Physical Damage"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "pseudo": [
+                      "pseudo.pseudo_adds_physical_damage"
+                    ],
+                    "explicit": [
+                      "explicit.stat_1940865751"
+                    ],
+                    "implicit": [
+                      "implicit.stat_1940865751"
+                    ],
+                    "fractured": [
+                      "fractured.stat_1940865751"
+                    ],
+                    "crafted": [
+                      "crafted.stat_1940865751"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Adds # to # Physical Damage"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 53,
+                "min": 46.5,
+                "max": 56.5
+              }
+            }
+          ]
+        }
+      ],
+      "statsByType": [
+        {
+          "stat": {
+            "ref": "#% increased Strength",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% increased Strength"
+              },
+              {
+                "string": "#% reduced Strength",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_734614379"
+                ],
+                "implicit": [
+                  "implicit.stat_734614379"
+                ],
+                "fractured": [
+                  "fractured.stat_734614379"
+                ]
+              }
+            }
+          },
+          "type": "implicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "implicit",
+                  "tags": [
+                    "Attribute"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% increased Strength",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Strength"
+                        },
+                        {
+                          "string": "#% reduced Strength",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_734614379"
+                          ],
+                          "implicit": [
+                            "implicit.stat_734614379"
+                          ],
+                          "fractured": [
+                            "fractured.stat_734614379"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased Strength"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 10,
+                      "min": 10,
+                      "max": 10
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% increased Strength",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% increased Strength"
+                    },
+                    {
+                      "string": "#% reduced Strength",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_734614379"
+                      ],
+                      "implicit": [
+                        "implicit.stat_734614379"
+                      ],
+                      "fractured": [
+                        "fractured.stat_734614379"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% increased Strength"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 10,
+                  "min": 10,
+                  "max": 10
+                }
+              },
+              "contributes": {
+                "value": 10,
+                "min": 10,
+                "max": 10
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Adds # to # Physical Damage",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "Adds # to # Physical Damage"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "pseudo": [
+                  "pseudo.pseudo_adds_physical_damage"
+                ],
+                "explicit": [
+                  "explicit.stat_1940865751"
+                ],
+                "implicit": [
+                  "implicit.stat_1940865751"
+                ],
+                "fractured": [
+                  "fractured.stat_1940865751"
+                ],
+                "crafted": [
+                  "crafted.stat_1940865751"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "prefix",
+                  "name": "Tempered",
+                  "tier": 2,
+                  "tags": [
+                    "Damage",
+                    "Physical",
+                    "Attack"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Adds # to # Physical Damage",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "Adds # to # Physical Damage"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "pseudo": [
+                            "pseudo.pseudo_adds_physical_damage"
+                          ],
+                          "explicit": [
+                            "explicit.stat_1940865751"
+                          ],
+                          "implicit": [
+                            "implicit.stat_1940865751"
+                          ],
+                          "fractured": [
+                            "fractured.stat_1940865751"
+                          ],
+                          "crafted": [
+                            "crafted.stat_1940865751"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Adds # to # Physical Damage"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 53,
+                      "min": 46.5,
+                      "max": 56.5
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Adds # to # Physical Damage",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "Adds # to # Physical Damage"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "pseudo": [
+                        "pseudo.pseudo_adds_physical_damage"
+                      ],
+                      "explicit": [
+                        "explicit.stat_1940865751"
+                      ],
+                      "implicit": [
+                        "implicit.stat_1940865751"
+                      ],
+                      "fractured": [
+                        "fractured.stat_1940865751"
+                      ],
+                      "crafted": [
+                        "crafted.stat_1940865751"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Adds # to # Physical Damage"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 53,
+                  "min": 46.5,
+                  "max": 56.5
+                }
+              },
+              "contributes": {
+                "value": 53,
+                "min": 46.5,
+                "max": 56.5
+              }
+            }
+          ]
+        }
+      ],
+      "unknownModifiers": [],
+      "influences": [],
+      "info": {
+        "name": "Imperial Maul",
+        "refName": "Imperial Maul",
+        "namespace": "ITEM",
+        "craftable": {
+          "category": "Two-Handed Mace"
+        },
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Ud29IYW5kTWFjZXMvVHdvSGFuZE1hY2U2IiwidyI6MiwiaCI6NCwic2NhbGUiOjF9XQ/a114ad5617/TwoHandMace6.png",
+        "w": 2,
+        "h": 4
+      },
+      "infoVariants": [
+        {
+          "name": "Imperial Maul",
+          "refName": "Imperial Maul",
+          "namespace": "ITEM",
+          "craftable": {
+            "category": "Two-Handed Mace"
+          },
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Ud29IYW5kTWFjZXMvVHdvSGFuZE1hY2U2IiwidyI6MiwiaCI6NCwic2NhbGUiOjF9XQ/a114ad5617/TwoHandMace6.png",
+          "w": 2,
+          "h": 4
+        }
+      ],
+      "rawText": "Item Class: Two Hand Maces\nRarity: Magic\nTempered Imperial Maul\n--------\nTwo Handed Mace\nPhysical Damage: 137-224 (augmented)\nCritical Strike Chance: 5.00%\nAttacks per Second: 1.10\nWeapon Range: 1.3 metres\n--------\nRequirements:\nLevel: 65\nStr: 212 (unmet)\n--------\nSockets: W-R-W-W-W \n--------\nItem Level: 86\n--------\n{ Implicit Modifier — Attribute }\n10% increased Strength\n--------\n{ Prefix Modifier \"Tempered\" (Tier: 2) — Damage, Physical, Attack }\nAdds 35(30-40) to 71(63-73) Physical Damage\n",
+      "itemLevel": 86,
+      "weaponPHYSICAL": 180.5,
+      "weaponCRIT": 5,
+      "weaponAS": 1.1,
+      "sockets": {
+        "white": 4,
+        "linked": 5
+      }
+    }
+  },
+  "presets": {
+    "active": "filters.preset_pseudo",
+    "presets": [
+      {
+        "id": "filters.preset_pseudo",
+        "filters": {
+          "searchExact": {
+            "baseType": "Imperial Maul",
+            "baseTypeTrade": "Imperial Maul"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": null,
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": false
+          },
+          "searchRelaxed": {
+            "category": "Two-Handed Mace",
+            "disabled": false
+          },
+          "linkedSockets": {
+            "value": 5,
+            "disabled": false
+          },
+          "corrupted": {
+            "value": false,
+            "twice": false,
+            "exact": false
+          },
+          "rarity": {
+            "value": "nonunique",
+            "disabled": false
+          },
+          "mirrored": {
+            "disabled": true,
+            "hidden": true
+          },
+          "fractured": {
+            "value": false
+          },
+          "itemLevel": {
+            "value": 86,
+            "disabled": true
+          }
+        },
+        "stats": [
+          {
+            "tradeId": [
+              "item.physical_dps"
+            ],
+            "statRef": "Physical DPS: #",
+            "text": "Physical DPS: #",
+            "tag": "property",
+            "sources": [],
+            "roll": {
+              "value": 238,
+              "min": 229,
+              "default": {
+                "min": 229,
+                "max": 243
+              },
+              "bounds": {
+                "min": 229,
+                "max": 243
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.6500000000000015
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "item.aps"
+            ],
+            "statRef": "Attacks per Second: #",
+            "text": "Attacks per Second: #",
+            "tag": "property",
+            "sources": [],
+            "roll": {
+              "value": 1.1,
+              "min": 1.1,
+              "default": {
+                "min": 1.1,
+                "max": 1.11
+              },
+              "dp": true,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "item.crit"
+            ],
+            "statRef": "Critical Strike Chance: #%",
+            "text": "Critical Strike Chance: #%",
+            "tag": "property",
+            "sources": [],
+            "roll": {
+              "value": 5,
+              "min": 5,
+              "default": {
+                "min": 5,
+                "max": 5
+              },
+              "dp": true,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "implicit.stat_734614379"
+            ],
+            "statRef": "#% increased Strength",
+            "text": "#% increased Strength",
+            "tag": "implicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "implicit",
+                    "tags": [
+                      "Attribute"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% increased Strength",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Strength"
+                          },
+                          {
+                            "string": "#% reduced Strength",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_734614379"
+                            ],
+                            "implicit": [
+                              "implicit.stat_734614379"
+                            ],
+                            "fractured": [
+                              "fractured.stat_734614379"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Strength"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 10,
+                        "min": 10,
+                        "max": 10
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% increased Strength",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% increased Strength"
+                      },
+                      {
+                        "string": "#% reduced Strength",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_734614379"
+                        ],
+                        "implicit": [
+                          "implicit.stat_734614379"
+                        ],
+                        "fractured": [
+                          "fractured.stat_734614379"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% increased Strength"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 10,
+                    "min": 10,
+                    "max": 10
+                  }
+                },
+                "contributes": {
+                  "value": 10,
+                  "min": 10,
+                  "max": 10
+                }
+              }
+            ],
+            "roll": {
+              "value": 10,
+              "min": 10,
+              "default": {
+                "min": 10,
+                "max": 10
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true
+          }
+        ]
+      },
+      {
+        "id": "filters.preset_base_item",
+        "filters": {
+          "searchExact": {
+            "baseType": "Imperial Maul",
+            "baseTypeTrade": "Imperial Maul"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": null,
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": false
+          },
+          "searchRelaxed": {
+            "category": "Two-Handed Mace",
+            "disabled": true
+          },
+          "linkedSockets": {
+            "value": 5,
+            "disabled": false
+          },
+          "corrupted": {
+            "value": false,
+            "twice": false,
+            "exact": false
+          },
+          "rarity": {
+            "value": "magic",
+            "disabled": true
+          },
+          "mirrored": {
+            "disabled": true,
+            "hidden": true
+          },
+          "split": {
+            "disabled": true,
+            "hidden": true
+          },
+          "fractured": {
+            "value": false
+          },
+          "itemLevel": {
+            "value": 86,
+            "disabled": false
+          }
+        },
+        "stats": [
+          {
+            "tradeId": [
+              "implicit.stat_734614379"
+            ],
+            "statRef": "#% increased Strength",
+            "text": "#% increased Strength",
+            "tag": "implicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "implicit",
+                    "tags": [
+                      "Attribute"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% increased Strength",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Strength"
+                          },
+                          {
+                            "string": "#% reduced Strength",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_734614379"
+                            ],
+                            "implicit": [
+                              "implicit.stat_734614379"
+                            ],
+                            "fractured": [
+                              "fractured.stat_734614379"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Strength"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 10,
+                        "min": 10,
+                        "max": 10
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% increased Strength",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% increased Strength"
+                      },
+                      {
+                        "string": "#% reduced Strength",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_734614379"
+                        ],
+                        "implicit": [
+                          "implicit.stat_734614379"
+                        ],
+                        "fractured": [
+                          "fractured.stat_734614379"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% increased Strength"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 10,
+                    "min": 10,
+                    "max": 10
+                  }
+                },
+                "contributes": {
+                  "value": 10,
+                  "min": 10,
+                  "max": 10
+                }
+              }
+            ],
+            "roll": {
+              "value": 10,
+              "min": 10,
+              "default": {
+                "min": 10,
+                "max": 10
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": false
+          },
+          {
+            "tradeId": [
+              "explicit.stat_1940865751"
+            ],
+            "statRef": "Adds # to # Physical Damage",
+            "text": "Adds # to # Physical Damage",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "prefix",
+                    "name": "Tempered",
+                    "tier": 2,
+                    "tags": [
+                      "Damage",
+                      "Physical",
+                      "Attack"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Adds # to # Physical Damage",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "Adds # to # Physical Damage"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "pseudo": [
+                              "pseudo.pseudo_adds_physical_damage"
+                            ],
+                            "explicit": [
+                              "explicit.stat_1940865751"
+                            ],
+                            "implicit": [
+                              "implicit.stat_1940865751"
+                            ],
+                            "fractured": [
+                              "fractured.stat_1940865751"
+                            ],
+                            "crafted": [
+                              "crafted.stat_1940865751"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Adds # to # Physical Damage"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 53,
+                        "min": 46.5,
+                        "max": 56.5
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Adds # to # Physical Damage",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "Adds # to # Physical Damage"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "pseudo": [
+                          "pseudo.pseudo_adds_physical_damage"
+                        ],
+                        "explicit": [
+                          "explicit.stat_1940865751"
+                        ],
+                        "implicit": [
+                          "implicit.stat_1940865751"
+                        ],
+                        "fractured": [
+                          "fractured.stat_1940865751"
+                        ],
+                        "crafted": [
+                          "crafted.stat_1940865751"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Adds # to # Physical Damage"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 53,
+                    "min": 46.5,
+                    "max": 56.5
+                  }
+                },
+                "contributes": {
+                  "value": 53,
+                  "min": 46.5,
+                  "max": 56.5
+                }
+              }
+            ],
+            "roll": {
+              "value": 53,
+              "min": 51,
+              "default": {
+                "min": 51,
+                "max": 55
+              },
+              "bounds": {
+                "min": 46,
+                "max": 57
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.65
+            },
+            "disabled": false
+          }
+        ]
+      }
+    ]
+  },
+  "tradeMode": "trade",
+  "tradeQuery": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "and",
+          "filters": [
+            {
+              "id": "implicit.stat_734614379",
+              "value": {
+                "min": 10
+              },
+              "disabled": true
+            }
+          ]
+        }
+      ],
+      "filters": {
+        "type_filters": {
+          "filters": {
+            "rarity": {
+              "option": "nonunique"
+            },
+            "category": {
+              "option": "weapon.twomace"
+            }
+          }
+        },
+        "misc_filters": {
+          "filters": {
+            "corrupted": {
+              "option": "false"
+            },
+            "fractured_item": {
+              "option": "false"
+            },
+            "mirrored": {
+              "option": "false"
+            }
+          }
+        },
+        "socket_filters": {
+          "filters": {
+            "links": {
+              "min": 5
+            }
+          }
+        }
+      }
+    },
+    "sort": {
+      "price": "asc"
+    }
+  }
+}

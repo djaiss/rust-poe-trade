@@ -1,0 +1,16 @@
+Item Class: Gloves
+Rarity: Magic
+Slink Gloves of Grandmastery
+--------
+Evasion Rating: 248
+--------
+Requirements:
+Level: 70
+Dex: 95 (unmet)
+--------
+Sockets: W-W-W-W 
+--------
+Item Level: 81
+--------
+{ Suffix Modifier "of Grandmastery" (Tier: 1) — Attack, Speed }
+16(14-16)% increased Attack Speed

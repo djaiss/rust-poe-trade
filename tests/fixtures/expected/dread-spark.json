@@ -1,0 +1,2029 @@
+{
+  "parsed": {
+    "ok": {
+      "rarity": "Rare",
+      "category": "Boots",
+      "name": "Dread Spark",
+      "baseType": "Shackled Boots",
+      "isUnidentified": false,
+      "newMods": [
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "prefix",
+            "name": "Stallion's",
+            "tier": 4,
+            "tags": [
+              "Speed"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% increased Movement Speed",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% increased Movement Speed"
+                  },
+                  {
+                    "string": "#% reduced Movement Speed",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "pseudo": [
+                      "pseudo.pseudo_increased_movement_speed"
+                    ],
+                    "explicit": [
+                      "explicit.stat_2250533757"
+                    ],
+                    "implicit": [
+                      "implicit.stat_2250533757"
+                    ],
+                    "fractured": [
+                      "fractured.stat_2250533757"
+                    ],
+                    "enchant": [
+                      "enchant.stat_2250533757"
+                    ],
+                    "crafted": [
+                      "crafted.stat_2250533757"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% increased Movement Speed"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 20,
+                "min": 20,
+                "max": 20
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "prefix",
+            "name": "Aqua",
+            "tier": 7,
+            "tags": [
+              "Mana"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "+# to maximum Mana",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "# to maximum Mana"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_1050105434"
+                    ],
+                    "implicit": [
+                      "implicit.stat_1050105434"
+                    ],
+                    "fractured": [
+                      "fractured.stat_1050105434"
+                    ],
+                    "crafted": [
+                      "crafted.stat_1050105434"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "# to maximum Mana"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 40,
+                "min": 40,
+                "max": 44
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "prefix",
+            "name": "Mosquito's",
+            "tier": 6,
+            "tags": [
+              "Defences",
+              "Evasion",
+              "Energy Shield"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% increased Evasion and Energy Shield",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% increased Evasion and Energy Shield"
+                  },
+                  {
+                    "string": "#% reduced Evasion and Energy Shield",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_1999113824"
+                    ],
+                    "fractured": [
+                      "fractured.stat_1999113824"
+                    ],
+                    "crafted": [
+                      "crafted.stat_1999113824"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% increased Evasion and Energy Shield"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 7,
+                "min": 6,
+                "max": 13
+              }
+            },
+            {
+              "stat": {
+                "ref": "#% increased Stun and Block Recovery",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% increased Stun and Block Recovery"
+                  },
+                  {
+                    "string": "#% reduced Stun and Block Recovery",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_2511217560"
+                    ],
+                    "implicit": [
+                      "implicit.stat_2511217560"
+                    ],
+                    "fractured": [
+                      "fractured.stat_2511217560"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% increased Stun and Block Recovery"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 6,
+                "min": 6,
+                "max": 7
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "suffix",
+            "name": "of the Lizard",
+            "tier": 7,
+            "tags": [
+              "Life"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Regenerate # Life per second",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "Regenerate # Life per second"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_3325883026"
+                    ],
+                    "implicit": [
+                      "implicit.stat_3325883026"
+                    ],
+                    "fractured": [
+                      "fractured.stat_3325883026"
+                    ],
+                    "crafted": [
+                      "crafted.stat_3325883026"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Regenerate # Life per second"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": true,
+                "value": 5.3,
+                "min": 2.1,
+                "max": 8
+              }
+            }
+          ]
+        }
+      ],
+      "statsByType": [
+        {
+          "stat": {
+            "ref": "#% increased Movement Speed",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% increased Movement Speed"
+              },
+              {
+                "string": "#% reduced Movement Speed",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "pseudo": [
+                  "pseudo.pseudo_increased_movement_speed"
+                ],
+                "explicit": [
+                  "explicit.stat_2250533757"
+                ],
+                "implicit": [
+                  "implicit.stat_2250533757"
+                ],
+                "fractured": [
+                  "fractured.stat_2250533757"
+                ],
+                "enchant": [
+                  "enchant.stat_2250533757"
+                ],
+                "crafted": [
+                  "crafted.stat_2250533757"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "prefix",
+                  "name": "Stallion's",
+                  "tier": 4,
+                  "tags": [
+                    "Speed"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% increased Movement Speed",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Movement Speed"
+                        },
+                        {
+                          "string": "#% reduced Movement Speed",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "pseudo": [
+                            "pseudo.pseudo_increased_movement_speed"
+                          ],
+                          "explicit": [
+                            "explicit.stat_2250533757"
+                          ],
+                          "implicit": [
+                            "implicit.stat_2250533757"
+                          ],
+                          "fractured": [
+                            "fractured.stat_2250533757"
+                          ],
+                          "enchant": [
+                            "enchant.stat_2250533757"
+                          ],
+                          "crafted": [
+                            "crafted.stat_2250533757"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased Movement Speed"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 20,
+                      "min": 20,
+                      "max": 20
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% increased Movement Speed",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% increased Movement Speed"
+                    },
+                    {
+                      "string": "#% reduced Movement Speed",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "pseudo": [
+                        "pseudo.pseudo_increased_movement_speed"
+                      ],
+                      "explicit": [
+                        "explicit.stat_2250533757"
+                      ],
+                      "implicit": [
+                        "implicit.stat_2250533757"
+                      ],
+                      "fractured": [
+                        "fractured.stat_2250533757"
+                      ],
+                      "enchant": [
+                        "enchant.stat_2250533757"
+                      ],
+                      "crafted": [
+                        "crafted.stat_2250533757"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% increased Movement Speed"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 20,
+                  "min": 20,
+                  "max": 20
+                }
+              },
+              "contributes": {
+                "value": 20,
+                "min": 20,
+                "max": 20
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "+# to maximum Mana",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "# to maximum Mana"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_1050105434"
+                ],
+                "implicit": [
+                  "implicit.stat_1050105434"
+                ],
+                "fractured": [
+                  "fractured.stat_1050105434"
+                ],
+                "crafted": [
+                  "crafted.stat_1050105434"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "prefix",
+                  "name": "Aqua",
+                  "tier": 7,
+                  "tags": [
+                    "Mana"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "+# to maximum Mana",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "# to maximum Mana"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_1050105434"
+                          ],
+                          "implicit": [
+                            "implicit.stat_1050105434"
+                          ],
+                          "fractured": [
+                            "fractured.stat_1050105434"
+                          ],
+                          "crafted": [
+                            "crafted.stat_1050105434"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "# to maximum Mana"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 40,
+                      "min": 40,
+                      "max": 44
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "+# to maximum Mana",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "# to maximum Mana"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_1050105434"
+                      ],
+                      "implicit": [
+                        "implicit.stat_1050105434"
+                      ],
+                      "fractured": [
+                        "fractured.stat_1050105434"
+                      ],
+                      "crafted": [
+                        "crafted.stat_1050105434"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "# to maximum Mana"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 40,
+                  "min": 40,
+                  "max": 44
+                }
+              },
+              "contributes": {
+                "value": 40,
+                "min": 40,
+                "max": 44
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "#% increased Evasion and Energy Shield",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% increased Evasion and Energy Shield"
+              },
+              {
+                "string": "#% reduced Evasion and Energy Shield",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_1999113824"
+                ],
+                "fractured": [
+                  "fractured.stat_1999113824"
+                ],
+                "crafted": [
+                  "crafted.stat_1999113824"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "prefix",
+                  "name": "Mosquito's",
+                  "tier": 6,
+                  "tags": [
+                    "Defences",
+                    "Evasion",
+                    "Energy Shield"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% increased Evasion and Energy Shield",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Evasion and Energy Shield"
+                        },
+                        {
+                          "string": "#% reduced Evasion and Energy Shield",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_1999113824"
+                          ],
+                          "fractured": [
+                            "fractured.stat_1999113824"
+                          ],
+                          "crafted": [
+                            "crafted.stat_1999113824"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased Evasion and Energy Shield"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 7,
+                      "min": 6,
+                      "max": 13
+                    }
+                  },
+                  {
+                    "stat": {
+                      "ref": "#% increased Stun and Block Recovery",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Stun and Block Recovery"
+                        },
+                        {
+                          "string": "#% reduced Stun and Block Recovery",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_2511217560"
+                          ],
+                          "implicit": [
+                            "implicit.stat_2511217560"
+                          ],
+                          "fractured": [
+                            "fractured.stat_2511217560"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased Stun and Block Recovery"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 6,
+                      "min": 6,
+                      "max": 7
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% increased Evasion and Energy Shield",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% increased Evasion and Energy Shield"
+                    },
+                    {
+                      "string": "#% reduced Evasion and Energy Shield",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_1999113824"
+                      ],
+                      "fractured": [
+                        "fractured.stat_1999113824"
+                      ],
+                      "crafted": [
+                        "crafted.stat_1999113824"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% increased Evasion and Energy Shield"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 7,
+                  "min": 6,
+                  "max": 13
+                }
+              },
+              "contributes": {
+                "value": 7,
+                "min": 6,
+                "max": 13
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "#% increased Stun and Block Recovery",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% increased Stun and Block Recovery"
+              },
+              {
+                "string": "#% reduced Stun and Block Recovery",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_2511217560"
+                ],
+                "implicit": [
+                  "implicit.stat_2511217560"
+                ],
+                "fractured": [
+                  "fractured.stat_2511217560"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "prefix",
+                  "name": "Mosquito's",
+                  "tier": 6,
+                  "tags": [
+                    "Defences",
+                    "Evasion",
+                    "Energy Shield"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% increased Evasion and Energy Shield",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Evasion and Energy Shield"
+                        },
+                        {
+                          "string": "#% reduced Evasion and Energy Shield",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_1999113824"
+                          ],
+                          "fractured": [
+                            "fractured.stat_1999113824"
+                          ],
+                          "crafted": [
+                            "crafted.stat_1999113824"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased Evasion and Energy Shield"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 7,
+                      "min": 6,
+                      "max": 13
+                    }
+                  },
+                  {
+                    "stat": {
+                      "ref": "#% increased Stun and Block Recovery",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Stun and Block Recovery"
+                        },
+                        {
+                          "string": "#% reduced Stun and Block Recovery",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_2511217560"
+                          ],
+                          "implicit": [
+                            "implicit.stat_2511217560"
+                          ],
+                          "fractured": [
+                            "fractured.stat_2511217560"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased Stun and Block Recovery"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 6,
+                      "min": 6,
+                      "max": 7
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% increased Stun and Block Recovery",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% increased Stun and Block Recovery"
+                    },
+                    {
+                      "string": "#% reduced Stun and Block Recovery",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_2511217560"
+                      ],
+                      "implicit": [
+                        "implicit.stat_2511217560"
+                      ],
+                      "fractured": [
+                        "fractured.stat_2511217560"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% increased Stun and Block Recovery"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 6,
+                  "min": 6,
+                  "max": 7
+                }
+              },
+              "contributes": {
+                "value": 6,
+                "min": 6,
+                "max": 7
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Regenerate # Life per second",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "Regenerate # Life per second"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_3325883026"
+                ],
+                "implicit": [
+                  "implicit.stat_3325883026"
+                ],
+                "fractured": [
+                  "fractured.stat_3325883026"
+                ],
+                "crafted": [
+                  "crafted.stat_3325883026"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "suffix",
+                  "name": "of the Lizard",
+                  "tier": 7,
+                  "tags": [
+                    "Life"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Regenerate # Life per second",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "Regenerate # Life per second"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_3325883026"
+                          ],
+                          "implicit": [
+                            "implicit.stat_3325883026"
+                          ],
+                          "fractured": [
+                            "fractured.stat_3325883026"
+                          ],
+                          "crafted": [
+                            "crafted.stat_3325883026"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Regenerate # Life per second"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": true,
+                      "value": 5.3,
+                      "min": 2.1,
+                      "max": 8
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Regenerate # Life per second",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "Regenerate # Life per second"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_3325883026"
+                      ],
+                      "implicit": [
+                        "implicit.stat_3325883026"
+                      ],
+                      "fractured": [
+                        "fractured.stat_3325883026"
+                      ],
+                      "crafted": [
+                        "crafted.stat_3325883026"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Regenerate # Life per second"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": true,
+                  "value": 5.3,
+                  "min": 2.1,
+                  "max": 8
+                }
+              },
+              "contributes": {
+                "value": 5.3,
+                "min": 2.1,
+                "max": 8
+              }
+            }
+          ]
+        }
+      ],
+      "unknownModifiers": [],
+      "influences": [],
+      "info": {
+        "name": "Shackled Boots",
+        "refName": "Shackled Boots",
+        "namespace": "ITEM",
+        "craftable": {
+          "category": "Boots"
+        },
+        "armour": {
+          "ev": [
+            62,
+            71
+          ],
+          "es": [
+            13,
+            15
+          ]
+        },
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb290cy9Cb290c0RleEludDQiLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MX1d/bad1ba72df/BootsDexInt4.png",
+        "w": 2,
+        "h": 2
+      },
+      "infoVariants": [
+        {
+          "name": "Shackled Boots",
+          "refName": "Shackled Boots",
+          "namespace": "ITEM",
+          "craftable": {
+            "category": "Boots"
+          },
+          "armour": {
+            "ev": [
+              62,
+              71
+            ],
+            "es": [
+              13,
+              15
+            ]
+          },
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb290cy9Cb290c0RleEludDQiLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MX1d/bad1ba72df/BootsDexInt4.png",
+          "w": 2,
+          "h": 2
+        }
+      ],
+      "rawText": "Item Class: Boots\nRarity: Rare\nDread Spark\nShackled Boots\n--------\nEvasion Rating: 71 (augmented)\nEnergy Shield: 15 (augmented)\n--------\nRequirements:\nLevel: 34\nDex: 34 (unmet)\nInt: 34\n--------\nSockets: W-W \n--------\nItem Level: 45\n--------\n{ Prefix Modifier \"Stallion's\" (Tier: 4) — Speed }\n20% increased Movement Speed\n{ Prefix Modifier \"Aqua\" (Tier: 7) — Mana }\n+40(40-44) to maximum Mana\n{ Prefix Modifier \"Mosquito's\" (Tier: 6) — Defences, Evasion, Energy Shield }\n7(6-13)% increased Evasion and Energy Shield\n6(6-7)% increased Stun and Block Recovery\n{ Suffix Modifier \"of the Lizard\" (Tier: 7) — Life }\nRegenerate 5.3(2.1-8) Life per second\n",
+      "itemLevel": 45,
+      "armourEV": 71,
+      "armourES": 15,
+      "sockets": {
+        "white": 2
+      },
+      "basePercentile": 48
+    }
+  },
+  "presets": {
+    "active": "filters.preset_pseudo",
+    "presets": [
+      {
+        "id": "filters.preset_pseudo",
+        "filters": {
+          "searchExact": {
+            "baseType": "Shackled Boots",
+            "baseTypeTrade": "Shackled Boots"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": null,
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": false
+          },
+          "searchRelaxed": {
+            "category": "Boots",
+            "disabled": false
+          },
+          "corrupted": {
+            "value": false,
+            "twice": false,
+            "exact": false
+          },
+          "rarity": {
+            "value": "nonunique",
+            "disabled": false
+          },
+          "mirrored": {
+            "disabled": true,
+            "hidden": true
+          },
+          "fractured": {
+            "value": false
+          },
+          "itemLevel": {
+            "value": 45,
+            "disabled": true
+          }
+        },
+        "stats": [
+          {
+            "tradeId": [
+              "item.evasion_rating"
+            ],
+            "statRef": "Evasion Rating: #",
+            "text": "Evasion Rating: #",
+            "tag": "property",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "prefix",
+                    "name": "Mosquito's",
+                    "tier": 6,
+                    "tags": [
+                      "Defences",
+                      "Evasion",
+                      "Energy Shield"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% increased Evasion and Energy Shield",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Evasion and Energy Shield"
+                          },
+                          {
+                            "string": "#% reduced Evasion and Energy Shield",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_1999113824"
+                            ],
+                            "fractured": [
+                              "fractured.stat_1999113824"
+                            ],
+                            "crafted": [
+                              "crafted.stat_1999113824"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Evasion and Energy Shield"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 7,
+                        "min": 6,
+                        "max": 13
+                      }
+                    },
+                    {
+                      "stat": {
+                        "ref": "#% increased Stun and Block Recovery",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Stun and Block Recovery"
+                          },
+                          {
+                            "string": "#% reduced Stun and Block Recovery",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_2511217560"
+                            ],
+                            "implicit": [
+                              "implicit.stat_2511217560"
+                            ],
+                            "fractured": [
+                              "fractured.stat_2511217560"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Stun and Block Recovery"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 6,
+                        "min": 6,
+                        "max": 7
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% increased Evasion and Energy Shield",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% increased Evasion and Energy Shield"
+                      },
+                      {
+                        "string": "#% reduced Evasion and Energy Shield",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_1999113824"
+                        ],
+                        "fractured": [
+                          "fractured.stat_1999113824"
+                        ],
+                        "crafted": [
+                          "crafted.stat_1999113824"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% increased Evasion and Energy Shield"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 7,
+                    "min": 6,
+                    "max": 13
+                  }
+                }
+              }
+            ],
+            "roll": {
+              "value": 85,
+              "min": 78,
+              "default": {
+                "min": 78,
+                "max": 94
+              },
+              "bounds": {
+                "min": 78,
+                "max": 97
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.3638869745003455
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "item.energy_shield"
+            ],
+            "statRef": "Energy Shield: #",
+            "text": "Energy Shield: #",
+            "tag": "property",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "prefix",
+                    "name": "Mosquito's",
+                    "tier": 6,
+                    "tags": [
+                      "Defences",
+                      "Evasion",
+                      "Energy Shield"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% increased Evasion and Energy Shield",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Evasion and Energy Shield"
+                          },
+                          {
+                            "string": "#% reduced Evasion and Energy Shield",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_1999113824"
+                            ],
+                            "fractured": [
+                              "fractured.stat_1999113824"
+                            ],
+                            "crafted": [
+                              "crafted.stat_1999113824"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Evasion and Energy Shield"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 7,
+                        "min": 6,
+                        "max": 13
+                      }
+                    },
+                    {
+                      "stat": {
+                        "ref": "#% increased Stun and Block Recovery",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Stun and Block Recovery"
+                          },
+                          {
+                            "string": "#% reduced Stun and Block Recovery",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_2511217560"
+                            ],
+                            "implicit": [
+                              "implicit.stat_2511217560"
+                            ],
+                            "fractured": [
+                              "fractured.stat_2511217560"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Stun and Block Recovery"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 6,
+                        "min": 6,
+                        "max": 7
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% increased Evasion and Energy Shield",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% increased Evasion and Energy Shield"
+                      },
+                      {
+                        "string": "#% reduced Evasion and Energy Shield",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_1999113824"
+                        ],
+                        "fractured": [
+                          "fractured.stat_1999113824"
+                        ],
+                        "crafted": [
+                          "crafted.stat_1999113824"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% increased Evasion and Energy Shield"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 7,
+                    "min": 6,
+                    "max": 13
+                  }
+                }
+              }
+            ],
+            "roll": {
+              "value": 18,
+              "min": 16,
+              "default": {
+                "min": 16,
+                "max": 20
+              },
+              "bounds": {
+                "min": 16,
+                "max": 21
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.3848580441640376
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "pseudo.pseudo_total_mana"
+            ],
+            "statRef": "+# total maximum Mana",
+            "text": "+# total maximum Mana ",
+            "tag": "pseudo",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "prefix",
+                    "name": "Aqua",
+                    "tier": 7,
+                    "tags": [
+                      "Mana"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "+# to maximum Mana",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "# to maximum Mana"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_1050105434"
+                            ],
+                            "implicit": [
+                              "implicit.stat_1050105434"
+                            ],
+                            "fractured": [
+                              "fractured.stat_1050105434"
+                            ],
+                            "crafted": [
+                              "crafted.stat_1050105434"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "# to maximum Mana"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 40,
+                        "min": 40,
+                        "max": 44
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "+# to maximum Mana",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "# to maximum Mana"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_1050105434"
+                        ],
+                        "implicit": [
+                          "implicit.stat_1050105434"
+                        ],
+                        "fractured": [
+                          "fractured.stat_1050105434"
+                        ],
+                        "crafted": [
+                          "crafted.stat_1050105434"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "# to maximum Mana"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 40,
+                    "min": 40,
+                    "max": 44
+                  }
+                },
+                "contributes": {
+                  "value": 40,
+                  "min": 40,
+                  "max": 44
+                }
+              }
+            ],
+            "roll": {
+              "value": 40,
+              "min": 40,
+              "default": {
+                "min": 40,
+                "max": 44
+              },
+              "bounds": {
+                "min": 40,
+                "max": 44
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "pseudo.pseudo_increased_movement_speed"
+            ],
+            "statRef": "#% increased Movement Speed",
+            "text": "#% increased Movement Speed",
+            "tag": "pseudo",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "prefix",
+                    "name": "Stallion's",
+                    "tier": 4,
+                    "tags": [
+                      "Speed"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% increased Movement Speed",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Movement Speed"
+                          },
+                          {
+                            "string": "#% reduced Movement Speed",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "pseudo": [
+                              "pseudo.pseudo_increased_movement_speed"
+                            ],
+                            "explicit": [
+                              "explicit.stat_2250533757"
+                            ],
+                            "implicit": [
+                              "implicit.stat_2250533757"
+                            ],
+                            "fractured": [
+                              "fractured.stat_2250533757"
+                            ],
+                            "enchant": [
+                              "enchant.stat_2250533757"
+                            ],
+                            "crafted": [
+                              "crafted.stat_2250533757"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Movement Speed"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 20,
+                        "min": 20,
+                        "max": 20
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% increased Movement Speed",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% increased Movement Speed"
+                      },
+                      {
+                        "string": "#% reduced Movement Speed",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "pseudo": [
+                          "pseudo.pseudo_increased_movement_speed"
+                        ],
+                        "explicit": [
+                          "explicit.stat_2250533757"
+                        ],
+                        "implicit": [
+                          "implicit.stat_2250533757"
+                        ],
+                        "fractured": [
+                          "fractured.stat_2250533757"
+                        ],
+                        "enchant": [
+                          "enchant.stat_2250533757"
+                        ],
+                        "crafted": [
+                          "crafted.stat_2250533757"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% increased Movement Speed"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 20,
+                    "min": 20,
+                    "max": 20
+                  }
+                },
+                "contributes": {
+                  "value": 20,
+                  "min": 20,
+                  "max": 20
+                }
+              }
+            ],
+            "roll": {
+              "value": 20,
+              "min": 20,
+              "default": {
+                "min": 20,
+                "max": 20
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "pseudo.pseudo_total_life_regen"
+            ],
+            "statRef": "# Life Regenerated per Second",
+            "text": "# Life Regenerated per Second ",
+            "tag": "pseudo",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "suffix",
+                    "name": "of the Lizard",
+                    "tier": 7,
+                    "tags": [
+                      "Life"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Regenerate # Life per second",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "Regenerate # Life per second"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_3325883026"
+                            ],
+                            "implicit": [
+                              "implicit.stat_3325883026"
+                            ],
+                            "fractured": [
+                              "fractured.stat_3325883026"
+                            ],
+                            "crafted": [
+                              "crafted.stat_3325883026"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Regenerate # Life per second"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": true,
+                        "value": 5.3,
+                        "min": 2.1,
+                        "max": 8
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Regenerate # Life per second",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "Regenerate # Life per second"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_3325883026"
+                        ],
+                        "implicit": [
+                          "implicit.stat_3325883026"
+                        ],
+                        "fractured": [
+                          "fractured.stat_3325883026"
+                        ],
+                        "crafted": [
+                          "crafted.stat_3325883026"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Regenerate # Life per second"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": true,
+                    "value": 5.3,
+                    "min": 2.1,
+                    "max": 8
+                  }
+                },
+                "contributes": {
+                  "value": 5.3,
+                  "min": 2.1,
+                  "max": 8
+                }
+              }
+            ],
+            "roll": {
+              "value": 5,
+              "min": 4,
+              "default": {
+                "min": 4,
+                "max": 6
+              },
+              "bounds": {
+                "min": 2,
+                "max": 8
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.5423728813559321
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "explicit.stat_2511217560"
+            ],
+            "statRef": "#% increased Stun and Block Recovery",
+            "text": "#% increased Stun and Block Recovery",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "prefix",
+                    "name": "Mosquito's",
+                    "tier": 6,
+                    "tags": [
+                      "Defences",
+                      "Evasion",
+                      "Energy Shield"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% increased Evasion and Energy Shield",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Evasion and Energy Shield"
+                          },
+                          {
+                            "string": "#% reduced Evasion and Energy Shield",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_1999113824"
+                            ],
+                            "fractured": [
+                              "fractured.stat_1999113824"
+                            ],
+                            "crafted": [
+                              "crafted.stat_1999113824"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Evasion and Energy Shield"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 7,
+                        "min": 6,
+                        "max": 13
+                      }
+                    },
+                    {
+                      "stat": {
+                        "ref": "#% increased Stun and Block Recovery",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Stun and Block Recovery"
+                          },
+                          {
+                            "string": "#% reduced Stun and Block Recovery",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_2511217560"
+                            ],
+                            "implicit": [
+                              "implicit.stat_2511217560"
+                            ],
+                            "fractured": [
+                              "fractured.stat_2511217560"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Stun and Block Recovery"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 6,
+                        "min": 6,
+                        "max": 7
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% increased Stun and Block Recovery",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% increased Stun and Block Recovery"
+                      },
+                      {
+                        "string": "#% reduced Stun and Block Recovery",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_2511217560"
+                        ],
+                        "implicit": [
+                          "implicit.stat_2511217560"
+                        ],
+                        "fractured": [
+                          "fractured.stat_2511217560"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% increased Stun and Block Recovery"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 6,
+                    "min": 6,
+                    "max": 7
+                  }
+                },
+                "contributes": {
+                  "value": 6,
+                  "min": 6,
+                  "max": 7
+                }
+              }
+            ],
+            "roll": {
+              "value": 6,
+              "min": 6,
+              "default": {
+                "min": 6,
+                "max": 7
+              },
+              "bounds": {
+                "min": 6,
+                "max": 7
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0
+            },
+            "disabled": true
+          }
+        ]
+      }
+    ]
+  },
+  "tradeMode": "trade",
+  "tradeQuery": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "and",
+          "filters": [
+            {
+              "id": "pseudo.pseudo_total_mana",
+              "value": {
+                "min": 40
+              },
+              "disabled": true
+            },
+            {
+              "id": "pseudo.pseudo_increased_movement_speed",
+              "value": {
+                "min": 20
+              },
+              "disabled": true
+            },
+            {
+              "id": "pseudo.pseudo_total_life_regen",
+              "value": {
+                "min": 4
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2511217560",
+              "value": {
+                "min": 6
+              },
+              "disabled": true
+            }
+          ]
+        }
+      ],
+      "filters": {
+        "type_filters": {
+          "filters": {
+            "rarity": {
+              "option": "nonunique"
+            },
+            "category": {
+              "option": "armour.boots"
+            }
+          }
+        },
+        "misc_filters": {
+          "filters": {
+            "corrupted": {
+              "option": "false"
+            },
+            "fractured_item": {
+              "option": "false"
+            },
+            "mirrored": {
+              "option": "false"
+            }
+          }
+        }
+      }
+    },
+    "sort": {
+      "price": "asc"
+    }
+  }
+}

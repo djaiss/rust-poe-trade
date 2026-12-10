@@ -1,0 +1,25 @@
+Item Class: Boots
+Rarity: Rare
+Spirit Urge
+Wool Shoes
+--------
+Energy Shield: 5 (augmented)
+--------
+Requirements:
+Level: 5
+--------
+Sockets: W 
+--------
+Item Level: 11
+--------
+{ Prefix Modifier "Runner's" (Tier: 6) — Speed }
+10% increased Movement Speed
+{ Prefix Modifier "Hale" (Tier: 9) — Life }
++6(3-9) to maximum Life
+{ Prefix Modifier "Pixie's" (Tier: 6) — Defences, Energy Shield }
+6(6-13)% increased Energy Shield
+6(6-7)% increased Stun and Block Recovery
+{ Suffix Modifier "of the Whelpling" (Tier: 8) — Elemental, Fire, Resistance }
++6(6-11)% to Fire Resistance
+{ Suffix Modifier "of the Lizard" (Tier: 7) — Life }
+Regenerate 6.8(2.1-8) Life per second

@@ -1,0 +1,1482 @@
+{
+  "parsed": {
+    "ok": {
+      "rarity": "Rare",
+      "category": "Body Armour",
+      "name": "Dusk Keep",
+      "baseType": "Cabalist Regalia",
+      "isUnidentified": false,
+      "newMods": [
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "prefix",
+            "name": "Glimmering",
+            "tier": 10,
+            "tags": [
+              "Defences",
+              "Energy Shield"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "+# to maximum Energy Shield",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "# to maximum Energy Shield"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_4052037485"
+                    ],
+                    "implicit": [
+                      "implicit.stat_4052037485"
+                    ],
+                    "fractured": [
+                      "fractured.stat_4052037485"
+                    ],
+                    "crafted": [
+                      "crafted.stat_4052037485"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "# to maximum Energy Shield"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 11,
+                "min": 6,
+                "max": 11
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "suffix",
+            "name": "of the Inuit",
+            "tier": 8,
+            "tags": [
+              "Elemental",
+              "Cold",
+              "Resistance"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "+#% to Cold Resistance",
+                "better": 1,
+                "fromAreaMods": "yes",
+                "matchers": [
+                  {
+                    "string": "#% to Cold Resistance"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_4220027924"
+                    ],
+                    "implicit": [
+                      "implicit.stat_4220027924"
+                    ],
+                    "fractured": [
+                      "fractured.stat_4220027924"
+                    ],
+                    "crafted": [
+                      "crafted.stat_4220027924"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% to Cold Resistance"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 6,
+                "min": 6,
+                "max": 11
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "suffix",
+            "name": "of the Whelpling",
+            "tier": 8,
+            "tags": [
+              "Elemental",
+              "Fire",
+              "Resistance"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "+#% to Fire Resistance",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% to Fire Resistance"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_3372524247"
+                    ],
+                    "implicit": [
+                      "implicit.stat_3372524247"
+                    ],
+                    "fractured": [
+                      "fractured.stat_3372524247"
+                    ],
+                    "crafted": [
+                      "crafted.stat_3372524247"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% to Fire Resistance"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 7,
+                "min": 6,
+                "max": 11
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "suffix",
+            "name": "of the Hydra",
+            "tier": 7,
+            "tags": [
+              "Life"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Regenerate # Life per second",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "Regenerate # Life per second"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_3325883026"
+                    ],
+                    "implicit": [
+                      "implicit.stat_3325883026"
+                    ],
+                    "fractured": [
+                      "fractured.stat_3325883026"
+                    ],
+                    "crafted": [
+                      "crafted.stat_3325883026"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Regenerate # Life per second"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": true,
+                "value": 25.5,
+                "min": 24.1,
+                "max": 32
+              }
+            }
+          ]
+        }
+      ],
+      "statsByType": [
+        {
+          "stat": {
+            "ref": "+# to maximum Energy Shield",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "# to maximum Energy Shield"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_4052037485"
+                ],
+                "implicit": [
+                  "implicit.stat_4052037485"
+                ],
+                "fractured": [
+                  "fractured.stat_4052037485"
+                ],
+                "crafted": [
+                  "crafted.stat_4052037485"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "prefix",
+                  "name": "Glimmering",
+                  "tier": 10,
+                  "tags": [
+                    "Defences",
+                    "Energy Shield"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "+# to maximum Energy Shield",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "# to maximum Energy Shield"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_4052037485"
+                          ],
+                          "implicit": [
+                            "implicit.stat_4052037485"
+                          ],
+                          "fractured": [
+                            "fractured.stat_4052037485"
+                          ],
+                          "crafted": [
+                            "crafted.stat_4052037485"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "# to maximum Energy Shield"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 11,
+                      "min": 6,
+                      "max": 11
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "+# to maximum Energy Shield",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "# to maximum Energy Shield"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_4052037485"
+                      ],
+                      "implicit": [
+                        "implicit.stat_4052037485"
+                      ],
+                      "fractured": [
+                        "fractured.stat_4052037485"
+                      ],
+                      "crafted": [
+                        "crafted.stat_4052037485"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "# to maximum Energy Shield"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 11,
+                  "min": 6,
+                  "max": 11
+                }
+              },
+              "contributes": {
+                "value": 11,
+                "min": 6,
+                "max": 11
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "+#% to Cold Resistance",
+            "better": 1,
+            "fromAreaMods": "yes",
+            "matchers": [
+              {
+                "string": "#% to Cold Resistance"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_4220027924"
+                ],
+                "implicit": [
+                  "implicit.stat_4220027924"
+                ],
+                "fractured": [
+                  "fractured.stat_4220027924"
+                ],
+                "crafted": [
+                  "crafted.stat_4220027924"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "suffix",
+                  "name": "of the Inuit",
+                  "tier": 8,
+                  "tags": [
+                    "Elemental",
+                    "Cold",
+                    "Resistance"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "+#% to Cold Resistance",
+                      "better": 1,
+                      "fromAreaMods": "yes",
+                      "matchers": [
+                        {
+                          "string": "#% to Cold Resistance"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_4220027924"
+                          ],
+                          "implicit": [
+                            "implicit.stat_4220027924"
+                          ],
+                          "fractured": [
+                            "fractured.stat_4220027924"
+                          ],
+                          "crafted": [
+                            "crafted.stat_4220027924"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% to Cold Resistance"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 6,
+                      "min": 6,
+                      "max": 11
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "+#% to Cold Resistance",
+                  "better": 1,
+                  "fromAreaMods": "yes",
+                  "matchers": [
+                    {
+                      "string": "#% to Cold Resistance"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_4220027924"
+                      ],
+                      "implicit": [
+                        "implicit.stat_4220027924"
+                      ],
+                      "fractured": [
+                        "fractured.stat_4220027924"
+                      ],
+                      "crafted": [
+                        "crafted.stat_4220027924"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% to Cold Resistance"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 6,
+                  "min": 6,
+                  "max": 11
+                }
+              },
+              "contributes": {
+                "value": 6,
+                "min": 6,
+                "max": 11
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "+#% to Fire Resistance",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% to Fire Resistance"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_3372524247"
+                ],
+                "implicit": [
+                  "implicit.stat_3372524247"
+                ],
+                "fractured": [
+                  "fractured.stat_3372524247"
+                ],
+                "crafted": [
+                  "crafted.stat_3372524247"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "suffix",
+                  "name": "of the Whelpling",
+                  "tier": 8,
+                  "tags": [
+                    "Elemental",
+                    "Fire",
+                    "Resistance"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "+#% to Fire Resistance",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% to Fire Resistance"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_3372524247"
+                          ],
+                          "implicit": [
+                            "implicit.stat_3372524247"
+                          ],
+                          "fractured": [
+                            "fractured.stat_3372524247"
+                          ],
+                          "crafted": [
+                            "crafted.stat_3372524247"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% to Fire Resistance"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 7,
+                      "min": 6,
+                      "max": 11
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "+#% to Fire Resistance",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% to Fire Resistance"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_3372524247"
+                      ],
+                      "implicit": [
+                        "implicit.stat_3372524247"
+                      ],
+                      "fractured": [
+                        "fractured.stat_3372524247"
+                      ],
+                      "crafted": [
+                        "crafted.stat_3372524247"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% to Fire Resistance"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 7,
+                  "min": 6,
+                  "max": 11
+                }
+              },
+              "contributes": {
+                "value": 7,
+                "min": 6,
+                "max": 11
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Regenerate # Life per second",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "Regenerate # Life per second"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_3325883026"
+                ],
+                "implicit": [
+                  "implicit.stat_3325883026"
+                ],
+                "fractured": [
+                  "fractured.stat_3325883026"
+                ],
+                "crafted": [
+                  "crafted.stat_3325883026"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "suffix",
+                  "name": "of the Hydra",
+                  "tier": 7,
+                  "tags": [
+                    "Life"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Regenerate # Life per second",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "Regenerate # Life per second"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_3325883026"
+                          ],
+                          "implicit": [
+                            "implicit.stat_3325883026"
+                          ],
+                          "fractured": [
+                            "fractured.stat_3325883026"
+                          ],
+                          "crafted": [
+                            "crafted.stat_3325883026"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Regenerate # Life per second"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": true,
+                      "value": 25.5,
+                      "min": 24.1,
+                      "max": 32
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Regenerate # Life per second",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "Regenerate # Life per second"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_3325883026"
+                      ],
+                      "implicit": [
+                        "implicit.stat_3325883026"
+                      ],
+                      "fractured": [
+                        "fractured.stat_3325883026"
+                      ],
+                      "crafted": [
+                        "crafted.stat_3325883026"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Regenerate # Life per second"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": true,
+                  "value": 25.5,
+                  "min": 24.1,
+                  "max": 32
+                }
+              },
+              "contributes": {
+                "value": 25.5,
+                "min": 24.1,
+                "max": 32
+              }
+            }
+          ]
+        }
+      ],
+      "unknownModifiers": [],
+      "influences": [],
+      "info": {
+        "name": "Cabalist Regalia",
+        "refName": "Cabalist Regalia",
+        "namespace": "ITEM",
+        "craftable": {
+          "category": "Body Armour"
+        },
+        "armour": {
+          "es": [
+            75,
+            88
+          ]
+        },
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9Cb2R5U3RyRGV4SW50MUMiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MX1d/e6eb42b23a/BodyStrDexInt1C.png",
+        "w": 2,
+        "h": 3
+      },
+      "infoVariants": [
+        {
+          "name": "Cabalist Regalia",
+          "refName": "Cabalist Regalia",
+          "namespace": "ITEM",
+          "craftable": {
+            "category": "Body Armour"
+          },
+          "armour": {
+            "es": [
+              75,
+              88
+            ]
+          },
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9Cb2R5U3RyRGV4SW50MUMiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MX1d/e6eb42b23a/BodyStrDexInt1C.png",
+          "w": 2,
+          "h": 3
+        }
+      ],
+      "rawText": "Item Class: Body Armours\nRarity: Rare\nDusk Keep\nCabalist Regalia\n--------\nEnergy Shield: 96 (augmented)\n--------\nRequirements:\nLevel: 35\nInt: 99\n--------\nSockets: W-W-W-W-W W \n--------\nItem Level: 53\n--------\n{ Prefix Modifier \"Glimmering\" (Tier: 10) — Defences, Energy Shield }\n+11(6-11) to maximum Energy Shield\n{ Suffix Modifier \"of the Inuit\" (Tier: 8) — Elemental, Cold, Resistance }\n+6(6-11)% to Cold Resistance\n{ Suffix Modifier \"of the Whelpling\" (Tier: 8) — Elemental, Fire, Resistance }\n+7(6-11)% to Fire Resistance\n{ Suffix Modifier \"of the Hydra\" (Tier: 7) — Life }\nRegenerate 25.5(24.1-32) Life per second\n",
+      "itemLevel": 53,
+      "armourES": 96,
+      "sockets": {
+        "white": 6,
+        "linked": 5
+      },
+      "basePercentile": 77
+    }
+  },
+  "presets": {
+    "active": "filters.preset_pseudo",
+    "presets": [
+      {
+        "id": "filters.preset_pseudo",
+        "filters": {
+          "searchExact": {
+            "baseType": "Cabalist Regalia",
+            "baseTypeTrade": "Cabalist Regalia"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": null,
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": false
+          },
+          "searchRelaxed": {
+            "category": "Body Armour",
+            "disabled": false
+          },
+          "linkedSockets": {
+            "value": 5,
+            "disabled": false
+          },
+          "corrupted": {
+            "value": false,
+            "twice": false,
+            "exact": false
+          },
+          "rarity": {
+            "value": "nonunique",
+            "disabled": false
+          },
+          "mirrored": {
+            "disabled": true,
+            "hidden": true
+          },
+          "fractured": {
+            "value": false
+          },
+          "itemLevel": {
+            "value": 53,
+            "disabled": true
+          }
+        },
+        "stats": [
+          {
+            "tradeId": [
+              "item.energy_shield"
+            ],
+            "statRef": "Energy Shield: #",
+            "text": "Energy Shield: #",
+            "tag": "property",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "prefix",
+                    "name": "Glimmering",
+                    "tier": 10,
+                    "tags": [
+                      "Defences",
+                      "Energy Shield"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "+# to maximum Energy Shield",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "# to maximum Energy Shield"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_4052037485"
+                            ],
+                            "implicit": [
+                              "implicit.stat_4052037485"
+                            ],
+                            "fractured": [
+                              "fractured.stat_4052037485"
+                            ],
+                            "crafted": [
+                              "crafted.stat_4052037485"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "# to maximum Energy Shield"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 11,
+                        "min": 6,
+                        "max": 11
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "+# to maximum Energy Shield",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "# to maximum Energy Shield"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_4052037485"
+                        ],
+                        "implicit": [
+                          "implicit.stat_4052037485"
+                        ],
+                        "fractured": [
+                          "fractured.stat_4052037485"
+                        ],
+                        "crafted": [
+                          "crafted.stat_4052037485"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "# to maximum Energy Shield"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 11,
+                    "min": 6,
+                    "max": 11
+                  }
+                }
+              }
+            ],
+            "roll": {
+              "value": 115,
+              "min": 103,
+              "default": {
+                "min": 103,
+                "max": 119
+              },
+              "bounds": {
+                "min": 97,
+                "max": 119
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.8333333333333329
+            },
+            "disabled": false
+          },
+          {
+            "tradeId": [
+              "pseudo.pseudo_total_elemental_resistance"
+            ],
+            "statRef": "+#% total Elemental Resistance",
+            "text": "+#% total Elemental Resistance ",
+            "tag": "pseudo",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "suffix",
+                    "name": "of the Inuit",
+                    "tier": 8,
+                    "tags": [
+                      "Elemental",
+                      "Cold",
+                      "Resistance"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "+#% to Cold Resistance",
+                        "better": 1,
+                        "fromAreaMods": "yes",
+                        "matchers": [
+                          {
+                            "string": "#% to Cold Resistance"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_4220027924"
+                            ],
+                            "implicit": [
+                              "implicit.stat_4220027924"
+                            ],
+                            "fractured": [
+                              "fractured.stat_4220027924"
+                            ],
+                            "crafted": [
+                              "crafted.stat_4220027924"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% to Cold Resistance"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 6,
+                        "min": 6,
+                        "max": 11
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "+#% to Cold Resistance",
+                    "better": 1,
+                    "fromAreaMods": "yes",
+                    "matchers": [
+                      {
+                        "string": "#% to Cold Resistance"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_4220027924"
+                        ],
+                        "implicit": [
+                          "implicit.stat_4220027924"
+                        ],
+                        "fractured": [
+                          "fractured.stat_4220027924"
+                        ],
+                        "crafted": [
+                          "crafted.stat_4220027924"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% to Cold Resistance"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 6,
+                    "min": 6,
+                    "max": 11
+                  }
+                },
+                "contributes": {
+                  "value": 6,
+                  "min": 6,
+                  "max": 11
+                }
+              },
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "suffix",
+                    "name": "of the Whelpling",
+                    "tier": 8,
+                    "tags": [
+                      "Elemental",
+                      "Fire",
+                      "Resistance"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "+#% to Fire Resistance",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% to Fire Resistance"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_3372524247"
+                            ],
+                            "implicit": [
+                              "implicit.stat_3372524247"
+                            ],
+                            "fractured": [
+                              "fractured.stat_3372524247"
+                            ],
+                            "crafted": [
+                              "crafted.stat_3372524247"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% to Fire Resistance"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 7,
+                        "min": 6,
+                        "max": 11
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "+#% to Fire Resistance",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% to Fire Resistance"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_3372524247"
+                        ],
+                        "implicit": [
+                          "implicit.stat_3372524247"
+                        ],
+                        "fractured": [
+                          "fractured.stat_3372524247"
+                        ],
+                        "crafted": [
+                          "crafted.stat_3372524247"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% to Fire Resistance"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 7,
+                    "min": 6,
+                    "max": 11
+                  }
+                },
+                "contributes": {
+                  "value": 7,
+                  "min": 6,
+                  "max": 11
+                }
+              }
+            ],
+            "roll": {
+              "value": 13,
+              "min": 12,
+              "default": {
+                "min": 12,
+                "max": 15
+              },
+              "bounds": {
+                "min": 12,
+                "max": 22
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.1
+            },
+            "disabled": false
+          },
+          {
+            "tradeId": [
+              "pseudo.pseudo_total_fire_resistance"
+            ],
+            "statRef": "+#% total to Fire Resistance",
+            "text": "+#% total to Fire Resistance ",
+            "tag": "pseudo",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "suffix",
+                    "name": "of the Whelpling",
+                    "tier": 8,
+                    "tags": [
+                      "Elemental",
+                      "Fire",
+                      "Resistance"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "+#% to Fire Resistance",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% to Fire Resistance"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_3372524247"
+                            ],
+                            "implicit": [
+                              "implicit.stat_3372524247"
+                            ],
+                            "fractured": [
+                              "fractured.stat_3372524247"
+                            ],
+                            "crafted": [
+                              "crafted.stat_3372524247"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% to Fire Resistance"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 7,
+                        "min": 6,
+                        "max": 11
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "+#% to Fire Resistance",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% to Fire Resistance"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_3372524247"
+                        ],
+                        "implicit": [
+                          "implicit.stat_3372524247"
+                        ],
+                        "fractured": [
+                          "fractured.stat_3372524247"
+                        ],
+                        "crafted": [
+                          "crafted.stat_3372524247"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% to Fire Resistance"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 7,
+                    "min": 6,
+                    "max": 11
+                  }
+                },
+                "contributes": {
+                  "value": 7,
+                  "min": 6,
+                  "max": 11
+                }
+              }
+            ],
+            "roll": {
+              "value": 7,
+              "min": 6,
+              "default": {
+                "min": 6,
+                "max": 8
+              },
+              "bounds": {
+                "min": 6,
+                "max": 11
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.2
+            },
+            "disabled": true,
+            "hidden": "filters.hide_ele_res"
+          },
+          {
+            "tradeId": [
+              "pseudo.pseudo_total_life_regen"
+            ],
+            "statRef": "# Life Regenerated per Second",
+            "text": "# Life Regenerated per Second ",
+            "tag": "pseudo",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "suffix",
+                    "name": "of the Hydra",
+                    "tier": 7,
+                    "tags": [
+                      "Life"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Regenerate # Life per second",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "Regenerate # Life per second"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_3325883026"
+                            ],
+                            "implicit": [
+                              "implicit.stat_3325883026"
+                            ],
+                            "fractured": [
+                              "fractured.stat_3325883026"
+                            ],
+                            "crafted": [
+                              "crafted.stat_3325883026"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Regenerate # Life per second"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": true,
+                        "value": 25.5,
+                        "min": 24.1,
+                        "max": 32
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Regenerate # Life per second",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "Regenerate # Life per second"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_3325883026"
+                        ],
+                        "implicit": [
+                          "implicit.stat_3325883026"
+                        ],
+                        "fractured": [
+                          "fractured.stat_3325883026"
+                        ],
+                        "crafted": [
+                          "crafted.stat_3325883026"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Regenerate # Life per second"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": true,
+                    "value": 25.5,
+                    "min": 24.1,
+                    "max": 32
+                  }
+                },
+                "contributes": {
+                  "value": 25.5,
+                  "min": 24.1,
+                  "max": 32
+                }
+              }
+            ],
+            "roll": {
+              "value": 25,
+              "min": 24,
+              "default": {
+                "min": 24,
+                "max": 29
+              },
+              "bounds": {
+                "min": 24,
+                "max": 32
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.17721518987341758
+            },
+            "disabled": true
+          }
+        ]
+      }
+    ]
+  },
+  "tradeMode": "trade",
+  "tradeQuery": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "and",
+          "filters": [
+            {
+              "id": "pseudo.pseudo_total_elemental_resistance",
+              "value": {
+                "min": 12
+              },
+              "disabled": false
+            },
+            {
+              "id": "pseudo.pseudo_total_fire_resistance",
+              "value": {
+                "min": 6
+              },
+              "disabled": true
+            },
+            {
+              "id": "pseudo.pseudo_total_life_regen",
+              "value": {
+                "min": 24
+              },
+              "disabled": true
+            }
+          ]
+        }
+      ],
+      "filters": {
+        "type_filters": {
+          "filters": {
+            "rarity": {
+              "option": "nonunique"
+            },
+            "category": {
+              "option": "armour.chest"
+            }
+          }
+        },
+        "misc_filters": {
+          "filters": {
+            "corrupted": {
+              "option": "false"
+            },
+            "fractured_item": {
+              "option": "false"
+            },
+            "mirrored": {
+              "option": "false"
+            }
+          }
+        },
+        "socket_filters": {
+          "filters": {
+            "links": {
+              "min": 5
+            }
+          }
+        },
+        "armour_filters": {
+          "filters": {
+            "es": {
+              "min": 103
+            }
+          }
+        }
+      }
+    },
+    "sort": {
+      "price": "asc"
+    }
+  }
+}

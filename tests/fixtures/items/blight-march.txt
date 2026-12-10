@@ -1,0 +1,23 @@
+Item Class: Boots
+Rarity: Rare
+Blight March
+Velvet Slippers
+--------
+Energy Shield: 8
+--------
+Requirements:
+Level: 9
+Int: 21
+--------
+Sockets: W-W 
+--------
+Item Level: 14
+--------
+{ Prefix Modifier "Hale" (Tier: 9) — Life }
++3(3-9) to maximum Life
+{ Prefix Modifier "Runner's" (Tier: 6) — Speed }
+10% increased Movement Speed
+{ Suffix Modifier "of the Whelpling" (Tier: 8) — Elemental, Fire, Resistance }
++11(6-11)% to Fire Resistance
+{ Suffix Modifier "of the Inuit" (Tier: 8) — Elemental, Cold, Resistance }
++10(6-11)% to Cold Resistance

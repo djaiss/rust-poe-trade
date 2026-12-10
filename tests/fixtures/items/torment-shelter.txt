@@ -1,0 +1,23 @@
+Item Class: Helmets
+Rarity: Rare
+Torment Shelter
+Torture Cage
+--------
+Energy Shield: 22
+--------
+Requirements:
+Level: 17
+Int: 40
+--------
+Sockets: W 
+--------
+Item Level: 19
+--------
+{ Prefix Modifier "Stalwart" (Tier: 7) — Life }
++47(40-54) to maximum Life
+{ Suffix Modifier "of the Seal" (Tier: 7) — Elemental, Cold, Resistance }
++14(12-17)% to Cold Resistance
+{ Suffix Modifier "of the Pupil" (Tier: 10) — Attribute }
++8(8-12) to Intelligence
+{ Suffix Modifier "of the Squall" (Tier: 7) — Elemental, Lightning, Resistance }
++12(12-17)% to Lightning Resistance

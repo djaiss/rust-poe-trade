@@ -1,0 +1,34 @@
+Item Class: Two Hand Axes
+Rarity: Rare
+Dusk Splitter
+Fleshripper
+--------
+Two Handed Axe
+Physical Damage: 226-354 (augmented)
+Elemental Damage: 24-45 (augmented)
+Critical Strike Chance: 7.50% (augmented)
+Attacks per Second: 1.44 (augmented)
+Weapon Range: 1.3 metres
+--------
+Requirements:
+Level: 70
+Str: 156 (unmet)
+Dex: 84 (unmet)
+--------
+Sockets: W-W W R 
+--------
+Item Level: 83
+--------
+{ Implicit Modifier — Attack, Critical }
+50% increased Critical Strike Chance
+--------
+{ Prefix Modifier "Chosen" (Tier: 1) — Damage, Physical, Attack }
+133(120-139)% increased Physical Damage
+23(21-25)% chance to Blind Enemies on Hit
+{ Prefix Modifier "Icy" (Tier: 8) — Damage, Elemental, Cold, Attack }
+Adds 24(21-28) to 45(42-48) Cold Damage
+{ Suffix Modifier "of the Order" (Tier: 1) — Attack, Speed }
+15% chance to Trigger Level 1 ​Blood Rage when you Kill an Enemy — Unscalable Value
+20(18-22)% increased Attack Speed
+{ Suffix Modifier "of Impact" (Tier: 5) }
+13(11-15)% increased Stun Duration on Enemies

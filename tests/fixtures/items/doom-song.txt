@@ -1,0 +1,35 @@
+Item Class: Two Hand Axes
+Rarity: Rare
+Doom Song
+Talon Axe
+--------
+Two Handed Axe
+Physical Damage: 287-488 (augmented)
+Critical Strike Chance: 7.50% (augmented)
+Attacks per Second: 1.20
+Weapon Range: 1.3 metres
+--------
+Requirements:
+Level: 65
+Str: 140 (unmet)
+Dex: 67 (unmet)
+--------
+Sockets: R W W-W-R-W 
+--------
+Item Level: 86
+--------
+{ Implicit Modifier — Attack, Critical }
+50% increased Critical Strike Chance
+--------
+{ Prefix Modifier "Bloodthirsty" (Tier: 4) — Damage, Physical, Attack }
+111(110-134)% increased Physical Damage
+{ Prefix Modifier "Razor-sharp" (Tier: 3) — Damage, Physical, Attack }
+Adds 29(25-33) to 61(52-61) Physical Damage
+{ Prefix Modifier "Reaver's" (Tier: 6) — Damage, Physical, Attack }
+34(25-34)% increased Physical Damage
++64(47-72) to Accuracy Rating
+{ Suffix Modifier "of the Gladiator" (Tier: 1) }
+15(14-15)% reduced Enemy Stun Threshold
+(The Stun Threshold determines how much Damage can Stun something)
+{ Suffix Modifier "of the Wind" (Tier: 1) — Attribute }
++53(51-55) to Dexterity

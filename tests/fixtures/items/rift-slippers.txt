@@ -1,0 +1,25 @@
+Item Class: Boots
+Rarity: Rare
+Rift Slippers
+Silk Slippers
+--------
+Energy Shield: 20
+--------
+Requirements:
+Level: 22
+Int: 42
+--------
+Sockets: W W-W 
+--------
+Item Level: 22
+--------
+{ Prefix Modifier "Sprinter's" (Tier: 5) — Speed }
+15% increased Movement Speed
+{ Prefix Modifier "Beryl" (Tier: 12) — Mana }
++15(15-19) to maximum Mana
+{ Suffix Modifier "of the Student" (Tier: 8) — Attribute }
++17(13-17) to Intelligence
+{ Suffix Modifier "of the Inuit" (Tier: 8) — Elemental, Cold, Resistance }
++6(6-11)% to Cold Resistance
+{ Suffix Modifier "of Thick Skin" (Tier: 6) }
+13(11-13)% increased Stun and Block Recovery

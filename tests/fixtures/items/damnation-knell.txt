@@ -1,0 +1,35 @@
+Item Class: Two Hand Maces
+Rarity: Rare
+Damnation Knell
+Steelhead
+--------
+Two Handed Mace
+Physical Damage: 132-211 (augmented)
+Critical Strike Chance: 6.45% (augmented)
+Attacks per Second: 1.30
+Weapon Range: 1.3 metres
+--------
+Requirements:
+Level: 44
+Str: 143 (unmet)
+--------
+Sockets: W-W-W-R 
+--------
+Item Level: 44
+--------
+{ Implicit Modifier }
+45% increased Stun Duration on Enemies
+--------
+{ Prefix Modifier "Squire's" (Tier: 8) — Damage, Physical, Attack }
+16(15-19)% increased Physical Damage
++17(16-20) to Accuracy Rating
+{ Prefix Modifier "Gleaming" (Tier: 5) — Damage, Physical, Attack }
+Adds 20(16-22) to 37(35-40) Physical Damage
+{ Master Crafted Prefix Modifier "Upgraded" (Rank: 2) — Damage, Physical, Attack }
+63(60-79)% increased Physical Damage
+{ Suffix Modifier "of Ire" (Tier: 6) — Damage, Critical }
++13(10-14)% to Global Critical Strike Multiplier
+{ Suffix Modifier "of Puncturing" (Tier: 3) — Attack, Critical }
+29(25-29)% increased Critical Strike Chance
+{ Suffix Modifier "of the Brute" (Tier: 9) — Attribute }
++11(8-12) to Strength

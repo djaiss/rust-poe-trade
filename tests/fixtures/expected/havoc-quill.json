@@ -1,0 +1,2850 @@
+{
+  "parsed": {
+    "ok": {
+      "rarity": "Rare",
+      "category": "Quiver",
+      "name": "Havoc Quill",
+      "baseType": "Feathered Arrow Quiver",
+      "isUnidentified": false,
+      "newMods": [
+        {
+          "info": {
+            "type": "implicit",
+            "tags": [
+              "Speed"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% increased Projectile Speed",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% increased Projectile Speed"
+                  },
+                  {
+                    "string": "#% reduced Projectile Speed",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_3759663284"
+                    ],
+                    "implicit": [
+                      "implicit.stat_3759663284"
+                    ],
+                    "fractured": [
+                      "fractured.stat_3759663284"
+                    ],
+                    "enchant": [
+                      "enchant.stat_3759663284"
+                    ],
+                    "crafted": [
+                      "crafted.stat_3759663284"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% increased Projectile Speed"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 30,
+                "min": 20,
+                "max": 30
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "prefix",
+            "name": "Sparking",
+            "tier": 5,
+            "tags": [
+              "Damage",
+              "Elemental",
+              "Lightning",
+              "Attack"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Adds # to # Lightning Damage to Attacks",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "Adds # to # Lightning Damage to Attacks"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "pseudo": [
+                      "pseudo.pseudo_adds_lightning_damage_to_attacks"
+                    ],
+                    "explicit": [
+                      "explicit.stat_1754445556"
+                    ],
+                    "implicit": [
+                      "implicit.stat_1754445556"
+                    ],
+                    "fractured": [
+                      "fractured.stat_1754445556"
+                    ],
+                    "crafted": [
+                      "crafted.stat_1754445556"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Adds # to # Lightning Damage to Attacks"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 23,
+                "min": 23,
+                "max": 27
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "prefix",
+            "name": "Razor-sharp",
+            "tier": 3,
+            "tags": [
+              "Damage",
+              "Physical",
+              "Attack"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Adds # to # Physical Damage to Attacks",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "Adds # to # Physical Damage to Attacks"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "pseudo": [
+                      "pseudo.pseudo_adds_physical_damage_to_attacks"
+                    ],
+                    "explicit": [
+                      "explicit.stat_3032590688"
+                    ],
+                    "implicit": [
+                      "implicit.stat_3032590688"
+                    ],
+                    "fractured": [
+                      "fractured.stat_3032590688"
+                    ],
+                    "crafted": [
+                      "crafted.stat_3032590688"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Adds # to # Physical Damage to Attacks"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 18.5,
+                "min": 17,
+                "max": 21
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "prefix",
+            "name": "Acute",
+            "tier": 6,
+            "tags": [
+              "Damage"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% increased Damage with Bow Skills",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% increased Damage with Bow Skills"
+                  },
+                  {
+                    "string": "#% reduced Damage with Bow Skills",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_1241625305"
+                    ],
+                    "fractured": [
+                      "fractured.stat_1241625305"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% increased Damage with Bow Skills"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 9,
+                "min": 5,
+                "max": 10
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "fractured",
+            "generation": "suffix",
+            "mechanic": "explicit-veiled",
+            "name": "of the Order",
+            "tier": 1,
+            "tags": [
+              "Elemental",
+              "Fire",
+              "Chaos",
+              "Resistance"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "+#% to Fire and Chaos Resistances",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% to Fire and Chaos Resistances"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_378817135"
+                    ],
+                    "fractured": [
+                      "fractured.stat_378817135"
+                    ],
+                    "crafted": [
+                      "crafted.stat_378817135"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% to Fire and Chaos Resistances"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 18,
+                "min": 16,
+                "max": 20
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "suffix",
+            "name": "of Rupturing",
+            "tier": 4,
+            "tags": [
+              "Attack",
+              "Critical"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% increased Critical Strike Chance with Bows",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% increased Critical Strike Chance with Bows"
+                  },
+                  {
+                    "string": "#% reduced Critical Strike Chance with Bows",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_2091591880"
+                    ],
+                    "implicit": [
+                      "implicit.stat_2091591880"
+                    ],
+                    "fractured": [
+                      "fractured.stat_2091591880"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% increased Critical Strike Chance with Bows"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 27,
+                "min": 25,
+                "max": 29
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "suffix",
+            "name": "of the Panther",
+            "tier": 6,
+            "tags": [
+              "Attribute"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "+# to Dexterity",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "# to Dexterity"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_3261801346"
+                    ],
+                    "implicit": [
+                      "implicit.stat_3261801346"
+                    ],
+                    "fractured": [
+                      "fractured.stat_3261801346"
+                    ],
+                    "crafted": [
+                      "crafted.stat_3261801346"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "# to Dexterity"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 30,
+                "min": 28,
+                "max": 32
+              }
+            }
+          ]
+        }
+      ],
+      "statsByType": [
+        {
+          "stat": {
+            "ref": "#% increased Projectile Speed",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% increased Projectile Speed"
+              },
+              {
+                "string": "#% reduced Projectile Speed",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_3759663284"
+                ],
+                "implicit": [
+                  "implicit.stat_3759663284"
+                ],
+                "fractured": [
+                  "fractured.stat_3759663284"
+                ],
+                "enchant": [
+                  "enchant.stat_3759663284"
+                ],
+                "crafted": [
+                  "crafted.stat_3759663284"
+                ]
+              }
+            }
+          },
+          "type": "implicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "implicit",
+                  "tags": [
+                    "Speed"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% increased Projectile Speed",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Projectile Speed"
+                        },
+                        {
+                          "string": "#% reduced Projectile Speed",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_3759663284"
+                          ],
+                          "implicit": [
+                            "implicit.stat_3759663284"
+                          ],
+                          "fractured": [
+                            "fractured.stat_3759663284"
+                          ],
+                          "enchant": [
+                            "enchant.stat_3759663284"
+                          ],
+                          "crafted": [
+                            "crafted.stat_3759663284"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased Projectile Speed"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 30,
+                      "min": 20,
+                      "max": 30
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% increased Projectile Speed",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% increased Projectile Speed"
+                    },
+                    {
+                      "string": "#% reduced Projectile Speed",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_3759663284"
+                      ],
+                      "implicit": [
+                        "implicit.stat_3759663284"
+                      ],
+                      "fractured": [
+                        "fractured.stat_3759663284"
+                      ],
+                      "enchant": [
+                        "enchant.stat_3759663284"
+                      ],
+                      "crafted": [
+                        "crafted.stat_3759663284"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% increased Projectile Speed"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 30,
+                  "min": 20,
+                  "max": 30
+                }
+              },
+              "contributes": {
+                "value": 30,
+                "min": 20,
+                "max": 30
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Adds # to # Lightning Damage to Attacks",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "Adds # to # Lightning Damage to Attacks"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "pseudo": [
+                  "pseudo.pseudo_adds_lightning_damage_to_attacks"
+                ],
+                "explicit": [
+                  "explicit.stat_1754445556"
+                ],
+                "implicit": [
+                  "implicit.stat_1754445556"
+                ],
+                "fractured": [
+                  "fractured.stat_1754445556"
+                ],
+                "crafted": [
+                  "crafted.stat_1754445556"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "prefix",
+                  "name": "Sparking",
+                  "tier": 5,
+                  "tags": [
+                    "Damage",
+                    "Elemental",
+                    "Lightning",
+                    "Attack"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Adds # to # Lightning Damage to Attacks",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "Adds # to # Lightning Damage to Attacks"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "pseudo": [
+                            "pseudo.pseudo_adds_lightning_damage_to_attacks"
+                          ],
+                          "explicit": [
+                            "explicit.stat_1754445556"
+                          ],
+                          "implicit": [
+                            "implicit.stat_1754445556"
+                          ],
+                          "fractured": [
+                            "fractured.stat_1754445556"
+                          ],
+                          "crafted": [
+                            "crafted.stat_1754445556"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Adds # to # Lightning Damage to Attacks"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 23,
+                      "min": 23,
+                      "max": 27
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Adds # to # Lightning Damage to Attacks",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "Adds # to # Lightning Damage to Attacks"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "pseudo": [
+                        "pseudo.pseudo_adds_lightning_damage_to_attacks"
+                      ],
+                      "explicit": [
+                        "explicit.stat_1754445556"
+                      ],
+                      "implicit": [
+                        "implicit.stat_1754445556"
+                      ],
+                      "fractured": [
+                        "fractured.stat_1754445556"
+                      ],
+                      "crafted": [
+                        "crafted.stat_1754445556"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Adds # to # Lightning Damage to Attacks"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 23,
+                  "min": 23,
+                  "max": 27
+                }
+              },
+              "contributes": {
+                "value": 23,
+                "min": 23,
+                "max": 27
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Adds # to # Physical Damage to Attacks",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "Adds # to # Physical Damage to Attacks"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "pseudo": [
+                  "pseudo.pseudo_adds_physical_damage_to_attacks"
+                ],
+                "explicit": [
+                  "explicit.stat_3032590688"
+                ],
+                "implicit": [
+                  "implicit.stat_3032590688"
+                ],
+                "fractured": [
+                  "fractured.stat_3032590688"
+                ],
+                "crafted": [
+                  "crafted.stat_3032590688"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "prefix",
+                  "name": "Razor-sharp",
+                  "tier": 3,
+                  "tags": [
+                    "Damage",
+                    "Physical",
+                    "Attack"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Adds # to # Physical Damage to Attacks",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "Adds # to # Physical Damage to Attacks"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "pseudo": [
+                            "pseudo.pseudo_adds_physical_damage_to_attacks"
+                          ],
+                          "explicit": [
+                            "explicit.stat_3032590688"
+                          ],
+                          "implicit": [
+                            "implicit.stat_3032590688"
+                          ],
+                          "fractured": [
+                            "fractured.stat_3032590688"
+                          ],
+                          "crafted": [
+                            "crafted.stat_3032590688"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Adds # to # Physical Damage to Attacks"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 18.5,
+                      "min": 17,
+                      "max": 21
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Adds # to # Physical Damage to Attacks",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "Adds # to # Physical Damage to Attacks"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "pseudo": [
+                        "pseudo.pseudo_adds_physical_damage_to_attacks"
+                      ],
+                      "explicit": [
+                        "explicit.stat_3032590688"
+                      ],
+                      "implicit": [
+                        "implicit.stat_3032590688"
+                      ],
+                      "fractured": [
+                        "fractured.stat_3032590688"
+                      ],
+                      "crafted": [
+                        "crafted.stat_3032590688"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Adds # to # Physical Damage to Attacks"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 18.5,
+                  "min": 17,
+                  "max": 21
+                }
+              },
+              "contributes": {
+                "value": 18.5,
+                "min": 17,
+                "max": 21
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "#% increased Damage with Bow Skills",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% increased Damage with Bow Skills"
+              },
+              {
+                "string": "#% reduced Damage with Bow Skills",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_1241625305"
+                ],
+                "fractured": [
+                  "fractured.stat_1241625305"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "prefix",
+                  "name": "Acute",
+                  "tier": 6,
+                  "tags": [
+                    "Damage"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% increased Damage with Bow Skills",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Damage with Bow Skills"
+                        },
+                        {
+                          "string": "#% reduced Damage with Bow Skills",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_1241625305"
+                          ],
+                          "fractured": [
+                            "fractured.stat_1241625305"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased Damage with Bow Skills"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 9,
+                      "min": 5,
+                      "max": 10
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% increased Damage with Bow Skills",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% increased Damage with Bow Skills"
+                    },
+                    {
+                      "string": "#% reduced Damage with Bow Skills",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_1241625305"
+                      ],
+                      "fractured": [
+                        "fractured.stat_1241625305"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% increased Damage with Bow Skills"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 9,
+                  "min": 5,
+                  "max": 10
+                }
+              },
+              "contributes": {
+                "value": 9,
+                "min": 5,
+                "max": 10
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "+#% to Fire and Chaos Resistances",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% to Fire and Chaos Resistances"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_378817135"
+                ],
+                "fractured": [
+                  "fractured.stat_378817135"
+                ],
+                "crafted": [
+                  "crafted.stat_378817135"
+                ]
+              }
+            }
+          },
+          "type": "fractured",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "fractured",
+                  "generation": "suffix",
+                  "mechanic": "explicit-veiled",
+                  "name": "of the Order",
+                  "tier": 1,
+                  "tags": [
+                    "Elemental",
+                    "Fire",
+                    "Chaos",
+                    "Resistance"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "+#% to Fire and Chaos Resistances",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% to Fire and Chaos Resistances"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_378817135"
+                          ],
+                          "fractured": [
+                            "fractured.stat_378817135"
+                          ],
+                          "crafted": [
+                            "crafted.stat_378817135"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% to Fire and Chaos Resistances"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 18,
+                      "min": 16,
+                      "max": 20
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "+#% to Fire and Chaos Resistances",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% to Fire and Chaos Resistances"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_378817135"
+                      ],
+                      "fractured": [
+                        "fractured.stat_378817135"
+                      ],
+                      "crafted": [
+                        "crafted.stat_378817135"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% to Fire and Chaos Resistances"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 18,
+                  "min": 16,
+                  "max": 20
+                }
+              },
+              "contributes": {
+                "value": 18,
+                "min": 16,
+                "max": 20
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "#% increased Critical Strike Chance with Bows",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% increased Critical Strike Chance with Bows"
+              },
+              {
+                "string": "#% reduced Critical Strike Chance with Bows",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_2091591880"
+                ],
+                "implicit": [
+                  "implicit.stat_2091591880"
+                ],
+                "fractured": [
+                  "fractured.stat_2091591880"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "suffix",
+                  "name": "of Rupturing",
+                  "tier": 4,
+                  "tags": [
+                    "Attack",
+                    "Critical"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% increased Critical Strike Chance with Bows",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Critical Strike Chance with Bows"
+                        },
+                        {
+                          "string": "#% reduced Critical Strike Chance with Bows",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_2091591880"
+                          ],
+                          "implicit": [
+                            "implicit.stat_2091591880"
+                          ],
+                          "fractured": [
+                            "fractured.stat_2091591880"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased Critical Strike Chance with Bows"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 27,
+                      "min": 25,
+                      "max": 29
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% increased Critical Strike Chance with Bows",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% increased Critical Strike Chance with Bows"
+                    },
+                    {
+                      "string": "#% reduced Critical Strike Chance with Bows",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_2091591880"
+                      ],
+                      "implicit": [
+                        "implicit.stat_2091591880"
+                      ],
+                      "fractured": [
+                        "fractured.stat_2091591880"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% increased Critical Strike Chance with Bows"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 27,
+                  "min": 25,
+                  "max": 29
+                }
+              },
+              "contributes": {
+                "value": 27,
+                "min": 25,
+                "max": 29
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "+# to Dexterity",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "# to Dexterity"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_3261801346"
+                ],
+                "implicit": [
+                  "implicit.stat_3261801346"
+                ],
+                "fractured": [
+                  "fractured.stat_3261801346"
+                ],
+                "crafted": [
+                  "crafted.stat_3261801346"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "suffix",
+                  "name": "of the Panther",
+                  "tier": 6,
+                  "tags": [
+                    "Attribute"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "+# to Dexterity",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "# to Dexterity"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_3261801346"
+                          ],
+                          "implicit": [
+                            "implicit.stat_3261801346"
+                          ],
+                          "fractured": [
+                            "fractured.stat_3261801346"
+                          ],
+                          "crafted": [
+                            "crafted.stat_3261801346"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "# to Dexterity"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 30,
+                      "min": 28,
+                      "max": 32
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "+# to Dexterity",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "# to Dexterity"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_3261801346"
+                      ],
+                      "implicit": [
+                        "implicit.stat_3261801346"
+                      ],
+                      "fractured": [
+                        "fractured.stat_3261801346"
+                      ],
+                      "crafted": [
+                        "crafted.stat_3261801346"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "# to Dexterity"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 30,
+                  "min": 28,
+                  "max": 32
+                }
+              },
+              "contributes": {
+                "value": 30,
+                "min": 28,
+                "max": 32
+              }
+            }
+          ]
+        }
+      ],
+      "unknownModifiers": [],
+      "influences": [],
+      "info": {
+        "name": "Feathered Arrow Quiver",
+        "refName": "Feathered Arrow Quiver",
+        "namespace": "ITEM",
+        "craftable": {
+          "category": "Quiver"
+        },
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUXVpdmVycy9GZWF0aGVyZWRBcnJvd1F1aXZlciIsInciOjIsImgiOjMsInNjYWxlIjoxfV0/76aab0d0b0/FeatheredArrowQuiver.png",
+        "w": 2,
+        "h": 3
+      },
+      "infoVariants": [
+        {
+          "name": "Feathered Arrow Quiver",
+          "refName": "Feathered Arrow Quiver",
+          "namespace": "ITEM",
+          "craftable": {
+            "category": "Quiver"
+          },
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUXVpdmVycy9GZWF0aGVyZWRBcnJvd1F1aXZlciIsInciOjIsImgiOjMsInNjYWxlIjoxfV0/76aab0d0b0/FeatheredArrowQuiver.png",
+          "w": 2,
+          "h": 3
+        }
+      ],
+      "rawText": "Item Class: Quivers\nRarity: Rare\nHavoc Quill\nFeathered Arrow Quiver\n--------\nRequirements:\nLevel: 48\n--------\nItem Level: 72\n--------\n{ Implicit Modifier — Speed }\n30(20-30)% increased Projectile Speed\n--------\n{ Prefix Modifier \"Sparking\" (Tier: 5) — Damage, Elemental, Lightning, Attack }\nAdds 2(2-4) to 44(44-50) Lightning Damage to Attacks\n{ Prefix Modifier \"Razor-sharp\" (Tier: 3) — Damage, Physical, Attack }\nAdds 14(11-16) to 23(23-26) Physical Damage to Attacks\n{ Prefix Modifier \"Acute\" (Tier: 6) — Damage }\n9(5-10)% increased Damage with Bow Skills\n{ Fractured Suffix Modifier \"of the Order\" (Tier: 1) — Elemental, Fire, Chaos, Resistance }\n+18(16-20)% to Fire and Chaos Resistances\n{ Suffix Modifier \"of Rupturing\" (Tier: 4) — Attack, Critical }\n27(25-29)% increased Critical Strike Chance with Bows\n{ Suffix Modifier \"of the Panther\" (Tier: 6) — Attribute }\n+30(28-32) to Dexterity\n--------\nFractured Item\n",
+      "itemLevel": 72,
+      "isFractured": true
+    }
+  },
+  "presets": {
+    "active": "filters.preset_pseudo",
+    "presets": [
+      {
+        "id": "filters.preset_pseudo",
+        "filters": {
+          "searchExact": {
+            "baseType": "Feathered Arrow Quiver",
+            "baseTypeTrade": "Feathered Arrow Quiver"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": null,
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": false
+          },
+          "searchRelaxed": {
+            "category": "Quiver",
+            "disabled": false
+          },
+          "corrupted": {
+            "value": false,
+            "twice": false,
+            "exact": false
+          },
+          "rarity": {
+            "value": "nonunique",
+            "disabled": false
+          },
+          "mirrored": {
+            "disabled": true,
+            "hidden": true
+          },
+          "itemLevel": {
+            "value": 72,
+            "disabled": true
+          }
+        },
+        "stats": [
+          {
+            "tradeId": [
+              "pseudo.pseudo_total_elemental_resistance"
+            ],
+            "statRef": "+#% total Elemental Resistance",
+            "text": "+#% total Elemental Resistance ",
+            "tag": "pseudo",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "fractured",
+                    "generation": "suffix",
+                    "mechanic": "explicit-veiled",
+                    "name": "of the Order",
+                    "tier": 1,
+                    "tags": [
+                      "Elemental",
+                      "Fire",
+                      "Chaos",
+                      "Resistance"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "+#% to Fire and Chaos Resistances",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% to Fire and Chaos Resistances"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_378817135"
+                            ],
+                            "fractured": [
+                              "fractured.stat_378817135"
+                            ],
+                            "crafted": [
+                              "crafted.stat_378817135"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% to Fire and Chaos Resistances"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 18,
+                        "min": 16,
+                        "max": 20
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "+#% to Fire and Chaos Resistances",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% to Fire and Chaos Resistances"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_378817135"
+                        ],
+                        "fractured": [
+                          "fractured.stat_378817135"
+                        ],
+                        "crafted": [
+                          "crafted.stat_378817135"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% to Fire and Chaos Resistances"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 18,
+                    "min": 16,
+                    "max": 20
+                  }
+                },
+                "contributes": {
+                  "value": 18,
+                  "min": 16,
+                  "max": 20
+                }
+              }
+            ],
+            "roll": {
+              "value": 18,
+              "min": 16,
+              "default": {
+                "min": 16,
+                "max": 20
+              },
+              "bounds": {
+                "min": 16,
+                "max": 20
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.5
+            },
+            "disabled": false
+          },
+          {
+            "tradeId": [
+              "pseudo.pseudo_total_fire_resistance"
+            ],
+            "statRef": "+#% total to Fire Resistance",
+            "text": "+#% total to Fire Resistance ",
+            "tag": "pseudo",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "fractured",
+                    "generation": "suffix",
+                    "mechanic": "explicit-veiled",
+                    "name": "of the Order",
+                    "tier": 1,
+                    "tags": [
+                      "Elemental",
+                      "Fire",
+                      "Chaos",
+                      "Resistance"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "+#% to Fire and Chaos Resistances",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% to Fire and Chaos Resistances"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_378817135"
+                            ],
+                            "fractured": [
+                              "fractured.stat_378817135"
+                            ],
+                            "crafted": [
+                              "crafted.stat_378817135"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% to Fire and Chaos Resistances"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 18,
+                        "min": 16,
+                        "max": 20
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "+#% to Fire and Chaos Resistances",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% to Fire and Chaos Resistances"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_378817135"
+                        ],
+                        "fractured": [
+                          "fractured.stat_378817135"
+                        ],
+                        "crafted": [
+                          "crafted.stat_378817135"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% to Fire and Chaos Resistances"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 18,
+                    "min": 16,
+                    "max": 20
+                  }
+                },
+                "contributes": {
+                  "value": 18,
+                  "min": 16,
+                  "max": 20
+                }
+              }
+            ],
+            "roll": {
+              "value": 18,
+              "min": 16,
+              "default": {
+                "min": 16,
+                "max": 20
+              },
+              "bounds": {
+                "min": 16,
+                "max": 20
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.5
+            },
+            "disabled": true,
+            "hidden": "filters.hide_ele_res"
+          },
+          {
+            "tradeId": [
+              "pseudo.pseudo_total_chaos_resistance"
+            ],
+            "statRef": "+#% total to Chaos Resistance",
+            "text": "+#% total to Chaos Resistance ",
+            "tag": "pseudo",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "fractured",
+                    "generation": "suffix",
+                    "mechanic": "explicit-veiled",
+                    "name": "of the Order",
+                    "tier": 1,
+                    "tags": [
+                      "Elemental",
+                      "Fire",
+                      "Chaos",
+                      "Resistance"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "+#% to Fire and Chaos Resistances",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% to Fire and Chaos Resistances"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_378817135"
+                            ],
+                            "fractured": [
+                              "fractured.stat_378817135"
+                            ],
+                            "crafted": [
+                              "crafted.stat_378817135"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% to Fire and Chaos Resistances"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 18,
+                        "min": 16,
+                        "max": 20
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "+#% to Fire and Chaos Resistances",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% to Fire and Chaos Resistances"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_378817135"
+                        ],
+                        "fractured": [
+                          "fractured.stat_378817135"
+                        ],
+                        "crafted": [
+                          "crafted.stat_378817135"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% to Fire and Chaos Resistances"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 18,
+                    "min": 16,
+                    "max": 20
+                  }
+                },
+                "contributes": {
+                  "value": 18,
+                  "min": 16,
+                  "max": 20
+                }
+              }
+            ],
+            "roll": {
+              "value": 18,
+              "min": 16,
+              "default": {
+                "min": 16,
+                "max": 20
+              },
+              "bounds": {
+                "min": 16,
+                "max": 20
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.5
+            },
+            "disabled": false
+          },
+          {
+            "tradeId": [
+              "pseudo.pseudo_total_dexterity"
+            ],
+            "statRef": "+# total to Dexterity",
+            "text": "+# total to Dexterity ",
+            "tag": "pseudo",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "suffix",
+                    "name": "of the Panther",
+                    "tier": 6,
+                    "tags": [
+                      "Attribute"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "+# to Dexterity",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "# to Dexterity"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_3261801346"
+                            ],
+                            "implicit": [
+                              "implicit.stat_3261801346"
+                            ],
+                            "fractured": [
+                              "fractured.stat_3261801346"
+                            ],
+                            "crafted": [
+                              "crafted.stat_3261801346"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "# to Dexterity"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 30,
+                        "min": 28,
+                        "max": 32
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "+# to Dexterity",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "# to Dexterity"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_3261801346"
+                        ],
+                        "implicit": [
+                          "implicit.stat_3261801346"
+                        ],
+                        "fractured": [
+                          "fractured.stat_3261801346"
+                        ],
+                        "crafted": [
+                          "crafted.stat_3261801346"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "# to Dexterity"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 30,
+                    "min": 28,
+                    "max": 32
+                  }
+                },
+                "contributes": {
+                  "value": 30,
+                  "min": 28,
+                  "max": 32
+                }
+              }
+            ],
+            "roll": {
+              "value": 30,
+              "min": 28,
+              "default": {
+                "min": 28,
+                "max": 32
+              },
+              "bounds": {
+                "min": 28,
+                "max": 32
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.5
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "implicit.stat_3759663284"
+            ],
+            "statRef": "#% increased Projectile Speed",
+            "text": "#% increased Projectile Speed",
+            "tag": "implicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "implicit",
+                    "tags": [
+                      "Speed"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% increased Projectile Speed",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Projectile Speed"
+                          },
+                          {
+                            "string": "#% reduced Projectile Speed",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_3759663284"
+                            ],
+                            "implicit": [
+                              "implicit.stat_3759663284"
+                            ],
+                            "fractured": [
+                              "fractured.stat_3759663284"
+                            ],
+                            "enchant": [
+                              "enchant.stat_3759663284"
+                            ],
+                            "crafted": [
+                              "crafted.stat_3759663284"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Projectile Speed"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 30,
+                        "min": 20,
+                        "max": 30
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% increased Projectile Speed",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% increased Projectile Speed"
+                      },
+                      {
+                        "string": "#% reduced Projectile Speed",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_3759663284"
+                        ],
+                        "implicit": [
+                          "implicit.stat_3759663284"
+                        ],
+                        "fractured": [
+                          "fractured.stat_3759663284"
+                        ],
+                        "enchant": [
+                          "enchant.stat_3759663284"
+                        ],
+                        "crafted": [
+                          "crafted.stat_3759663284"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% increased Projectile Speed"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 30,
+                    "min": 20,
+                    "max": 30
+                  }
+                },
+                "contributes": {
+                  "value": 30,
+                  "min": 20,
+                  "max": 30
+                }
+              }
+            ],
+            "roll": {
+              "value": 30,
+              "min": 27,
+              "default": {
+                "min": 27,
+                "max": 30
+              },
+              "bounds": {
+                "min": 20,
+                "max": 30
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "explicit.stat_1754445556"
+            ],
+            "statRef": "Adds # to # Lightning Damage to Attacks",
+            "text": "Adds # to # Lightning Damage to Attacks",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "prefix",
+                    "name": "Sparking",
+                    "tier": 5,
+                    "tags": [
+                      "Damage",
+                      "Elemental",
+                      "Lightning",
+                      "Attack"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Adds # to # Lightning Damage to Attacks",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "Adds # to # Lightning Damage to Attacks"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "pseudo": [
+                              "pseudo.pseudo_adds_lightning_damage_to_attacks"
+                            ],
+                            "explicit": [
+                              "explicit.stat_1754445556"
+                            ],
+                            "implicit": [
+                              "implicit.stat_1754445556"
+                            ],
+                            "fractured": [
+                              "fractured.stat_1754445556"
+                            ],
+                            "crafted": [
+                              "crafted.stat_1754445556"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Adds # to # Lightning Damage to Attacks"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 23,
+                        "min": 23,
+                        "max": 27
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Adds # to # Lightning Damage to Attacks",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "Adds # to # Lightning Damage to Attacks"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "pseudo": [
+                          "pseudo.pseudo_adds_lightning_damage_to_attacks"
+                        ],
+                        "explicit": [
+                          "explicit.stat_1754445556"
+                        ],
+                        "implicit": [
+                          "implicit.stat_1754445556"
+                        ],
+                        "fractured": [
+                          "fractured.stat_1754445556"
+                        ],
+                        "crafted": [
+                          "crafted.stat_1754445556"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Adds # to # Lightning Damage to Attacks"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 23,
+                    "min": 23,
+                    "max": 27
+                  }
+                },
+                "contributes": {
+                  "value": 23,
+                  "min": 23,
+                  "max": 27
+                }
+              }
+            ],
+            "roll": {
+              "value": 23,
+              "min": 23,
+              "default": {
+                "min": 23,
+                "max": 26
+              },
+              "bounds": {
+                "min": 23,
+                "max": 27
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "explicit.stat_3032590688"
+            ],
+            "statRef": "Adds # to # Physical Damage to Attacks",
+            "text": "Adds # to # Physical Damage to Attacks",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "prefix",
+                    "name": "Razor-sharp",
+                    "tier": 3,
+                    "tags": [
+                      "Damage",
+                      "Physical",
+                      "Attack"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Adds # to # Physical Damage to Attacks",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "Adds # to # Physical Damage to Attacks"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "pseudo": [
+                              "pseudo.pseudo_adds_physical_damage_to_attacks"
+                            ],
+                            "explicit": [
+                              "explicit.stat_3032590688"
+                            ],
+                            "implicit": [
+                              "implicit.stat_3032590688"
+                            ],
+                            "fractured": [
+                              "fractured.stat_3032590688"
+                            ],
+                            "crafted": [
+                              "crafted.stat_3032590688"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Adds # to # Physical Damage to Attacks"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 18.5,
+                        "min": 17,
+                        "max": 21
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Adds # to # Physical Damage to Attacks",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "Adds # to # Physical Damage to Attacks"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "pseudo": [
+                          "pseudo.pseudo_adds_physical_damage_to_attacks"
+                        ],
+                        "explicit": [
+                          "explicit.stat_3032590688"
+                        ],
+                        "implicit": [
+                          "implicit.stat_3032590688"
+                        ],
+                        "fractured": [
+                          "fractured.stat_3032590688"
+                        ],
+                        "crafted": [
+                          "crafted.stat_3032590688"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Adds # to # Physical Damage to Attacks"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 18.5,
+                    "min": 17,
+                    "max": 21
+                  }
+                },
+                "contributes": {
+                  "value": 18.5,
+                  "min": 17,
+                  "max": 21
+                }
+              }
+            ],
+            "roll": {
+              "value": 18,
+              "min": 17,
+              "default": {
+                "min": 17,
+                "max": 21
+              },
+              "bounds": {
+                "min": 17,
+                "max": 21
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.375
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "explicit.stat_1241625305"
+            ],
+            "statRef": "#% increased Damage with Bow Skills",
+            "text": "#% increased Damage with Bow Skills",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "prefix",
+                    "name": "Acute",
+                    "tier": 6,
+                    "tags": [
+                      "Damage"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% increased Damage with Bow Skills",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Damage with Bow Skills"
+                          },
+                          {
+                            "string": "#% reduced Damage with Bow Skills",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_1241625305"
+                            ],
+                            "fractured": [
+                              "fractured.stat_1241625305"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Damage with Bow Skills"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 9,
+                        "min": 5,
+                        "max": 10
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% increased Damage with Bow Skills",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% increased Damage with Bow Skills"
+                      },
+                      {
+                        "string": "#% reduced Damage with Bow Skills",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_1241625305"
+                        ],
+                        "fractured": [
+                          "fractured.stat_1241625305"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% increased Damage with Bow Skills"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 9,
+                    "min": 5,
+                    "max": 10
+                  }
+                },
+                "contributes": {
+                  "value": 9,
+                  "min": 5,
+                  "max": 10
+                }
+              }
+            ],
+            "roll": {
+              "value": 9,
+              "min": 8,
+              "default": {
+                "min": 8,
+                "max": 10
+              },
+              "bounds": {
+                "min": 5,
+                "max": 10
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.8
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "explicit.stat_2091591880"
+            ],
+            "statRef": "#% increased Critical Strike Chance with Bows",
+            "text": "#% increased Critical Strike Chance with Bows",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "suffix",
+                    "name": "of Rupturing",
+                    "tier": 4,
+                    "tags": [
+                      "Attack",
+                      "Critical"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% increased Critical Strike Chance with Bows",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Critical Strike Chance with Bows"
+                          },
+                          {
+                            "string": "#% reduced Critical Strike Chance with Bows",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_2091591880"
+                            ],
+                            "implicit": [
+                              "implicit.stat_2091591880"
+                            ],
+                            "fractured": [
+                              "fractured.stat_2091591880"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Critical Strike Chance with Bows"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 27,
+                        "min": 25,
+                        "max": 29
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% increased Critical Strike Chance with Bows",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% increased Critical Strike Chance with Bows"
+                      },
+                      {
+                        "string": "#% reduced Critical Strike Chance with Bows",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_2091591880"
+                        ],
+                        "implicit": [
+                          "implicit.stat_2091591880"
+                        ],
+                        "fractured": [
+                          "fractured.stat_2091591880"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% increased Critical Strike Chance with Bows"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 27,
+                    "min": 25,
+                    "max": 29
+                  }
+                },
+                "contributes": {
+                  "value": 27,
+                  "min": 25,
+                  "max": 29
+                }
+              }
+            ],
+            "roll": {
+              "value": 27,
+              "min": 25,
+              "default": {
+                "min": 25,
+                "max": 29
+              },
+              "bounds": {
+                "min": 25,
+                "max": 29
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.5
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "fractured.stat_378817135"
+            ],
+            "statRef": "+#% to Fire and Chaos Resistances",
+            "text": "#% to Fire and Chaos Resistances",
+            "tag": "fractured",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "fractured",
+                    "generation": "suffix",
+                    "mechanic": "explicit-veiled",
+                    "name": "of the Order",
+                    "tier": 1,
+                    "tags": [
+                      "Elemental",
+                      "Fire",
+                      "Chaos",
+                      "Resistance"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "+#% to Fire and Chaos Resistances",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% to Fire and Chaos Resistances"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_378817135"
+                            ],
+                            "fractured": [
+                              "fractured.stat_378817135"
+                            ],
+                            "crafted": [
+                              "crafted.stat_378817135"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% to Fire and Chaos Resistances"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 18,
+                        "min": 16,
+                        "max": 20
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "+#% to Fire and Chaos Resistances",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% to Fire and Chaos Resistances"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_378817135"
+                        ],
+                        "fractured": [
+                          "fractured.stat_378817135"
+                        ],
+                        "crafted": [
+                          "crafted.stat_378817135"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% to Fire and Chaos Resistances"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 18,
+                    "min": 16,
+                    "max": 20
+                  }
+                },
+                "contributes": {
+                  "value": 18,
+                  "min": 16,
+                  "max": 20
+                }
+              }
+            ],
+            "roll": {
+              "value": 18,
+              "min": 16,
+              "default": {
+                "min": 16,
+                "max": 20
+              },
+              "bounds": {
+                "min": 16,
+                "max": 20
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.5
+            },
+            "disabled": true,
+            "hidden": "filters.hide_for_crafting"
+          }
+        ]
+      },
+      {
+        "id": "filters.preset_base_item",
+        "filters": {
+          "searchExact": {
+            "baseType": "Feathered Arrow Quiver",
+            "baseTypeTrade": "Feathered Arrow Quiver"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": null,
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": false
+          },
+          "searchRelaxed": {
+            "category": "Quiver",
+            "disabled": true
+          },
+          "corrupted": {
+            "value": false,
+            "twice": false,
+            "exact": false
+          },
+          "rarity": {
+            "value": "nonunique",
+            "disabled": false
+          },
+          "mirrored": {
+            "disabled": true,
+            "hidden": true
+          },
+          "itemLevel": {
+            "value": 72,
+            "disabled": false
+          }
+        },
+        "stats": [
+          {
+            "tradeId": [
+              "fractured.stat_378817135"
+            ],
+            "statRef": "+#% to Fire and Chaos Resistances",
+            "text": "#% to Fire and Chaos Resistances",
+            "tag": "fractured",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "fractured",
+                    "generation": "suffix",
+                    "mechanic": "explicit-veiled",
+                    "name": "of the Order",
+                    "tier": 1,
+                    "tags": [
+                      "Elemental",
+                      "Fire",
+                      "Chaos",
+                      "Resistance"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "+#% to Fire and Chaos Resistances",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% to Fire and Chaos Resistances"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_378817135"
+                            ],
+                            "fractured": [
+                              "fractured.stat_378817135"
+                            ],
+                            "crafted": [
+                              "crafted.stat_378817135"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% to Fire and Chaos Resistances"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 18,
+                        "min": 16,
+                        "max": 20
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "+#% to Fire and Chaos Resistances",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% to Fire and Chaos Resistances"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_378817135"
+                        ],
+                        "fractured": [
+                          "fractured.stat_378817135"
+                        ],
+                        "crafted": [
+                          "crafted.stat_378817135"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% to Fire and Chaos Resistances"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 18,
+                    "min": 16,
+                    "max": 20
+                  }
+                },
+                "contributes": {
+                  "value": 18,
+                  "min": 16,
+                  "max": 20
+                }
+              }
+            ],
+            "roll": {
+              "value": 18,
+              "min": 17,
+              "default": {
+                "min": 17,
+                "max": 19
+              },
+              "bounds": {
+                "min": 16,
+                "max": 20
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.5
+            },
+            "disabled": false
+          }
+        ]
+      }
+    ]
+  },
+  "tradeMode": "trade",
+  "tradeQuery": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "and",
+          "filters": [
+            {
+              "id": "pseudo.pseudo_total_elemental_resistance",
+              "value": {
+                "min": 16
+              },
+              "disabled": false
+            },
+            {
+              "id": "pseudo.pseudo_total_fire_resistance",
+              "value": {
+                "min": 16
+              },
+              "disabled": true
+            },
+            {
+              "id": "pseudo.pseudo_total_chaos_resistance",
+              "value": {
+                "min": 16
+              },
+              "disabled": false
+            },
+            {
+              "id": "pseudo.pseudo_total_dexterity",
+              "value": {
+                "min": 28
+              },
+              "disabled": true
+            },
+            {
+              "id": "implicit.stat_3759663284",
+              "value": {
+                "min": 27
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1754445556",
+              "value": {
+                "min": 23
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3032590688",
+              "value": {
+                "min": 17
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1241625305",
+              "value": {
+                "min": 8
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2091591880",
+              "value": {
+                "min": 25
+              },
+              "disabled": true
+            },
+            {
+              "id": "fractured.stat_378817135",
+              "value": {
+                "min": 16
+              },
+              "disabled": true
+            }
+          ]
+        }
+      ],
+      "filters": {
+        "type_filters": {
+          "filters": {
+            "rarity": {
+              "option": "nonunique"
+            },
+            "category": {
+              "option": "armour.quiver"
+            }
+          }
+        },
+        "misc_filters": {
+          "filters": {
+            "corrupted": {
+              "option": "false"
+            },
+            "mirrored": {
+              "option": "false"
+            }
+          }
+        }
+      }
+    },
+    "sort": {
+      "price": "asc"
+    }
+  }
+}

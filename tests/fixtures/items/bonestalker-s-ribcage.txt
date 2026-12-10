@@ -1,0 +1,11 @@
+Item Class: Viscera
+Bonestalker's Ribcage
+--------
+Torso
+--------
+Item Level: 82
+--------
+{ Implicit Modifier }
+6(7-6)% reduced Physical Damage taken over time
+--------
+Take this to the Wickerman in a town or hideout to attach it.

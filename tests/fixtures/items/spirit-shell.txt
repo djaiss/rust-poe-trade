@@ -1,0 +1,30 @@
+Item Class: Body Armours
+Rarity: Rare
+Spirit Shell
+Assassin's Garb
+--------
+Quality: +27% (augmented)
+Evasion Rating: 1880 (augmented)
+--------
+Requirements:
+Level: 68
+Dex: 183 (unmet)
+--------
+Sockets: G-W-W-W-W 
+--------
+Item Level: 85
+--------
+{ Implicit Modifier — Speed }
+3% increased Movement Speed
+--------
+{ Prefix Modifier "Vigorous" (Tier: 3) — Life }
++146(145-159) to maximum Life
+{ Prefix Modifier "Mirage's" (Tier: 2) — Defences, Evasion }
+94(92-100)% increased Evasion Rating
+{ Prefix Modifier "Jagged" (Tier: 1) — Damage, Physical }
+Reflects 44(25-50) Physical Damage to Melee Attackers
+{ Suffix Modifier "of Abjuration" (Tier: 2) }
++17(17-19)% chance to Suppress Spell Damage
+(40% of Damage from Suppressed Hits and Ailments they inflict is prevented)
+{ Suffix Modifier "of Adamantite Skin" (Tier: 2) }
+24(23-25)% increased Stun and Block Recovery

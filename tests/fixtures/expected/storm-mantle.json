@@ -1,0 +1,2011 @@
+{
+  "parsed": {
+    "ok": {
+      "rarity": "Rare",
+      "category": "Body Armour",
+      "name": "Storm Mantle",
+      "baseType": "Full Scale Armour",
+      "isUnidentified": false,
+      "newMods": [
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "prefix",
+            "name": "Armadillo's",
+            "tier": 4,
+            "tags": [
+              "Defences",
+              "Armour",
+              "Evasion"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% increased Armour and Evasion",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% increased Armour and Evasion"
+                  },
+                  {
+                    "string": "#% reduced Armour and Evasion",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_2451402625"
+                    ],
+                    "fractured": [
+                      "fractured.stat_2451402625"
+                    ],
+                    "crafted": [
+                      "crafted.stat_2451402625"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% increased Armour and Evasion"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 26,
+                "min": 21,
+                "max": 26
+              }
+            },
+            {
+              "stat": {
+                "ref": "#% increased Stun and Block Recovery",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% increased Stun and Block Recovery"
+                  },
+                  {
+                    "string": "#% reduced Stun and Block Recovery",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_2511217560"
+                    ],
+                    "implicit": [
+                      "implicit.stat_2511217560"
+                    ],
+                    "fractured": [
+                      "fractured.stat_2511217560"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% increased Stun and Block Recovery"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 10,
+                "min": 10,
+                "max": 11
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "prefix",
+            "name": "Scrapper's",
+            "tier": 8,
+            "tags": [
+              "Defences",
+              "Armour",
+              "Evasion"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% increased Armour and Evasion",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% increased Armour and Evasion"
+                  },
+                  {
+                    "string": "#% reduced Armour and Evasion",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_2451402625"
+                    ],
+                    "fractured": [
+                      "fractured.stat_2451402625"
+                    ],
+                    "crafted": [
+                      "crafted.stat_2451402625"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% increased Armour and Evasion"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 24,
+                "min": 15,
+                "max": 26
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "prefix",
+            "name": "Stalwart",
+            "tier": 10,
+            "tags": [
+              "Life"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "+# to maximum Life",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "# to maximum Life"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_3299347043"
+                    ],
+                    "implicit": [
+                      "implicit.stat_3299347043"
+                    ],
+                    "fractured": [
+                      "fractured.stat_3299347043"
+                    ],
+                    "crafted": [
+                      "crafted.stat_3299347043"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "# to maximum Life"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 49,
+                "min": 40,
+                "max": 54
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "suffix",
+            "name": "of the Worthy",
+            "tier": 2,
+            "tags": []
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% increased Attribute Requirements",
+                "better": -1,
+                "matchers": [
+                  {
+                    "string": "#% increased Attribute Requirements"
+                  },
+                  {
+                    "string": "#% reduced Attribute Requirements",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_3639275092"
+                    ],
+                    "fractured": [
+                      "fractured.stat_3639275092"
+                    ],
+                    "enchant": [
+                      "enchant.stat_3639275092"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% reduced Attribute Requirements",
+                "negate": true
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": -18,
+                "min": -18,
+                "max": -18
+              }
+            }
+          ]
+        }
+      ],
+      "statsByType": [
+        {
+          "stat": {
+            "ref": "#% increased Armour and Evasion",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% increased Armour and Evasion"
+              },
+              {
+                "string": "#% reduced Armour and Evasion",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_2451402625"
+                ],
+                "fractured": [
+                  "fractured.stat_2451402625"
+                ],
+                "crafted": [
+                  "crafted.stat_2451402625"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "prefix",
+                  "name": "Armadillo's",
+                  "tier": 4,
+                  "tags": [
+                    "Defences",
+                    "Armour",
+                    "Evasion"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% increased Armour and Evasion",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Armour and Evasion"
+                        },
+                        {
+                          "string": "#% reduced Armour and Evasion",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_2451402625"
+                          ],
+                          "fractured": [
+                            "fractured.stat_2451402625"
+                          ],
+                          "crafted": [
+                            "crafted.stat_2451402625"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased Armour and Evasion"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 26,
+                      "min": 21,
+                      "max": 26
+                    }
+                  },
+                  {
+                    "stat": {
+                      "ref": "#% increased Stun and Block Recovery",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Stun and Block Recovery"
+                        },
+                        {
+                          "string": "#% reduced Stun and Block Recovery",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_2511217560"
+                          ],
+                          "implicit": [
+                            "implicit.stat_2511217560"
+                          ],
+                          "fractured": [
+                            "fractured.stat_2511217560"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased Stun and Block Recovery"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 10,
+                      "min": 10,
+                      "max": 11
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% increased Armour and Evasion",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% increased Armour and Evasion"
+                    },
+                    {
+                      "string": "#% reduced Armour and Evasion",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_2451402625"
+                      ],
+                      "fractured": [
+                        "fractured.stat_2451402625"
+                      ],
+                      "crafted": [
+                        "crafted.stat_2451402625"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% increased Armour and Evasion"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 26,
+                  "min": 21,
+                  "max": 26
+                }
+              },
+              "contributes": {
+                "value": 26,
+                "min": 21,
+                "max": 26
+              }
+            },
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "prefix",
+                  "name": "Scrapper's",
+                  "tier": 8,
+                  "tags": [
+                    "Defences",
+                    "Armour",
+                    "Evasion"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% increased Armour and Evasion",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Armour and Evasion"
+                        },
+                        {
+                          "string": "#% reduced Armour and Evasion",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_2451402625"
+                          ],
+                          "fractured": [
+                            "fractured.stat_2451402625"
+                          ],
+                          "crafted": [
+                            "crafted.stat_2451402625"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased Armour and Evasion"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 24,
+                      "min": 15,
+                      "max": 26
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% increased Armour and Evasion",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% increased Armour and Evasion"
+                    },
+                    {
+                      "string": "#% reduced Armour and Evasion",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_2451402625"
+                      ],
+                      "fractured": [
+                        "fractured.stat_2451402625"
+                      ],
+                      "crafted": [
+                        "crafted.stat_2451402625"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% increased Armour and Evasion"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 24,
+                  "min": 15,
+                  "max": 26
+                }
+              },
+              "contributes": {
+                "value": 24,
+                "min": 15,
+                "max": 26
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "#% increased Stun and Block Recovery",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% increased Stun and Block Recovery"
+              },
+              {
+                "string": "#% reduced Stun and Block Recovery",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_2511217560"
+                ],
+                "implicit": [
+                  "implicit.stat_2511217560"
+                ],
+                "fractured": [
+                  "fractured.stat_2511217560"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "prefix",
+                  "name": "Armadillo's",
+                  "tier": 4,
+                  "tags": [
+                    "Defences",
+                    "Armour",
+                    "Evasion"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% increased Armour and Evasion",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Armour and Evasion"
+                        },
+                        {
+                          "string": "#% reduced Armour and Evasion",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_2451402625"
+                          ],
+                          "fractured": [
+                            "fractured.stat_2451402625"
+                          ],
+                          "crafted": [
+                            "crafted.stat_2451402625"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased Armour and Evasion"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 26,
+                      "min": 21,
+                      "max": 26
+                    }
+                  },
+                  {
+                    "stat": {
+                      "ref": "#% increased Stun and Block Recovery",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Stun and Block Recovery"
+                        },
+                        {
+                          "string": "#% reduced Stun and Block Recovery",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_2511217560"
+                          ],
+                          "implicit": [
+                            "implicit.stat_2511217560"
+                          ],
+                          "fractured": [
+                            "fractured.stat_2511217560"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased Stun and Block Recovery"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 10,
+                      "min": 10,
+                      "max": 11
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% increased Stun and Block Recovery",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% increased Stun and Block Recovery"
+                    },
+                    {
+                      "string": "#% reduced Stun and Block Recovery",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_2511217560"
+                      ],
+                      "implicit": [
+                        "implicit.stat_2511217560"
+                      ],
+                      "fractured": [
+                        "fractured.stat_2511217560"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% increased Stun and Block Recovery"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 10,
+                  "min": 10,
+                  "max": 11
+                }
+              },
+              "contributes": {
+                "value": 10,
+                "min": 10,
+                "max": 11
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "+# to maximum Life",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "# to maximum Life"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_3299347043"
+                ],
+                "implicit": [
+                  "implicit.stat_3299347043"
+                ],
+                "fractured": [
+                  "fractured.stat_3299347043"
+                ],
+                "crafted": [
+                  "crafted.stat_3299347043"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "prefix",
+                  "name": "Stalwart",
+                  "tier": 10,
+                  "tags": [
+                    "Life"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "+# to maximum Life",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "# to maximum Life"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_3299347043"
+                          ],
+                          "implicit": [
+                            "implicit.stat_3299347043"
+                          ],
+                          "fractured": [
+                            "fractured.stat_3299347043"
+                          ],
+                          "crafted": [
+                            "crafted.stat_3299347043"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "# to maximum Life"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 49,
+                      "min": 40,
+                      "max": 54
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "+# to maximum Life",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "# to maximum Life"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_3299347043"
+                      ],
+                      "implicit": [
+                        "implicit.stat_3299347043"
+                      ],
+                      "fractured": [
+                        "fractured.stat_3299347043"
+                      ],
+                      "crafted": [
+                        "crafted.stat_3299347043"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "# to maximum Life"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 49,
+                  "min": 40,
+                  "max": 54
+                }
+              },
+              "contributes": {
+                "value": 49,
+                "min": 40,
+                "max": 54
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "#% increased Attribute Requirements",
+            "better": -1,
+            "matchers": [
+              {
+                "string": "#% increased Attribute Requirements"
+              },
+              {
+                "string": "#% reduced Attribute Requirements",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_3639275092"
+                ],
+                "fractured": [
+                  "fractured.stat_3639275092"
+                ],
+                "enchant": [
+                  "enchant.stat_3639275092"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "suffix",
+                  "name": "of the Worthy",
+                  "tier": 2,
+                  "tags": []
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% increased Attribute Requirements",
+                      "better": -1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Attribute Requirements"
+                        },
+                        {
+                          "string": "#% reduced Attribute Requirements",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_3639275092"
+                          ],
+                          "fractured": [
+                            "fractured.stat_3639275092"
+                          ],
+                          "enchant": [
+                            "enchant.stat_3639275092"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% reduced Attribute Requirements",
+                      "negate": true
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": -18,
+                      "min": -18,
+                      "max": -18
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% increased Attribute Requirements",
+                  "better": -1,
+                  "matchers": [
+                    {
+                      "string": "#% increased Attribute Requirements"
+                    },
+                    {
+                      "string": "#% reduced Attribute Requirements",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_3639275092"
+                      ],
+                      "fractured": [
+                        "fractured.stat_3639275092"
+                      ],
+                      "enchant": [
+                        "enchant.stat_3639275092"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% reduced Attribute Requirements",
+                  "negate": true
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": -18,
+                  "min": -18,
+                  "max": -18
+                }
+              },
+              "contributes": {
+                "value": -18,
+                "min": -18,
+                "max": -18
+              }
+            }
+          ]
+        }
+      ],
+      "unknownModifiers": [],
+      "influences": [],
+      "info": {
+        "name": "Full Scale Armour",
+        "refName": "Full Scale Armour",
+        "namespace": "ITEM",
+        "craftable": {
+          "category": "Body Armour"
+        },
+        "armour": {
+          "ar": [
+            156,
+            180
+          ],
+          "ev": [
+            156,
+            180
+          ]
+        },
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9Cb2R5U3RyRGV4MUMiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MX1d/769e4eedeb/BodyStrDex1C.png",
+        "w": 2,
+        "h": 3
+      },
+      "infoVariants": [
+        {
+          "name": "Full Scale Armour",
+          "refName": "Full Scale Armour",
+          "namespace": "ITEM",
+          "craftable": {
+            "category": "Body Armour"
+          },
+          "armour": {
+            "ar": [
+              156,
+              180
+            ],
+            "ev": [
+              156,
+              180
+            ]
+          },
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9Cb2R5U3RyRGV4MUMiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MX1d/769e4eedeb/BodyStrDex1C.png",
+          "w": 2,
+          "h": 3
+        }
+      ],
+      "rawText": "Item Class: Body Armours\nRarity: Rare\nStorm Mantle\nFull Scale Armour\n--------\nArmour: 234 (augmented)\nEvasion Rating: 234 (augmented)\n--------\nRequirements:\nLevel: 28\nStr: 35 (augmented)\nDex: 35 (augmented) (unmet)\n--------\nSockets: W W-W-W-W \n--------\nItem Level: 38\n--------\n{ Prefix Modifier \"Armadillo's\" (Tier: 4) — Defences, Armour, Evasion }\n26(21-26)% increased Armour and Evasion\n10(10-11)% increased Stun and Block Recovery\n{ Prefix Modifier \"Scrapper's\" (Tier: 8) — Defences, Armour, Evasion }\n24(15-26)% increased Armour and Evasion\n{ Prefix Modifier \"Stalwart\" (Tier: 10) — Life }\n+49(40-54) to maximum Life\n{ Suffix Modifier \"of the Worthy\" (Tier: 2) }\n18% reduced Attribute Requirements\n(Attributes are Strength, Dexterity, and Intelligence)\n",
+      "itemLevel": 38,
+      "armourAR": 234,
+      "armourEV": 234,
+      "sockets": {
+        "white": 5
+      },
+      "basePercentile": 0
+    }
+  },
+  "presets": {
+    "active": "filters.preset_pseudo",
+    "presets": [
+      {
+        "id": "filters.preset_pseudo",
+        "filters": {
+          "searchExact": {
+            "baseType": "Full Scale Armour",
+            "baseTypeTrade": "Full Scale Armour"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": null,
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": false
+          },
+          "searchRelaxed": {
+            "category": "Body Armour",
+            "disabled": false
+          },
+          "corrupted": {
+            "value": false,
+            "twice": false,
+            "exact": false
+          },
+          "rarity": {
+            "value": "nonunique",
+            "disabled": false
+          },
+          "mirrored": {
+            "disabled": true,
+            "hidden": true
+          },
+          "fractured": {
+            "value": false
+          },
+          "itemLevel": {
+            "value": 38,
+            "disabled": true
+          }
+        },
+        "stats": [
+          {
+            "tradeId": [
+              "item.armour"
+            ],
+            "statRef": "Armour: #",
+            "text": "Armour: #",
+            "tag": "property",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "prefix",
+                    "name": "Armadillo's",
+                    "tier": 4,
+                    "tags": [
+                      "Defences",
+                      "Armour",
+                      "Evasion"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% increased Armour and Evasion",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Armour and Evasion"
+                          },
+                          {
+                            "string": "#% reduced Armour and Evasion",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_2451402625"
+                            ],
+                            "fractured": [
+                              "fractured.stat_2451402625"
+                            ],
+                            "crafted": [
+                              "crafted.stat_2451402625"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Armour and Evasion"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 26,
+                        "min": 21,
+                        "max": 26
+                      }
+                    },
+                    {
+                      "stat": {
+                        "ref": "#% increased Stun and Block Recovery",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Stun and Block Recovery"
+                          },
+                          {
+                            "string": "#% reduced Stun and Block Recovery",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_2511217560"
+                            ],
+                            "implicit": [
+                              "implicit.stat_2511217560"
+                            ],
+                            "fractured": [
+                              "fractured.stat_2511217560"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Stun and Block Recovery"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 10,
+                        "min": 10,
+                        "max": 11
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% increased Armour and Evasion",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% increased Armour and Evasion"
+                      },
+                      {
+                        "string": "#% reduced Armour and Evasion",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_2451402625"
+                        ],
+                        "fractured": [
+                          "fractured.stat_2451402625"
+                        ],
+                        "crafted": [
+                          "crafted.stat_2451402625"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% increased Armour and Evasion"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 26,
+                    "min": 21,
+                    "max": 26
+                  }
+                }
+              },
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "prefix",
+                    "name": "Scrapper's",
+                    "tier": 8,
+                    "tags": [
+                      "Defences",
+                      "Armour",
+                      "Evasion"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% increased Armour and Evasion",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Armour and Evasion"
+                          },
+                          {
+                            "string": "#% reduced Armour and Evasion",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_2451402625"
+                            ],
+                            "fractured": [
+                              "fractured.stat_2451402625"
+                            ],
+                            "crafted": [
+                              "crafted.stat_2451402625"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Armour and Evasion"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 24,
+                        "min": 15,
+                        "max": 26
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% increased Armour and Evasion",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% increased Armour and Evasion"
+                      },
+                      {
+                        "string": "#% reduced Armour and Evasion",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_2451402625"
+                        ],
+                        "fractured": [
+                          "fractured.stat_2451402625"
+                        ],
+                        "crafted": [
+                          "crafted.stat_2451402625"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% increased Armour and Evasion"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 24,
+                    "min": 15,
+                    "max": 26
+                  }
+                }
+              }
+            ],
+            "roll": {
+              "value": 280,
+              "min": 254,
+              "default": {
+                "min": 254,
+                "max": 309
+              },
+              "bounds": {
+                "min": 254,
+                "max": 329
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.35546875000000056
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "item.evasion_rating"
+            ],
+            "statRef": "Evasion Rating: #",
+            "text": "Evasion Rating: #",
+            "tag": "property",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "prefix",
+                    "name": "Armadillo's",
+                    "tier": 4,
+                    "tags": [
+                      "Defences",
+                      "Armour",
+                      "Evasion"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% increased Armour and Evasion",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Armour and Evasion"
+                          },
+                          {
+                            "string": "#% reduced Armour and Evasion",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_2451402625"
+                            ],
+                            "fractured": [
+                              "fractured.stat_2451402625"
+                            ],
+                            "crafted": [
+                              "crafted.stat_2451402625"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Armour and Evasion"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 26,
+                        "min": 21,
+                        "max": 26
+                      }
+                    },
+                    {
+                      "stat": {
+                        "ref": "#% increased Stun and Block Recovery",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Stun and Block Recovery"
+                          },
+                          {
+                            "string": "#% reduced Stun and Block Recovery",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_2511217560"
+                            ],
+                            "implicit": [
+                              "implicit.stat_2511217560"
+                            ],
+                            "fractured": [
+                              "fractured.stat_2511217560"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Stun and Block Recovery"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 10,
+                        "min": 10,
+                        "max": 11
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% increased Armour and Evasion",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% increased Armour and Evasion"
+                      },
+                      {
+                        "string": "#% reduced Armour and Evasion",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_2451402625"
+                        ],
+                        "fractured": [
+                          "fractured.stat_2451402625"
+                        ],
+                        "crafted": [
+                          "crafted.stat_2451402625"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% increased Armour and Evasion"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 26,
+                    "min": 21,
+                    "max": 26
+                  }
+                }
+              },
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "prefix",
+                    "name": "Scrapper's",
+                    "tier": 8,
+                    "tags": [
+                      "Defences",
+                      "Armour",
+                      "Evasion"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% increased Armour and Evasion",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Armour and Evasion"
+                          },
+                          {
+                            "string": "#% reduced Armour and Evasion",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_2451402625"
+                            ],
+                            "fractured": [
+                              "fractured.stat_2451402625"
+                            ],
+                            "crafted": [
+                              "crafted.stat_2451402625"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Armour and Evasion"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 24,
+                        "min": 15,
+                        "max": 26
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% increased Armour and Evasion",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% increased Armour and Evasion"
+                      },
+                      {
+                        "string": "#% reduced Armour and Evasion",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_2451402625"
+                        ],
+                        "fractured": [
+                          "fractured.stat_2451402625"
+                        ],
+                        "crafted": [
+                          "crafted.stat_2451402625"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% increased Armour and Evasion"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 24,
+                    "min": 15,
+                    "max": 26
+                  }
+                }
+              }
+            ],
+            "roll": {
+              "value": 280,
+              "min": 254,
+              "default": {
+                "min": 254,
+                "max": 309
+              },
+              "bounds": {
+                "min": 254,
+                "max": 329
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.35546875000000056
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "pseudo.pseudo_total_life"
+            ],
+            "statRef": "+# total maximum Life",
+            "text": "+# total maximum Life ",
+            "tag": "pseudo",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "prefix",
+                    "name": "Stalwart",
+                    "tier": 10,
+                    "tags": [
+                      "Life"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "+# to maximum Life",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "# to maximum Life"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_3299347043"
+                            ],
+                            "implicit": [
+                              "implicit.stat_3299347043"
+                            ],
+                            "fractured": [
+                              "fractured.stat_3299347043"
+                            ],
+                            "crafted": [
+                              "crafted.stat_3299347043"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "# to maximum Life"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 49,
+                        "min": 40,
+                        "max": 54
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "+# to maximum Life",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "# to maximum Life"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_3299347043"
+                        ],
+                        "implicit": [
+                          "implicit.stat_3299347043"
+                        ],
+                        "fractured": [
+                          "fractured.stat_3299347043"
+                        ],
+                        "crafted": [
+                          "crafted.stat_3299347043"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "# to maximum Life"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 49,
+                    "min": 40,
+                    "max": 54
+                  }
+                },
+                "contributes": {
+                  "value": 49,
+                  "min": 40,
+                  "max": 54
+                }
+              }
+            ],
+            "roll": {
+              "value": 49,
+              "min": 44,
+              "default": {
+                "min": 44,
+                "max": 54
+              },
+              "bounds": {
+                "min": 40,
+                "max": 54
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.6428571428571429
+            },
+            "disabled": false
+          },
+          {
+            "tradeId": [
+              "explicit.stat_2511217560"
+            ],
+            "statRef": "#% increased Stun and Block Recovery",
+            "text": "#% increased Stun and Block Recovery",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "prefix",
+                    "name": "Armadillo's",
+                    "tier": 4,
+                    "tags": [
+                      "Defences",
+                      "Armour",
+                      "Evasion"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% increased Armour and Evasion",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Armour and Evasion"
+                          },
+                          {
+                            "string": "#% reduced Armour and Evasion",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_2451402625"
+                            ],
+                            "fractured": [
+                              "fractured.stat_2451402625"
+                            ],
+                            "crafted": [
+                              "crafted.stat_2451402625"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Armour and Evasion"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 26,
+                        "min": 21,
+                        "max": 26
+                      }
+                    },
+                    {
+                      "stat": {
+                        "ref": "#% increased Stun and Block Recovery",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Stun and Block Recovery"
+                          },
+                          {
+                            "string": "#% reduced Stun and Block Recovery",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_2511217560"
+                            ],
+                            "implicit": [
+                              "implicit.stat_2511217560"
+                            ],
+                            "fractured": [
+                              "fractured.stat_2511217560"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Stun and Block Recovery"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 10,
+                        "min": 10,
+                        "max": 11
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% increased Stun and Block Recovery",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% increased Stun and Block Recovery"
+                      },
+                      {
+                        "string": "#% reduced Stun and Block Recovery",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_2511217560"
+                        ],
+                        "implicit": [
+                          "implicit.stat_2511217560"
+                        ],
+                        "fractured": [
+                          "fractured.stat_2511217560"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% increased Stun and Block Recovery"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 10,
+                    "min": 10,
+                    "max": 11
+                  }
+                },
+                "contributes": {
+                  "value": 10,
+                  "min": 10,
+                  "max": 11
+                }
+              }
+            ],
+            "roll": {
+              "value": 10,
+              "min": 10,
+              "default": {
+                "min": 10,
+                "max": 11
+              },
+              "bounds": {
+                "min": 10,
+                "max": 11
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "explicit.stat_3639275092"
+            ],
+            "statRef": "#% increased Attribute Requirements",
+            "text": "#% reduced Attribute Requirements",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "suffix",
+                    "name": "of the Worthy",
+                    "tier": 2,
+                    "tags": []
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% increased Attribute Requirements",
+                        "better": -1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Attribute Requirements"
+                          },
+                          {
+                            "string": "#% reduced Attribute Requirements",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_3639275092"
+                            ],
+                            "fractured": [
+                              "fractured.stat_3639275092"
+                            ],
+                            "enchant": [
+                              "enchant.stat_3639275092"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% reduced Attribute Requirements",
+                        "negate": true
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": -18,
+                        "min": -18,
+                        "max": -18
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% increased Attribute Requirements",
+                    "better": -1,
+                    "matchers": [
+                      {
+                        "string": "#% increased Attribute Requirements"
+                      },
+                      {
+                        "string": "#% reduced Attribute Requirements",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_3639275092"
+                        ],
+                        "fractured": [
+                          "fractured.stat_3639275092"
+                        ],
+                        "enchant": [
+                          "enchant.stat_3639275092"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% reduced Attribute Requirements",
+                    "negate": true
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": -18,
+                    "min": -18,
+                    "max": -18
+                  }
+                },
+                "contributes": {
+                  "value": -18,
+                  "min": -18,
+                  "max": -18
+                }
+              }
+            ],
+            "roll": {
+              "value": 18,
+              "min": 18,
+              "default": {
+                "min": 18,
+                "max": 18
+              },
+              "dp": false,
+              "isNegated": true,
+              "tradeInvert": true,
+              "goodness": 1
+            },
+            "disabled": true
+          }
+        ]
+      }
+    ]
+  },
+  "tradeMode": "trade",
+  "tradeQuery": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "and",
+          "filters": [
+            {
+              "id": "pseudo.pseudo_total_life",
+              "value": {
+                "min": 44
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2511217560",
+              "value": {
+                "min": 10
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3639275092",
+              "value": {
+                "max": -18
+              },
+              "disabled": true
+            }
+          ]
+        }
+      ],
+      "filters": {
+        "type_filters": {
+          "filters": {
+            "rarity": {
+              "option": "nonunique"
+            },
+            "category": {
+              "option": "armour.chest"
+            }
+          }
+        },
+        "misc_filters": {
+          "filters": {
+            "corrupted": {
+              "option": "false"
+            },
+            "fractured_item": {
+              "option": "false"
+            },
+            "mirrored": {
+              "option": "false"
+            }
+          }
+        }
+      }
+    },
+    "sort": {
+      "price": "asc"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+Item Class: Quivers
+Rarity: Rare
+Havoc Quill
+Feathered Arrow Quiver
+--------
+Requirements:
+Level: 48
+--------
+Item Level: 72
+--------
+{ Implicit Modifier — Speed }
+30(20-30)% increased Projectile Speed
+--------
+{ Prefix Modifier "Sparking" (Tier: 5) — Damage, Elemental, Lightning, Attack }
+Adds 2(2-4) to 44(44-50) Lightning Damage to Attacks
+{ Prefix Modifier "Razor-sharp" (Tier: 3) — Damage, Physical, Attack }
+Adds 14(11-16) to 23(23-26) Physical Damage to Attacks
+{ Prefix Modifier "Acute" (Tier: 6) — Damage }
+9(5-10)% increased Damage with Bow Skills
+{ Fractured Suffix Modifier "of the Order" (Tier: 1) — Elemental, Fire, Chaos, Resistance }
++18(16-20)% to Fire and Chaos Resistances
+{ Suffix Modifier "of Rupturing" (Tier: 4) — Attack, Critical }
+27(25-29)% increased Critical Strike Chance with Bows
+{ Suffix Modifier "of the Panther" (Tier: 6) — Attribute }
++30(28-32) to Dexterity
+--------
+Fractured Item
