@@ -6,8 +6,8 @@ use hypr::Hyprland;
 #[ignore = "needs a running Hyprland session"]
 fn talks_to_running_hyprland() {
     let hypr = Hyprland::from_env().expect("Hyprland environment");
-    assert!(!hypr.monitors().expect("monitors").is_empty());
-    assert!(!hypr.clients().expect("clients").is_empty());
+    assert_ne!(hypr.monitors().expect("monitors").len(), 0);
+    assert_ne!(hypr.clients().expect("clients").len(), 0);
     hypr.cursor_pos().expect("cursor position");
     hypr.dispatch("hl.dsp.no_op()").expect("dispatch");
     hypr.eval("hl.bind(\"CTRL + ALT + SHIFT + F12\", hl.dsp.no_op())")
