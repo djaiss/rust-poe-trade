@@ -13,6 +13,7 @@ poe-parser = { path = "../poe-parser" }
 serde.workspace = true
 serde_json = { workspace = true, features = ["preserve_order"] }
 thiserror.workspace = true
+unicode-normalization = "0.1.26"
 ureq = "3.6.0"
 
 [dev-dependencies]

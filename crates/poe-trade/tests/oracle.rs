@@ -125,6 +125,10 @@ fn presets_and_query_match_apt() {
         let Ok(item) = poe_parser::parse_clipboard(&text) else {
             continue;
         };
+        let details = serde_json::to_value(poe_trade::prices::details_id(&item)).expect("json");
+        if let Some(diff) = first_diff(".detailsId", &details, &expected["detailsId"]) {
+            failures.push(format!("{name}: {diff}"));
+        }
         let presets = create_presets(&item, &opts);
         let actual = normalize(match &presets {
             Ok(p) => serde_json::to_value(p).expect("serializable"),

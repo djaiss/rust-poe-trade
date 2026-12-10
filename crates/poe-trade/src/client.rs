@@ -130,7 +130,13 @@ impl Transport for UreqTransport {
                 Some((k.as_str().to_ascii_lowercase(), v.to_str().ok()?.to_owned()))
             })
             .collect();
-        let body = response.body_mut().read_to_string().map_err(net)?;
+        // poe.ninja's overviews weigh a few MB, above ureq's default limit
+        let body = response
+            .body_mut()
+            .with_config()
+            .limit(64 * 1024 * 1024)
+            .read_to_string()
+            .map_err(net)?;
         Ok(HttpResponse {
             status: response.status().as_u16(),
             headers,
@@ -426,6 +432,24 @@ fn cached<V: Clone>(cache: &Mutex<HashMap<String, (f64, V)>>, key: &str, now: f6
     let mut cache = lock(cache);
     cache.retain(|_, (expires, _)| *expires > now);
     cache.get(key).map(|(_, v)| v.clone())
+}
+
+/// A GET outside the trade API (leagues, poe.ninja): no rate limiter, as `Host.proxy` of APT.
+///
+/// # Errors
+///
+/// Network, or a status other than 200.
+pub fn get_text<T: Transport>(transport: &T, url: &str) -> Result<String, Error> {
+    let response = transport.send(&HttpRequest {
+        method: "GET",
+        url: url.to_owned(),
+        body: None,
+    })?;
+    if response.status == 200 {
+        Ok(response.body)
+    } else {
+        Err(Error::Status(response.status))
+    }
 }
 
 /// The current Unix time in seconds, for relative dates.

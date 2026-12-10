@@ -6,6 +6,7 @@ use super::theme::{TEXT_MUTED, palette};
 use crate::price_check::{BulkResults, Have};
 use iced::widget::{Column, button, column, container, row, scrollable, text};
 use iced::{Element, Length};
+use poe_trade::prices::MarketRatio;
 use poe_trade::query::bulk::BulkOffer;
 use poe_trade::query::results::AccountStatus;
 
@@ -34,6 +35,26 @@ fn status_color(status: AccountStatus) -> iced::Color {
         AccountStatus::Afk => palette::ORANGE_500,
         AccountStatus::Offline => palette::RED_600,
     }
+}
+
+fn market_row(m: MarketRatio) -> Element<'static, Action> {
+    container(
+        row![
+            text(number_dp(m.ratio(), 4)).width(Length::FillPortion(3)),
+            text(format!(
+                "{} / {}",
+                number_dp(m.exchange_amount, 1),
+                number_dp(m.item_amount, 1)
+            ))
+            .width(Length::FillPortion(3)),
+            text("Market ratio")
+                .color(palette::GRAY_400)
+                .width(Length::FillPortion(7)),
+        ]
+        .spacing(6),
+    )
+    .style(|_| container::background(palette::GRAY_700))
+    .into()
 }
 
 fn offer_row(o: &BulkOffer) -> Element<'static, Action> {
@@ -73,7 +94,7 @@ fn offer_row(o: &BulkOffer) -> Element<'static, Action> {
 
 /// The offers of the selected currency.
 #[must_use]
-pub fn view(results: &BulkResults) -> Element<'_, Action> {
+pub fn view(results: &BulkResults, market: Option<MarketRatio>) -> Element<'_, Action> {
     let h = |s: String, w: u16| {
         text(s)
             .color(TEXT_MUTED)
@@ -94,7 +115,7 @@ pub fn view(results: &BulkResults) -> Element<'_, Action> {
     .spacing(6);
     let mut rows = Column::new().spacing(2);
     match results.get(results.selected) {
-        Some(search) if search.listed.is_empty() => {
+        Some(search) if search.listed.is_empty() && market.is_none() => {
             rows = rows.push(text("No listings found.").color(TEXT_MUTED));
             rows = rows.push(
                 button(text("Open on the trade site").size(13))
@@ -103,8 +124,31 @@ pub fn view(results: &BulkResults) -> Element<'_, Action> {
             );
         }
         Some(search) => {
-            for offer in &search.listed {
+            // `mergeWithMarketRatio`: the reference price among the first 19 offers
+            let shown = &search.listed[..search.listed.len().min(19)];
+            let at = market.map(|m| {
+                shown
+                    .iter()
+                    .position(|o| o.ratio() >= m.ratio())
+                    .unwrap_or(shown.len())
+            });
+            let list = if market.is_some() {
+                shown
+            } else {
+                &search.listed[..]
+            };
+            for (i, offer) in list.iter().enumerate() {
+                if at == Some(i)
+                    && let Some(m) = market
+                {
+                    rows = rows.push(market_row(m));
+                }
                 rows = rows.push(offer_row(offer));
+            }
+            if at == Some(list.len())
+                && let Some(m) = market
+            {
+                rows = rows.push(market_row(m));
             }
         }
         None => rows = rows.push(text("…").color(TEXT_MUTED)),

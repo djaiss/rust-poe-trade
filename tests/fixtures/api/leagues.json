@@ -1,0 +1,216 @@
+[
+ {
+  "id": "Standard",
+  "realm": "pc",
+  "rules": []
+ },
+ {
+  "id": "Hardcore",
+  "realm": "pc",
+  "rules": [
+   {
+    "id": "Hardcore",
+    "name": "Hardcore",
+    "description": "A character killed in Hardcore is moved to its parent league."
+   }
+  ]
+ },
+ {
+  "id": "Solo Self-Found",
+  "realm": "pc",
+  "rules": [
+   {
+    "id": "NoParties",
+    "name": "Solo",
+    "description": "You may not party in this league."
+   }
+  ]
+ },
+ {
+  "id": "Hardcore SSF",
+  "realm": "pc",
+  "rules": [
+   {
+    "id": "Hardcore",
+    "name": "Hardcore",
+    "description": "A character killed in Hardcore is moved to its parent league."
+   },
+   {
+    "id": "NoParties",
+    "name": "Solo",
+    "description": "You may not party in this league."
+   }
+  ]
+ },
+ {
+  "id": "Ruthless",
+  "realm": "pc",
+  "rules": [
+   {
+    "id": "HardMode",
+    "name": "Ruthless",
+    "description": "A significantly different game experience with extreme item scarcity, among other changes."
+   }
+  ]
+ },
+ {
+  "id": "Hardcore Ruthless",
+  "realm": "pc",
+  "rules": [
+   {
+    "id": "Hardcore",
+    "name": "Hardcore",
+    "description": "A character killed in Hardcore is moved to its parent league."
+   },
+   {
+    "id": "HardMode",
+    "name": "Ruthless",
+    "description": "A significantly different game experience with extreme item scarcity, among other changes."
+   }
+  ]
+ },
+ {
+  "id": "SSF Ruthless",
+  "realm": "pc",
+  "rules": [
+   {
+    "id": "NoParties",
+    "name": "Solo",
+    "description": "You may not party in this league."
+   },
+   {
+    "id": "HardMode",
+    "name": "Ruthless",
+    "description": "A significantly different game experience with extreme item scarcity, among other changes."
+   }
+  ]
+ },
+ {
+  "id": "Hardcore SSF Ruthless",
+  "realm": "pc",
+  "rules": [
+   {
+    "id": "Hardcore",
+    "name": "Hardcore",
+    "description": "A character killed in Hardcore is moved to its parent league."
+   },
+   {
+    "id": "NoParties",
+    "name": "Solo",
+    "description": "You may not party in this league."
+   },
+   {
+    "id": "HardMode",
+    "name": "Ruthless",
+    "description": "A significantly different game experience with extreme item scarcity, among other changes."
+   }
+  ]
+ },
+ {
+  "id": "Covens",
+  "realm": "pc",
+  "rules": []
+ },
+ {
+  "id": "Hardcore Covens",
+  "realm": "pc",
+  "rules": [
+   {
+    "id": "Hardcore",
+    "name": "Hardcore",
+    "description": "A character killed in Hardcore is moved to its parent league."
+   }
+  ]
+ },
+ {
+  "id": "SSF Covens",
+  "realm": "pc",
+  "rules": [
+   {
+    "id": "NoParties",
+    "name": "Solo",
+    "description": "You may not party in this league."
+   }
+  ]
+ },
+ {
+  "id": "HC SSF Covens",
+  "realm": "pc",
+  "rules": [
+   {
+    "id": "Hardcore",
+    "name": "Hardcore",
+    "description": "A character killed in Hardcore is moved to its parent league."
+   },
+   {
+    "id": "NoParties",
+    "name": "Solo",
+    "description": "You may not party in this league."
+   }
+  ]
+ },
+ {
+  "id": "Ruthless Covens",
+  "realm": "pc",
+  "rules": [
+   {
+    "id": "HardMode",
+    "name": "Ruthless",
+    "description": "A significantly different game experience with extreme item scarcity, among other changes."
+   }
+  ]
+ },
+ {
+  "id": "HC Ruthless Covens",
+  "realm": "pc",
+  "rules": [
+   {
+    "id": "Hardcore",
+    "name": "Hardcore",
+    "description": "A character killed in Hardcore is moved to its parent league."
+   },
+   {
+    "id": "HardMode",
+    "name": "Ruthless",
+    "description": "A significantly different game experience with extreme item scarcity, among other changes."
+   }
+  ]
+ },
+ {
+  "id": "SSF R Covens",
+  "realm": "pc",
+  "rules": [
+   {
+    "id": "NoParties",
+    "name": "Solo",
+    "description": "You may not party in this league."
+   },
+   {
+    "id": "HardMode",
+    "name": "Ruthless",
+    "description": "A significantly different game experience with extreme item scarcity, among other changes."
+   }
+  ]
+ },
+ {
+  "id": "HC SSF R Covens",
+  "realm": "pc",
+  "rules": [
+   {
+    "id": "Hardcore",
+    "name": "Hardcore",
+    "description": "A character killed in Hardcore is moved to its parent league."
+   },
+   {
+    "id": "NoParties",
+    "name": "Solo",
+    "description": "You may not party in this league."
+   },
+   {
+    "id": "HardMode",
+    "name": "Ruthless",
+    "description": "A significantly different game experience with extreme item scarcity, among other changes."
+   }
+  ]
+ }
+]

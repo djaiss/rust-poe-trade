@@ -17,17 +17,7 @@ pub fn number(v: f64) -> String {
 /// `Number(v.toFixed(dp))` as JavaScript prints it: no trailing zeros.
 #[must_use]
 pub fn number_dp(v: f64, dp: usize) -> String {
-    let s = format!("{v:.dp$}");
-    let s = if s.contains('.') {
-        s.trim_end_matches('0').trim_end_matches('.')
-    } else {
-        &s
-    };
-    if s == "-0" {
-        "0".to_owned()
-    } else {
-        s.to_owned()
-    }
+    poe_trade::prices::js_number_fixed(v, dp)
 }
 
 /// `searchRelaxed` when enabled, else `searchExact`.
