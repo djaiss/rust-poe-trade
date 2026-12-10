@@ -15,3 +15,12 @@ fn talks_to_running_hyprland() {
     hypr.eval("hl.unbind(\"CTRL + ALT + SHIFT + F12\")")
         .expect("unbind");
 }
+
+#[test]
+#[ignore = "needs a running Hyprland session"]
+fn finds_instance_without_signature() {
+    let runtime = std::env::var_os("XDG_RUNTIME_DIR").expect("XDG_RUNTIME_DIR");
+    let hypr = hypr::Hyprland::find_instance(&std::path::Path::new(&runtime).join("hypr"))
+        .expect("instance found");
+    assert_ne!(hypr.monitors().expect("monitors").len(), 0);
+}

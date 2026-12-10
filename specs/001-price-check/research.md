@@ -244,3 +244,15 @@ données sont lus dans la copie d'APT et ses index binaires sont recalculés en 
 écrire dans la copie. Sortie déterministe (deux exécutions identiques). Constat : APT ignore les
 sections de modificateurs qui ne sont pas au format avancé ; `Ctrl + C` produit ce format depuis
 PoE 3.29, ce qui confirme le choix de `send_shortcut` `CTRL + C`.
+
+### Copie en jeu (T008) : validée
+
+PoE (Proton, `steam_app_238960`) en jeu, `spikes/shortcut-copy` : `Ctrl + D` arrive par
+`hyprland_global_shortcuts_manager_v1` (événements `Pressed`/`Released`), `send_shortcut`
+`CTRL + C` répond en 0,2 ms et le presse-papiers contient le texte de l'objet **13 à 25 ms** après
+l'appui, au format avancé (`{ Prefix Modifier … }`). Testé sur cartes rares, cartes Blight
+corrompues et joyaux. Le repli `uinput` n'est pas nécessaire. Le bind temporaire est bien retiré
+par `hl.unbind`.
+
+Constat annexe : un terminal hors session (tmux…) n'a pas `HYPRLAND_INSTANCE_SIGNATURE` ;
+`Hyprland::from_env` cherche alors l'instance qui répond dans `$XDG_RUNTIME_DIR/hypr`.

@@ -5,7 +5,7 @@ use serde::Deserialize;
 use serde::de::DeserializeOwned;
 use std::io::{Read, Write};
 use std::os::unix::net::UnixStream;
-use std::path::PathBuf;
+use std::path::{Path, PathBuf};
 
 /// Connection details of the running Hyprland instance.
 #[derive(Debug, Clone)]
@@ -49,12 +49,49 @@ pub struct CursorPos {
 
 impl Hyprland {
     /// Locates the instance from `XDG_RUNTIME_DIR` and `HYPRLAND_INSTANCE_SIGNATURE`.
+    ///
+    /// Without `HYPRLAND_INSTANCE_SIGNATURE` (a terminal started outside the session, tmux…), the
+    /// running instance whose socket answers is found in `$XDG_RUNTIME_DIR/hypr`, the most recent
+    /// one first; without `XDG_RUNTIME_DIR`, `/run/user/<uid>` is used.
     pub fn from_env() -> Result<Self> {
-        let sig = std::env::var_os("HYPRLAND_INSTANCE_SIGNATURE").ok_or(Error::NotHyprland)?;
-        let runtime = std::env::var_os("XDG_RUNTIME_DIR").ok_or(Error::NoRuntimeDir)?;
-        Ok(Self {
-            dir: PathBuf::from(runtime).join("hypr").join(sig),
-        })
+        let runtime = if let Some(dir) = std::env::var_os("XDG_RUNTIME_DIR") {
+            PathBuf::from(dir)
+        } else {
+            use std::os::unix::fs::MetadataExt;
+            let uid = std::fs::metadata("/proc/self")
+                .map_err(|_| Error::NoRuntimeDir)?
+                .uid();
+            PathBuf::from(format!("/run/user/{uid}"))
+        };
+        let hypr = runtime.join("hypr");
+        if let Some(sig) = std::env::var_os("HYPRLAND_INSTANCE_SIGNATURE") {
+            return Ok(Self {
+                dir: hypr.join(sig),
+            });
+        }
+        Self::find_instance(&hypr).ok_or(Error::NotHyprland)
+    }
+
+    /// Finds the running instance in `hypr` (`$XDG_RUNTIME_DIR/hypr`): the most recent one whose
+    /// socket answers.
+    #[must_use]
+    pub fn find_instance(hypr: &Path) -> Option<Self> {
+        let mut candidates: Vec<(std::time::SystemTime, PathBuf)> = std::fs::read_dir(hypr)
+            .ok()?
+            .filter_map(|entry| {
+                let dir = entry.ok()?.path();
+                let modified = std::fs::metadata(dir.join(".socket.sock"))
+                    .ok()?
+                    .modified()
+                    .ok()?;
+                Some((modified, dir))
+            })
+            .collect();
+        candidates.sort_by_key(|candidate| std::cmp::Reverse(candidate.0));
+        candidates
+            .into_iter()
+            .map(|(_, dir)| Self { dir })
+            .find(|instance| UnixStream::connect(instance.dir.join(".socket.sock")).is_ok())
     }
 
     pub(crate) fn event_socket(&self) -> PathBuf {
