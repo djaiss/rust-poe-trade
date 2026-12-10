@@ -49,8 +49,8 @@ appliquer l'alternative de `research.md` et mettre à jour `plan.md` avant de co
 
 ### Spikes (validation en jeu, research.md)
 
-- [ ] T007 Spike R6 : binaire jetable `spikes/ui-memory/` affichant une surface `iced_layershell` (rendu logiciel, sans `wgpu`) avec une liste de 20 lignes ; mesurer la RSS au repos et fenêtre ouverte ; consigner versions et mesures dans `specs/001-price-check/research.md` (budget < 50 Mo au repos, sinon plan B)
-- [ ] T008 [P] Spike R1/R3 : binaire jetable `spikes/shortcut-copy/` qui enregistre `rust-poe-trade:price-check` via `hyprland_global_shortcuts_manager_v1`, ajoute le bind `CTRL + D` par `hyprctl eval`, puis envoie `Ctrl + C` à PoE par `sendshortcut` et lit le presse-papiers ; consigner le résultat (et le passage éventuel à `uinput`) dans `specs/001-price-check/research.md`
+- [X] T007 Spike R6 : binaire jetable `spikes/ui-memory/` affichant une surface `iced_layershell` (rendu logiciel, sans `wgpu`) avec une liste de 20 lignes ; mesurer la RSS au repos et fenêtre ouverte ; consigner versions et mesures dans `specs/001-price-check/research.md` (budget < 50 Mo au repos, sinon plan B)
+- [ ] T008 [P] Spike R1/R3 : binaire jetable `spikes/shortcut-copy/` qui enregistre `rust-poe-trade:price-check` via `hyprland_global_shortcuts_manager_v1`, ajoute le bind `CTRL + D` par `hyprctl eval`, puis envoie `Ctrl + C` à PoE par `send_shortcut` et lit le presse-papiers ; consigner le résultat (et le passage éventuel à `uinput`) dans `specs/001-price-check/research.md`
 - [ ] T009 [P] Spike R2/R5 : dans `spikes/shortcut-copy/`, mesurer la latence de `j/cursorpos` sur le socket IPC, vérifier le bind de relâchement de `Control_L` et l'affichage d'une surface layer-shell `overlay` au-dessus de PoE en plein écran ; consigner dans `specs/001-price-check/research.md`
 
 ### Données du jeu
@@ -127,7 +127,7 @@ en < 100 ms, jeu toujours focalisé, annonces affichées ; relâcher Ctrl et bou
 
 - [ ] T042 [US1] Implémenter l'enregistrement des raccourcis globaux `rust-poe-trade:*` via le protocole `hyprland_global_shortcuts_manager_v1` (ou le portail, selon le spike T008) dans `crates/hypr/src/global_shortcuts.rs`
 - [ ] T043 [US1] Implémenter le cycle de vie des binds dynamiques (ajout quand le jeu a le focus, retrait sinon, retrait de tous à l'arrêt, détection d'un conflit avec un bind existant) dans `crates/hypr/src/binds.rs` (contracts/hyprland.md, « Cycle de vie des binds »)
-- [ ] T044 [P] [US1] Implémenter la copie de l'objet (`sendshortcut` `CTRL` + `C` vers la fenêtre du jeu, secours `uinput` si retenu au spike) dans `crates/hypr/src/input.rs` (contracts/hyprland.md, « Actions envoyées au jeu »)
+- [ ] T044 [P] [US1] Implémenter la copie de l'objet (`send_shortcut` `CTRL` + `C` vers la fenêtre du jeu, secours `uinput` si retenu au spike) dans `crates/hypr/src/input.rs` (contracts/hyprland.md, « Actions envoyées au jeu »)
 - [ ] T045 [P] [US1] Implémenter la lecture du presse-papiers `wlr-data-control` avec attente d'un changement jusqu'à 500 ms dans `crates/hypr/src/clipboard.rs` (research R4)
 - [ ] T046 [US1] Implémenter le suivi du curseur (interrogation `j/cursorpos` toutes les 16 ms, active seulement pendant une session rapide non interactive) et le bind temporaire `hold-released` dans `crates/hypr/src/tracker.rs` (research R2)
 

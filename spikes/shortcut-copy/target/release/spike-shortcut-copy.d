@@ -1,0 +1,1 @@
+/home/djaiss/code/rust-poe-trade/spikes/shortcut-copy/target/release/spike-shortcut-copy: /home/djaiss/code/rust-poe-trade/spikes/shortcut-copy/src/main.rs /home/djaiss/code/rust-poe-trade/spikes/shortcut-copy/src/protocol.rs

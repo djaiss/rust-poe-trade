@@ -41,7 +41,7 @@ Touches dérivées de la configuration (`contracts/config.md`).
 
 | Action | Commande |
 |---|---|
-| copie de l'objet | `hl.dsp.sendshortcut` modificateurs `CTRL` (ou `CTRL ALT` en mode verrouillé), touche `C`, cible `class:<gameWindowClass>` |
+| copie de l'objet | `hl.dsp.send_shortcut` modificateurs `CTRL` (ou `CTRL ALT` en mode verrouillé), touche `C`, cible `class:<gameWindowClass>` |
 | retour au jeu | `hl.dsp.focus` sur la fenêtre du jeu |
 
 Une seule action envoyée au jeu par appui de touche (constitution, règles de GGG).

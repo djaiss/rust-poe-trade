@@ -10,7 +10,7 @@ Porter le price check d'Awakened PoE Trade en Rust pour Hyprland : `Ctrl + D` / 
 copient l'objet survolé, l'analysent comme le parser d'APT, et affichent une fenêtre overlay
 native avec filtres et résultats du site de trade officiel. Approche (voir
 [research.md](./research.md)) : raccourcis via les raccourcis globaux Hyprland ajoutés seulement
-quand le jeu a le focus, copie via `sendshortcut`, presse-papiers via `wlr-data-control`,
+quand le jeu a le focus, copie via `send_shortcut`, presse-papiers via `wlr-data-control`,
 fenêtre `layer-shell` rendue par `iced` en logiciel, données du jeu d'APT précompilées et
 embarquées. La logique d'APT (parser, filtres, requêtes) est portée dans des crates pures,
 testées contre un oracle qui exécute le code d'APT.
@@ -106,7 +106,7 @@ crates/
 │       ├── rate_limit.rs   #   ← trade/RateLimiter.ts
 │       └── client.rs
 ├── hypr/                   # sockets IPC Hyprland, global shortcuts, binds dynamiques,
-│   └── src/                #   sendshortcut, curseur, presse-papiers
+│   └── src/                #   send_shortcut, curseur, presse-papiers
 └── app/                    # binaire `rust-poe-trade` : config, état du price check, UI iced
     └── src/
         ├── config.rs       #   ← web/Config.ts (contracts/config.md)

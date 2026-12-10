@@ -56,8 +56,8 @@ relâchement de Ctrl ne perturbe pas le jeu.
 
 ## R3. Copie du texte de l'objet
 
-**Decision** : envoyer `C` au jeu avec le dispatcher Hyprland `sendshortcut`
-(`hl.dsp.sendshortcut`, modificateurs `CTRL` ou `CTRL ALT`, cible `class:steam_app_238960`)
+**Decision** : envoyer `C` au jeu avec le dispatcher Hyprland `send_shortcut`
+(`hl.dsp.send_shortcut`, modificateurs `CTRL` ou `CTRL ALT`, cible `class:steam_app_238960`)
 pendant que le joueur tient encore Ctrl, comme `pressKeysToCopyItemText` d'APT. Depuis la 3.29,
 toute copie donne la description avancée des mods. Secours : clavier virtuel `uinput`
 (accessible sans droits supplémentaires : ACL `user:djaiss:rw` sur `/dev/uinput`).
@@ -68,7 +68,7 @@ toute copie donne la description avancée des mods. Secours : clavier virtuel `u
 et ne cible pas une fenêtre précise) ; `ydotool` (non installé, démon root).
 
 **Spike** : vérifier que PoE sous Proton/XWayland reçoit bien `Ctrl + C` envoyé par
-`sendshortcut` et que le texte arrive dans le presse-papiers Wayland.
+`send_shortcut` et que le texte arrive dans le presse-papiers Wayland.
 
 ## R4. Presse-papiers
 
@@ -181,3 +181,46 @@ SC-003.
 **Decision** : Rust stable récent (≥ 1.93, exigé par iced 0.15), édition 2024, installé via
 `mise` comme les autres outils de la machine (Rust n'est pas encore installé). Profil release :
 `lto = "fat"`, `codegen-units = 1`, `opt-level = 3`, `panic = "abort"`, `strip = true`.
+
+## Résultats des spikes (2026-12-10)
+
+Machine : Hyprland 0.56.2 (configuration Lua), écran DP-1 de 1440 px de haut, Rust 1.100.1.
+
+### T007 — mémoire d'iced (R6) : ✅ validé
+
+- `iced` 0.14 (`default-features = false`, features `tiny-skia`, `wayland`, `thread-pool`,
+  `crisp`) + `iced_layershell` 0.19.1 (`default-features = false`).
+- `iced_layershell` 0.19.1 ne compile pas avec `winit-core` 0.31.0-beta.5 (`iced_exdevtools` :
+  match non exhaustif) : épingler `winit-common` et `winit-core` en `0.31.0-beta.2` dans
+  `Cargo.lock` (`cargo update -p winit-common --precise 0.31.0-beta.2`, puis idem pour
+  `winit-core`).
+- Fenêtre 460 × 1440 sur la couche `overlay` avec 20 lignes, build release : **RSS 24,9 Mo**
+  (anonyme 4,7 Mo, fichiers 7,3 Mo, mémoire partagée 12,9 Mo = tampon de la surface partagé avec
+  le compositeur), **0 tick CPU** sur 5 s sans événement. Binaire de 4,3 Mo.
+- Plan B (sans framework) inutile.
+
+### T008 — raccourcis globaux (R1) : ✅ validé hors jeu, copie à valider en jeu
+
+- La crate `wayland-protocols-hyprland` est sous LGPL-3.0 : on embarque plutôt le XML du
+  protocole (`hyprland-global-shortcuts-v1.xml`, BSD-3, hyprland-protocols) et on génère les
+  liaisons avec `wayland-scanner`.
+- Enregistrement de `rust-poe-trade-spike:*` visible dans `hyprctl globalshortcuts` ; un
+  `hl.dsp.global(...)` envoyé par IPC arrive comme événement `pressed`.
+- Binds dynamiques par le socket IPC brut : `eval hl.bind("CTRL + ALT + SHIFT + F12",
+  hl.dsp.global("…"))` apparaît dans `j/binds` (dispatcher `__lua`, modmask 13) ;
+  `eval hl.unbind("…")` le retire. Le bind de relâchement `Control_L` avec
+  `{ release = true, non_consuming = true }` est accepté avec les bons drapeaux.
+- **À prendre en compte** : les binds ajoutés à l'exécution disparaissent au rechargement de la
+  config Hyprland ; l'application doit les rajouter sur l'événement `configreloaded` de
+  `.socket2.sock`.
+- Dispatcher de copie : `hl.dsp.send_shortcut({ mods = "CTRL", key = "C", window =
+  "class:steam_app_238960" })` (nom Lua `send_shortcut`, et non `sendshortcut`).
+- Reste à valider en jeu : réception de `Ctrl + C` par PoE sous Proton et contenu du
+  presse-papiers (`spikes/shortcut-copy`).
+
+### T009 — curseur et overlay (R2, R5) : ✅ latence validée, plein écran à valider en jeu
+
+- `j/cursorpos` sur le socket brut : **0,014 ms** par appel (500 appels). Une interrogation
+  toutes les 16 ms pendant la fenêtre rapide est négligeable.
+- La surface layer-shell est bien sur la couche `overlay` (niveau 3). Reste à vérifier son
+  affichage au-dessus de PoE en plein écran (`spikes/ui-memory`).
