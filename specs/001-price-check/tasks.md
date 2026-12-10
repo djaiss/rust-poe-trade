@@ -66,15 +66,15 @@ appliquer l'alternative de `research.md` et mettre à jour `plan.md` avant de co
 
 ### Intégration Hyprland (contracts/hyprland.md)
 
-- [ ] T015 [P] Implémenter le client des sockets IPC (`.socket.sock` : requête texte/JSON, `j/clients`, `j/monitors`, `j/cursorpos`, `eval`, `dispatch`) avec erreur claire si `HYPRLAND_INSTANCE_SIGNATURE` manque, dans `crates/hypr/src/ipc.rs`
-- [ ] T016 [P] Implémenter l'écoute de `.socket2.sock` (événements `activewindowv2`, `closewindow`) sur un thread dédié, publiée sur un canal, dans `crates/hypr/src/events.rs`
-- [ ] T017 Implémenter la détection du jeu (classe `rustPoeTrade.gameWindowClass`, géométrie de la fenêtre et de l'écran, largeur du panneau `hauteur × 986 / 1600` d'après `APT:renderer/src/web/overlay/OverlayWindow.vue`) dans `crates/hypr/src/game.rs`
+- [X] T015 [P] Implémenter le client des sockets IPC (`.socket.sock` : requête texte/JSON, `j/clients`, `j/monitors`, `j/cursorpos`, `eval`, `dispatch`) avec erreur claire si `HYPRLAND_INSTANCE_SIGNATURE` manque, dans `crates/hypr/src/ipc.rs`
+- [X] T016 [P] Implémenter l'écoute de `.socket2.sock` (événements `activewindowv2`, `closewindow`) sur un thread dédié, publiée sur un canal, dans `crates/hypr/src/events.rs`
+- [X] T017 Implémenter la détection du jeu (classe `rustPoeTrade.gameWindowClass`, géométrie de la fenêtre et de l'écran, largeur du panneau `hauteur × 986 / 1600` d'après `APT:renderer/src/web/overlay/OverlayWindow.vue`) dans `crates/hypr/src/game.rs`
 
 ### Configuration (contracts/config.md)
 
 - [ ] T018 Écrire les tests de lecture, d'import depuis `~/.config/awakened-poe-trade/apt-data/config.json`, de valeurs par défaut et de conservation des champs inconnus dans `crates/app/tests/config.rs` (data-model.md `Config`, contracts/config.md)
 - [ ] T019 Implémenter `Config` (champs du contrat, défauts d'APT tirés de `APT:renderer/src/web/Config.ts` et `PriceCheckWindow.vue`, champs inconnus conservés via `serde_json::Value`, chemin XDG, import au premier lancement) dans `crates/app/src/config.rs`
-- [ ] T020 [P] Implémenter la conversion des raccourcis au format APT (`"Ctrl + Alt + D"`) vers la syntaxe Hyprland (`"CTRL + ALT + D"`), avec tests, dans `crates/hypr/src/shortcut_format.rs` (contracts/config.md, « Format des raccourcis »)
+- [X] T020 [P] Implémenter la conversion des raccourcis au format APT (`"Ctrl + Alt + D"`) vers la syntaxe Hyprland (`"CTRL + ALT + D"`), avec tests, dans `crates/hypr/src/shortcut_format.rs` (contracts/config.md, « Format des raccourcis »)
 
 ### Application
 
