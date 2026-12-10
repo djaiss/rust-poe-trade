@@ -1,0 +1,105 @@
+{
+  "parsed": {
+    "ok": {
+      "category": "Gem",
+      "name": "Melee Physical Damage Support",
+      "isUnidentified": false,
+      "newMods": [],
+      "statsByType": [],
+      "unknownModifiers": [],
+      "influences": [],
+      "info": {
+        "name": "Melee Physical Damage Support",
+        "refName": "Melee Physical Damage Support",
+        "namespace": "GEM",
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9TdXBwb3J0L0luY3JlYXNlZFBoeXNpY2FsRGFtYWdlIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/99e02beaac/IncreasedPhysicalDamage.png",
+        "gem": {
+          "maxLevel": 20
+        }
+      },
+      "infoVariants": [
+        {
+          "name": "Melee Physical Damage Support",
+          "refName": "Melee Physical Damage Support",
+          "namespace": "GEM",
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9TdXBwb3J0L0luY3JlYXNlZFBoeXNpY2FsRGFtYWdlIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/99e02beaac/IncreasedPhysicalDamage.png",
+          "gem": {
+            "maxLevel": 20
+          }
+        }
+      ],
+      "rawText": "Item Class: Support Gems\nRarity: Gem\nMelee Physical Damage Support\n--------\nMelee, Physical, Support, Attack\nLevel: 19\nCost & Reservation Multiplier: 130%\n--------\nRequirements:\nLevel: 68\nStr: 108 (unmet)\n--------\nSupports melee attack skills.\n--------\nSupported Skills deal 48% more Melee Physical Damage\nSupported Skills deal 48% more Damage with Bleeding and Poison caused by Melee Hits\nSupported Skills have 10% less Attack Speed\n\nAdditional Effects From Quality:\nSupported Skills deal 0(0-10)% increased Melee Physical Damage\n--------\nExperience: 21,478,365/212,002,638\n--------\nThis is a Support Gem. It does not grant a bonus to your character, but to skills in sockets connected to it. Place into an item socket connected to a socket containing the Skill Gem you wish to augment. Right click to remove from a socket.\n",
+      "gemLevel": 19
+    }
+  },
+  "presets": {
+    "active": "filters.preset_exact",
+    "presets": [
+      {
+        "id": "filters.preset_exact",
+        "filters": {
+          "searchExact": {
+            "baseType": "Melee Physical Damage Support",
+            "baseTypeTrade": "Melee Physical Damage Support"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": "chaos_divine",
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": true
+          },
+          "corrupted": {
+            "value": false,
+            "twice": false
+          },
+          "gemLevel": {
+            "value": 19,
+            "disabled": true
+          }
+        },
+        "stats": []
+      }
+    ]
+  },
+  "tradeMode": "trade",
+  "tradeQuery": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "and",
+          "filters": []
+        }
+      ],
+      "filters": {
+        "trade_filters": {
+          "filters": {
+            "price": {
+              "option": "chaos_divine"
+            },
+            "collapse": {
+              "option": "true"
+            }
+          }
+        },
+        "misc_filters": {
+          "filters": {
+            "corrupted": {
+              "option": "false"
+            }
+          }
+        }
+      },
+      "type": "Melee Physical Damage Support"
+    },
+    "sort": {
+      "price": "asc"
+    }
+  }
+}

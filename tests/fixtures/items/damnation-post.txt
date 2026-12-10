@@ -1,0 +1,31 @@
+Item Class: Warstaves
+Rarity: Rare
+Damnation Post
+Military Staff
+--------
+Warstaff
+Physical Damage: 73-204 (augmented)
+Critical Strike Chance: 10.11% (augmented)
+Attacks per Second: 1.25
+Weapon Range: 1.3 metres
+--------
+Requirements:
+Level: 41
+Str: 72
+Int: 72
+--------
+Sockets: W-W 
+--------
+Item Level: 46
+--------
+{ Implicit Modifier }
++22% Chance to Block Attack Damage
+--------
+{ Prefix Modifier "Polished" (Tier: 7) — Damage, Physical, Attack }
+Adds 11(10-13) to 24(21-25) Physical Damage
+{ Master Crafted Prefix Modifier "Upgraded" (Rank: 1) — Damage, Physical, Attack }
+48(40-59)% increased Physical Damage
+{ Suffix Modifier "of Puncturing" (Tier: 3) — Attack, Critical }
+28(25-29)% increased Critical Strike Chance
+{ Suffix Modifier "of the Ardent" (Tier: 3) — Damage, Elemental, Fire }
++55(46-55)% to Fire Damage over Time Multiplier

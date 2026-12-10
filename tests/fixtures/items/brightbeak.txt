@@ -1,0 +1,37 @@
+Item Class: One Hand Maces
+Rarity: Unique
+Brightbeak
+War Hammer
+--------
+One Handed Mace
+Physical Damage: 22-53 (augmented)
+Critical Strike Chance: 6.25% (augmented)
+Attacks per Second: 2.11 (augmented)
+Weapon Range: 1.1 metres
+--------
+Requirements:
+Level: 20
+Str: 71
+--------
+Sockets: W-W 
+--------
+Item Level: 85
+--------
+{ Implicit Modifier }
+10% reduced Enemy Stun Threshold
+(The Stun Threshold determines how much Damage can Stun something)
+--------
+{ Unique Modifier — Damage, Physical, Attack }
+72(50-75)% increased Physical Damage
+{ Unique Modifier — Elemental, Fire, Resistance }
++21(20-30)% to Fire Resistance
+{ Unique Modifier — Elemental, Lightning, Resistance }
++28(20-30)% to Lightning Resistance
+{ Unique Modifier — Attack, Critical }
+25% increased Critical Strike Chance
+{ Unique Modifier — Attack, Speed }
+45% increased Attack Speed
+--------
+"I know how to say 'faster' and 'attack'
+in Karui, Marak and Ezo."
+- Voll of Thebrus

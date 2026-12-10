@@ -1,0 +1,24 @@
+Item Class: Support Gems
+Rarity: Gem
+Melee Splash Support
+--------
+Support, Melee, Attack, Strike, AoE
+Level: 17
+Cost & Reservation Multiplier: 130%
+--------
+Requirements:
+Level: 61
+Str: 97 (unmet)
+--------
+Supports melee strike skills, causing their melee strike to deal splash damage around each target hit.
+--------
+Supported Skills deal Splash Damage to surrounding targets
+Supported Skills deal 40% less Splash Damage to surrounding targets
+Supported Skills have 48% more Melee Splash Area of Effect
+
+Additional Effects From Quality:
+Supported Skills have 0(0-10)% increased Area of Effect
+--------
+Experience: 13,072,312/25,050,611
+--------
+This is a Support Gem. It does not grant a bonus to your character, but to skills in sockets connected to it. Place into an item socket connected to a socket containing the Skill Gem you wish to augment. Right click to remove from a socket.

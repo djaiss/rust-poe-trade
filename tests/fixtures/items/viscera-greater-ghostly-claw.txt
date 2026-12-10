@@ -1,0 +1,12 @@
+Item Class: Viscera
+Greater Ghostly Claw
+--------
+Upper Limb
+--------
+Item Level: 79
+--------
+{ Implicit Modifier }
+25(20-25)% increased Elusive Effect
+(Elusive initially grants 15% chance to Avoid All Damage from Hits, and 30% increased Movement Speed. The buff reduces its effect over time, removing itself at 0% effect. If you already have an Elusive buff, you cannot gain Elusive)
+--------
+Take this to the Wickerman in a town or hideout to attach it.

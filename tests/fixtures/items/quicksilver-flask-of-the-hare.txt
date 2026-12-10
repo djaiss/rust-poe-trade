@@ -1,0 +1,20 @@
+Item Class: Utility Flasks
+Rarity: Magic
+Quicksilver Flask of the Hare
+--------
+Lasts 6 Seconds
+Consumes 30 of 60 Charges on use
+Currently has 60 Charges
+40% increased Movement Speed
+--------
+Requirements:
+Level: 4
+--------
+Item Level: 48
+--------
+Used when Charges reach full (enchant)
+--------
+{ Suffix Modifier "of the Hare" (Tier: 3) — Speed }
+8(6-8)% increased Movement Speed during Effect
+--------
+Right click to drink. Can only hold charges while in belt. Refills as you kill monsters.

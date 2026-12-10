@@ -1,0 +1,37 @@
+Item Class: Shields
+Rarity: Rare
+Rapture Span
+Elegant Round Shield
+--------
+Chance to Block: 25%
+Armour: 478 (augmented)
+Evasion Rating: 470 (augmented)
+--------
+Requirements:
+Level: 70
+Str: 85 (unmet)
+Dex: 85 (unmet)
+--------
+Sockets: B 
+--------
+Item Level: 80
+--------
+{ Implicit Modifier }
+120% increased Block Recovery
+--------
+{ Prefix Modifier "Athlete's" (Tier: 3) — Life }
++116(115-129) to maximum Life
+{ Prefix Modifier "Armadillo's" (Tier: 4) — Defences, Armour, Evasion }
+26(21-26)% increased Armour and Evasion
+10(10-11)% increased Stun and Block Recovery
+{ Prefix Modifier "Resilient" (Tier: 2) — Defences, Armour, Evasion }
++220(146-220) to Armour
++214(146-220) to Evasion Rating
+{ Suffix Modifier "of the Ice" (Tier: 2) — Elemental, Cold, Resistance }
++44(42-45)% to Cold Resistance
+{ Suffix Modifier "of Ease" (Tier: 3) — Attack, Speed }
+9(8-10)% increased Attack Speed
+{ Suffix Modifier "of the Tempest" (Tier: 4) — Elemental, Lightning, Resistance }
++34(30-35)% to Lightning Resistance
+--------
+Corrupted

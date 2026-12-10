@@ -1,0 +1,20 @@
+Item Class: Helmets
+Rarity: Magic
+Fecund Nightmare Bascinet of Tzteosh
+--------
+Armour: 165
+Evasion Rating: 238
+--------
+Requirements:
+Level: 67
+Str: 62
+Dex: 85 (unmet)
+--------
+Sockets: W-W-G-W 
+--------
+Item Level: 84
+--------
+{ Prefix Modifier "Fecund" (Tier: 1) — Life }
++141(130-144) to maximum Life
+{ Suffix Modifier "of Tzteosh" (Tier: 1) — Elemental, Fire, Resistance }
++47(46-48)% to Fire Resistance

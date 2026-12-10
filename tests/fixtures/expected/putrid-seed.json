@@ -1,0 +1,295 @@
+{
+  "parsed": {
+    "ok": {
+      "rarity": "Unique",
+      "category": "Jewel",
+      "name": "Putrid Seed",
+      "baseType": "Mycelium Core",
+      "isUnidentified": false,
+      "newMods": [
+        {
+          "info": {
+            "type": "explicit",
+            "tags": []
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Grows four random Passive Skills when Anointed\nPassive Skills grown are influenced by Oils used when Anointing",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "Grows four random Passive Skills when Anointed\nPassive Skills grown are influenced by Oils used when Anointing"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_2255402066"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Grows four random Passive Skills when Anointed\nPassive Skills grown are influenced by Oils used when Anointing"
+              }
+            }
+          ]
+        }
+      ],
+      "statsByType": [
+        {
+          "stat": {
+            "ref": "Grows four random Passive Skills when Anointed\nPassive Skills grown are influenced by Oils used when Anointing",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "Grows four random Passive Skills when Anointed\nPassive Skills grown are influenced by Oils used when Anointing"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_2255402066"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": []
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Grows four random Passive Skills when Anointed\nPassive Skills grown are influenced by Oils used when Anointing",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "Grows four random Passive Skills when Anointed\nPassive Skills grown are influenced by Oils used when Anointing"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_2255402066"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Grows four random Passive Skills when Anointed\nPassive Skills grown are influenced by Oils used when Anointing"
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Grows four random Passive Skills when Anointed\nPassive Skills grown are influenced by Oils used when Anointing",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "Grows four random Passive Skills when Anointed\nPassive Skills grown are influenced by Oils used when Anointing"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_2255402066"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Grows four random Passive Skills when Anointed\nPassive Skills grown are influenced by Oils used when Anointing"
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "unknownModifiers": [],
+      "influences": [],
+      "info": {
+        "name": "Putrid Seed",
+        "refName": "Putrid Seed",
+        "namespace": "UNIQUE",
+        "unique": {
+          "base": "Mycelium Core",
+          "disenchantValue": 3.51
+        },
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL0JsaWdodGNvcmVKZXdlbCIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/67cdd4119c/BlightcoreJewel.png"
+      },
+      "infoVariants": [
+        {
+          "name": "Putrid Seed",
+          "refName": "Putrid Seed",
+          "namespace": "UNIQUE",
+          "unique": {
+            "base": "Mycelium Core",
+            "disenchantValue": 3.51
+          },
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL0JsaWdodGNvcmVKZXdlbCIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/67cdd4119c/BlightcoreJewel.png"
+        }
+      ],
+      "rawText": "Item Class: Jewels\nRarity: Unique\nPutrid Seed\nMycelium Core\n--------\nItem Level: 85\n--------\n{ Unique Modifier }\nGrows four random Passive Skills when Anointed\nPassive Skills grown are influenced by Oils used when Anointing — Unscalable Value\n--------\nFrom unassuming seed sprang a putrefying plague –\nconsigning its host to death, and supplanting their very being.\n--------\nPlace into an allocated Large Jewel Socket on the Passive Skill Tree. Added passives do not interact with jewel radiuses. Right click to remove from the Socket.\n",
+      "itemLevel": 85,
+      "uniqueBase": {
+        "name": "Mycelium Core",
+        "refName": "Mycelium Core",
+        "namespace": "ITEM",
+        "craftable": {
+          "category": "Jewel"
+        },
+        "icon": "%NOT_FOUND%"
+      },
+      "dustEquivalent": 8775
+    }
+  },
+  "presets": {
+    "active": "filters.preset_pseudo",
+    "presets": [
+      {
+        "id": "filters.preset_pseudo",
+        "filters": {
+          "searchExact": {
+            "name": "Putrid Seed",
+            "nameTrade": "Putrid Seed",
+            "baseTypeTrade": "Mycelium Core"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": null,
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": false
+          },
+          "corrupted": {
+            "value": false,
+            "twice": false,
+            "exact": false
+          },
+          "foulborn": {
+            "value": false
+          },
+          "vestigial": {
+            "value": false
+          }
+        },
+        "stats": [
+          {
+            "tradeId": [
+              "explicit.stat_2255402066"
+            ],
+            "statRef": "Grows four random Passive Skills when Anointed\nPassive Skills grown are influenced by Oils used when Anointing",
+            "text": "Grows four random Passive Skills when Anointed\nPassive Skills grown are influenced by Oils used when Anointing",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": []
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Grows four random Passive Skills when Anointed\nPassive Skills grown are influenced by Oils used when Anointing",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "Grows four random Passive Skills when Anointed\nPassive Skills grown are influenced by Oils used when Anointing"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_2255402066"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Grows four random Passive Skills when Anointed\nPassive Skills grown are influenced by Oils used when Anointing"
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Grows four random Passive Skills when Anointed\nPassive Skills grown are influenced by Oils used when Anointing",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "Grows four random Passive Skills when Anointed\nPassive Skills grown are influenced by Oils used when Anointing"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_2255402066"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Grows four random Passive Skills when Anointed\nPassive Skills grown are influenced by Oils used when Anointing"
+                  }
+                }
+              }
+            ],
+            "disabled": true,
+            "hidden": "filters.hide_const_roll"
+          }
+        ]
+      }
+    ]
+  },
+  "tradeMode": "trade",
+  "tradeQuery": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "and",
+          "filters": [
+            {
+              "id": "explicit.stat_2255402066",
+              "value": {},
+              "disabled": true
+            }
+          ]
+        }
+      ],
+      "filters": {
+        "misc_filters": {
+          "filters": {
+            "corrupted": {
+              "option": "false"
+            },
+            "foulborn_item": {
+              "option": "false"
+            },
+            "vestigial": {
+              "option": "false"
+            }
+          }
+        }
+      },
+      "name": "Putrid Seed",
+      "type": "Mycelium Core"
+    },
+    "sort": {
+      "price": "asc"
+    }
+  }
+}

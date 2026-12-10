@@ -1,0 +1,28 @@
+Item Class: Maps
+Rarity: Rare
+Doomed Remnant
+Shaper Guardian Map
+--------
+Atlas Drops: +49% (augmented)
+Item Rarity: +30% (augmented)
+Monster Pack Size: +19% (augmented)
+--------
+Item Level: 83
+--------
+Monster Level: 83
+--------
+{ Implicit Modifier }
+Area is influenced by The Shaper — Unscalable Value
+--------
+{ Prefix Modifier "Unwavering" (Tier: 1) — Life }
+29(25-30)% more Monster Life
+Monsters cannot be Stunned — Unscalable Value
+{ Suffix Modifier "of Doubt" (Tier: 1) }
+Players have 60% reduced effect of Non-Curse Auras from Skills
+{ Suffix Modifier "of Transience" (Tier: 1) }
+Buffs on Players expire 70% faster
+{ Suffix Modifier "of Rust" (Tier: 1) — Defences, Armour }
+Players have 30% less Armour
+Players have 40% reduced Chance to Block
+--------
+Travel to a Map of this tier or lower by using this in a personal Map Device. Maps can only be used once. 

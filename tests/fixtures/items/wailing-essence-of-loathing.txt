@@ -1,0 +1,22 @@
+Item Class: Stackable Currency
+Rarity: Currency
+Wailing Essence of Loathing
+--------
+Stack Size: 1/10
+--------
+Upgrades a normal item to rare with one guaranteed property
+Properties restricted to level 75 and below
+
+Quiver: (25-29)% increased Global Critical Strike Chance
+Weapon: (20-24)% increased Critical Strike Chance
+
+Gloves: (15-17)% increased Global Critical Strike Chance
+Boots: (16-20)% chance to Avoid Elemental Ailments
+Shield: (52-57)% increased Chance to Block
+Other Armour: (3-4)% increased Mana Reservation Efficiency of Skills
+
+Amulet: (25-29)% increased Global Critical Strike Chance
+Ring: (15-17)% increased Global Critical Strike Chance
+Belt: (21-25)% increased Stun Duration on Enemies
+--------
+Right click this item then left click a normal item to apply it.

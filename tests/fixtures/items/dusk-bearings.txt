@@ -1,0 +1,40 @@
+Item Class: Maps
+Rarity: Rare
+Dusk Bearings
+Blighted Map (Tier 14)
+--------
+Map Area: Promenade
+Atlas Drops: +78% (augmented)
+Item Rarity: +46% (augmented)
+Monster Pack Size: +48% (augmented)
+--------
+Item Level: 83
+--------
+Monster Level: 81
+--------
+Blight Monsters spawn 60% faster (enchant)
+Lanes of Blight Encounters have 25% chance for an additional Reward Chest (enchant)
+Encounter duration is 100 seconds shorter (enchant)
+--------
+{ Implicit Modifier }
+Area is infested with Fungal Growths
+Can be Anointed up to 3 times — Unscalable Value
+Natural inhabitants of this area have been removed — Unscalable Value
+--------
+{ Prefix Modifier "Freezing" (Tier: 1) — Damage, Physical, Elemental, Cold }
+Monsters deal 92(90-110)% extra Physical Damage as Cold
+{ Prefix Modifier "Unwavering" (Tier: 1) — Life }
+30(25-30)% more Monster Life
+Monsters cannot be Stunned — Unscalable Value
+{ Prefix Modifier "Feasting" (Tier: 1) }
+Area is inhabited by Cultists of Kitava — Unscalable Value
+{ Suffix Modifier "of Doubt" (Tier: 1) }
+Players have 60% reduced effect of Non-Curse Auras from Skills
+{ Suffix Modifier "of Balance" (Tier: 1) — Damage, Elemental }
+Players cannot inflict Exposure — Unscalable Value
+{ Suffix Modifier "of Toughness" (Tier: 1) — Damage, Critical }
+Monsters take 38(36-40)% reduced Extra Damage from Critical Strikes
+--------
+Travel to a Map of this tier or lower by using this in a personal Map Device. Maps can only be used once. 
+--------
+Corrupted

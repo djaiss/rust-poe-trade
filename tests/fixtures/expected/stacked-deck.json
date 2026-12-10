@@ -1,0 +1,84 @@
+{
+  "parsed": {
+    "ok": {
+      "category": "Currency",
+      "name": "Stacked Deck",
+      "isUnidentified": false,
+      "newMods": [],
+      "statsByType": [],
+      "unknownModifiers": [],
+      "influences": [],
+      "info": {
+        "name": "Stacked Deck",
+        "refName": "Stacked Deck",
+        "namespace": "ITEM",
+        "tradeTag": "stacked-deck",
+        "exchangeable": true,
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvRGl2aW5hdGlvbi9EZWNrIiwic2NhbGUiOjF9XQ/8e83aea79a/Deck.png"
+      },
+      "infoVariants": [
+        {
+          "name": "Stacked Deck",
+          "refName": "Stacked Deck",
+          "namespace": "ITEM",
+          "tradeTag": "stacked-deck",
+          "exchangeable": true,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvRGl2aW5hdGlvbi9EZWNrIiwic2NhbGUiOjF9XQ/8e83aea79a/Deck.png"
+        }
+      ],
+      "rawText": "Item Class: Stackable Currency\nRarity: Currency\nStacked Deck\n--------\nStack Size: 14/20\n--------\nA stack of unknown divination cards\n--------\nRight click to take a divination card out of the deck.  \n Hold Ctrl + Right Click to repeatedly move a card from the stack into your inventory.\nShift click to unstack.\n",
+      "stackSize": {
+        "value": 14,
+        "max": 20
+      }
+    }
+  },
+  "presets": {
+    "active": "filters.preset_exact",
+    "presets": [
+      {
+        "id": "filters.preset_exact",
+        "filters": {
+          "searchExact": {
+            "baseType": "Stacked Deck",
+            "baseTypeTrade": "Stacked Deck"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": "chaos_divine",
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": true
+          },
+          "stackSize": {
+            "value": 14,
+            "disabled": true
+          }
+        },
+        "stats": []
+      }
+    ]
+  },
+  "tradeMode": "bulk",
+  "tradeQuery": {
+    "engine": "new",
+    "query": {
+      "have": [
+        "divine",
+        "chaos"
+      ],
+      "want": [
+        "stacked-deck"
+      ],
+      "status": {
+        "option": "online"
+      }
+    },
+    "sort": {
+      "have": "asc"
+    }
+  }
+}

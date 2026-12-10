@@ -1,0 +1,30 @@
+Item Class: Skill Gems
+Rarity: Gem
+Flame Wall
+--------
+Spell, AoE, Duration, Fire
+Level: 21 (Max)
+Cost: 17 Mana
+Cast Time: 0.50 sec
+--------
+Requirements:
+Level: 72
+Int: 159
+--------
+Create a wall of fire for a duration, which deals burning damage to everything in its area. Each enemy that enters the wall also receives a secondary burning debuff which persists for a short duration after leaving the wall. Any projectiles fired through the wall by you and allies deal added fire damage and apply the wall's secondary debuff on hit.
+--------
+Deals 902 Base Fire Damage per second
+Secondary Debuff Deals 3006.6 Base Fire Damage per second
+Base duration is 5.00 seconds
+Base secondary duration is 2.05 seconds
+Modifiers to Spell Damage apply to this Skill's Damage Over Time effect
+Wall will be 6 meters long
+Maximum 3 Flame Walls at a time
+Projectiles which pass through the wall deal 83 to 125 Added Fire Damage
+
+Additional Effects From Quality:
++0(0-2) Maximum Flame Walls at a time
+--------
+Place into an item socket to gain this skill. Right click to remove from a socket.
+--------
+Corrupted

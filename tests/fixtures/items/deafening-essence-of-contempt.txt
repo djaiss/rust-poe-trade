@@ -1,0 +1,21 @@
+Item Class: Stackable Currency
+Rarity: Currency
+Deafening Essence of Contempt
+--------
+Stack Size: 2/10
+--------
+Upgrades a normal item to rare or reforges a rare item, guaranteeing one property
+
+Quiver: Adds (16-18) to (27-30) Physical Damage to Attacks
+One Handed Weapon: Adds (20-26) to (40-47) Physical Damage
+Two Handed Weapon: Adds (31-42) to (65-75) Physical Damage
+
+Gloves: Adds (6-7) to (10-11) Physical Damage to Attacks
+Other Armour: Reflects (151-200) Physical Damage to Melee Attackers
+
+Amulet: Adds (16-18) to (27-30) Physical Damage to Attacks
+Ring: Adds (10-11) to (16-17) Physical Damage to Attacks
+Belt: Reflects (151-200) Physical Damage to Melee Attackers
+--------
+Right click this item then left click a normal or rare item to apply it.
+Shift click to unstack.

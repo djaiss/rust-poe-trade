@@ -1,0 +1,11 @@
+Item Class: Viscera
+Greater Osseous Talon
+--------
+Upper Limb
+--------
+Item Level: 81
+--------
+{ Implicit Modifier }
+4(4-6)% increased Dexterity
+--------
+Take this to the Wickerman in a town or hideout to attach it.

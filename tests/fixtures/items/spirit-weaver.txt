@@ -1,0 +1,31 @@
+Item Class: Shields
+Rarity: Rare
+Spirit Weaver
+Thorium Spirit Shield
+--------
+Quality: +20% (augmented)
+Chance to Block: 25%
+Energy Shield: 296 (augmented)
+--------
+Requirements:
+Level: 68
+Str: 151 (unmet)
+Int: 128
+--------
+Sockets: W-W-G 
+--------
+Item Level: 85
+--------
+{ Prefix Modifier "Incandescent" (Tier: 1) — Defences, Energy Shield }
++87(77-90) to maximum Energy Shield
+{ Prefix Modifier "Vigorous" (Tier: 1) — Life }
++157(145-159) to maximum Life
+{ Master Crafted Prefix Modifier "Upgraded" (Rank: 3) — Defences, Energy Shield }
+74(56-74)% increased Energy Shield
+{ Suffix Modifier "of the Polar Bear" (Tier: 3) — Elemental, Cold, Resistance }
++40(36-41)% to Cold Resistance
+{ Suffix Modifier "of Exile" (Tier: 2) — Chaos, Resistance }
++28(26-30)% to Chaos Resistance
+{ Suffix Modifier "of Fortitude" (Tier: 2) — Elemental, Fire, Cold, Lightning, Ailment }
+29(26-30)% chance to Avoid Elemental Ailments
+(Elemental Ailments are Ignited, Scorched, Chilled, Frozen, Brittle, Shocked, and Sapped)

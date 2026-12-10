@@ -1,0 +1,27 @@
+Item Class: Boots
+Rarity: Rare
+Loath Spark
+Goliath Greaves
+--------
+Armour: 309 (augmented)
+--------
+Requirements:
+Level: 57
+Str: 95 (unmet)
+--------
+Sockets: W-W-W-W 
+--------
+Item Level: 85
+--------
+{ Prefix Modifier "Rotund" (Tier: 3) — Life }
++94(85-99) to maximum Life
+{ Prefix Modifier "Carapaced" (Tier: 2) — Defences, Armour }
++110(102-120) to Armour
+{ Master Crafted Prefix Modifier "Upgraded" (Rank: 3) — Speed }
+22(20-24)% increased Movement Speed
+{ Suffix Modifier "of the Ice" (Tier: 2) — Elemental, Cold, Resistance }
++44(42-45)% to Cold Resistance
+{ Suffix Modifier "of the Magma" (Tier: 2) — Elemental, Fire, Resistance }
++43(42-45)% to Fire Resistance
+{ Suffix Modifier "of Raiding" (Tier: 1) — Drop }
++12(11-14)% to Item Rarity

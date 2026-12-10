@@ -1,0 +1,41 @@
+Item Class: One Hand Maces
+Rarity: Unique
+Flesh-Eater
+Dream Mace
+--------
+One Handed Mace
+Physical Damage: 55-103 (augmented)
+Critical Strike Chance: 5.00%
+Attacks per Second: 1.54 (augmented)
+Weapon Range: 1.1 metres
+--------
+Requirements:
+Level: 32
+Str: 107 (unmet)
+--------
+Sockets: W-W 
+--------
+Item Level: 70
+--------
+{ Implicit Modifier }
+10% reduced Enemy Stun Threshold
+(The Stun Threshold determines how much Damage can Stun something)
+--------
+{ Unique Modifier — Damage, Physical, Attack }
+77(60-80)% increased Physical Damage
+{ Unique Modifier — Damage, Physical, Attack }
+Adds 10 to 15 Physical Damage
+{ Unique Modifier — Attack, Speed }
+10% increased Attack Speed
+{ Unique Modifier — Physical, Attack, Ailment }
+30% chance to cause Bleeding on Hit
+(Bleeding deals Physical Damage over time, based on the base Physical Damage of the Skill. Damage is 200% higher while moving)
+{ Unique Modifier — Life, Physical, Attack }
+1% of Physical Attack Damage Leeched as Life
+(Leeched Life is recovered over time. Multiple Leeches can occur simultaneously, up to a maximum rate)
+{ Unique Modifier — Life }
+3% of Attack Damage Leeched as Life against Bleeding Enemies
+(Leeched Life is recovered over time. Multiple Leeches can occur simultaneously, up to a maximum rate)
+--------
+I suffer, I long, with thirst to slake.
+Though countless corpses lie in wake.

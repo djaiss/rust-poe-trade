@@ -1,0 +1,10 @@
+Item Class: Divination Cards
+Rarity: Divination Card
+Arrogance of the Vaal
+--------
+Stack Size: 1/8
+--------
+Item
+Twice Corrupted
+--------
+Discovery can lead to beauty, or it can lead to ruin.

@@ -1,0 +1,21 @@
+[package]
+name = "hypr"
+description = "Hyprland IPC, global shortcuts, input and clipboard"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+tracing.workspace = true
+wayland-backend = "0.3"
+wayland-client = "0.31"
+wayland-scanner = "0.31"
+wl-clipboard-rs = "0.9.5"
+
+[lints]
+workspace = true

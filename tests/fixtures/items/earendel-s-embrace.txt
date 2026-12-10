@@ -1,0 +1,42 @@
+Item Class: Sceptres
+Rarity: Unique
+Earendel's Embrace
+Grinning Fetish
+--------
+Sceptre
+Physical Damage: 24-36
+Critical Strike Chance: 7.00%
+Attacks per Second: 1.50
+Weapon Range: 1.1 metres
+--------
+Requirements:
+Level: 35
+Str: 62
+Int: 62
+--------
+Sockets: B-W-W 
+--------
+Item Level: 80
+--------
+{ Implicit Modifier — Damage, Elemental }
+18% increased Elemental Damage
+--------
+{ Unique Modifier — Attribute }
++29(20-30) to all Attributes
+(Attributes are Strength, Dexterity, and Intelligence)
+{ Unique Modifier — Damage, Minion }
+Minions deal 32(30-40)% increased Damage
+{ Unique Modifier — Damage, Elemental, Fire, Minion }
+Summoned Skeletons take 16.2(15-30)% of their Maximum Life per second as Fire Damage
+{ Unique Modifier — Minion }
+Summoned Skeletons Cover Enemies in Ash on Hit
+(Being Covered in Ash applies 20% less Movement Speed and 20% increased Fire Damage Taken, for 4 seconds)
+{ Unique Modifier — Damage, Elemental, Fire, Minion }
+Summoned Skeletons have Avatar of Fire — Unscalable Value
+(50% of Physical, Cold and Lightning Damage Converted to Fire Damage.
+Deal no Non-Fire Damage)
+--------
+There the weary multitude of man-kind 
+shall turn in their masses into the wide fire, 
+where the destroying flame embraces the living, 
+some will go up, some down, filled with misery.

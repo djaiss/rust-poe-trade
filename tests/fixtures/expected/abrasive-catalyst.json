@@ -1,0 +1,84 @@
+{
+  "parsed": {
+    "ok": {
+      "category": "Currency",
+      "name": "Abrasive Catalyst",
+      "isUnidentified": false,
+      "newMods": [],
+      "statsByType": [],
+      "unknownModifiers": [],
+      "influences": [],
+      "info": {
+        "name": "Abrasive Catalyst",
+        "refName": "Abrasive Catalyst",
+        "namespace": "ITEM",
+        "tradeTag": "abrasive-catalyst",
+        "exchangeable": true,
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2F0YWx5c3RzL0FicmFzaXZlQ2F0YWx5c3QiLCJzY2FsZSI6MX1d/aca49c3cc0/AbrasiveCatalyst.png"
+      },
+      "infoVariants": [
+        {
+          "name": "Abrasive Catalyst",
+          "refName": "Abrasive Catalyst",
+          "namespace": "ITEM",
+          "tradeTag": "abrasive-catalyst",
+          "exchangeable": true,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ2F0YWx5c3RzL0FicmFzaXZlQ2F0YWx5c3QiLCJzY2FsZSI6MX1d/aca49c3cc0/AbrasiveCatalyst.png"
+        }
+      ],
+      "rawText": "Item Class: Stackable Currency\nRarity: Currency\nAbrasive Catalyst\n--------\nStack Size: 3/20\n--------\nAdds quality that enhances Attack modifiers on a ring, amulet or belt\nReplaces other quality types\n--------\nRight click this item then left click a ring, amulet or belt to apply it. Has greater effect on lower item level, non-unique jewellery. The maximum quality is 20%.\nShift click to unstack.\n",
+      "stackSize": {
+        "value": 3,
+        "max": 20
+      }
+    }
+  },
+  "presets": {
+    "active": "filters.preset_exact",
+    "presets": [
+      {
+        "id": "filters.preset_exact",
+        "filters": {
+          "searchExact": {
+            "baseType": "Abrasive Catalyst",
+            "baseTypeTrade": "Abrasive Catalyst"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": "chaos_divine",
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": true
+          },
+          "stackSize": {
+            "value": 3,
+            "disabled": true
+          }
+        },
+        "stats": []
+      }
+    ]
+  },
+  "tradeMode": "bulk",
+  "tradeQuery": {
+    "engine": "new",
+    "query": {
+      "have": [
+        "divine",
+        "chaos"
+      ],
+      "want": [
+        "abrasive-catalyst"
+      ],
+      "status": {
+        "option": "online"
+      }
+    },
+    "sort": {
+      "have": "asc"
+    }
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "parsed": {
+    "ok": {
+      "category": "Divination Card",
+      "name": "Arrogance of the Vaal",
+      "isUnidentified": false,
+      "newMods": [],
+      "statsByType": [],
+      "unknownModifiers": [],
+      "influences": [],
+      "info": {
+        "name": "Arrogance of the Vaal",
+        "refName": "Arrogance of the Vaal",
+        "namespace": "DIVINATION_CARD",
+        "exchangeable": true,
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvRGl2aW5hdGlvbi9JbnZlbnRvcnlJY29uIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/f34bf8cbb5/InventoryIcon.png"
+      },
+      "infoVariants": [
+        {
+          "name": "Arrogance of the Vaal",
+          "refName": "Arrogance of the Vaal",
+          "namespace": "DIVINATION_CARD",
+          "exchangeable": true,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvRGl2aW5hdGlvbi9JbnZlbnRvcnlJY29uIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/f34bf8cbb5/InventoryIcon.png"
+        }
+      ],
+      "rawText": "Item Class: Divination Cards\nRarity: Divination Card\nArrogance of the Vaal\n--------\nStack Size: 1/8\n--------\nItem\nTwice Corrupted\n--------\nDiscovery can lead to beauty, or it can lead to ruin.\n",
+      "stackSize": {
+        "value": 1,
+        "max": 8
+      }
+    }
+  },
+  "presets": {
+    "active": "filters.preset_exact",
+    "presets": [
+      {
+        "id": "filters.preset_exact",
+        "filters": {
+          "searchExact": {
+            "baseType": "Arrogance of the Vaal",
+            "baseTypeTrade": "Arrogance of the Vaal"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": false,
+            "listed": null,
+            "currency": "chaos_divine",
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": true
+          },
+          "stackSize": {
+            "value": 1,
+            "disabled": true
+          }
+        },
+        "stats": []
+      }
+    ]
+  },
+  "tradeMode": "trade",
+  "tradeQuery": {
+    "query": {
+      "status": {
+        "option": "available"
+      },
+      "stats": [
+        {
+          "type": "and",
+          "filters": []
+        }
+      ],
+      "filters": {
+        "trade_filters": {
+          "filters": {
+            "price": {
+              "option": "chaos_divine"
+            },
+            "collapse": {
+              "option": "true"
+            }
+          }
+        }
+      },
+      "type": "Arrogance of the Vaal"
+    },
+    "sort": {
+      "price": "asc"
+    }
+  }
+}

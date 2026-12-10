@@ -1,0 +1,20 @@
+Item Class: Stackable Currency
+Rarity: Currency
+Deafening Essence of Wrath
+--------
+Stack Size: 5/10
+--------
+Upgrades a normal item to rare or reforges a rare item, guaranteeing one property
+
+Bow: Adds (25-34) to (494-575) Lightning Damage
+Quiver: (46-48)% to Lightning Resistance
+Two Handed Melee Weapon: Adds (25-34) to (494-575) Lightning Damage
+Other Weapon: Adds (13-19) to (266-310) Lightning Damage
+
+Armour: (46-48)% to Lightning Resistance
+
+Belt: (46-48)% to Lightning Resistance
+Other Jewellery: (31-34)% increased Lightning Damage
+--------
+Right click this item then left click a normal or rare item to apply it.
+Shift click to unstack.

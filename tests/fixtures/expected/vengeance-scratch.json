@@ -1,0 +1,2546 @@
+{
+  "parsed": {
+    "ok": {
+      "rarity": "Rare",
+      "category": "Wand",
+      "name": "Vengeance Scratch",
+      "baseType": "Convoking Wand",
+      "isUnidentified": false,
+      "newMods": [
+        {
+          "info": {
+            "type": "implicit",
+            "tags": [
+              "Damage",
+              "Minion"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Minions deal #% increased Damage",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "Minions deal #% increased Damage"
+                  },
+                  {
+                    "string": "Minions deal #% reduced Damage",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_1589917703"
+                    ],
+                    "implicit": [
+                      "implicit.stat_1589917703"
+                    ],
+                    "fractured": [
+                      "fractured.stat_1589917703"
+                    ],
+                    "enchant": [
+                      "enchant.stat_1589917703"
+                    ],
+                    "crafted": [
+                      "crafted.stat_1589917703"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Minions deal #% increased Damage"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 30,
+                "min": 26,
+                "max": 30
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "prefix",
+            "name": "Frozen",
+            "tier": 4,
+            "tags": [
+              "Damage",
+              "Elemental",
+              "Cold",
+              "Caster"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Adds # to # Cold Damage to Spells",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "Adds # to # Cold Damage to Spells"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "pseudo": [
+                      "pseudo.pseudo_adds_cold_damage_to_spells"
+                    ],
+                    "explicit": [
+                      "explicit.stat_2469416729"
+                    ],
+                    "implicit": [
+                      "implicit.stat_2469416729"
+                    ],
+                    "fractured": [
+                      "fractured.stat_2469416729"
+                    ],
+                    "crafted": [
+                      "crafted.stat_2469416729"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Adds # to # Cold Damage to Spells"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 38.5,
+                "min": 35.5,
+                "max": 42.5
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "prefix",
+            "name": "Princess's",
+            "tier": 3,
+            "tags": [
+              "Damage",
+              "Minion"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Minions deal #% increased Damage",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "Minions deal #% increased Damage"
+                  },
+                  {
+                    "string": "Minions deal #% reduced Damage",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_1589917703"
+                    ],
+                    "implicit": [
+                      "implicit.stat_1589917703"
+                    ],
+                    "fractured": [
+                      "fractured.stat_1589917703"
+                    ],
+                    "enchant": [
+                      "enchant.stat_1589917703"
+                    ],
+                    "crafted": [
+                      "crafted.stat_1589917703"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Minions deal #% increased Damage"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 73,
+                "min": 70,
+                "max": 84
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "crafted",
+            "generation": "prefix",
+            "name": "Upgraded",
+            "tags": [
+              "Gem"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "+#% to Quality of Socketed Gems",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% to Quality of Socketed Gems"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_3828613551"
+                    ],
+                    "implicit": [
+                      "implicit.stat_3828613551"
+                    ],
+                    "fractured": [
+                      "fractured.stat_3828613551"
+                    ],
+                    "crafted": [
+                      "crafted.stat_3828613551"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% to Quality of Socketed Gems"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 8,
+                "min": 7,
+                "max": 8
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "suffix",
+            "name": "of Destiny",
+            "tier": 1,
+            "tags": [
+              "Minion",
+              "Critical"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Minions have #% increased Critical Strike Chance",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "Minions have #% increased Critical Strike Chance"
+                  },
+                  {
+                    "string": "Minions have #% reduced Critical Strike Chance",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_491450213"
+                    ],
+                    "implicit": [
+                      "implicit.stat_491450213"
+                    ],
+                    "fractured": [
+                      "fractured.stat_491450213"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Minions have #% increased Critical Strike Chance"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 101,
+                "min": 100,
+                "max": 109
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "suffix",
+            "name": "of Provocation",
+            "tier": 2,
+            "tags": [
+              "Attack",
+              "Caster",
+              "Speed",
+              "Minion"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Minions have #% increased Attack and Cast Speed",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "Minions have #% increased Attack and Cast Speed"
+                  },
+                  {
+                    "string": "Minions have #% reduced Attack and Cast Speed",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_3091578504"
+                    ],
+                    "implicit": [
+                      "implicit.stat_3091578504"
+                    ],
+                    "fractured": [
+                      "fractured.stat_3091578504"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Minions have #% increased Attack and Cast Speed"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 21,
+                "min": 20,
+                "max": 22
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "suffix",
+            "name": "of Euphoria",
+            "tier": 2,
+            "tags": [
+              "Mana"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% increased Mana Regeneration Rate",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% increased Mana Regeneration Rate"
+                  },
+                  {
+                    "string": "#% reduced Mana Regeneration Rate",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "pseudo": [
+                      "pseudo.pseudo_increased_mana_regen"
+                    ],
+                    "explicit": [
+                      "explicit.stat_789117908"
+                    ],
+                    "implicit": [
+                      "implicit.stat_789117908"
+                    ],
+                    "fractured": [
+                      "fractured.stat_789117908"
+                    ],
+                    "crafted": [
+                      "crafted.stat_789117908"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% increased Mana Regeneration Rate"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 55,
+                "min": 50,
+                "max": 59
+              }
+            }
+          ]
+        }
+      ],
+      "statsByType": [
+        {
+          "stat": {
+            "ref": "Minions deal #% increased Damage",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "Minions deal #% increased Damage"
+              },
+              {
+                "string": "Minions deal #% reduced Damage",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_1589917703"
+                ],
+                "implicit": [
+                  "implicit.stat_1589917703"
+                ],
+                "fractured": [
+                  "fractured.stat_1589917703"
+                ],
+                "enchant": [
+                  "enchant.stat_1589917703"
+                ],
+                "crafted": [
+                  "crafted.stat_1589917703"
+                ]
+              }
+            }
+          },
+          "type": "implicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "implicit",
+                  "tags": [
+                    "Damage",
+                    "Minion"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Minions deal #% increased Damage",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "Minions deal #% increased Damage"
+                        },
+                        {
+                          "string": "Minions deal #% reduced Damage",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_1589917703"
+                          ],
+                          "implicit": [
+                            "implicit.stat_1589917703"
+                          ],
+                          "fractured": [
+                            "fractured.stat_1589917703"
+                          ],
+                          "enchant": [
+                            "enchant.stat_1589917703"
+                          ],
+                          "crafted": [
+                            "crafted.stat_1589917703"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Minions deal #% increased Damage"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 30,
+                      "min": 26,
+                      "max": 30
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Minions deal #% increased Damage",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "Minions deal #% increased Damage"
+                    },
+                    {
+                      "string": "Minions deal #% reduced Damage",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_1589917703"
+                      ],
+                      "implicit": [
+                        "implicit.stat_1589917703"
+                      ],
+                      "fractured": [
+                        "fractured.stat_1589917703"
+                      ],
+                      "enchant": [
+                        "enchant.stat_1589917703"
+                      ],
+                      "crafted": [
+                        "crafted.stat_1589917703"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Minions deal #% increased Damage"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 30,
+                  "min": 26,
+                  "max": 30
+                }
+              },
+              "contributes": {
+                "value": 30,
+                "min": 26,
+                "max": 30
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Adds # to # Cold Damage to Spells",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "Adds # to # Cold Damage to Spells"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "pseudo": [
+                  "pseudo.pseudo_adds_cold_damage_to_spells"
+                ],
+                "explicit": [
+                  "explicit.stat_2469416729"
+                ],
+                "implicit": [
+                  "implicit.stat_2469416729"
+                ],
+                "fractured": [
+                  "fractured.stat_2469416729"
+                ],
+                "crafted": [
+                  "crafted.stat_2469416729"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "prefix",
+                  "name": "Frozen",
+                  "tier": 4,
+                  "tags": [
+                    "Damage",
+                    "Elemental",
+                    "Cold",
+                    "Caster"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Adds # to # Cold Damage to Spells",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "Adds # to # Cold Damage to Spells"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "pseudo": [
+                            "pseudo.pseudo_adds_cold_damage_to_spells"
+                          ],
+                          "explicit": [
+                            "explicit.stat_2469416729"
+                          ],
+                          "implicit": [
+                            "implicit.stat_2469416729"
+                          ],
+                          "fractured": [
+                            "fractured.stat_2469416729"
+                          ],
+                          "crafted": [
+                            "crafted.stat_2469416729"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Adds # to # Cold Damage to Spells"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 38.5,
+                      "min": 35.5,
+                      "max": 42.5
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Adds # to # Cold Damage to Spells",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "Adds # to # Cold Damage to Spells"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "pseudo": [
+                        "pseudo.pseudo_adds_cold_damage_to_spells"
+                      ],
+                      "explicit": [
+                        "explicit.stat_2469416729"
+                      ],
+                      "implicit": [
+                        "implicit.stat_2469416729"
+                      ],
+                      "fractured": [
+                        "fractured.stat_2469416729"
+                      ],
+                      "crafted": [
+                        "crafted.stat_2469416729"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Adds # to # Cold Damage to Spells"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 38.5,
+                  "min": 35.5,
+                  "max": 42.5
+                }
+              },
+              "contributes": {
+                "value": 38.5,
+                "min": 35.5,
+                "max": 42.5
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Minions deal #% increased Damage",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "Minions deal #% increased Damage"
+              },
+              {
+                "string": "Minions deal #% reduced Damage",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_1589917703"
+                ],
+                "implicit": [
+                  "implicit.stat_1589917703"
+                ],
+                "fractured": [
+                  "fractured.stat_1589917703"
+                ],
+                "enchant": [
+                  "enchant.stat_1589917703"
+                ],
+                "crafted": [
+                  "crafted.stat_1589917703"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "prefix",
+                  "name": "Princess's",
+                  "tier": 3,
+                  "tags": [
+                    "Damage",
+                    "Minion"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Minions deal #% increased Damage",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "Minions deal #% increased Damage"
+                        },
+                        {
+                          "string": "Minions deal #% reduced Damage",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_1589917703"
+                          ],
+                          "implicit": [
+                            "implicit.stat_1589917703"
+                          ],
+                          "fractured": [
+                            "fractured.stat_1589917703"
+                          ],
+                          "enchant": [
+                            "enchant.stat_1589917703"
+                          ],
+                          "crafted": [
+                            "crafted.stat_1589917703"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Minions deal #% increased Damage"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 73,
+                      "min": 70,
+                      "max": 84
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Minions deal #% increased Damage",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "Minions deal #% increased Damage"
+                    },
+                    {
+                      "string": "Minions deal #% reduced Damage",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_1589917703"
+                      ],
+                      "implicit": [
+                        "implicit.stat_1589917703"
+                      ],
+                      "fractured": [
+                        "fractured.stat_1589917703"
+                      ],
+                      "enchant": [
+                        "enchant.stat_1589917703"
+                      ],
+                      "crafted": [
+                        "crafted.stat_1589917703"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Minions deal #% increased Damage"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 73,
+                  "min": 70,
+                  "max": 84
+                }
+              },
+              "contributes": {
+                "value": 73,
+                "min": 70,
+                "max": 84
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "+#% to Quality of Socketed Gems",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% to Quality of Socketed Gems"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_3828613551"
+                ],
+                "implicit": [
+                  "implicit.stat_3828613551"
+                ],
+                "fractured": [
+                  "fractured.stat_3828613551"
+                ],
+                "crafted": [
+                  "crafted.stat_3828613551"
+                ]
+              }
+            }
+          },
+          "type": "crafted",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "crafted",
+                  "generation": "prefix",
+                  "name": "Upgraded",
+                  "tags": [
+                    "Gem"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "+#% to Quality of Socketed Gems",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% to Quality of Socketed Gems"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_3828613551"
+                          ],
+                          "implicit": [
+                            "implicit.stat_3828613551"
+                          ],
+                          "fractured": [
+                            "fractured.stat_3828613551"
+                          ],
+                          "crafted": [
+                            "crafted.stat_3828613551"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% to Quality of Socketed Gems"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 8,
+                      "min": 7,
+                      "max": 8
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "+#% to Quality of Socketed Gems",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% to Quality of Socketed Gems"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_3828613551"
+                      ],
+                      "implicit": [
+                        "implicit.stat_3828613551"
+                      ],
+                      "fractured": [
+                        "fractured.stat_3828613551"
+                      ],
+                      "crafted": [
+                        "crafted.stat_3828613551"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% to Quality of Socketed Gems"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 8,
+                  "min": 7,
+                  "max": 8
+                }
+              },
+              "contributes": {
+                "value": 8,
+                "min": 7,
+                "max": 8
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Minions have #% increased Critical Strike Chance",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "Minions have #% increased Critical Strike Chance"
+              },
+              {
+                "string": "Minions have #% reduced Critical Strike Chance",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_491450213"
+                ],
+                "implicit": [
+                  "implicit.stat_491450213"
+                ],
+                "fractured": [
+                  "fractured.stat_491450213"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "suffix",
+                  "name": "of Destiny",
+                  "tier": 1,
+                  "tags": [
+                    "Minion",
+                    "Critical"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Minions have #% increased Critical Strike Chance",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "Minions have #% increased Critical Strike Chance"
+                        },
+                        {
+                          "string": "Minions have #% reduced Critical Strike Chance",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_491450213"
+                          ],
+                          "implicit": [
+                            "implicit.stat_491450213"
+                          ],
+                          "fractured": [
+                            "fractured.stat_491450213"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Minions have #% increased Critical Strike Chance"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 101,
+                      "min": 100,
+                      "max": 109
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Minions have #% increased Critical Strike Chance",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "Minions have #% increased Critical Strike Chance"
+                    },
+                    {
+                      "string": "Minions have #% reduced Critical Strike Chance",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_491450213"
+                      ],
+                      "implicit": [
+                        "implicit.stat_491450213"
+                      ],
+                      "fractured": [
+                        "fractured.stat_491450213"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Minions have #% increased Critical Strike Chance"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 101,
+                  "min": 100,
+                  "max": 109
+                }
+              },
+              "contributes": {
+                "value": 101,
+                "min": 100,
+                "max": 109
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Minions have #% increased Attack and Cast Speed",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "Minions have #% increased Attack and Cast Speed"
+              },
+              {
+                "string": "Minions have #% reduced Attack and Cast Speed",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_3091578504"
+                ],
+                "implicit": [
+                  "implicit.stat_3091578504"
+                ],
+                "fractured": [
+                  "fractured.stat_3091578504"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "suffix",
+                  "name": "of Provocation",
+                  "tier": 2,
+                  "tags": [
+                    "Attack",
+                    "Caster",
+                    "Speed",
+                    "Minion"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Minions have #% increased Attack and Cast Speed",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "Minions have #% increased Attack and Cast Speed"
+                        },
+                        {
+                          "string": "Minions have #% reduced Attack and Cast Speed",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_3091578504"
+                          ],
+                          "implicit": [
+                            "implicit.stat_3091578504"
+                          ],
+                          "fractured": [
+                            "fractured.stat_3091578504"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Minions have #% increased Attack and Cast Speed"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 21,
+                      "min": 20,
+                      "max": 22
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Minions have #% increased Attack and Cast Speed",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "Minions have #% increased Attack and Cast Speed"
+                    },
+                    {
+                      "string": "Minions have #% reduced Attack and Cast Speed",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_3091578504"
+                      ],
+                      "implicit": [
+                        "implicit.stat_3091578504"
+                      ],
+                      "fractured": [
+                        "fractured.stat_3091578504"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Minions have #% increased Attack and Cast Speed"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 21,
+                  "min": 20,
+                  "max": 22
+                }
+              },
+              "contributes": {
+                "value": 21,
+                "min": 20,
+                "max": 22
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "#% increased Mana Regeneration Rate",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% increased Mana Regeneration Rate"
+              },
+              {
+                "string": "#% reduced Mana Regeneration Rate",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "pseudo": [
+                  "pseudo.pseudo_increased_mana_regen"
+                ],
+                "explicit": [
+                  "explicit.stat_789117908"
+                ],
+                "implicit": [
+                  "implicit.stat_789117908"
+                ],
+                "fractured": [
+                  "fractured.stat_789117908"
+                ],
+                "crafted": [
+                  "crafted.stat_789117908"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "suffix",
+                  "name": "of Euphoria",
+                  "tier": 2,
+                  "tags": [
+                    "Mana"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% increased Mana Regeneration Rate",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Mana Regeneration Rate"
+                        },
+                        {
+                          "string": "#% reduced Mana Regeneration Rate",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "pseudo": [
+                            "pseudo.pseudo_increased_mana_regen"
+                          ],
+                          "explicit": [
+                            "explicit.stat_789117908"
+                          ],
+                          "implicit": [
+                            "implicit.stat_789117908"
+                          ],
+                          "fractured": [
+                            "fractured.stat_789117908"
+                          ],
+                          "crafted": [
+                            "crafted.stat_789117908"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased Mana Regeneration Rate"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 55,
+                      "min": 50,
+                      "max": 59
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% increased Mana Regeneration Rate",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% increased Mana Regeneration Rate"
+                    },
+                    {
+                      "string": "#% reduced Mana Regeneration Rate",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "pseudo": [
+                        "pseudo.pseudo_increased_mana_regen"
+                      ],
+                      "explicit": [
+                        "explicit.stat_789117908"
+                      ],
+                      "implicit": [
+                        "implicit.stat_789117908"
+                      ],
+                      "fractured": [
+                        "fractured.stat_789117908"
+                      ],
+                      "crafted": [
+                        "crafted.stat_789117908"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% increased Mana Regeneration Rate"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 55,
+                  "min": 50,
+                  "max": 59
+                }
+              },
+              "contributes": {
+                "value": 55,
+                "min": 50,
+                "max": 59
+              }
+            }
+          ]
+        }
+      ],
+      "unknownModifiers": [],
+      "influences": [],
+      "info": {
+        "name": "Convoking Wand",
+        "refName": "Convoking Wand",
+        "namespace": "ITEM",
+        "craftable": {
+          "category": "Wand"
+        },
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9XYW5kcy9Db252b2tpbmdXYW5kIiwidyI6MSwiaCI6Mywic2NhbGUiOjF9XQ/fc10997b84/ConvokingWand.png",
+        "h": 3
+      },
+      "infoVariants": [
+        {
+          "name": "Convoking Wand",
+          "refName": "Convoking Wand",
+          "namespace": "ITEM",
+          "craftable": {
+            "category": "Wand"
+          },
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9XYW5kcy9Db252b2tpbmdXYW5kIiwidyI6MSwiaCI6Mywic2NhbGUiOjF9XQ/fc10997b84/ConvokingWand.png",
+          "h": 3
+        }
+      ],
+      "rawText": "Item Class: Wands\nRarity: Rare\nVengeance Scratch\nConvoking Wand\n--------\nWand\nQuality: +20% (augmented)\nPhysical Damage: 34-62 (augmented)\nCritical Strike Chance: 8.00%\nAttacks per Second: 1.50\n--------\nRequirements:\nLevel: 72\nDex: 72 (unmet)\nInt: 242\n--------\nSockets: W-B-W \n--------\nItem Level: 83\n--------\n{ Implicit Modifier — Damage, Minion }\nMinions deal 30(26-30)% increased Damage\n--------\n{ Prefix Modifier \"Frozen\" (Tier: 4) — Damage, Elemental, Cold, Caster }\nAdds 28(24-31) to 49(47-54) Cold Damage to Spells\n{ Prefix Modifier \"Princess's\" (Tier: 3) — Damage, Minion }\nMinions deal 73(70-84)% increased Damage\n{ Master Crafted Prefix Modifier \"Upgraded\" — Gem }\n+8(7-8)% to Quality of Socketed Gems\n{ Suffix Modifier \"of Destiny\" (Tier: 1) — Minion, Critical }\nMinions have 101(100-109)% increased Critical Strike Chance\n{ Suffix Modifier \"of Provocation\" (Tier: 2) — Attack, Caster, Speed, Minion }\nMinions have 21(20-22)% increased Attack and Cast Speed\n{ Suffix Modifier \"of Euphoria\" (Tier: 2) — Mana }\n55(50-59)% increased Mana Regeneration Rate\n",
+      "itemLevel": 83,
+      "weaponPHYSICAL": 48,
+      "weaponCRIT": 8,
+      "weaponAS": 1.5,
+      "quality": 20,
+      "sockets": {
+        "white": 2
+      }
+    }
+  },
+  "presets": {
+    "active": "filters.preset_pseudo",
+    "presets": [
+      {
+        "id": "filters.preset_pseudo",
+        "filters": {
+          "searchExact": {
+            "baseType": "Convoking Wand",
+            "baseTypeTrade": "Convoking Wand"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": null,
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": false
+          },
+          "searchRelaxed": {
+            "category": "Wand",
+            "disabled": false
+          },
+          "corrupted": {
+            "value": false,
+            "twice": false,
+            "exact": false
+          },
+          "rarity": {
+            "value": "nonunique",
+            "disabled": false
+          },
+          "mirrored": {
+            "disabled": true,
+            "hidden": true
+          },
+          "fractured": {
+            "value": false
+          },
+          "itemLevel": {
+            "value": 83,
+            "disabled": true
+          }
+        },
+        "stats": [
+          {
+            "tradeId": [
+              "item.physical_dps"
+            ],
+            "statRef": "Physical DPS: #",
+            "text": "Physical DPS: #",
+            "tag": "property",
+            "sources": [],
+            "roll": {
+              "value": 72,
+              "min": 72,
+              "default": {
+                "min": 72,
+                "max": 72
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "item.aps"
+            ],
+            "statRef": "Attacks per Second: #",
+            "text": "Attacks per Second: #",
+            "tag": "property",
+            "sources": [],
+            "roll": {
+              "value": 1.5,
+              "min": 1.5,
+              "default": {
+                "min": 1.5,
+                "max": 1.51
+              },
+              "dp": true,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "item.crit"
+            ],
+            "statRef": "Critical Strike Chance: #%",
+            "text": "Critical Strike Chance: #%",
+            "tag": "property",
+            "sources": [],
+            "roll": {
+              "value": 8,
+              "min": 8,
+              "default": {
+                "min": 8,
+                "max": 8
+              },
+              "dp": true,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "pseudo.pseudo_increased_mana_regen"
+            ],
+            "statRef": "#% increased Mana Regeneration Rate",
+            "text": "#% increased Mana Regeneration Rate",
+            "tag": "pseudo",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "suffix",
+                    "name": "of Euphoria",
+                    "tier": 2,
+                    "tags": [
+                      "Mana"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% increased Mana Regeneration Rate",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Mana Regeneration Rate"
+                          },
+                          {
+                            "string": "#% reduced Mana Regeneration Rate",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "pseudo": [
+                              "pseudo.pseudo_increased_mana_regen"
+                            ],
+                            "explicit": [
+                              "explicit.stat_789117908"
+                            ],
+                            "implicit": [
+                              "implicit.stat_789117908"
+                            ],
+                            "fractured": [
+                              "fractured.stat_789117908"
+                            ],
+                            "crafted": [
+                              "crafted.stat_789117908"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Mana Regeneration Rate"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 55,
+                        "min": 50,
+                        "max": 59
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% increased Mana Regeneration Rate",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% increased Mana Regeneration Rate"
+                      },
+                      {
+                        "string": "#% reduced Mana Regeneration Rate",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "pseudo": [
+                          "pseudo.pseudo_increased_mana_regen"
+                        ],
+                        "explicit": [
+                          "explicit.stat_789117908"
+                        ],
+                        "implicit": [
+                          "implicit.stat_789117908"
+                        ],
+                        "fractured": [
+                          "fractured.stat_789117908"
+                        ],
+                        "crafted": [
+                          "crafted.stat_789117908"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% increased Mana Regeneration Rate"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 55,
+                    "min": 50,
+                    "max": 59
+                  }
+                },
+                "contributes": {
+                  "value": 55,
+                  "min": 50,
+                  "max": 59
+                }
+              }
+            ],
+            "roll": {
+              "value": 55,
+              "min": 50,
+              "default": {
+                "min": 50,
+                "max": 59
+              },
+              "bounds": {
+                "min": 50,
+                "max": 59
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.5555555555555556
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "implicit.stat_1589917703"
+            ],
+            "statRef": "Minions deal #% increased Damage",
+            "text": "Minions deal #% increased Damage",
+            "tag": "implicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "implicit",
+                    "tags": [
+                      "Damage",
+                      "Minion"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Minions deal #% increased Damage",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "Minions deal #% increased Damage"
+                          },
+                          {
+                            "string": "Minions deal #% reduced Damage",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_1589917703"
+                            ],
+                            "implicit": [
+                              "implicit.stat_1589917703"
+                            ],
+                            "fractured": [
+                              "fractured.stat_1589917703"
+                            ],
+                            "enchant": [
+                              "enchant.stat_1589917703"
+                            ],
+                            "crafted": [
+                              "crafted.stat_1589917703"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Minions deal #% increased Damage"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 30,
+                        "min": 26,
+                        "max": 30
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Minions deal #% increased Damage",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "Minions deal #% increased Damage"
+                      },
+                      {
+                        "string": "Minions deal #% reduced Damage",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_1589917703"
+                        ],
+                        "implicit": [
+                          "implicit.stat_1589917703"
+                        ],
+                        "fractured": [
+                          "fractured.stat_1589917703"
+                        ],
+                        "enchant": [
+                          "enchant.stat_1589917703"
+                        ],
+                        "crafted": [
+                          "crafted.stat_1589917703"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Minions deal #% increased Damage"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 30,
+                    "min": 26,
+                    "max": 30
+                  }
+                },
+                "contributes": {
+                  "value": 30,
+                  "min": 26,
+                  "max": 30
+                }
+              }
+            ],
+            "roll": {
+              "value": 30,
+              "min": 27,
+              "default": {
+                "min": 27,
+                "max": 30
+              },
+              "bounds": {
+                "min": 26,
+                "max": 30
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "explicit.stat_2469416729"
+            ],
+            "statRef": "Adds # to # Cold Damage to Spells",
+            "text": "Adds # to # Cold Damage to Spells",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "prefix",
+                    "name": "Frozen",
+                    "tier": 4,
+                    "tags": [
+                      "Damage",
+                      "Elemental",
+                      "Cold",
+                      "Caster"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Adds # to # Cold Damage to Spells",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "Adds # to # Cold Damage to Spells"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "pseudo": [
+                              "pseudo.pseudo_adds_cold_damage_to_spells"
+                            ],
+                            "explicit": [
+                              "explicit.stat_2469416729"
+                            ],
+                            "implicit": [
+                              "implicit.stat_2469416729"
+                            ],
+                            "fractured": [
+                              "fractured.stat_2469416729"
+                            ],
+                            "crafted": [
+                              "crafted.stat_2469416729"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Adds # to # Cold Damage to Spells"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 38.5,
+                        "min": 35.5,
+                        "max": 42.5
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Adds # to # Cold Damage to Spells",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "Adds # to # Cold Damage to Spells"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "pseudo": [
+                          "pseudo.pseudo_adds_cold_damage_to_spells"
+                        ],
+                        "explicit": [
+                          "explicit.stat_2469416729"
+                        ],
+                        "implicit": [
+                          "implicit.stat_2469416729"
+                        ],
+                        "fractured": [
+                          "fractured.stat_2469416729"
+                        ],
+                        "crafted": [
+                          "crafted.stat_2469416729"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Adds # to # Cold Damage to Spells"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 38.5,
+                    "min": 35.5,
+                    "max": 42.5
+                  }
+                },
+                "contributes": {
+                  "value": 38.5,
+                  "min": 35.5,
+                  "max": 42.5
+                }
+              }
+            ],
+            "roll": {
+              "value": 38,
+              "min": 35,
+              "default": {
+                "min": 35,
+                "max": 43
+              },
+              "bounds": {
+                "min": 35,
+                "max": 43
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.42857142857142855
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "explicit.stat_1589917703"
+            ],
+            "statRef": "Minions deal #% increased Damage",
+            "text": "Minions deal #% increased Damage",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "prefix",
+                    "name": "Princess's",
+                    "tier": 3,
+                    "tags": [
+                      "Damage",
+                      "Minion"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Minions deal #% increased Damage",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "Minions deal #% increased Damage"
+                          },
+                          {
+                            "string": "Minions deal #% reduced Damage",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_1589917703"
+                            ],
+                            "implicit": [
+                              "implicit.stat_1589917703"
+                            ],
+                            "fractured": [
+                              "fractured.stat_1589917703"
+                            ],
+                            "enchant": [
+                              "enchant.stat_1589917703"
+                            ],
+                            "crafted": [
+                              "crafted.stat_1589917703"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Minions deal #% increased Damage"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 73,
+                        "min": 70,
+                        "max": 84
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Minions deal #% increased Damage",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "Minions deal #% increased Damage"
+                      },
+                      {
+                        "string": "Minions deal #% reduced Damage",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_1589917703"
+                        ],
+                        "implicit": [
+                          "implicit.stat_1589917703"
+                        ],
+                        "fractured": [
+                          "fractured.stat_1589917703"
+                        ],
+                        "enchant": [
+                          "enchant.stat_1589917703"
+                        ],
+                        "crafted": [
+                          "crafted.stat_1589917703"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Minions deal #% increased Damage"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 73,
+                    "min": 70,
+                    "max": 84
+                  }
+                },
+                "contributes": {
+                  "value": 73,
+                  "min": 70,
+                  "max": 84
+                }
+              }
+            ],
+            "roll": {
+              "value": 73,
+              "min": 70,
+              "default": {
+                "min": 70,
+                "max": 81
+              },
+              "bounds": {
+                "min": 70,
+                "max": 84
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.21428571428571427
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "crafted.stat_3828613551"
+            ],
+            "statRef": "+#% to Quality of Socketed Gems",
+            "text": "#% to Quality of Socketed Gems",
+            "tag": "crafted",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "crafted",
+                    "generation": "prefix",
+                    "name": "Upgraded",
+                    "tags": [
+                      "Gem"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "+#% to Quality of Socketed Gems",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% to Quality of Socketed Gems"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_3828613551"
+                            ],
+                            "implicit": [
+                              "implicit.stat_3828613551"
+                            ],
+                            "fractured": [
+                              "fractured.stat_3828613551"
+                            ],
+                            "crafted": [
+                              "crafted.stat_3828613551"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% to Quality of Socketed Gems"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 8,
+                        "min": 7,
+                        "max": 8
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "+#% to Quality of Socketed Gems",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% to Quality of Socketed Gems"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_3828613551"
+                        ],
+                        "implicit": [
+                          "implicit.stat_3828613551"
+                        ],
+                        "fractured": [
+                          "fractured.stat_3828613551"
+                        ],
+                        "crafted": [
+                          "crafted.stat_3828613551"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% to Quality of Socketed Gems"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 8,
+                    "min": 7,
+                    "max": 8
+                  }
+                },
+                "contributes": {
+                  "value": 8,
+                  "min": 7,
+                  "max": 8
+                }
+              }
+            ],
+            "roll": {
+              "value": 8,
+              "min": 7,
+              "default": {
+                "min": 7,
+                "max": 8
+              },
+              "bounds": {
+                "min": 7,
+                "max": 8
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "explicit.stat_491450213"
+            ],
+            "statRef": "Minions have #% increased Critical Strike Chance",
+            "text": "Minions have #% increased Critical Strike Chance",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "suffix",
+                    "name": "of Destiny",
+                    "tier": 1,
+                    "tags": [
+                      "Minion",
+                      "Critical"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Minions have #% increased Critical Strike Chance",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "Minions have #% increased Critical Strike Chance"
+                          },
+                          {
+                            "string": "Minions have #% reduced Critical Strike Chance",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_491450213"
+                            ],
+                            "implicit": [
+                              "implicit.stat_491450213"
+                            ],
+                            "fractured": [
+                              "fractured.stat_491450213"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Minions have #% increased Critical Strike Chance"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 101,
+                        "min": 100,
+                        "max": 109
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Minions have #% increased Critical Strike Chance",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "Minions have #% increased Critical Strike Chance"
+                      },
+                      {
+                        "string": "Minions have #% reduced Critical Strike Chance",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_491450213"
+                        ],
+                        "implicit": [
+                          "implicit.stat_491450213"
+                        ],
+                        "fractured": [
+                          "fractured.stat_491450213"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Minions have #% increased Critical Strike Chance"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 101,
+                    "min": 100,
+                    "max": 109
+                  }
+                },
+                "contributes": {
+                  "value": 101,
+                  "min": 100,
+                  "max": 109
+                }
+              }
+            ],
+            "roll": {
+              "value": 101,
+              "min": 100,
+              "default": {
+                "min": 100,
+                "max": 109
+              },
+              "bounds": {
+                "min": 100,
+                "max": 109
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.1111111111111111
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "explicit.stat_3091578504"
+            ],
+            "statRef": "Minions have #% increased Attack and Cast Speed",
+            "text": "Minions have #% increased Attack and Cast Speed",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "suffix",
+                    "name": "of Provocation",
+                    "tier": 2,
+                    "tags": [
+                      "Attack",
+                      "Caster",
+                      "Speed",
+                      "Minion"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Minions have #% increased Attack and Cast Speed",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "Minions have #% increased Attack and Cast Speed"
+                          },
+                          {
+                            "string": "Minions have #% reduced Attack and Cast Speed",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_3091578504"
+                            ],
+                            "implicit": [
+                              "implicit.stat_3091578504"
+                            ],
+                            "fractured": [
+                              "fractured.stat_3091578504"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Minions have #% increased Attack and Cast Speed"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 21,
+                        "min": 20,
+                        "max": 22
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Minions have #% increased Attack and Cast Speed",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "Minions have #% increased Attack and Cast Speed"
+                      },
+                      {
+                        "string": "Minions have #% reduced Attack and Cast Speed",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_3091578504"
+                        ],
+                        "implicit": [
+                          "implicit.stat_3091578504"
+                        ],
+                        "fractured": [
+                          "fractured.stat_3091578504"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Minions have #% increased Attack and Cast Speed"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 21,
+                    "min": 20,
+                    "max": 22
+                  }
+                },
+                "contributes": {
+                  "value": 21,
+                  "min": 20,
+                  "max": 22
+                }
+              }
+            ],
+            "roll": {
+              "value": 21,
+              "min": 20,
+              "default": {
+                "min": 20,
+                "max": 22
+              },
+              "bounds": {
+                "min": 20,
+                "max": 22
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.5
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "item.has_empty_modifier"
+            ],
+            "text": "1 Empty or Crafted Modifier",
+            "statRef": "1 Empty or Crafted Modifier",
+            "disabled": true,
+            "hidden": "filters.hide_empty_mod",
+            "tag": "pseudo",
+            "sources": [],
+            "option": {
+              "value": 1
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "tradeMode": "trade",
+  "tradeQuery": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "and",
+          "filters": [
+            {
+              "id": "pseudo.pseudo_increased_mana_regen",
+              "value": {
+                "min": 50
+              },
+              "disabled": true
+            },
+            {
+              "id": "implicit.stat_1589917703",
+              "value": {
+                "min": 27
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2469416729",
+              "value": {
+                "min": 35
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1589917703",
+              "value": {
+                "min": 70
+              },
+              "disabled": true
+            },
+            {
+              "id": "crafted.stat_3828613551",
+              "value": {
+                "min": 7
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_491450213",
+              "value": {
+                "min": 100
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3091578504",
+              "value": {
+                "min": 20
+              },
+              "disabled": true
+            }
+          ]
+        },
+        {
+          "type": "count",
+          "value": {
+            "min": 1,
+            "max": 1
+          },
+          "disabled": true,
+          "filters": [
+            {
+              "id": "pseudo.pseudo_number_of_empty_prefix_mods",
+              "value": {
+                "min": 1,
+                "max": 1
+              },
+              "disabled": true
+            },
+            {
+              "id": "pseudo.pseudo_number_of_crafted_prefix_mods",
+              "value": {
+                "min": 1
+              },
+              "disabled": true
+            }
+          ]
+        },
+        {
+          "type": "count",
+          "value": {
+            "min": 1,
+            "max": 1
+          },
+          "disabled": true,
+          "filters": [
+            {
+              "id": "pseudo.pseudo_number_of_empty_prefix_mods",
+              "value": {
+                "min": 1,
+                "max": 1
+              },
+              "disabled": true
+            },
+            {
+              "id": "pseudo.pseudo_number_of_affix_mods",
+              "value": {
+                "min": 6
+              },
+              "disabled": true
+            }
+          ]
+        }
+      ],
+      "filters": {
+        "type_filters": {
+          "filters": {
+            "rarity": {
+              "option": "nonunique"
+            },
+            "category": {
+              "option": "weapon.wand"
+            }
+          }
+        },
+        "misc_filters": {
+          "filters": {
+            "corrupted": {
+              "option": "false"
+            },
+            "fractured_item": {
+              "option": "false"
+            },
+            "mirrored": {
+              "option": "false"
+            }
+          }
+        }
+      }
+    },
+    "sort": {
+      "price": "asc"
+    }
+  }
+}

@@ -1,0 +1,2598 @@
+{
+  "parsed": {
+    "ok": {
+      "rarity": "Rare",
+      "category": "Wand",
+      "name": "Honour Call",
+      "baseType": "Crystal Wand",
+      "isUnidentified": false,
+      "newMods": [
+        {
+          "info": {
+            "type": "implicit",
+            "tags": [
+              "Damage",
+              "Elemental",
+              "Cold",
+              "Attack",
+              "Caster"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Adds # to # Cold Damage to Spells and Attacks",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "Adds # to # Cold Damage to Spells and Attacks"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_1662717006"
+                    ],
+                    "implicit": [
+                      "implicit.stat_1662717006"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Adds # to # Cold Damage to Spells and Attacks"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 8.5,
+                "min": 7,
+                "max": 10
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "prefix",
+            "name": "Thunderhand's",
+            "tier": 1,
+            "tags": [
+              "Elemental",
+              "Lightning",
+              "Caster",
+              "Gem"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "+# to Level of all Lightning Spell Skill Gems",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "# to Level of all Lightning Spell Skill Gems"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_1545858329"
+                    ],
+                    "implicit": [
+                      "implicit.stat_1545858329"
+                    ],
+                    "fractured": [
+                      "fractured.stat_1545858329"
+                    ],
+                    "enchant": [
+                      "enchant.stat_1545858329"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "# to Level of all Lightning Spell Skill Gems"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 1,
+                "min": 1,
+                "max": 1
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "crafted",
+            "generation": "prefix",
+            "name": "Upgraded",
+            "rank": 1,
+            "tags": [
+              "Damage",
+              "Elemental",
+              "Lightning"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% increased Lightning Damage",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% increased Lightning Damage"
+                  },
+                  {
+                    "string": "#% reduced Lightning Damage",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "pseudo": [
+                      "pseudo.pseudo_increased_lightning_damage"
+                    ],
+                    "explicit": [
+                      "explicit.stat_2231156303"
+                    ],
+                    "implicit": [
+                      "implicit.stat_2231156303"
+                    ],
+                    "fractured": [
+                      "fractured.stat_2231156303"
+                    ],
+                    "enchant": [
+                      "enchant.stat_2231156303"
+                    ],
+                    "crafted": [
+                      "crafted.stat_2231156303"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% increased Lightning Damage"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 30,
+                "min": 25,
+                "max": 34
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "suffix",
+            "name": "of Success",
+            "tier": 6,
+            "tags": [
+              "Life"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Gain # Life per Enemy Killed",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "Gain # Life per Enemy Killed"
+                  },
+                  {
+                    "string": "Lose # Life per Enemy Killed",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_3695891184"
+                    ],
+                    "implicit": [
+                      "implicit.stat_3695891184"
+                    ],
+                    "fractured": [
+                      "fractured.stat_3695891184"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Gain # Life per Enemy Killed"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 8,
+                "min": 7,
+                "max": 10
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "suffix",
+            "name": "of Radiance",
+            "tier": 3,
+            "tags": [
+              "Attack"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% increased Global Accuracy Rating",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% increased Global Accuracy Rating"
+                  },
+                  {
+                    "string": "#% reduced Global Accuracy Rating",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_624954515"
+                    ],
+                    "implicit": [
+                      "implicit.stat_624954515"
+                    ],
+                    "fractured": [
+                      "fractured.stat_624954515"
+                    ],
+                    "enchant": [
+                      "enchant.stat_624954515"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% increased Global Accuracy Rating"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 17,
+                "min": 16,
+                "max": 20
+              }
+            },
+            {
+              "stat": {
+                "ref": "#% increased Light Radius",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% increased Light Radius"
+                  },
+                  {
+                    "string": "#% reduced Light Radius",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_1263695895"
+                    ],
+                    "implicit": [
+                      "implicit.stat_1263695895"
+                    ],
+                    "fractured": [
+                      "fractured.stat_1263695895"
+                    ],
+                    "enchant": [
+                      "enchant.stat_1263695895"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% increased Light Radius"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 12,
+                "min": 10,
+                "max": 15
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "suffix",
+            "name": "of Calamity",
+            "tier": 3,
+            "tags": [
+              "Caster",
+              "Critical"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% increased Spell Critical Strike Chance",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% increased Spell Critical Strike Chance"
+                  },
+                  {
+                    "string": "#% reduced Spell Critical Strike Chance",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_737908626"
+                    ],
+                    "implicit": [
+                      "implicit.stat_737908626"
+                    ],
+                    "fractured": [
+                      "fractured.stat_737908626"
+                    ],
+                    "enchant": [
+                      "enchant.stat_737908626"
+                    ],
+                    "crafted": [
+                      "crafted.stat_737908626"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% increased Spell Critical Strike Chance"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 76,
+                "min": 70,
+                "max": 79
+              }
+            }
+          ]
+        }
+      ],
+      "statsByType": [
+        {
+          "stat": {
+            "ref": "Adds # to # Cold Damage to Spells and Attacks",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "Adds # to # Cold Damage to Spells and Attacks"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_1662717006"
+                ],
+                "implicit": [
+                  "implicit.stat_1662717006"
+                ]
+              }
+            }
+          },
+          "type": "implicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "implicit",
+                  "tags": [
+                    "Damage",
+                    "Elemental",
+                    "Cold",
+                    "Attack",
+                    "Caster"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Adds # to # Cold Damage to Spells and Attacks",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "Adds # to # Cold Damage to Spells and Attacks"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_1662717006"
+                          ],
+                          "implicit": [
+                            "implicit.stat_1662717006"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Adds # to # Cold Damage to Spells and Attacks"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 8.5,
+                      "min": 7,
+                      "max": 10
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Adds # to # Cold Damage to Spells and Attacks",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "Adds # to # Cold Damage to Spells and Attacks"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_1662717006"
+                      ],
+                      "implicit": [
+                        "implicit.stat_1662717006"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Adds # to # Cold Damage to Spells and Attacks"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 8.5,
+                  "min": 7,
+                  "max": 10
+                }
+              },
+              "contributes": {
+                "value": 8.5,
+                "min": 7,
+                "max": 10
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "+# to Level of all Lightning Spell Skill Gems",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "# to Level of all Lightning Spell Skill Gems"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_1545858329"
+                ],
+                "implicit": [
+                  "implicit.stat_1545858329"
+                ],
+                "fractured": [
+                  "fractured.stat_1545858329"
+                ],
+                "enchant": [
+                  "enchant.stat_1545858329"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "prefix",
+                  "name": "Thunderhand's",
+                  "tier": 1,
+                  "tags": [
+                    "Elemental",
+                    "Lightning",
+                    "Caster",
+                    "Gem"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "+# to Level of all Lightning Spell Skill Gems",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "# to Level of all Lightning Spell Skill Gems"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_1545858329"
+                          ],
+                          "implicit": [
+                            "implicit.stat_1545858329"
+                          ],
+                          "fractured": [
+                            "fractured.stat_1545858329"
+                          ],
+                          "enchant": [
+                            "enchant.stat_1545858329"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "# to Level of all Lightning Spell Skill Gems"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 1,
+                      "min": 1,
+                      "max": 1
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "+# to Level of all Lightning Spell Skill Gems",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "# to Level of all Lightning Spell Skill Gems"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_1545858329"
+                      ],
+                      "implicit": [
+                        "implicit.stat_1545858329"
+                      ],
+                      "fractured": [
+                        "fractured.stat_1545858329"
+                      ],
+                      "enchant": [
+                        "enchant.stat_1545858329"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "# to Level of all Lightning Spell Skill Gems"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 1,
+                  "min": 1,
+                  "max": 1
+                }
+              },
+              "contributes": {
+                "value": 1,
+                "min": 1,
+                "max": 1
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "#% increased Lightning Damage",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% increased Lightning Damage"
+              },
+              {
+                "string": "#% reduced Lightning Damage",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "pseudo": [
+                  "pseudo.pseudo_increased_lightning_damage"
+                ],
+                "explicit": [
+                  "explicit.stat_2231156303"
+                ],
+                "implicit": [
+                  "implicit.stat_2231156303"
+                ],
+                "fractured": [
+                  "fractured.stat_2231156303"
+                ],
+                "enchant": [
+                  "enchant.stat_2231156303"
+                ],
+                "crafted": [
+                  "crafted.stat_2231156303"
+                ]
+              }
+            }
+          },
+          "type": "crafted",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "crafted",
+                  "generation": "prefix",
+                  "name": "Upgraded",
+                  "rank": 1,
+                  "tags": [
+                    "Damage",
+                    "Elemental",
+                    "Lightning"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% increased Lightning Damage",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Lightning Damage"
+                        },
+                        {
+                          "string": "#% reduced Lightning Damage",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "pseudo": [
+                            "pseudo.pseudo_increased_lightning_damage"
+                          ],
+                          "explicit": [
+                            "explicit.stat_2231156303"
+                          ],
+                          "implicit": [
+                            "implicit.stat_2231156303"
+                          ],
+                          "fractured": [
+                            "fractured.stat_2231156303"
+                          ],
+                          "enchant": [
+                            "enchant.stat_2231156303"
+                          ],
+                          "crafted": [
+                            "crafted.stat_2231156303"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased Lightning Damage"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 30,
+                      "min": 25,
+                      "max": 34
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% increased Lightning Damage",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% increased Lightning Damage"
+                    },
+                    {
+                      "string": "#% reduced Lightning Damage",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "pseudo": [
+                        "pseudo.pseudo_increased_lightning_damage"
+                      ],
+                      "explicit": [
+                        "explicit.stat_2231156303"
+                      ],
+                      "implicit": [
+                        "implicit.stat_2231156303"
+                      ],
+                      "fractured": [
+                        "fractured.stat_2231156303"
+                      ],
+                      "enchant": [
+                        "enchant.stat_2231156303"
+                      ],
+                      "crafted": [
+                        "crafted.stat_2231156303"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% increased Lightning Damage"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 30,
+                  "min": 25,
+                  "max": 34
+                }
+              },
+              "contributes": {
+                "value": 30,
+                "min": 25,
+                "max": 34
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Gain # Life per Enemy Killed",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "Gain # Life per Enemy Killed"
+              },
+              {
+                "string": "Lose # Life per Enemy Killed",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_3695891184"
+                ],
+                "implicit": [
+                  "implicit.stat_3695891184"
+                ],
+                "fractured": [
+                  "fractured.stat_3695891184"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "suffix",
+                  "name": "of Success",
+                  "tier": 6,
+                  "tags": [
+                    "Life"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Gain # Life per Enemy Killed",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "Gain # Life per Enemy Killed"
+                        },
+                        {
+                          "string": "Lose # Life per Enemy Killed",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_3695891184"
+                          ],
+                          "implicit": [
+                            "implicit.stat_3695891184"
+                          ],
+                          "fractured": [
+                            "fractured.stat_3695891184"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Gain # Life per Enemy Killed"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 8,
+                      "min": 7,
+                      "max": 10
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Gain # Life per Enemy Killed",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "Gain # Life per Enemy Killed"
+                    },
+                    {
+                      "string": "Lose # Life per Enemy Killed",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_3695891184"
+                      ],
+                      "implicit": [
+                        "implicit.stat_3695891184"
+                      ],
+                      "fractured": [
+                        "fractured.stat_3695891184"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Gain # Life per Enemy Killed"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 8,
+                  "min": 7,
+                  "max": 10
+                }
+              },
+              "contributes": {
+                "value": 8,
+                "min": 7,
+                "max": 10
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "#% increased Global Accuracy Rating",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% increased Global Accuracy Rating"
+              },
+              {
+                "string": "#% reduced Global Accuracy Rating",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_624954515"
+                ],
+                "implicit": [
+                  "implicit.stat_624954515"
+                ],
+                "fractured": [
+                  "fractured.stat_624954515"
+                ],
+                "enchant": [
+                  "enchant.stat_624954515"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "suffix",
+                  "name": "of Radiance",
+                  "tier": 3,
+                  "tags": [
+                    "Attack"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% increased Global Accuracy Rating",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Global Accuracy Rating"
+                        },
+                        {
+                          "string": "#% reduced Global Accuracy Rating",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_624954515"
+                          ],
+                          "implicit": [
+                            "implicit.stat_624954515"
+                          ],
+                          "fractured": [
+                            "fractured.stat_624954515"
+                          ],
+                          "enchant": [
+                            "enchant.stat_624954515"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased Global Accuracy Rating"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 17,
+                      "min": 16,
+                      "max": 20
+                    }
+                  },
+                  {
+                    "stat": {
+                      "ref": "#% increased Light Radius",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Light Radius"
+                        },
+                        {
+                          "string": "#% reduced Light Radius",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_1263695895"
+                          ],
+                          "implicit": [
+                            "implicit.stat_1263695895"
+                          ],
+                          "fractured": [
+                            "fractured.stat_1263695895"
+                          ],
+                          "enchant": [
+                            "enchant.stat_1263695895"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased Light Radius"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 12,
+                      "min": 10,
+                      "max": 15
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% increased Global Accuracy Rating",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% increased Global Accuracy Rating"
+                    },
+                    {
+                      "string": "#% reduced Global Accuracy Rating",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_624954515"
+                      ],
+                      "implicit": [
+                        "implicit.stat_624954515"
+                      ],
+                      "fractured": [
+                        "fractured.stat_624954515"
+                      ],
+                      "enchant": [
+                        "enchant.stat_624954515"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% increased Global Accuracy Rating"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 17,
+                  "min": 16,
+                  "max": 20
+                }
+              },
+              "contributes": {
+                "value": 17,
+                "min": 16,
+                "max": 20
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "#% increased Light Radius",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% increased Light Radius"
+              },
+              {
+                "string": "#% reduced Light Radius",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_1263695895"
+                ],
+                "implicit": [
+                  "implicit.stat_1263695895"
+                ],
+                "fractured": [
+                  "fractured.stat_1263695895"
+                ],
+                "enchant": [
+                  "enchant.stat_1263695895"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "suffix",
+                  "name": "of Radiance",
+                  "tier": 3,
+                  "tags": [
+                    "Attack"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% increased Global Accuracy Rating",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Global Accuracy Rating"
+                        },
+                        {
+                          "string": "#% reduced Global Accuracy Rating",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_624954515"
+                          ],
+                          "implicit": [
+                            "implicit.stat_624954515"
+                          ],
+                          "fractured": [
+                            "fractured.stat_624954515"
+                          ],
+                          "enchant": [
+                            "enchant.stat_624954515"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased Global Accuracy Rating"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 17,
+                      "min": 16,
+                      "max": 20
+                    }
+                  },
+                  {
+                    "stat": {
+                      "ref": "#% increased Light Radius",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Light Radius"
+                        },
+                        {
+                          "string": "#% reduced Light Radius",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_1263695895"
+                          ],
+                          "implicit": [
+                            "implicit.stat_1263695895"
+                          ],
+                          "fractured": [
+                            "fractured.stat_1263695895"
+                          ],
+                          "enchant": [
+                            "enchant.stat_1263695895"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased Light Radius"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 12,
+                      "min": 10,
+                      "max": 15
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% increased Light Radius",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% increased Light Radius"
+                    },
+                    {
+                      "string": "#% reduced Light Radius",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_1263695895"
+                      ],
+                      "implicit": [
+                        "implicit.stat_1263695895"
+                      ],
+                      "fractured": [
+                        "fractured.stat_1263695895"
+                      ],
+                      "enchant": [
+                        "enchant.stat_1263695895"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% increased Light Radius"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 12,
+                  "min": 10,
+                  "max": 15
+                }
+              },
+              "contributes": {
+                "value": 12,
+                "min": 10,
+                "max": 15
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "#% increased Spell Critical Strike Chance",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% increased Spell Critical Strike Chance"
+              },
+              {
+                "string": "#% reduced Spell Critical Strike Chance",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_737908626"
+                ],
+                "implicit": [
+                  "implicit.stat_737908626"
+                ],
+                "fractured": [
+                  "fractured.stat_737908626"
+                ],
+                "enchant": [
+                  "enchant.stat_737908626"
+                ],
+                "crafted": [
+                  "crafted.stat_737908626"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "suffix",
+                  "name": "of Calamity",
+                  "tier": 3,
+                  "tags": [
+                    "Caster",
+                    "Critical"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% increased Spell Critical Strike Chance",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Spell Critical Strike Chance"
+                        },
+                        {
+                          "string": "#% reduced Spell Critical Strike Chance",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_737908626"
+                          ],
+                          "implicit": [
+                            "implicit.stat_737908626"
+                          ],
+                          "fractured": [
+                            "fractured.stat_737908626"
+                          ],
+                          "enchant": [
+                            "enchant.stat_737908626"
+                          ],
+                          "crafted": [
+                            "crafted.stat_737908626"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased Spell Critical Strike Chance"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 76,
+                      "min": 70,
+                      "max": 79
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% increased Spell Critical Strike Chance",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% increased Spell Critical Strike Chance"
+                    },
+                    {
+                      "string": "#% reduced Spell Critical Strike Chance",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_737908626"
+                      ],
+                      "implicit": [
+                        "implicit.stat_737908626"
+                      ],
+                      "fractured": [
+                        "fractured.stat_737908626"
+                      ],
+                      "enchant": [
+                        "enchant.stat_737908626"
+                      ],
+                      "crafted": [
+                        "crafted.stat_737908626"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% increased Spell Critical Strike Chance"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 76,
+                  "min": 70,
+                  "max": 79
+                }
+              },
+              "contributes": {
+                "value": 76,
+                "min": 70,
+                "max": 79
+              }
+            }
+          ]
+        }
+      ],
+      "unknownModifiers": [],
+      "influences": [],
+      "info": {
+        "name": "Crystal Wand",
+        "refName": "Crystal Wand",
+        "namespace": "ITEM",
+        "craftable": {
+          "category": "Wand"
+        },
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9XYW5kcy9XYW5kNCIsInciOjEsImgiOjMsInNjYWxlIjoxfV0/b505ad92e7/Wand4.png",
+        "h": 3
+      },
+      "infoVariants": [
+        {
+          "name": "Crystal Wand",
+          "refName": "Crystal Wand",
+          "namespace": "ITEM",
+          "craftable": {
+            "category": "Wand"
+          },
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9XYW5kcy9XYW5kNCIsInciOjEsImgiOjMsInNjYWxlIjoxfV0/b505ad92e7/Wand4.png",
+          "h": 3
+        }
+      ],
+      "rawText": "Item Class: Wands\nRarity: Rare\nHonour Call\nCrystal Wand\n--------\nWand\nPhysical Damage: 24-45\nCritical Strike Chance: 8.00%\nAttacks per Second: 1.45\n--------\nRequirements:\nLevel: 45\nInt: 146\n--------\nSockets: W B-W \n--------\nItem Level: 46\n--------\n{ Implicit Modifier — Damage, Elemental, Cold, Attack, Caster }\nAdds 5(4-8) to 12(10-12) Cold Damage to Spells and Attacks\n--------\n{ Prefix Modifier \"Thunderhand's\" (Tier: 1) — Elemental, Lightning, Caster, Gem }\n+1 to Level of all Lightning Spell Skill Gems\n{ Master Crafted Prefix Modifier \"Upgraded\" (Rank: 1) — Damage, Elemental, Lightning }\n30(25-34)% increased Lightning Damage\n{ Suffix Modifier \"of Success\" (Tier: 6) — Life }\nGain 8(7-10) Life per Enemy Killed\n{ Suffix Modifier \"of Radiance\" (Tier: 3) — Attack }\n17(16-20)% increased Global Accuracy Rating\n12(10-15)% increased Light Radius\n{ Suffix Modifier \"of Calamity\" (Tier: 3) — Caster, Critical }\n76(70-79)% increased Spell Critical Strike Chance\n",
+      "itemLevel": 46,
+      "weaponPHYSICAL": 34.5,
+      "weaponCRIT": 8,
+      "weaponAS": 1.45,
+      "sockets": {
+        "white": 2
+      }
+    }
+  },
+  "presets": {
+    "active": "filters.preset_pseudo",
+    "presets": [
+      {
+        "id": "filters.preset_pseudo",
+        "filters": {
+          "searchExact": {
+            "baseType": "Crystal Wand",
+            "baseTypeTrade": "Crystal Wand"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": null,
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": false
+          },
+          "searchRelaxed": {
+            "category": "Wand",
+            "disabled": false
+          },
+          "corrupted": {
+            "value": false,
+            "twice": false,
+            "exact": false
+          },
+          "rarity": {
+            "value": "nonunique",
+            "disabled": false
+          },
+          "mirrored": {
+            "disabled": true,
+            "hidden": true
+          },
+          "fractured": {
+            "value": false
+          },
+          "itemLevel": {
+            "value": 46,
+            "disabled": true
+          }
+        },
+        "stats": [
+          {
+            "tradeId": [
+              "item.physical_dps"
+            ],
+            "statRef": "Physical DPS: #",
+            "text": "Physical DPS: #",
+            "tag": "property",
+            "sources": [],
+            "roll": {
+              "value": 60,
+              "min": 60,
+              "default": {
+                "min": 60,
+                "max": 61
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "item.aps"
+            ],
+            "statRef": "Attacks per Second: #",
+            "text": "Attacks per Second: #",
+            "tag": "property",
+            "sources": [],
+            "roll": {
+              "value": 1.45,
+              "min": 1.45,
+              "default": {
+                "min": 1.45,
+                "max": 1.46
+              },
+              "dp": true,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "item.crit"
+            ],
+            "statRef": "Critical Strike Chance: #%",
+            "text": "Critical Strike Chance: #%",
+            "tag": "property",
+            "sources": [],
+            "roll": {
+              "value": 8,
+              "min": 8,
+              "default": {
+                "min": 8,
+                "max": 8
+              },
+              "dp": true,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "pseudo.pseudo_critical_strike_chance_for_spells"
+            ],
+            "statRef": "+#% total Critical Strike Chance for Spells",
+            "text": "+#% total Critical Strike Chance for Spells ",
+            "tag": "pseudo",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "suffix",
+                    "name": "of Calamity",
+                    "tier": 3,
+                    "tags": [
+                      "Caster",
+                      "Critical"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% increased Spell Critical Strike Chance",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Spell Critical Strike Chance"
+                          },
+                          {
+                            "string": "#% reduced Spell Critical Strike Chance",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_737908626"
+                            ],
+                            "implicit": [
+                              "implicit.stat_737908626"
+                            ],
+                            "fractured": [
+                              "fractured.stat_737908626"
+                            ],
+                            "enchant": [
+                              "enchant.stat_737908626"
+                            ],
+                            "crafted": [
+                              "crafted.stat_737908626"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Spell Critical Strike Chance"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 76,
+                        "min": 70,
+                        "max": 79
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% increased Spell Critical Strike Chance",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% increased Spell Critical Strike Chance"
+                      },
+                      {
+                        "string": "#% reduced Spell Critical Strike Chance",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_737908626"
+                        ],
+                        "implicit": [
+                          "implicit.stat_737908626"
+                        ],
+                        "fractured": [
+                          "fractured.stat_737908626"
+                        ],
+                        "enchant": [
+                          "enchant.stat_737908626"
+                        ],
+                        "crafted": [
+                          "crafted.stat_737908626"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% increased Spell Critical Strike Chance"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 76,
+                    "min": 70,
+                    "max": 79
+                  }
+                },
+                "contributes": {
+                  "value": 76,
+                  "min": 70,
+                  "max": 79
+                }
+              }
+            ],
+            "roll": {
+              "value": 76,
+              "min": 70,
+              "default": {
+                "min": 70,
+                "max": 79
+              },
+              "bounds": {
+                "min": 70,
+                "max": 79
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.6666666666666666
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "pseudo.pseudo_increased_lightning_damage"
+            ],
+            "statRef": "#% increased Lightning Damage",
+            "text": "#% increased Lightning Damage",
+            "tag": "pseudo",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "crafted",
+                    "generation": "prefix",
+                    "name": "Upgraded",
+                    "rank": 1,
+                    "tags": [
+                      "Damage",
+                      "Elemental",
+                      "Lightning"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% increased Lightning Damage",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Lightning Damage"
+                          },
+                          {
+                            "string": "#% reduced Lightning Damage",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "pseudo": [
+                              "pseudo.pseudo_increased_lightning_damage"
+                            ],
+                            "explicit": [
+                              "explicit.stat_2231156303"
+                            ],
+                            "implicit": [
+                              "implicit.stat_2231156303"
+                            ],
+                            "fractured": [
+                              "fractured.stat_2231156303"
+                            ],
+                            "enchant": [
+                              "enchant.stat_2231156303"
+                            ],
+                            "crafted": [
+                              "crafted.stat_2231156303"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Lightning Damage"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 30,
+                        "min": 25,
+                        "max": 34
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% increased Lightning Damage",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% increased Lightning Damage"
+                      },
+                      {
+                        "string": "#% reduced Lightning Damage",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "pseudo": [
+                          "pseudo.pseudo_increased_lightning_damage"
+                        ],
+                        "explicit": [
+                          "explicit.stat_2231156303"
+                        ],
+                        "implicit": [
+                          "implicit.stat_2231156303"
+                        ],
+                        "fractured": [
+                          "fractured.stat_2231156303"
+                        ],
+                        "enchant": [
+                          "enchant.stat_2231156303"
+                        ],
+                        "crafted": [
+                          "crafted.stat_2231156303"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% increased Lightning Damage"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 30,
+                    "min": 25,
+                    "max": 34
+                  }
+                },
+                "contributes": {
+                  "value": 30,
+                  "min": 25,
+                  "max": 34
+                }
+              }
+            ],
+            "roll": {
+              "value": 30,
+              "min": 27,
+              "default": {
+                "min": 27,
+                "max": 33
+              },
+              "bounds": {
+                "min": 25,
+                "max": 34
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.5555555555555556
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "implicit.stat_1662717006"
+            ],
+            "statRef": "Adds # to # Cold Damage to Spells and Attacks",
+            "text": "Adds # to # Cold Damage to Spells and Attacks",
+            "tag": "implicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "implicit",
+                    "tags": [
+                      "Damage",
+                      "Elemental",
+                      "Cold",
+                      "Attack",
+                      "Caster"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Adds # to # Cold Damage to Spells and Attacks",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "Adds # to # Cold Damage to Spells and Attacks"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_1662717006"
+                            ],
+                            "implicit": [
+                              "implicit.stat_1662717006"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Adds # to # Cold Damage to Spells and Attacks"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 8.5,
+                        "min": 7,
+                        "max": 10
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Adds # to # Cold Damage to Spells and Attacks",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "Adds # to # Cold Damage to Spells and Attacks"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_1662717006"
+                        ],
+                        "implicit": [
+                          "implicit.stat_1662717006"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Adds # to # Cold Damage to Spells and Attacks"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 8.5,
+                    "min": 7,
+                    "max": 10
+                  }
+                },
+                "contributes": {
+                  "value": 8.5,
+                  "min": 7,
+                  "max": 10
+                }
+              }
+            ],
+            "roll": {
+              "value": 8,
+              "min": 7,
+              "default": {
+                "min": 7,
+                "max": 10
+              },
+              "bounds": {
+                "min": 7,
+                "max": 10
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.5
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "explicit.stat_1545858329"
+            ],
+            "statRef": "+# to Level of all Lightning Spell Skill Gems",
+            "text": "# to Level of all Lightning Spell Skill Gems",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "prefix",
+                    "name": "Thunderhand's",
+                    "tier": 1,
+                    "tags": [
+                      "Elemental",
+                      "Lightning",
+                      "Caster",
+                      "Gem"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "+# to Level of all Lightning Spell Skill Gems",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "# to Level of all Lightning Spell Skill Gems"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_1545858329"
+                            ],
+                            "implicit": [
+                              "implicit.stat_1545858329"
+                            ],
+                            "fractured": [
+                              "fractured.stat_1545858329"
+                            ],
+                            "enchant": [
+                              "enchant.stat_1545858329"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "# to Level of all Lightning Spell Skill Gems"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 1,
+                        "min": 1,
+                        "max": 1
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "+# to Level of all Lightning Spell Skill Gems",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "# to Level of all Lightning Spell Skill Gems"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_1545858329"
+                        ],
+                        "implicit": [
+                          "implicit.stat_1545858329"
+                        ],
+                        "fractured": [
+                          "fractured.stat_1545858329"
+                        ],
+                        "enchant": [
+                          "enchant.stat_1545858329"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "# to Level of all Lightning Spell Skill Gems"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 1,
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                "contributes": {
+                  "value": 1,
+                  "min": 1,
+                  "max": 1
+                }
+              }
+            ],
+            "roll": {
+              "value": 1,
+              "min": 1,
+              "default": {
+                "min": 1,
+                "max": 2
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "explicit.stat_3695891184"
+            ],
+            "statRef": "Gain # Life per Enemy Killed",
+            "text": "Gain # Life per Enemy Killed",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "suffix",
+                    "name": "of Success",
+                    "tier": 6,
+                    "tags": [
+                      "Life"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Gain # Life per Enemy Killed",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "Gain # Life per Enemy Killed"
+                          },
+                          {
+                            "string": "Lose # Life per Enemy Killed",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_3695891184"
+                            ],
+                            "implicit": [
+                              "implicit.stat_3695891184"
+                            ],
+                            "fractured": [
+                              "fractured.stat_3695891184"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Gain # Life per Enemy Killed"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 8,
+                        "min": 7,
+                        "max": 10
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Gain # Life per Enemy Killed",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "Gain # Life per Enemy Killed"
+                      },
+                      {
+                        "string": "Lose # Life per Enemy Killed",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_3695891184"
+                        ],
+                        "implicit": [
+                          "implicit.stat_3695891184"
+                        ],
+                        "fractured": [
+                          "fractured.stat_3695891184"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Gain # Life per Enemy Killed"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 8,
+                    "min": 7,
+                    "max": 10
+                  }
+                },
+                "contributes": {
+                  "value": 8,
+                  "min": 7,
+                  "max": 10
+                }
+              }
+            ],
+            "roll": {
+              "value": 8,
+              "min": 7,
+              "default": {
+                "min": 7,
+                "max": 9
+              },
+              "bounds": {
+                "min": 7,
+                "max": 10
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.3333333333333333
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "explicit.stat_624954515"
+            ],
+            "statRef": "#% increased Global Accuracy Rating",
+            "text": "#% increased Global Accuracy Rating",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "suffix",
+                    "name": "of Radiance",
+                    "tier": 3,
+                    "tags": [
+                      "Attack"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% increased Global Accuracy Rating",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Global Accuracy Rating"
+                          },
+                          {
+                            "string": "#% reduced Global Accuracy Rating",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_624954515"
+                            ],
+                            "implicit": [
+                              "implicit.stat_624954515"
+                            ],
+                            "fractured": [
+                              "fractured.stat_624954515"
+                            ],
+                            "enchant": [
+                              "enchant.stat_624954515"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Global Accuracy Rating"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 17,
+                        "min": 16,
+                        "max": 20
+                      }
+                    },
+                    {
+                      "stat": {
+                        "ref": "#% increased Light Radius",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Light Radius"
+                          },
+                          {
+                            "string": "#% reduced Light Radius",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_1263695895"
+                            ],
+                            "implicit": [
+                              "implicit.stat_1263695895"
+                            ],
+                            "fractured": [
+                              "fractured.stat_1263695895"
+                            ],
+                            "enchant": [
+                              "enchant.stat_1263695895"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Light Radius"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 12,
+                        "min": 10,
+                        "max": 15
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% increased Global Accuracy Rating",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% increased Global Accuracy Rating"
+                      },
+                      {
+                        "string": "#% reduced Global Accuracy Rating",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_624954515"
+                        ],
+                        "implicit": [
+                          "implicit.stat_624954515"
+                        ],
+                        "fractured": [
+                          "fractured.stat_624954515"
+                        ],
+                        "enchant": [
+                          "enchant.stat_624954515"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% increased Global Accuracy Rating"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 17,
+                    "min": 16,
+                    "max": 20
+                  }
+                },
+                "contributes": {
+                  "value": 17,
+                  "min": 16,
+                  "max": 20
+                }
+              }
+            ],
+            "roll": {
+              "value": 17,
+              "min": 16,
+              "default": {
+                "min": 16,
+                "max": 19
+              },
+              "bounds": {
+                "min": 16,
+                "max": 20
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.25
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "explicit.stat_1263695895"
+            ],
+            "statRef": "#% increased Light Radius",
+            "text": "#% increased Light Radius",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "suffix",
+                    "name": "of Radiance",
+                    "tier": 3,
+                    "tags": [
+                      "Attack"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% increased Global Accuracy Rating",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Global Accuracy Rating"
+                          },
+                          {
+                            "string": "#% reduced Global Accuracy Rating",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_624954515"
+                            ],
+                            "implicit": [
+                              "implicit.stat_624954515"
+                            ],
+                            "fractured": [
+                              "fractured.stat_624954515"
+                            ],
+                            "enchant": [
+                              "enchant.stat_624954515"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Global Accuracy Rating"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 17,
+                        "min": 16,
+                        "max": 20
+                      }
+                    },
+                    {
+                      "stat": {
+                        "ref": "#% increased Light Radius",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Light Radius"
+                          },
+                          {
+                            "string": "#% reduced Light Radius",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_1263695895"
+                            ],
+                            "implicit": [
+                              "implicit.stat_1263695895"
+                            ],
+                            "fractured": [
+                              "fractured.stat_1263695895"
+                            ],
+                            "enchant": [
+                              "enchant.stat_1263695895"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Light Radius"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 12,
+                        "min": 10,
+                        "max": 15
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% increased Light Radius",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% increased Light Radius"
+                      },
+                      {
+                        "string": "#% reduced Light Radius",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_1263695895"
+                        ],
+                        "implicit": [
+                          "implicit.stat_1263695895"
+                        ],
+                        "fractured": [
+                          "fractured.stat_1263695895"
+                        ],
+                        "enchant": [
+                          "enchant.stat_1263695895"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% increased Light Radius"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 12,
+                    "min": 10,
+                    "max": 15
+                  }
+                },
+                "contributes": {
+                  "value": 12,
+                  "min": 10,
+                  "max": 15
+                }
+              }
+            ],
+            "roll": {
+              "value": 12,
+              "min": 10,
+              "default": {
+                "min": 10,
+                "max": 14
+              },
+              "bounds": {
+                "min": 10,
+                "max": 15
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.4
+            },
+            "disabled": true
+          }
+        ]
+      }
+    ]
+  },
+  "tradeMode": "trade",
+  "tradeQuery": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "and",
+          "filters": [
+            {
+              "id": "pseudo.pseudo_critical_strike_chance_for_spells",
+              "value": {
+                "min": 70
+              },
+              "disabled": true
+            },
+            {
+              "id": "pseudo.pseudo_increased_lightning_damage",
+              "value": {
+                "min": 27
+              },
+              "disabled": true
+            },
+            {
+              "id": "implicit.stat_1662717006",
+              "value": {
+                "min": 7
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1545858329",
+              "value": {
+                "min": 1
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3695891184",
+              "value": {
+                "min": 7
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_624954515",
+              "value": {
+                "min": 16
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1263695895",
+              "value": {
+                "min": 10
+              },
+              "disabled": true
+            }
+          ]
+        }
+      ],
+      "filters": {
+        "type_filters": {
+          "filters": {
+            "rarity": {
+              "option": "nonunique"
+            },
+            "category": {
+              "option": "weapon.wand"
+            }
+          }
+        },
+        "misc_filters": {
+          "filters": {
+            "corrupted": {
+              "option": "false"
+            },
+            "fractured_item": {
+              "option": "false"
+            },
+            "mirrored": {
+              "option": "false"
+            }
+          }
+        }
+      }
+    },
+    "sort": {
+      "price": "asc"
+    }
+  }
+}

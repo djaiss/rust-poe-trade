@@ -1,0 +1,1849 @@
+{
+  "parsed": {
+    "ok": {
+      "rarity": "Unique",
+      "category": "Ring",
+      "name": "Berek's Pass",
+      "baseType": "Two-Stone Ring",
+      "isUnidentified": false,
+      "newMods": [
+        {
+          "info": {
+            "type": "implicit",
+            "tags": [
+              "Elemental",
+              "Fire",
+              "Cold",
+              "Resistance"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "+#% to Fire and Cold Resistances",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% to Fire and Cold Resistances"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_2915988346"
+                    ],
+                    "implicit": [
+                      "implicit.stat_2915988346"
+                    ],
+                    "fractured": [
+                      "fractured.stat_2915988346"
+                    ],
+                    "crafted": [
+                      "crafted.stat_2915988346"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% to Fire and Cold Resistances"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 14,
+                "min": 12,
+                "max": 16
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": [
+              "Damage"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% increased Damage while Ignited",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% increased Damage while Ignited"
+                  },
+                  {
+                    "string": "#% reduced Damage while Ignited",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_1686122637"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% increased Damage while Ignited"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 30,
+                "min": 30,
+                "max": 30
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": [
+              "Defences",
+              "Armour"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "+# to Armour while Frozen",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "# to Armour while Frozen"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_504366827"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "# to Armour while Frozen"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 5000,
+                "min": 5000,
+                "max": 5000
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": [
+              "Damage",
+              "Elemental",
+              "Cold",
+              "Attack",
+              "Caster"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Adds # to # Cold Damage to Spells and Attacks",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "Adds # to # Cold Damage to Spells and Attacks"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_1662717006"
+                    ],
+                    "implicit": [
+                      "implicit.stat_1662717006"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Adds # to # Cold Damage to Spells and Attacks"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 36.5,
+                "min": 25,
+                "max": 37.5
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": [
+              "Damage",
+              "Elemental",
+              "Fire"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% increased Fire Damage",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% increased Fire Damage"
+                  },
+                  {
+                    "string": "#% reduced Fire Damage",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "pseudo": [
+                      "pseudo.pseudo_increased_fire_damage"
+                    ],
+                    "explicit": [
+                      "explicit.stat_3962278098"
+                    ],
+                    "implicit": [
+                      "implicit.stat_3962278098"
+                    ],
+                    "fractured": [
+                      "fractured.stat_3962278098"
+                    ],
+                    "enchant": [
+                      "enchant.stat_3962278098"
+                    ],
+                    "crafted": [
+                      "crafted.stat_3962278098"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% increased Fire Damage"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 28,
+                "min": 25,
+                "max": 30
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": [
+              "Defences",
+              "Energy Shield"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "+# to maximum Energy Shield",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "# to maximum Energy Shield"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_3489782002"
+                    ],
+                    "implicit": [
+                      "implicit.stat_3489782002"
+                    ],
+                    "fractured": [
+                      "fractured.stat_3489782002"
+                    ],
+                    "crafted": [
+                      "crafted.stat_3489782002"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "# to maximum Energy Shield"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 33,
+                "min": 30,
+                "max": 40
+              }
+            }
+          ]
+        }
+      ],
+      "statsByType": [
+        {
+          "stat": {
+            "ref": "+#% to Fire and Cold Resistances",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% to Fire and Cold Resistances"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_2915988346"
+                ],
+                "implicit": [
+                  "implicit.stat_2915988346"
+                ],
+                "fractured": [
+                  "fractured.stat_2915988346"
+                ],
+                "crafted": [
+                  "crafted.stat_2915988346"
+                ]
+              }
+            }
+          },
+          "type": "implicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "implicit",
+                  "tags": [
+                    "Elemental",
+                    "Fire",
+                    "Cold",
+                    "Resistance"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "+#% to Fire and Cold Resistances",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% to Fire and Cold Resistances"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_2915988346"
+                          ],
+                          "implicit": [
+                            "implicit.stat_2915988346"
+                          ],
+                          "fractured": [
+                            "fractured.stat_2915988346"
+                          ],
+                          "crafted": [
+                            "crafted.stat_2915988346"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% to Fire and Cold Resistances"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 14,
+                      "min": 12,
+                      "max": 16
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "+#% to Fire and Cold Resistances",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% to Fire and Cold Resistances"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_2915988346"
+                      ],
+                      "implicit": [
+                        "implicit.stat_2915988346"
+                      ],
+                      "fractured": [
+                        "fractured.stat_2915988346"
+                      ],
+                      "crafted": [
+                        "crafted.stat_2915988346"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% to Fire and Cold Resistances"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 14,
+                  "min": 12,
+                  "max": 16
+                }
+              },
+              "contributes": {
+                "value": 14,
+                "min": 12,
+                "max": 16
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "#% increased Damage while Ignited",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% increased Damage while Ignited"
+              },
+              {
+                "string": "#% reduced Damage while Ignited",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_1686122637"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": [
+                    "Damage"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% increased Damage while Ignited",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Damage while Ignited"
+                        },
+                        {
+                          "string": "#% reduced Damage while Ignited",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_1686122637"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased Damage while Ignited"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 30,
+                      "min": 30,
+                      "max": 30
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% increased Damage while Ignited",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% increased Damage while Ignited"
+                    },
+                    {
+                      "string": "#% reduced Damage while Ignited",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_1686122637"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% increased Damage while Ignited"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 30,
+                  "min": 30,
+                  "max": 30
+                }
+              },
+              "contributes": {
+                "value": 30,
+                "min": 30,
+                "max": 30
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "+# to Armour while Frozen",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "# to Armour while Frozen"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_504366827"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": [
+                    "Defences",
+                    "Armour"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "+# to Armour while Frozen",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "# to Armour while Frozen"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_504366827"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "# to Armour while Frozen"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 5000,
+                      "min": 5000,
+                      "max": 5000
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "+# to Armour while Frozen",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "# to Armour while Frozen"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_504366827"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "# to Armour while Frozen"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 5000,
+                  "min": 5000,
+                  "max": 5000
+                }
+              },
+              "contributes": {
+                "value": 5000,
+                "min": 5000,
+                "max": 5000
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Adds # to # Cold Damage to Spells and Attacks",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "Adds # to # Cold Damage to Spells and Attacks"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_1662717006"
+                ],
+                "implicit": [
+                  "implicit.stat_1662717006"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": [
+                    "Damage",
+                    "Elemental",
+                    "Cold",
+                    "Attack",
+                    "Caster"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Adds # to # Cold Damage to Spells and Attacks",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "Adds # to # Cold Damage to Spells and Attacks"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_1662717006"
+                          ],
+                          "implicit": [
+                            "implicit.stat_1662717006"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Adds # to # Cold Damage to Spells and Attacks"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 36.5,
+                      "min": 25,
+                      "max": 37.5
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Adds # to # Cold Damage to Spells and Attacks",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "Adds # to # Cold Damage to Spells and Attacks"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_1662717006"
+                      ],
+                      "implicit": [
+                        "implicit.stat_1662717006"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Adds # to # Cold Damage to Spells and Attacks"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 36.5,
+                  "min": 25,
+                  "max": 37.5
+                }
+              },
+              "contributes": {
+                "value": 36.5,
+                "min": 25,
+                "max": 37.5
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "#% increased Fire Damage",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% increased Fire Damage"
+              },
+              {
+                "string": "#% reduced Fire Damage",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "pseudo": [
+                  "pseudo.pseudo_increased_fire_damage"
+                ],
+                "explicit": [
+                  "explicit.stat_3962278098"
+                ],
+                "implicit": [
+                  "implicit.stat_3962278098"
+                ],
+                "fractured": [
+                  "fractured.stat_3962278098"
+                ],
+                "enchant": [
+                  "enchant.stat_3962278098"
+                ],
+                "crafted": [
+                  "crafted.stat_3962278098"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": [
+                    "Damage",
+                    "Elemental",
+                    "Fire"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% increased Fire Damage",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Fire Damage"
+                        },
+                        {
+                          "string": "#% reduced Fire Damage",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "pseudo": [
+                            "pseudo.pseudo_increased_fire_damage"
+                          ],
+                          "explicit": [
+                            "explicit.stat_3962278098"
+                          ],
+                          "implicit": [
+                            "implicit.stat_3962278098"
+                          ],
+                          "fractured": [
+                            "fractured.stat_3962278098"
+                          ],
+                          "enchant": [
+                            "enchant.stat_3962278098"
+                          ],
+                          "crafted": [
+                            "crafted.stat_3962278098"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased Fire Damage"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 28,
+                      "min": 25,
+                      "max": 30
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% increased Fire Damage",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% increased Fire Damage"
+                    },
+                    {
+                      "string": "#% reduced Fire Damage",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "pseudo": [
+                        "pseudo.pseudo_increased_fire_damage"
+                      ],
+                      "explicit": [
+                        "explicit.stat_3962278098"
+                      ],
+                      "implicit": [
+                        "implicit.stat_3962278098"
+                      ],
+                      "fractured": [
+                        "fractured.stat_3962278098"
+                      ],
+                      "enchant": [
+                        "enchant.stat_3962278098"
+                      ],
+                      "crafted": [
+                        "crafted.stat_3962278098"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% increased Fire Damage"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 28,
+                  "min": 25,
+                  "max": 30
+                }
+              },
+              "contributes": {
+                "value": 28,
+                "min": 25,
+                "max": 30
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "+# to maximum Energy Shield",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "# to maximum Energy Shield"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_3489782002"
+                ],
+                "implicit": [
+                  "implicit.stat_3489782002"
+                ],
+                "fractured": [
+                  "fractured.stat_3489782002"
+                ],
+                "crafted": [
+                  "crafted.stat_3489782002"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": [
+                    "Defences",
+                    "Energy Shield"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "+# to maximum Energy Shield",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "# to maximum Energy Shield"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_3489782002"
+                          ],
+                          "implicit": [
+                            "implicit.stat_3489782002"
+                          ],
+                          "fractured": [
+                            "fractured.stat_3489782002"
+                          ],
+                          "crafted": [
+                            "crafted.stat_3489782002"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "# to maximum Energy Shield"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 33,
+                      "min": 30,
+                      "max": 40
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "+# to maximum Energy Shield",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "# to maximum Energy Shield"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_3489782002"
+                      ],
+                      "implicit": [
+                        "implicit.stat_3489782002"
+                      ],
+                      "fractured": [
+                        "fractured.stat_3489782002"
+                      ],
+                      "crafted": [
+                        "crafted.stat_3489782002"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "# to maximum Energy Shield"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 33,
+                  "min": 30,
+                  "max": 40
+                }
+              },
+              "contributes": {
+                "value": 33,
+                "min": 30,
+                "max": 40
+              }
+            }
+          ]
+        }
+      ],
+      "unknownModifiers": [],
+      "influences": [],
+      "info": {
+        "name": "Berek's Pass",
+        "refName": "Berek's Pass",
+        "namespace": "UNIQUE",
+        "unique": {
+          "base": "Two-Stone Ring",
+          "disenchantValue": 2.19
+        },
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvQmVyZWtzUGFzcyIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/efb7743eeb/BereksPass.png"
+      },
+      "infoVariants": [
+        {
+          "name": "Berek's Pass",
+          "refName": "Berek's Pass",
+          "namespace": "UNIQUE",
+          "unique": {
+            "base": "Two-Stone Ring",
+            "disenchantValue": 2.19
+          },
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvQmVyZWtzUGFzcyIsInciOjEsImgiOjEsInNjYWxlIjoxfV0/efb7743eeb/BereksPass.png"
+        }
+      ],
+      "rawText": "Item Class: Rings\nRarity: Unique\nBerek's Pass\nTwo-Stone Ring\n--------\nRequirements:\nLevel: 20\n--------\nItem Level: 73\n--------\n{ Implicit Modifier — Elemental, Fire, Cold, Resistance }\n+14(12-16)% to Fire and Cold Resistances\n--------\n{ Unique Modifier — Damage }\n30% increased Damage while Ignited\n{ Unique Modifier — Defences, Armour }\n+5000 to Armour while Frozen\n{ Unique Modifier — Damage, Elemental, Cold, Attack, Caster }\nAdds 24(20-25) to 49(30-50) Cold Damage to Spells and Attacks\n{ Unique Modifier — Damage, Elemental, Fire }\n28(25-30)% increased Fire Damage\n{ Unique Modifier — Defences, Energy Shield }\n+33(30-40) to maximum Energy Shield\n--------\n\"From Frost's ice-bound pass\nBerek taunted and jeered\nUntil furious Flame scaled the mountain\nBerek escaped through the thaw\nAnd Frost's tortured moans.\"\n- Berek and the Untamed\n",
+      "itemLevel": 73,
+      "uniqueBase": {
+        "name": "Two-Stone Ring",
+        "refName": "Two-Stone Ring",
+        "namespace": "ITEM",
+        "craftable": {
+          "category": "Ring"
+        },
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvU2FwcGhpcmVSdWJ5IiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/7df6d65dfd/SapphireRuby.png",
+        "disc": {
+          "hasImplicit": {
+            "ref": "+#% to Fire and Cold Resistances"
+          }
+        }
+      },
+      "dustEquivalent": 2463
+    }
+  },
+  "presets": {
+    "active": "filters.preset_pseudo",
+    "presets": [
+      {
+        "id": "filters.preset_pseudo",
+        "filters": {
+          "searchExact": {
+            "name": "Berek's Pass",
+            "nameTrade": "Berek's Pass",
+            "baseTypeTrade": "Two-Stone Ring"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": null,
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": false
+          },
+          "notCatalysed": {
+            "disabled": false
+          },
+          "corrupted": {
+            "value": false,
+            "twice": false,
+            "exact": false
+          },
+          "foulborn": {
+            "value": false
+          },
+          "vestigial": {
+            "value": false
+          }
+        },
+        "stats": [
+          {
+            "tradeId": [
+              "implicit.stat_2915988346"
+            ],
+            "statRef": "+#% to Fire and Cold Resistances",
+            "text": "#% to Fire and Cold Resistances",
+            "tag": "implicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "implicit",
+                    "tags": [
+                      "Elemental",
+                      "Fire",
+                      "Cold",
+                      "Resistance"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "+#% to Fire and Cold Resistances",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% to Fire and Cold Resistances"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_2915988346"
+                            ],
+                            "implicit": [
+                              "implicit.stat_2915988346"
+                            ],
+                            "fractured": [
+                              "fractured.stat_2915988346"
+                            ],
+                            "crafted": [
+                              "crafted.stat_2915988346"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% to Fire and Cold Resistances"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 14,
+                        "min": 12,
+                        "max": 16
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "+#% to Fire and Cold Resistances",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% to Fire and Cold Resistances"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_2915988346"
+                        ],
+                        "implicit": [
+                          "implicit.stat_2915988346"
+                        ],
+                        "fractured": [
+                          "fractured.stat_2915988346"
+                        ],
+                        "crafted": [
+                          "crafted.stat_2915988346"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% to Fire and Cold Resistances"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 14,
+                    "min": 12,
+                    "max": 16
+                  }
+                },
+                "contributes": {
+                  "value": 14,
+                  "min": 12,
+                  "max": 16
+                }
+              }
+            ],
+            "roll": {
+              "value": 14,
+              "min": 13,
+              "default": {
+                "min": 13,
+                "max": 15
+              },
+              "bounds": {
+                "min": 12,
+                "max": 16
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.5
+            },
+            "disabled": true,
+            "hidden": "hide_unique_base_implicit"
+          },
+          {
+            "tradeId": [
+              "explicit.stat_1686122637"
+            ],
+            "statRef": "#% increased Damage while Ignited",
+            "text": "#% increased Damage while Ignited",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": [
+                      "Damage"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% increased Damage while Ignited",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Damage while Ignited"
+                          },
+                          {
+                            "string": "#% reduced Damage while Ignited",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_1686122637"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Damage while Ignited"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 30,
+                        "min": 30,
+                        "max": 30
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% increased Damage while Ignited",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% increased Damage while Ignited"
+                      },
+                      {
+                        "string": "#% reduced Damage while Ignited",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_1686122637"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% increased Damage while Ignited"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 30,
+                    "min": 30,
+                    "max": 30
+                  }
+                },
+                "contributes": {
+                  "value": 30,
+                  "min": 30,
+                  "max": 30
+                }
+              }
+            ],
+            "roll": {
+              "value": 30,
+              "default": {
+                "min": 30,
+                "max": 30
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true,
+            "hidden": "filters.hide_const_roll"
+          },
+          {
+            "tradeId": [
+              "explicit.stat_504366827"
+            ],
+            "statRef": "+# to Armour while Frozen",
+            "text": "# to Armour while Frozen",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": [
+                      "Defences",
+                      "Armour"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "+# to Armour while Frozen",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "# to Armour while Frozen"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_504366827"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "# to Armour while Frozen"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 5000,
+                        "min": 5000,
+                        "max": 5000
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "+# to Armour while Frozen",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "# to Armour while Frozen"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_504366827"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "# to Armour while Frozen"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 5000,
+                    "min": 5000,
+                    "max": 5000
+                  }
+                },
+                "contributes": {
+                  "value": 5000,
+                  "min": 5000,
+                  "max": 5000
+                }
+              }
+            ],
+            "roll": {
+              "value": 5000,
+              "default": {
+                "min": 5000,
+                "max": 5000
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true,
+            "hidden": "filters.hide_const_roll"
+          },
+          {
+            "tradeId": [
+              "explicit.stat_1662717006"
+            ],
+            "statRef": "Adds # to # Cold Damage to Spells and Attacks",
+            "text": "Adds # to # Cold Damage to Spells and Attacks",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": [
+                      "Damage",
+                      "Elemental",
+                      "Cold",
+                      "Attack",
+                      "Caster"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Adds # to # Cold Damage to Spells and Attacks",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "Adds # to # Cold Damage to Spells and Attacks"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_1662717006"
+                            ],
+                            "implicit": [
+                              "implicit.stat_1662717006"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Adds # to # Cold Damage to Spells and Attacks"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 36.5,
+                        "min": 25,
+                        "max": 37.5
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Adds # to # Cold Damage to Spells and Attacks",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "Adds # to # Cold Damage to Spells and Attacks"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_1662717006"
+                        ],
+                        "implicit": [
+                          "implicit.stat_1662717006"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Adds # to # Cold Damage to Spells and Attacks"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 36.5,
+                    "min": 25,
+                    "max": 37.5
+                  }
+                },
+                "contributes": {
+                  "value": 36.5,
+                  "min": 25,
+                  "max": 37.5
+                }
+              }
+            ],
+            "roll": {
+              "value": 36,
+              "min": 35,
+              "default": {
+                "min": 35,
+                "max": 38
+              },
+              "bounds": {
+                "min": 25,
+                "max": 38
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.92
+            },
+            "disabled": false
+          },
+          {
+            "tradeId": [
+              "explicit.stat_3962278098"
+            ],
+            "statRef": "#% increased Fire Damage",
+            "text": "#% increased Fire Damage",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": [
+                      "Damage",
+                      "Elemental",
+                      "Fire"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% increased Fire Damage",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Fire Damage"
+                          },
+                          {
+                            "string": "#% reduced Fire Damage",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "pseudo": [
+                              "pseudo.pseudo_increased_fire_damage"
+                            ],
+                            "explicit": [
+                              "explicit.stat_3962278098"
+                            ],
+                            "implicit": [
+                              "implicit.stat_3962278098"
+                            ],
+                            "fractured": [
+                              "fractured.stat_3962278098"
+                            ],
+                            "enchant": [
+                              "enchant.stat_3962278098"
+                            ],
+                            "crafted": [
+                              "crafted.stat_3962278098"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Fire Damage"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 28,
+                        "min": 25,
+                        "max": 30
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% increased Fire Damage",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% increased Fire Damage"
+                      },
+                      {
+                        "string": "#% reduced Fire Damage",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "pseudo": [
+                          "pseudo.pseudo_increased_fire_damage"
+                        ],
+                        "explicit": [
+                          "explicit.stat_3962278098"
+                        ],
+                        "implicit": [
+                          "implicit.stat_3962278098"
+                        ],
+                        "fractured": [
+                          "fractured.stat_3962278098"
+                        ],
+                        "enchant": [
+                          "enchant.stat_3962278098"
+                        ],
+                        "crafted": [
+                          "crafted.stat_3962278098"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% increased Fire Damage"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 28,
+                    "min": 25,
+                    "max": 30
+                  }
+                },
+                "contributes": {
+                  "value": 28,
+                  "min": 25,
+                  "max": 30
+                }
+              }
+            ],
+            "roll": {
+              "value": 28,
+              "min": 27,
+              "default": {
+                "min": 27,
+                "max": 29
+              },
+              "bounds": {
+                "min": 25,
+                "max": 30
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.6
+            },
+            "disabled": false
+          },
+          {
+            "tradeId": [
+              "explicit.stat_3489782002"
+            ],
+            "statRef": "+# to maximum Energy Shield",
+            "text": "# to maximum Energy Shield",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": [
+                      "Defences",
+                      "Energy Shield"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "+# to maximum Energy Shield",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "# to maximum Energy Shield"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_3489782002"
+                            ],
+                            "implicit": [
+                              "implicit.stat_3489782002"
+                            ],
+                            "fractured": [
+                              "fractured.stat_3489782002"
+                            ],
+                            "crafted": [
+                              "crafted.stat_3489782002"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "# to maximum Energy Shield"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 33,
+                        "min": 30,
+                        "max": 40
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "+# to maximum Energy Shield",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "# to maximum Energy Shield"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_3489782002"
+                        ],
+                        "implicit": [
+                          "implicit.stat_3489782002"
+                        ],
+                        "fractured": [
+                          "fractured.stat_3489782002"
+                        ],
+                        "crafted": [
+                          "crafted.stat_3489782002"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "# to maximum Energy Shield"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 33,
+                    "min": 30,
+                    "max": 40
+                  }
+                },
+                "contributes": {
+                  "value": 33,
+                  "min": 30,
+                  "max": 40
+                }
+              }
+            ],
+            "roll": {
+              "value": 33,
+              "min": 32,
+              "default": {
+                "min": 32,
+                "max": 34
+              },
+              "bounds": {
+                "min": 30,
+                "max": 40
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.3
+            },
+            "disabled": false
+          }
+        ]
+      }
+    ]
+  },
+  "tradeMode": "trade",
+  "tradeQuery": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "and",
+          "filters": [
+            {
+              "id": "implicit.stat_2915988346",
+              "value": {
+                "min": 13
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1686122637",
+              "value": {},
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_504366827",
+              "value": {},
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1662717006",
+              "value": {
+                "min": 35
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3962278098",
+              "value": {
+                "min": 27
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3489782002",
+              "value": {
+                "min": 32
+              },
+              "disabled": false
+            }
+          ]
+        }
+      ],
+      "filters": {
+        "misc_filters": {
+          "filters": {
+            "corrupted": {
+              "option": "false"
+            },
+            "foulborn_item": {
+              "option": "false"
+            },
+            "vestigial": {
+              "option": "false"
+            },
+            "quality": {
+              "max": 0
+            }
+          }
+        }
+      },
+      "name": "Berek's Pass",
+      "type": "Two-Stone Ring"
+    },
+    "sort": {
+      "price": "asc"
+    }
+  }
+}

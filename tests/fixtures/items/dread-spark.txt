@@ -1,0 +1,26 @@
+Item Class: Boots
+Rarity: Rare
+Dread Spark
+Shackled Boots
+--------
+Evasion Rating: 71 (augmented)
+Energy Shield: 15 (augmented)
+--------
+Requirements:
+Level: 34
+Dex: 34 (unmet)
+Int: 34
+--------
+Sockets: W-W 
+--------
+Item Level: 45
+--------
+{ Prefix Modifier "Stallion's" (Tier: 4) — Speed }
+20% increased Movement Speed
+{ Prefix Modifier "Aqua" (Tier: 7) — Mana }
++40(40-44) to maximum Mana
+{ Prefix Modifier "Mosquito's" (Tier: 6) — Defences, Evasion, Energy Shield }
+7(6-13)% increased Evasion and Energy Shield
+6(6-7)% increased Stun and Block Recovery
+{ Suffix Modifier "of the Lizard" (Tier: 7) — Life }
+Regenerate 5.3(2.1-8) Life per second

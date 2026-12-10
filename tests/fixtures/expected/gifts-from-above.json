@@ -1,0 +1,2028 @@
+{
+  "parsed": {
+    "ok": {
+      "rarity": "Unique",
+      "category": "Ring",
+      "name": "Gifts from Above",
+      "baseType": "Diamond Ring",
+      "isUnidentified": false,
+      "newMods": [
+        {
+          "info": {
+            "type": "implicit",
+            "tags": [
+              "Critical"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% increased Global Critical Strike Chance",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% increased Global Critical Strike Chance"
+                  },
+                  {
+                    "string": "#% reduced Global Critical Strike Chance",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_587431675"
+                    ],
+                    "implicit": [
+                      "implicit.stat_587431675"
+                    ],
+                    "fractured": [
+                      "fractured.stat_587431675"
+                    ],
+                    "crafted": [
+                      "crafted.stat_587431675"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% increased Global Critical Strike Chance"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 25,
+                "min": 20,
+                "max": 30
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": [
+              "Critical"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% increased Global Critical Strike Chance",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% increased Global Critical Strike Chance"
+                  },
+                  {
+                    "string": "#% reduced Global Critical Strike Chance",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_587431675"
+                    ],
+                    "implicit": [
+                      "implicit.stat_587431675"
+                    ],
+                    "fractured": [
+                      "fractured.stat_587431675"
+                    ],
+                    "crafted": [
+                      "crafted.stat_587431675"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% increased Global Critical Strike Chance"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 31,
+                "min": 30,
+                "max": 35
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": []
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% increased Light Radius",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% increased Light Radius"
+                  },
+                  {
+                    "string": "#% reduced Light Radius",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_1263695895"
+                    ],
+                    "implicit": [
+                      "implicit.stat_1263695895"
+                    ],
+                    "fractured": [
+                      "fractured.stat_1263695895"
+                    ],
+                    "enchant": [
+                      "enchant.stat_1263695895"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% increased Light Radius"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 13,
+                "min": 10,
+                "max": 15
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": [
+              "Critical",
+              "Drop"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "+#% to Rarity of Items Dropped by Enemies killed with a Critical Strike",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% to Rarity of Items Dropped by Enemies killed with a Critical Strike"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_21824003"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% to Rarity of Items Dropped by Enemies killed with a Critical Strike"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 49,
+                "min": 40,
+                "max": 50
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": [
+              "Critical"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Trigger Level # Consecrate when you deal a Critical Strike",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "Trigger Level # Consecrate when you deal a Critical Strike"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_899293871"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Trigger Level # Consecrate when you deal a Critical Strike"
+              },
+              "roll": {
+                "unscalable": true,
+                "dp": false,
+                "value": 10,
+                "min": 10,
+                "max": 10
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": [
+              "Damage"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% increased Damage while on Consecrated Ground",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% increased Damage while on Consecrated Ground"
+                  },
+                  {
+                    "string": "#% reduced Damage while on Consecrated Ground",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_1704905020"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% increased Damage while on Consecrated Ground"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 50,
+                "min": 50,
+                "max": 50
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": []
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "+#% Chance to Block Attack Damage while on Consecrated Ground",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% Chance to Block Attack Damage while on Consecrated Ground"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_3865999868"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% Chance to Block Attack Damage while on Consecrated Ground"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 5,
+                "min": 5,
+                "max": 5
+              }
+            }
+          ]
+        }
+      ],
+      "statsByType": [
+        {
+          "stat": {
+            "ref": "#% increased Global Critical Strike Chance",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% increased Global Critical Strike Chance"
+              },
+              {
+                "string": "#% reduced Global Critical Strike Chance",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_587431675"
+                ],
+                "implicit": [
+                  "implicit.stat_587431675"
+                ],
+                "fractured": [
+                  "fractured.stat_587431675"
+                ],
+                "crafted": [
+                  "crafted.stat_587431675"
+                ]
+              }
+            }
+          },
+          "type": "implicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "implicit",
+                  "tags": [
+                    "Critical"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% increased Global Critical Strike Chance",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Global Critical Strike Chance"
+                        },
+                        {
+                          "string": "#% reduced Global Critical Strike Chance",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_587431675"
+                          ],
+                          "implicit": [
+                            "implicit.stat_587431675"
+                          ],
+                          "fractured": [
+                            "fractured.stat_587431675"
+                          ],
+                          "crafted": [
+                            "crafted.stat_587431675"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased Global Critical Strike Chance"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 25,
+                      "min": 20,
+                      "max": 30
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% increased Global Critical Strike Chance",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% increased Global Critical Strike Chance"
+                    },
+                    {
+                      "string": "#% reduced Global Critical Strike Chance",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_587431675"
+                      ],
+                      "implicit": [
+                        "implicit.stat_587431675"
+                      ],
+                      "fractured": [
+                        "fractured.stat_587431675"
+                      ],
+                      "crafted": [
+                        "crafted.stat_587431675"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% increased Global Critical Strike Chance"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 25,
+                  "min": 20,
+                  "max": 30
+                }
+              },
+              "contributes": {
+                "value": 25,
+                "min": 20,
+                "max": 30
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "#% increased Global Critical Strike Chance",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% increased Global Critical Strike Chance"
+              },
+              {
+                "string": "#% reduced Global Critical Strike Chance",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_587431675"
+                ],
+                "implicit": [
+                  "implicit.stat_587431675"
+                ],
+                "fractured": [
+                  "fractured.stat_587431675"
+                ],
+                "crafted": [
+                  "crafted.stat_587431675"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": [
+                    "Critical"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% increased Global Critical Strike Chance",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Global Critical Strike Chance"
+                        },
+                        {
+                          "string": "#% reduced Global Critical Strike Chance",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_587431675"
+                          ],
+                          "implicit": [
+                            "implicit.stat_587431675"
+                          ],
+                          "fractured": [
+                            "fractured.stat_587431675"
+                          ],
+                          "crafted": [
+                            "crafted.stat_587431675"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased Global Critical Strike Chance"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 31,
+                      "min": 30,
+                      "max": 35
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% increased Global Critical Strike Chance",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% increased Global Critical Strike Chance"
+                    },
+                    {
+                      "string": "#% reduced Global Critical Strike Chance",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_587431675"
+                      ],
+                      "implicit": [
+                        "implicit.stat_587431675"
+                      ],
+                      "fractured": [
+                        "fractured.stat_587431675"
+                      ],
+                      "crafted": [
+                        "crafted.stat_587431675"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% increased Global Critical Strike Chance"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 31,
+                  "min": 30,
+                  "max": 35
+                }
+              },
+              "contributes": {
+                "value": 31,
+                "min": 30,
+                "max": 35
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "#% increased Light Radius",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% increased Light Radius"
+              },
+              {
+                "string": "#% reduced Light Radius",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_1263695895"
+                ],
+                "implicit": [
+                  "implicit.stat_1263695895"
+                ],
+                "fractured": [
+                  "fractured.stat_1263695895"
+                ],
+                "enchant": [
+                  "enchant.stat_1263695895"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": []
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% increased Light Radius",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Light Radius"
+                        },
+                        {
+                          "string": "#% reduced Light Radius",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_1263695895"
+                          ],
+                          "implicit": [
+                            "implicit.stat_1263695895"
+                          ],
+                          "fractured": [
+                            "fractured.stat_1263695895"
+                          ],
+                          "enchant": [
+                            "enchant.stat_1263695895"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased Light Radius"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 13,
+                      "min": 10,
+                      "max": 15
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% increased Light Radius",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% increased Light Radius"
+                    },
+                    {
+                      "string": "#% reduced Light Radius",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_1263695895"
+                      ],
+                      "implicit": [
+                        "implicit.stat_1263695895"
+                      ],
+                      "fractured": [
+                        "fractured.stat_1263695895"
+                      ],
+                      "enchant": [
+                        "enchant.stat_1263695895"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% increased Light Radius"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 13,
+                  "min": 10,
+                  "max": 15
+                }
+              },
+              "contributes": {
+                "value": 13,
+                "min": 10,
+                "max": 15
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "+#% to Rarity of Items Dropped by Enemies killed with a Critical Strike",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% to Rarity of Items Dropped by Enemies killed with a Critical Strike"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_21824003"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": [
+                    "Critical",
+                    "Drop"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "+#% to Rarity of Items Dropped by Enemies killed with a Critical Strike",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% to Rarity of Items Dropped by Enemies killed with a Critical Strike"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_21824003"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% to Rarity of Items Dropped by Enemies killed with a Critical Strike"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 49,
+                      "min": 40,
+                      "max": 50
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "+#% to Rarity of Items Dropped by Enemies killed with a Critical Strike",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% to Rarity of Items Dropped by Enemies killed with a Critical Strike"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_21824003"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% to Rarity of Items Dropped by Enemies killed with a Critical Strike"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 49,
+                  "min": 40,
+                  "max": 50
+                }
+              },
+              "contributes": {
+                "value": 49,
+                "min": 40,
+                "max": 50
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Trigger Level # Consecrate when you deal a Critical Strike",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "Trigger Level # Consecrate when you deal a Critical Strike"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_899293871"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": [
+                    "Critical"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Trigger Level # Consecrate when you deal a Critical Strike",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "Trigger Level # Consecrate when you deal a Critical Strike"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_899293871"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Trigger Level # Consecrate when you deal a Critical Strike"
+                    },
+                    "roll": {
+                      "unscalable": true,
+                      "dp": false,
+                      "value": 10,
+                      "min": 10,
+                      "max": 10
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Trigger Level # Consecrate when you deal a Critical Strike",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "Trigger Level # Consecrate when you deal a Critical Strike"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_899293871"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Trigger Level # Consecrate when you deal a Critical Strike"
+                },
+                "roll": {
+                  "unscalable": true,
+                  "dp": false,
+                  "value": 10,
+                  "min": 10,
+                  "max": 10
+                }
+              },
+              "contributes": {
+                "value": 10,
+                "min": 10,
+                "max": 10
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "#% increased Damage while on Consecrated Ground",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% increased Damage while on Consecrated Ground"
+              },
+              {
+                "string": "#% reduced Damage while on Consecrated Ground",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_1704905020"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": [
+                    "Damage"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% increased Damage while on Consecrated Ground",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Damage while on Consecrated Ground"
+                        },
+                        {
+                          "string": "#% reduced Damage while on Consecrated Ground",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_1704905020"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased Damage while on Consecrated Ground"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 50,
+                      "min": 50,
+                      "max": 50
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% increased Damage while on Consecrated Ground",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% increased Damage while on Consecrated Ground"
+                    },
+                    {
+                      "string": "#% reduced Damage while on Consecrated Ground",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_1704905020"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% increased Damage while on Consecrated Ground"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 50,
+                  "min": 50,
+                  "max": 50
+                }
+              },
+              "contributes": {
+                "value": 50,
+                "min": 50,
+                "max": 50
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "+#% Chance to Block Attack Damage while on Consecrated Ground",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% Chance to Block Attack Damage while on Consecrated Ground"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_3865999868"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": []
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "+#% Chance to Block Attack Damage while on Consecrated Ground",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% Chance to Block Attack Damage while on Consecrated Ground"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_3865999868"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% Chance to Block Attack Damage while on Consecrated Ground"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 5,
+                      "min": 5,
+                      "max": 5
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "+#% Chance to Block Attack Damage while on Consecrated Ground",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% Chance to Block Attack Damage while on Consecrated Ground"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_3865999868"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% Chance to Block Attack Damage while on Consecrated Ground"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 5,
+                  "min": 5,
+                  "max": 5
+                }
+              },
+              "contributes": {
+                "value": 5,
+                "min": 5,
+                "max": 5
+              }
+            }
+          ]
+        }
+      ],
+      "unknownModifiers": [],
+      "influences": [],
+      "info": {
+        "name": "Gifts from Above",
+        "refName": "Gifts from Above",
+        "namespace": "UNIQUE",
+        "unique": {
+          "base": "Diamond Ring",
+          "disenchantValue": 2.78
+        },
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvRGlhbW9uZFJpbmdVbmlxdWUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/8edaf6655a/DiamondRingUnique.png"
+      },
+      "infoVariants": [
+        {
+          "name": "Gifts from Above",
+          "refName": "Gifts from Above",
+          "namespace": "UNIQUE",
+          "unique": {
+            "base": "Diamond Ring",
+            "disenchantValue": 2.78
+          },
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvRGlhbW9uZFJpbmdVbmlxdWUiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/8edaf6655a/DiamondRingUnique.png"
+        }
+      ],
+      "rawText": "Item Class: Rings\nRarity: Unique\nGifts from Above\nDiamond Ring\n--------\nRequirements:\nLevel: 28\n--------\nItem Level: 80\n--------\n{ Implicit Modifier — Critical }\n25(20-30)% increased Global Critical Strike Chance\n--------\n{ Unique Modifier — Critical }\n31(30-35)% increased Global Critical Strike Chance\n{ Unique Modifier }\n13(10-15)% increased Light Radius\n{ Unique Modifier — Critical, Drop }\n+49(40-50)% to Rarity of Items Dropped by Enemies killed with a Critical Strike\n{ Unique Modifier — Critical }\nTrigger Level 10 ​Consecrate when you deal a Critical Strike — Unscalable Value\n{ Unique Modifier — Damage }\n50% increased Damage while on Consecrated Ground\n{ Unique Modifier }\n+5% Chance to Block Attack Damage while on Consecrated Ground\n--------\nGod blesses those who bless themselves.\n",
+      "itemLevel": 80,
+      "uniqueBase": {
+        "name": "Diamond Ring",
+        "refName": "Diamond Ring",
+        "namespace": "ITEM",
+        "craftable": {
+          "category": "Ring"
+        },
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvRGlhbW9uZFJpbmciLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/d07e3dfbb6/DiamondRing.png"
+      },
+      "dustEquivalent": 5560
+    }
+  },
+  "presets": {
+    "active": "filters.preset_pseudo",
+    "presets": [
+      {
+        "id": "filters.preset_pseudo",
+        "filters": {
+          "searchExact": {
+            "name": "Gifts from Above",
+            "nameTrade": "Gifts from Above",
+            "baseTypeTrade": "Diamond Ring"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": null,
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": false
+          },
+          "notCatalysed": {
+            "disabled": false
+          },
+          "corrupted": {
+            "value": false,
+            "twice": false,
+            "exact": false
+          },
+          "foulborn": {
+            "value": false
+          },
+          "vestigial": {
+            "value": false
+          }
+        },
+        "stats": [
+          {
+            "tradeId": [
+              "implicit.stat_587431675"
+            ],
+            "statRef": "#% increased Global Critical Strike Chance",
+            "text": "#% increased Global Critical Strike Chance",
+            "tag": "implicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "implicit",
+                    "tags": [
+                      "Critical"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% increased Global Critical Strike Chance",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Global Critical Strike Chance"
+                          },
+                          {
+                            "string": "#% reduced Global Critical Strike Chance",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_587431675"
+                            ],
+                            "implicit": [
+                              "implicit.stat_587431675"
+                            ],
+                            "fractured": [
+                              "fractured.stat_587431675"
+                            ],
+                            "crafted": [
+                              "crafted.stat_587431675"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Global Critical Strike Chance"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 25,
+                        "min": 20,
+                        "max": 30
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% increased Global Critical Strike Chance",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% increased Global Critical Strike Chance"
+                      },
+                      {
+                        "string": "#% reduced Global Critical Strike Chance",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_587431675"
+                        ],
+                        "implicit": [
+                          "implicit.stat_587431675"
+                        ],
+                        "fractured": [
+                          "fractured.stat_587431675"
+                        ],
+                        "crafted": [
+                          "crafted.stat_587431675"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% increased Global Critical Strike Chance"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 25,
+                    "min": 20,
+                    "max": 30
+                  }
+                },
+                "contributes": {
+                  "value": 25,
+                  "min": 20,
+                  "max": 30
+                }
+              }
+            ],
+            "roll": {
+              "value": 25,
+              "min": 24,
+              "default": {
+                "min": 24,
+                "max": 26
+              },
+              "bounds": {
+                "min": 20,
+                "max": 30
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.5
+            },
+            "disabled": true,
+            "hidden": "hide_unique_base_implicit"
+          },
+          {
+            "tradeId": [
+              "explicit.stat_587431675"
+            ],
+            "statRef": "#% increased Global Critical Strike Chance",
+            "text": "#% increased Global Critical Strike Chance",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": [
+                      "Critical"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% increased Global Critical Strike Chance",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Global Critical Strike Chance"
+                          },
+                          {
+                            "string": "#% reduced Global Critical Strike Chance",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_587431675"
+                            ],
+                            "implicit": [
+                              "implicit.stat_587431675"
+                            ],
+                            "fractured": [
+                              "fractured.stat_587431675"
+                            ],
+                            "crafted": [
+                              "crafted.stat_587431675"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Global Critical Strike Chance"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 31,
+                        "min": 30,
+                        "max": 35
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% increased Global Critical Strike Chance",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% increased Global Critical Strike Chance"
+                      },
+                      {
+                        "string": "#% reduced Global Critical Strike Chance",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_587431675"
+                        ],
+                        "implicit": [
+                          "implicit.stat_587431675"
+                        ],
+                        "fractured": [
+                          "fractured.stat_587431675"
+                        ],
+                        "crafted": [
+                          "crafted.stat_587431675"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% increased Global Critical Strike Chance"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 31,
+                    "min": 30,
+                    "max": 35
+                  }
+                },
+                "contributes": {
+                  "value": 31,
+                  "min": 30,
+                  "max": 35
+                }
+              }
+            ],
+            "roll": {
+              "value": 31,
+              "min": 30,
+              "default": {
+                "min": 30,
+                "max": 32
+              },
+              "bounds": {
+                "min": 30,
+                "max": 35
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.2
+            },
+            "disabled": false
+          },
+          {
+            "tradeId": [
+              "explicit.stat_1263695895"
+            ],
+            "statRef": "#% increased Light Radius",
+            "text": "#% increased Light Radius",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": []
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% increased Light Radius",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Light Radius"
+                          },
+                          {
+                            "string": "#% reduced Light Radius",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_1263695895"
+                            ],
+                            "implicit": [
+                              "implicit.stat_1263695895"
+                            ],
+                            "fractured": [
+                              "fractured.stat_1263695895"
+                            ],
+                            "enchant": [
+                              "enchant.stat_1263695895"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Light Radius"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 13,
+                        "min": 10,
+                        "max": 15
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% increased Light Radius",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% increased Light Radius"
+                      },
+                      {
+                        "string": "#% reduced Light Radius",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_1263695895"
+                        ],
+                        "implicit": [
+                          "implicit.stat_1263695895"
+                        ],
+                        "fractured": [
+                          "fractured.stat_1263695895"
+                        ],
+                        "enchant": [
+                          "enchant.stat_1263695895"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% increased Light Radius"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 13,
+                    "min": 10,
+                    "max": 15
+                  }
+                },
+                "contributes": {
+                  "value": 13,
+                  "min": 10,
+                  "max": 15
+                }
+              }
+            ],
+            "roll": {
+              "value": 13,
+              "min": 12,
+              "default": {
+                "min": 12,
+                "max": 14
+              },
+              "bounds": {
+                "min": 10,
+                "max": 15
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.6
+            },
+            "disabled": false
+          },
+          {
+            "tradeId": [
+              "explicit.stat_21824003"
+            ],
+            "statRef": "+#% to Rarity of Items Dropped by Enemies killed with a Critical Strike",
+            "text": "#% to Rarity of Items Dropped by Enemies killed with a Critical Strike",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": [
+                      "Critical",
+                      "Drop"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "+#% to Rarity of Items Dropped by Enemies killed with a Critical Strike",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% to Rarity of Items Dropped by Enemies killed with a Critical Strike"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_21824003"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% to Rarity of Items Dropped by Enemies killed with a Critical Strike"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 49,
+                        "min": 40,
+                        "max": 50
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "+#% to Rarity of Items Dropped by Enemies killed with a Critical Strike",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% to Rarity of Items Dropped by Enemies killed with a Critical Strike"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_21824003"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% to Rarity of Items Dropped by Enemies killed with a Critical Strike"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 49,
+                    "min": 40,
+                    "max": 50
+                  }
+                },
+                "contributes": {
+                  "value": 49,
+                  "min": 40,
+                  "max": 50
+                }
+              }
+            ],
+            "roll": {
+              "value": 49,
+              "min": 48,
+              "default": {
+                "min": 48,
+                "max": 50
+              },
+              "bounds": {
+                "min": 40,
+                "max": 50
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.9
+            },
+            "disabled": false
+          },
+          {
+            "tradeId": [
+              "explicit.stat_899293871"
+            ],
+            "statRef": "Trigger Level # Consecrate when you deal a Critical Strike",
+            "text": "Trigger Level # Consecrate when you deal a Critical Strike",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": [
+                      "Critical"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Trigger Level # Consecrate when you deal a Critical Strike",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "Trigger Level # Consecrate when you deal a Critical Strike"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_899293871"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Trigger Level # Consecrate when you deal a Critical Strike"
+                      },
+                      "roll": {
+                        "unscalable": true,
+                        "dp": false,
+                        "value": 10,
+                        "min": 10,
+                        "max": 10
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Trigger Level # Consecrate when you deal a Critical Strike",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "Trigger Level # Consecrate when you deal a Critical Strike"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_899293871"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Trigger Level # Consecrate when you deal a Critical Strike"
+                  },
+                  "roll": {
+                    "unscalable": true,
+                    "dp": false,
+                    "value": 10,
+                    "min": 10,
+                    "max": 10
+                  }
+                },
+                "contributes": {
+                  "value": 10,
+                  "min": 10,
+                  "max": 10
+                }
+              }
+            ],
+            "roll": {
+              "value": 10,
+              "default": {
+                "min": 10,
+                "max": 10
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true,
+            "hidden": "filters.hide_const_roll"
+          },
+          {
+            "tradeId": [
+              "explicit.stat_1704905020"
+            ],
+            "statRef": "#% increased Damage while on Consecrated Ground",
+            "text": "#% increased Damage while on Consecrated Ground",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": [
+                      "Damage"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% increased Damage while on Consecrated Ground",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Damage while on Consecrated Ground"
+                          },
+                          {
+                            "string": "#% reduced Damage while on Consecrated Ground",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_1704905020"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Damage while on Consecrated Ground"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 50,
+                        "min": 50,
+                        "max": 50
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% increased Damage while on Consecrated Ground",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% increased Damage while on Consecrated Ground"
+                      },
+                      {
+                        "string": "#% reduced Damage while on Consecrated Ground",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_1704905020"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% increased Damage while on Consecrated Ground"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 50,
+                    "min": 50,
+                    "max": 50
+                  }
+                },
+                "contributes": {
+                  "value": 50,
+                  "min": 50,
+                  "max": 50
+                }
+              }
+            ],
+            "roll": {
+              "value": 50,
+              "default": {
+                "min": 50,
+                "max": 50
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true,
+            "hidden": "filters.hide_const_roll"
+          },
+          {
+            "tradeId": [
+              "explicit.stat_3865999868"
+            ],
+            "statRef": "+#% Chance to Block Attack Damage while on Consecrated Ground",
+            "text": "#% Chance to Block Attack Damage while on Consecrated Ground",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": []
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "+#% Chance to Block Attack Damage while on Consecrated Ground",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% Chance to Block Attack Damage while on Consecrated Ground"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_3865999868"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% Chance to Block Attack Damage while on Consecrated Ground"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 5,
+                        "min": 5,
+                        "max": 5
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "+#% Chance to Block Attack Damage while on Consecrated Ground",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% Chance to Block Attack Damage while on Consecrated Ground"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_3865999868"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% Chance to Block Attack Damage while on Consecrated Ground"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 5,
+                    "min": 5,
+                    "max": 5
+                  }
+                },
+                "contributes": {
+                  "value": 5,
+                  "min": 5,
+                  "max": 5
+                }
+              }
+            ],
+            "roll": {
+              "value": 5,
+              "default": {
+                "min": 5,
+                "max": 5
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true,
+            "hidden": "filters.hide_const_roll"
+          }
+        ]
+      }
+    ]
+  },
+  "tradeMode": "trade",
+  "tradeQuery": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "and",
+          "filters": [
+            {
+              "id": "implicit.stat_587431675",
+              "value": {
+                "min": 24
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_587431675",
+              "value": {
+                "min": 30
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1263695895",
+              "value": {
+                "min": 12
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_21824003",
+              "value": {
+                "min": 48
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_899293871",
+              "value": {},
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1704905020",
+              "value": {},
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3865999868",
+              "value": {},
+              "disabled": true
+            }
+          ]
+        }
+      ],
+      "filters": {
+        "misc_filters": {
+          "filters": {
+            "corrupted": {
+              "option": "false"
+            },
+            "foulborn_item": {
+              "option": "false"
+            },
+            "vestigial": {
+              "option": "false"
+            },
+            "quality": {
+              "max": 0
+            }
+          }
+        }
+      },
+      "name": "Gifts from Above",
+      "type": "Diamond Ring"
+    },
+    "sort": {
+      "price": "asc"
+    }
+  }
+}

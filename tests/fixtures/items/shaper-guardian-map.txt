@@ -1,0 +1,14 @@
+Item Class: Maps
+Rarity: Rare
+Shaper Guardian Map
+--------
+Item Level: 83
+--------
+Monster Level: 83
+--------
+{ Implicit Modifier }
+Area is influenced by The Shaper — Unscalable Value
+--------
+Unidentified
+--------
+Travel to a Map of this tier or lower by using this in a personal Map Device. Maps can only be used once. 

@@ -1,0 +1,1393 @@
+{
+  "parsed": {
+    "ok": {
+      "rarity": "Unique",
+      "category": "Flask",
+      "name": "The Writhing Jar",
+      "baseType": "Hallowed Hybrid Flask",
+      "isUnidentified": false,
+      "newMods": [
+        {
+          "info": {
+            "type": "explicit",
+            "tags": []
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% increased Amount Recovered",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% increased Amount Recovered"
+                  },
+                  {
+                    "string": "#% reduced Amount Recovered",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_700317374"
+                    ],
+                    "fractured": [
+                      "fractured.stat_700317374"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% reduced Amount Recovered",
+                "negate": true
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": -74,
+                "min": -75,
+                "max": -65
+              }
+            },
+            {
+              "stat": {
+                "ref": "#% of Recovery applied Instantly",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% of Recovery applied Instantly"
+                  },
+                  {
+                    "string": "Instant Recovery",
+                    "value": 100
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_2503377690",
+                      "{empty_if_100}explicit.stat_1526933524"
+                    ],
+                    "fractured": [
+                      "fractured.stat_2503377690",
+                      "{empty_if_100}fractured.stat_1526933524"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Instant Recovery",
+                "value": 100
+              },
+              "roll": {
+                "unscalable": true,
+                "dp": false,
+                "value": 100,
+                "min": 100,
+                "max": 100
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": []
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% increased Charges per use",
+                "better": -1,
+                "matchers": [
+                  {
+                    "string": "#% increased Charges per use"
+                  },
+                  {
+                    "string": "#% reduced Charges per use",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_388617051"
+                    ],
+                    "fractured": [
+                      "fractured.stat_388617051"
+                    ],
+                    "enchant": [
+                      "enchant.stat_388617051"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% reduced Charges per use",
+                "negate": true
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": -14,
+                "min": -20,
+                "max": -10
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": []
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "An Enemy Writhing Worms escape the Flask when used\nWrithing Worms are destroyed when Hit",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "# Enemy Writhing Worms escape the Flask when used\nWrithing Worms are destroyed when Hit"
+                  },
+                  {
+                    "string": "An Enemy Writhing Worms escape the Flask when used\nWrithing Worms are destroyed when Hit",
+                    "value": 1
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_2434293916"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "# Enemy Writhing Worms escape the Flask when used\nWrithing Worms are destroyed when Hit"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 2,
+                "min": 2,
+                "max": 2
+              }
+            }
+          ]
+        }
+      ],
+      "statsByType": [
+        {
+          "stat": {
+            "ref": "#% increased Amount Recovered",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% increased Amount Recovered"
+              },
+              {
+                "string": "#% reduced Amount Recovered",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_700317374"
+                ],
+                "fractured": [
+                  "fractured.stat_700317374"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": []
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% increased Amount Recovered",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Amount Recovered"
+                        },
+                        {
+                          "string": "#% reduced Amount Recovered",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_700317374"
+                          ],
+                          "fractured": [
+                            "fractured.stat_700317374"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% reduced Amount Recovered",
+                      "negate": true
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": -74,
+                      "min": -75,
+                      "max": -65
+                    }
+                  },
+                  {
+                    "stat": {
+                      "ref": "#% of Recovery applied Instantly",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% of Recovery applied Instantly"
+                        },
+                        {
+                          "string": "Instant Recovery",
+                          "value": 100
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_2503377690",
+                            "{empty_if_100}explicit.stat_1526933524"
+                          ],
+                          "fractured": [
+                            "fractured.stat_2503377690",
+                            "{empty_if_100}fractured.stat_1526933524"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Instant Recovery",
+                      "value": 100
+                    },
+                    "roll": {
+                      "unscalable": true,
+                      "dp": false,
+                      "value": 100,
+                      "min": 100,
+                      "max": 100
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% increased Amount Recovered",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% increased Amount Recovered"
+                    },
+                    {
+                      "string": "#% reduced Amount Recovered",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_700317374"
+                      ],
+                      "fractured": [
+                        "fractured.stat_700317374"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% reduced Amount Recovered",
+                  "negate": true
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": -74,
+                  "min": -75,
+                  "max": -65
+                }
+              },
+              "contributes": {
+                "value": -74,
+                "min": -75,
+                "max": -65
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "#% of Recovery applied Instantly",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% of Recovery applied Instantly"
+              },
+              {
+                "string": "Instant Recovery",
+                "value": 100
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_2503377690",
+                  "{empty_if_100}explicit.stat_1526933524"
+                ],
+                "fractured": [
+                  "fractured.stat_2503377690",
+                  "{empty_if_100}fractured.stat_1526933524"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": []
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% increased Amount Recovered",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Amount Recovered"
+                        },
+                        {
+                          "string": "#% reduced Amount Recovered",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_700317374"
+                          ],
+                          "fractured": [
+                            "fractured.stat_700317374"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% reduced Amount Recovered",
+                      "negate": true
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": -74,
+                      "min": -75,
+                      "max": -65
+                    }
+                  },
+                  {
+                    "stat": {
+                      "ref": "#% of Recovery applied Instantly",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% of Recovery applied Instantly"
+                        },
+                        {
+                          "string": "Instant Recovery",
+                          "value": 100
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_2503377690",
+                            "{empty_if_100}explicit.stat_1526933524"
+                          ],
+                          "fractured": [
+                            "fractured.stat_2503377690",
+                            "{empty_if_100}fractured.stat_1526933524"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Instant Recovery",
+                      "value": 100
+                    },
+                    "roll": {
+                      "unscalable": true,
+                      "dp": false,
+                      "value": 100,
+                      "min": 100,
+                      "max": 100
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% of Recovery applied Instantly",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% of Recovery applied Instantly"
+                    },
+                    {
+                      "string": "Instant Recovery",
+                      "value": 100
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_2503377690",
+                        "{empty_if_100}explicit.stat_1526933524"
+                      ],
+                      "fractured": [
+                        "fractured.stat_2503377690",
+                        "{empty_if_100}fractured.stat_1526933524"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Instant Recovery",
+                  "value": 100
+                },
+                "roll": {
+                  "unscalable": true,
+                  "dp": false,
+                  "value": 100,
+                  "min": 100,
+                  "max": 100
+                }
+              },
+              "contributes": {
+                "value": 100,
+                "min": 100,
+                "max": 100
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "#% increased Charges per use",
+            "better": -1,
+            "matchers": [
+              {
+                "string": "#% increased Charges per use"
+              },
+              {
+                "string": "#% reduced Charges per use",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_388617051"
+                ],
+                "fractured": [
+                  "fractured.stat_388617051"
+                ],
+                "enchant": [
+                  "enchant.stat_388617051"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": []
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% increased Charges per use",
+                      "better": -1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Charges per use"
+                        },
+                        {
+                          "string": "#% reduced Charges per use",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_388617051"
+                          ],
+                          "fractured": [
+                            "fractured.stat_388617051"
+                          ],
+                          "enchant": [
+                            "enchant.stat_388617051"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% reduced Charges per use",
+                      "negate": true
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": -14,
+                      "min": -20,
+                      "max": -10
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% increased Charges per use",
+                  "better": -1,
+                  "matchers": [
+                    {
+                      "string": "#% increased Charges per use"
+                    },
+                    {
+                      "string": "#% reduced Charges per use",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_388617051"
+                      ],
+                      "fractured": [
+                        "fractured.stat_388617051"
+                      ],
+                      "enchant": [
+                        "enchant.stat_388617051"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% reduced Charges per use",
+                  "negate": true
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": -14,
+                  "min": -20,
+                  "max": -10
+                }
+              },
+              "contributes": {
+                "value": -14,
+                "min": -20,
+                "max": -10
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "An Enemy Writhing Worms escape the Flask when used\nWrithing Worms are destroyed when Hit",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "# Enemy Writhing Worms escape the Flask when used\nWrithing Worms are destroyed when Hit"
+              },
+              {
+                "string": "An Enemy Writhing Worms escape the Flask when used\nWrithing Worms are destroyed when Hit",
+                "value": 1
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_2434293916"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": []
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "An Enemy Writhing Worms escape the Flask when used\nWrithing Worms are destroyed when Hit",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "# Enemy Writhing Worms escape the Flask when used\nWrithing Worms are destroyed when Hit"
+                        },
+                        {
+                          "string": "An Enemy Writhing Worms escape the Flask when used\nWrithing Worms are destroyed when Hit",
+                          "value": 1
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_2434293916"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "# Enemy Writhing Worms escape the Flask when used\nWrithing Worms are destroyed when Hit"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 2,
+                      "min": 2,
+                      "max": 2
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "An Enemy Writhing Worms escape the Flask when used\nWrithing Worms are destroyed when Hit",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "# Enemy Writhing Worms escape the Flask when used\nWrithing Worms are destroyed when Hit"
+                    },
+                    {
+                      "string": "An Enemy Writhing Worms escape the Flask when used\nWrithing Worms are destroyed when Hit",
+                      "value": 1
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_2434293916"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "# Enemy Writhing Worms escape the Flask when used\nWrithing Worms are destroyed when Hit"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 2,
+                  "min": 2,
+                  "max": 2
+                }
+              },
+              "contributes": {
+                "value": 2,
+                "min": 2,
+                "max": 2
+              }
+            }
+          ]
+        }
+      ],
+      "unknownModifiers": [],
+      "influences": [],
+      "info": {
+        "name": "The Writhing Jar",
+        "refName": "The Writhing Jar",
+        "namespace": "UNIQUE",
+        "unique": {
+          "base": "Hallowed Hybrid Flask",
+          "disenchantValue": 7.15
+        },
+        "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvV3JpdGhpbmdKYXIiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjF9XQ/6d3e384036/WrithingJar.png"
+      },
+      "infoVariants": [
+        {
+          "name": "The Writhing Jar",
+          "refName": "The Writhing Jar",
+          "namespace": "UNIQUE",
+          "unique": {
+            "base": "Hallowed Hybrid Flask",
+            "disenchantValue": 7.15
+          },
+          "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvV3JpdGhpbmdKYXIiLCJ3IjoxLCJoIjoyLCJzY2FsZSI6MSwibGV2ZWwiOjF9XQ/6d3e384036/WrithingJar.png"
+        }
+      ],
+      "rawText": "Item Class: Hybrid Flasks\nRarity: Unique\nThe Writhing Jar\nHallowed Hybrid Flask\n--------\nRecovers 452 (augmented) Life over 5 Seconds\nRecovers 125 (augmented) Mana over 5 Seconds\nConsumes 17 (augmented) of 40 Charges on use\nCurrently has 0 Charges\n--------\nRequirements:\nLevel: 60\n--------\nItem Level: 77\n--------\n{ Unique Modifier }\n74(75-65)% reduced Amount Recovered\nInstant Recovery — Unscalable Value\n{ Unique Modifier }\n14(20-10)% reduced Charges per use\n{ Unique Modifier }\n2 Enemy Writhing Worms escape the Flask when used\nWrithing Worms are destroyed when Hit\n--------\nTo achieve godhood, they would cast off all that god has gifted us.\nMortality, compassion, even the sanctity of flesh.\n - High Templar Voll\n--------\nRight click to drink. Can only hold charges while in belt. Refills as you kill monsters.\n",
+      "itemLevel": 77,
+      "uniqueBase": {
+        "name": "Hallowed Hybrid Flask",
+        "refName": "Hallowed Hybrid Flask",
+        "namespace": "ITEM",
+        "craftable": {
+          "category": "Flask"
+        },
+        "icon": "https://web.poecdn.com/gen/image/WzksMTQseyJmIjoiMkRJdGVtcy9GbGFza3MvaHlicmlkZmxhc2s0IiwidyI6MSwiaCI6Miwic2NhbGUiOjEsImxldmVsIjoxfV0/541bb93a64/hybridflask4.png",
+        "h": 2
+      },
+      "dustEquivalent": 11618
+    }
+  },
+  "presets": {
+    "active": "filters.preset_pseudo",
+    "presets": [
+      {
+        "id": "filters.preset_pseudo",
+        "filters": {
+          "searchExact": {
+            "name": "The Writhing Jar",
+            "nameTrade": "The Writhing Jar",
+            "baseTypeTrade": "Hallowed Hybrid Flask"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": null,
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": false
+          },
+          "corrupted": {
+            "value": false,
+            "twice": false,
+            "exact": false
+          },
+          "foulborn": {
+            "value": false
+          },
+          "vestigial": {
+            "value": false
+          }
+        },
+        "stats": [
+          {
+            "tradeId": [
+              "explicit.stat_700317374"
+            ],
+            "statRef": "#% increased Amount Recovered",
+            "text": "#% reduced Amount Recovered",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": []
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% increased Amount Recovered",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Amount Recovered"
+                          },
+                          {
+                            "string": "#% reduced Amount Recovered",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_700317374"
+                            ],
+                            "fractured": [
+                              "fractured.stat_700317374"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% reduced Amount Recovered",
+                        "negate": true
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": -74,
+                        "min": -75,
+                        "max": -65
+                      }
+                    },
+                    {
+                      "stat": {
+                        "ref": "#% of Recovery applied Instantly",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% of Recovery applied Instantly"
+                          },
+                          {
+                            "string": "Instant Recovery",
+                            "value": 100
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_2503377690",
+                              "{empty_if_100}explicit.stat_1526933524"
+                            ],
+                            "fractured": [
+                              "fractured.stat_2503377690",
+                              "{empty_if_100}fractured.stat_1526933524"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Instant Recovery",
+                        "value": 100
+                      },
+                      "roll": {
+                        "unscalable": true,
+                        "dp": false,
+                        "value": 100,
+                        "min": 100,
+                        "max": 100
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% increased Amount Recovered",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% increased Amount Recovered"
+                      },
+                      {
+                        "string": "#% reduced Amount Recovered",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_700317374"
+                        ],
+                        "fractured": [
+                          "fractured.stat_700317374"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% reduced Amount Recovered",
+                    "negate": true
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": -74,
+                    "min": -75,
+                    "max": -65
+                  }
+                },
+                "contributes": {
+                  "value": -74,
+                  "min": -75,
+                  "max": -65
+                }
+              }
+            ],
+            "roll": {
+              "value": 74,
+              "max": 75,
+              "default": {
+                "min": 73,
+                "max": 75
+              },
+              "bounds": {
+                "min": 65,
+                "max": 75
+              },
+              "dp": false,
+              "isNegated": true,
+              "tradeInvert": true,
+              "goodness": 0.1
+            },
+            "disabled": false
+          },
+          {
+            "tradeId": [
+              "explicit.stat_2503377690",
+              "{empty_if_100}explicit.stat_1526933524"
+            ],
+            "statRef": "#% of Recovery applied Instantly",
+            "text": "Instant Recovery",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": []
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% increased Amount Recovered",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Amount Recovered"
+                          },
+                          {
+                            "string": "#% reduced Amount Recovered",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_700317374"
+                            ],
+                            "fractured": [
+                              "fractured.stat_700317374"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% reduced Amount Recovered",
+                        "negate": true
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": -74,
+                        "min": -75,
+                        "max": -65
+                      }
+                    },
+                    {
+                      "stat": {
+                        "ref": "#% of Recovery applied Instantly",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% of Recovery applied Instantly"
+                          },
+                          {
+                            "string": "Instant Recovery",
+                            "value": 100
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_2503377690",
+                              "{empty_if_100}explicit.stat_1526933524"
+                            ],
+                            "fractured": [
+                              "fractured.stat_2503377690",
+                              "{empty_if_100}fractured.stat_1526933524"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Instant Recovery",
+                        "value": 100
+                      },
+                      "roll": {
+                        "unscalable": true,
+                        "dp": false,
+                        "value": 100,
+                        "min": 100,
+                        "max": 100
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% of Recovery applied Instantly",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% of Recovery applied Instantly"
+                      },
+                      {
+                        "string": "Instant Recovery",
+                        "value": 100
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_2503377690",
+                          "{empty_if_100}explicit.stat_1526933524"
+                        ],
+                        "fractured": [
+                          "fractured.stat_2503377690",
+                          "{empty_if_100}fractured.stat_1526933524"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Instant Recovery",
+                    "value": 100
+                  },
+                  "roll": {
+                    "unscalable": true,
+                    "dp": false,
+                    "value": 100,
+                    "min": 100,
+                    "max": 100
+                  }
+                },
+                "contributes": {
+                  "value": 100,
+                  "min": 100,
+                  "max": 100
+                }
+              }
+            ],
+            "roll": {
+              "value": 100,
+              "default": {
+                "min": 100,
+                "max": 100
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true,
+            "hidden": "filters.hide_const_roll"
+          },
+          {
+            "tradeId": [
+              "explicit.stat_388617051"
+            ],
+            "statRef": "#% increased Charges per use",
+            "text": "#% reduced Charges per use",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": []
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% increased Charges per use",
+                        "better": -1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Charges per use"
+                          },
+                          {
+                            "string": "#% reduced Charges per use",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_388617051"
+                            ],
+                            "fractured": [
+                              "fractured.stat_388617051"
+                            ],
+                            "enchant": [
+                              "enchant.stat_388617051"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% reduced Charges per use",
+                        "negate": true
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": -14,
+                        "min": -20,
+                        "max": -10
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% increased Charges per use",
+                    "better": -1,
+                    "matchers": [
+                      {
+                        "string": "#% increased Charges per use"
+                      },
+                      {
+                        "string": "#% reduced Charges per use",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_388617051"
+                        ],
+                        "fractured": [
+                          "fractured.stat_388617051"
+                        ],
+                        "enchant": [
+                          "enchant.stat_388617051"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% reduced Charges per use",
+                    "negate": true
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": -14,
+                    "min": -20,
+                    "max": -10
+                  }
+                },
+                "contributes": {
+                  "value": -14,
+                  "min": -20,
+                  "max": -10
+                }
+              }
+            ],
+            "roll": {
+              "value": 14,
+              "min": 13,
+              "default": {
+                "min": 13,
+                "max": 15
+              },
+              "bounds": {
+                "min": 10,
+                "max": 20
+              },
+              "dp": false,
+              "isNegated": true,
+              "tradeInvert": true,
+              "goodness": 0.4
+            },
+            "disabled": false
+          },
+          {
+            "tradeId": [
+              "explicit.stat_2434293916"
+            ],
+            "statRef": "An Enemy Writhing Worms escape the Flask when used\nWrithing Worms are destroyed when Hit",
+            "text": "# Enemy Writhing Worms escape the Flask when used\nWrithing Worms are destroyed when Hit",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": []
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "An Enemy Writhing Worms escape the Flask when used\nWrithing Worms are destroyed when Hit",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "# Enemy Writhing Worms escape the Flask when used\nWrithing Worms are destroyed when Hit"
+                          },
+                          {
+                            "string": "An Enemy Writhing Worms escape the Flask when used\nWrithing Worms are destroyed when Hit",
+                            "value": 1
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_2434293916"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "# Enemy Writhing Worms escape the Flask when used\nWrithing Worms are destroyed when Hit"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 2,
+                        "min": 2,
+                        "max": 2
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "An Enemy Writhing Worms escape the Flask when used\nWrithing Worms are destroyed when Hit",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "# Enemy Writhing Worms escape the Flask when used\nWrithing Worms are destroyed when Hit"
+                      },
+                      {
+                        "string": "An Enemy Writhing Worms escape the Flask when used\nWrithing Worms are destroyed when Hit",
+                        "value": 1
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_2434293916"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "# Enemy Writhing Worms escape the Flask when used\nWrithing Worms are destroyed when Hit"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 2,
+                    "min": 2,
+                    "max": 2
+                  }
+                },
+                "contributes": {
+                  "value": 2,
+                  "min": 2,
+                  "max": 2
+                }
+              }
+            ],
+            "roll": {
+              "value": 2,
+              "default": {
+                "min": 2,
+                "max": 2
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true,
+            "hidden": "filters.hide_const_roll"
+          }
+        ]
+      }
+    ]
+  },
+  "tradeMode": "trade",
+  "tradeQuery": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "and",
+          "filters": [
+            {
+              "id": "explicit.stat_700317374",
+              "value": {
+                "min": -75
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_388617051",
+              "value": {
+                "max": -13
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2434293916",
+              "value": {},
+              "disabled": true
+            }
+          ]
+        },
+        {
+          "type": "count",
+          "value": {
+            "min": 1
+          },
+          "disabled": true,
+          "filters": [
+            {
+              "id": "explicit.stat_2503377690",
+              "value": {},
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1526933524",
+              "value": {},
+              "disabled": true
+            }
+          ]
+        }
+      ],
+      "filters": {
+        "misc_filters": {
+          "filters": {
+            "corrupted": {
+              "option": "false"
+            },
+            "foulborn_item": {
+              "option": "false"
+            },
+            "vestigial": {
+              "option": "false"
+            }
+          }
+        }
+      },
+      "name": "The Writhing Jar",
+      "type": "Hallowed Hybrid Flask"
+    },
+    "sort": {
+      "price": "asc"
+    }
+  }
+}

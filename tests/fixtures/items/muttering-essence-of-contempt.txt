@@ -1,0 +1,20 @@
+Item Class: Stackable Currency
+Rarity: Currency
+Muttering Essence of Contempt
+--------
+Stack Size: 1/10
+--------
+Upgrades a normal item to rare with one guaranteed property
+Properties restricted to level 45 and below
+
+Quiver: Adds (2-3) to (4-5) Physical Damage to Attacks
+One Handed Weapon: Adds (4-5) to (8-9) Physical Damage
+Two Handed Weapon: Adds (6-8) to (12-15) Physical Damage
+
+Gloves: Adds (2-3) to (4-5) Physical Damage to Attacks
+Other Armour: Reflects (5-10) Physical Damage to Melee Attackers
+
+Belt: Reflects (5-10) Physical Damage to Melee Attackers
+Other Jewellery: Adds (2-3) to (4-5) Physical Damage to Attacks
+--------
+Right click this item then left click a normal item to apply it.

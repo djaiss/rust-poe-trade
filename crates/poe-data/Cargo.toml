@@ -1,0 +1,19 @@
+[package]
+name = "poe-data"
+description = "Game data from Awakened PoE Trade, embedded with hash indexes"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+regex = "1"
+
+[build-dependencies]
+serde_json.workspace = true
+
+[lints]
+workspace = true

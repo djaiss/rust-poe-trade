@@ -1,0 +1,1592 @@
+{
+  "parsed": {
+    "ok": {
+      "rarity": "Rare",
+      "category": "Map",
+      "name": "Dusk Bearings",
+      "baseType": "Blighted Map",
+      "isUnidentified": false,
+      "newMods": [
+        {
+          "info": {
+            "type": "enchant",
+            "tags": []
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Blight Monsters spawn #% faster",
+                "better": 1,
+                "fromAreaMods": "yes",
+                "matchers": [
+                  {
+                    "string": "Blight Monsters spawn #% faster"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_1837341489"
+                    ],
+                    "enchant": [
+                      "enchant.stat_1837341489"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Blight Monsters spawn #% faster"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 60,
+                "min": 60,
+                "max": 60
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "implicit",
+            "tags": []
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Area is infested with Fungal Growths\nCan be Anointed up to 3 times",
+                "better": 1,
+                "fromAreaMods": "yes",
+                "matchers": [
+                  {
+                    "string": "Area is infested with Fungal Growths\nCan be Anointed up to # times"
+                  },
+                  {
+                    "string": "Area is infested with Fungal Growths\nCan be Anointed up to 3 times",
+                    "value": 1
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "implicit": [
+                      "implicit.stat_299373046"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Area is infested with Fungal Growths\nCan be Anointed up to 3 times",
+                "value": 1
+              },
+              "roll": {
+                "unscalable": true,
+                "dp": false,
+                "value": 1,
+                "min": 1,
+                "max": 1
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "prefix",
+            "name": "Freezing",
+            "tier": 1,
+            "tags": [
+              "Damage",
+              "Physical",
+              "Elemental",
+              "Cold"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Monsters deal #% extra Physical Damage as Cold",
+                "better": 1,
+                "fromAreaMods": "yes",
+                "matchers": [
+                  {
+                    "string": "Monsters deal #% extra Physical Damage as Cold"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_3448216135"
+                    ],
+                    "fractured": [
+                      "fractured.stat_3448216135"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Monsters deal #% extra Physical Damage as Cold"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 92,
+                "min": 90,
+                "max": 110
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "prefix",
+            "name": "Unwavering",
+            "tier": 1,
+            "tags": [
+              "Life"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% more Monster Life",
+                "better": 1,
+                "fromAreaMods": "yes",
+                "matchers": [
+                  {
+                    "string": "#% more Monster Life"
+                  },
+                  {
+                    "string": "#% less Monster Life",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_95249895"
+                    ],
+                    "implicit": [
+                      "implicit.stat_95249895"
+                    ],
+                    "fractured": [
+                      "fractured.stat_95249895"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% more Monster Life"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 30,
+                "min": 25,
+                "max": 30
+              }
+            },
+            {
+              "stat": {
+                "ref": "Monsters cannot be Stunned",
+                "better": 1,
+                "fromAreaMods": "yes",
+                "matchers": [
+                  {
+                    "string": "Monsters cannot be Stunned"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_1041951480"
+                    ],
+                    "fractured": [
+                      "fractured.stat_1041951480"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Monsters cannot be Stunned"
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "prefix",
+            "name": "Feasting",
+            "tier": 1,
+            "tags": []
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Area is inhabited by Cultists of Kitava",
+                "better": 1,
+                "fromAreaMods": "yes",
+                "matchers": [
+                  {
+                    "string": "Area is inhabited by Cultists of Kitava"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_4252630904"
+                    ],
+                    "fractured": [
+                      "fractured.stat_4252630904"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Area is inhabited by Cultists of Kitava"
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "suffix",
+            "name": "of Doubt",
+            "tier": 1,
+            "tags": []
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Players have #% increased effect of Non-Curse Auras from Skills",
+                "better": 1,
+                "fromAreaMods": "yes",
+                "matchers": [
+                  {
+                    "string": "Players have #% increased effect of Non-Curse Auras from Skills"
+                  },
+                  {
+                    "string": "Players have #% reduced effect of Non-Curse Auras from Skills",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_2450628570"
+                    ],
+                    "fractured": [
+                      "fractured.stat_2450628570"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Players have #% reduced effect of Non-Curse Auras from Skills",
+                "negate": true
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": -60,
+                "min": -60,
+                "max": -60
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "suffix",
+            "name": "of Balance",
+            "tier": 1,
+            "tags": [
+              "Damage",
+              "Elemental"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Players cannot inflict Exposure",
+                "better": 1,
+                "fromAreaMods": "yes",
+                "matchers": [
+                  {
+                    "string": "Players cannot inflict Exposure"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_1026390635"
+                    ],
+                    "fractured": [
+                      "fractured.stat_1026390635"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Players cannot inflict Exposure"
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "suffix",
+            "name": "of Toughness",
+            "tier": 1,
+            "tags": [
+              "Damage",
+              "Critical"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Monsters take #% reduced Extra Damage from Critical Strikes",
+                "better": 1,
+                "fromAreaMods": "yes",
+                "matchers": [
+                  {
+                    "string": "Monsters take #% reduced Extra Damage from Critical Strikes"
+                  },
+                  {
+                    "string": "Monsters take #% increased Extra Damage from Critical Strikes",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_337935900"
+                    ],
+                    "fractured": [
+                      "fractured.stat_337935900"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Monsters take #% reduced Extra Damage from Critical Strikes"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 38,
+                "min": 36,
+                "max": 40
+              }
+            }
+          ]
+        }
+      ],
+      "statsByType": [
+        {
+          "stat": {
+            "ref": "Blight Monsters spawn #% faster",
+            "better": 1,
+            "fromAreaMods": "yes",
+            "matchers": [
+              {
+                "string": "Blight Monsters spawn #% faster"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_1837341489"
+                ],
+                "enchant": [
+                  "enchant.stat_1837341489"
+                ]
+              }
+            }
+          },
+          "type": "enchant",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "enchant",
+                  "tags": []
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Blight Monsters spawn #% faster",
+                      "better": 1,
+                      "fromAreaMods": "yes",
+                      "matchers": [
+                        {
+                          "string": "Blight Monsters spawn #% faster"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_1837341489"
+                          ],
+                          "enchant": [
+                            "enchant.stat_1837341489"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Blight Monsters spawn #% faster"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 60,
+                      "min": 60,
+                      "max": 60
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Blight Monsters spawn #% faster",
+                  "better": 1,
+                  "fromAreaMods": "yes",
+                  "matchers": [
+                    {
+                      "string": "Blight Monsters spawn #% faster"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_1837341489"
+                      ],
+                      "enchant": [
+                        "enchant.stat_1837341489"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Blight Monsters spawn #% faster"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 60,
+                  "min": 60,
+                  "max": 60
+                }
+              },
+              "contributes": {
+                "value": 60,
+                "min": 60,
+                "max": 60
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Area is infested with Fungal Growths\nCan be Anointed up to 3 times",
+            "better": 1,
+            "fromAreaMods": "yes",
+            "matchers": [
+              {
+                "string": "Area is infested with Fungal Growths\nCan be Anointed up to # times"
+              },
+              {
+                "string": "Area is infested with Fungal Growths\nCan be Anointed up to 3 times",
+                "value": 1
+              }
+            ],
+            "trade": {
+              "ids": {
+                "implicit": [
+                  "implicit.stat_299373046"
+                ]
+              }
+            }
+          },
+          "type": "implicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "implicit",
+                  "tags": []
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Area is infested with Fungal Growths\nCan be Anointed up to 3 times",
+                      "better": 1,
+                      "fromAreaMods": "yes",
+                      "matchers": [
+                        {
+                          "string": "Area is infested with Fungal Growths\nCan be Anointed up to # times"
+                        },
+                        {
+                          "string": "Area is infested with Fungal Growths\nCan be Anointed up to 3 times",
+                          "value": 1
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "implicit": [
+                            "implicit.stat_299373046"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Area is infested with Fungal Growths\nCan be Anointed up to 3 times",
+                      "value": 1
+                    },
+                    "roll": {
+                      "unscalable": true,
+                      "dp": false,
+                      "value": 1,
+                      "min": 1,
+                      "max": 1
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Area is infested with Fungal Growths\nCan be Anointed up to 3 times",
+                  "better": 1,
+                  "fromAreaMods": "yes",
+                  "matchers": [
+                    {
+                      "string": "Area is infested with Fungal Growths\nCan be Anointed up to # times"
+                    },
+                    {
+                      "string": "Area is infested with Fungal Growths\nCan be Anointed up to 3 times",
+                      "value": 1
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "implicit": [
+                        "implicit.stat_299373046"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Area is infested with Fungal Growths\nCan be Anointed up to 3 times",
+                  "value": 1
+                },
+                "roll": {
+                  "unscalable": true,
+                  "dp": false,
+                  "value": 1,
+                  "min": 1,
+                  "max": 1
+                }
+              },
+              "contributes": {
+                "value": 1,
+                "min": 1,
+                "max": 1
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Monsters deal #% extra Physical Damage as Cold",
+            "better": 1,
+            "fromAreaMods": "yes",
+            "matchers": [
+              {
+                "string": "Monsters deal #% extra Physical Damage as Cold"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_3448216135"
+                ],
+                "fractured": [
+                  "fractured.stat_3448216135"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "prefix",
+                  "name": "Freezing",
+                  "tier": 1,
+                  "tags": [
+                    "Damage",
+                    "Physical",
+                    "Elemental",
+                    "Cold"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Monsters deal #% extra Physical Damage as Cold",
+                      "better": 1,
+                      "fromAreaMods": "yes",
+                      "matchers": [
+                        {
+                          "string": "Monsters deal #% extra Physical Damage as Cold"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_3448216135"
+                          ],
+                          "fractured": [
+                            "fractured.stat_3448216135"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Monsters deal #% extra Physical Damage as Cold"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 92,
+                      "min": 90,
+                      "max": 110
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Monsters deal #% extra Physical Damage as Cold",
+                  "better": 1,
+                  "fromAreaMods": "yes",
+                  "matchers": [
+                    {
+                      "string": "Monsters deal #% extra Physical Damage as Cold"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_3448216135"
+                      ],
+                      "fractured": [
+                        "fractured.stat_3448216135"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Monsters deal #% extra Physical Damage as Cold"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 92,
+                  "min": 90,
+                  "max": 110
+                }
+              },
+              "contributes": {
+                "value": 92,
+                "min": 90,
+                "max": 110
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "#% more Monster Life",
+            "better": 1,
+            "fromAreaMods": "yes",
+            "matchers": [
+              {
+                "string": "#% more Monster Life"
+              },
+              {
+                "string": "#% less Monster Life",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_95249895"
+                ],
+                "implicit": [
+                  "implicit.stat_95249895"
+                ],
+                "fractured": [
+                  "fractured.stat_95249895"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "prefix",
+                  "name": "Unwavering",
+                  "tier": 1,
+                  "tags": [
+                    "Life"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% more Monster Life",
+                      "better": 1,
+                      "fromAreaMods": "yes",
+                      "matchers": [
+                        {
+                          "string": "#% more Monster Life"
+                        },
+                        {
+                          "string": "#% less Monster Life",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_95249895"
+                          ],
+                          "implicit": [
+                            "implicit.stat_95249895"
+                          ],
+                          "fractured": [
+                            "fractured.stat_95249895"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% more Monster Life"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 30,
+                      "min": 25,
+                      "max": 30
+                    }
+                  },
+                  {
+                    "stat": {
+                      "ref": "Monsters cannot be Stunned",
+                      "better": 1,
+                      "fromAreaMods": "yes",
+                      "matchers": [
+                        {
+                          "string": "Monsters cannot be Stunned"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_1041951480"
+                          ],
+                          "fractured": [
+                            "fractured.stat_1041951480"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Monsters cannot be Stunned"
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% more Monster Life",
+                  "better": 1,
+                  "fromAreaMods": "yes",
+                  "matchers": [
+                    {
+                      "string": "#% more Monster Life"
+                    },
+                    {
+                      "string": "#% less Monster Life",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_95249895"
+                      ],
+                      "implicit": [
+                        "implicit.stat_95249895"
+                      ],
+                      "fractured": [
+                        "fractured.stat_95249895"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% more Monster Life"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 30,
+                  "min": 25,
+                  "max": 30
+                }
+              },
+              "contributes": {
+                "value": 30,
+                "min": 25,
+                "max": 30
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Monsters cannot be Stunned",
+            "better": 1,
+            "fromAreaMods": "yes",
+            "matchers": [
+              {
+                "string": "Monsters cannot be Stunned"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_1041951480"
+                ],
+                "fractured": [
+                  "fractured.stat_1041951480"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "prefix",
+                  "name": "Unwavering",
+                  "tier": 1,
+                  "tags": [
+                    "Life"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% more Monster Life",
+                      "better": 1,
+                      "fromAreaMods": "yes",
+                      "matchers": [
+                        {
+                          "string": "#% more Monster Life"
+                        },
+                        {
+                          "string": "#% less Monster Life",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_95249895"
+                          ],
+                          "implicit": [
+                            "implicit.stat_95249895"
+                          ],
+                          "fractured": [
+                            "fractured.stat_95249895"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% more Monster Life"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 30,
+                      "min": 25,
+                      "max": 30
+                    }
+                  },
+                  {
+                    "stat": {
+                      "ref": "Monsters cannot be Stunned",
+                      "better": 1,
+                      "fromAreaMods": "yes",
+                      "matchers": [
+                        {
+                          "string": "Monsters cannot be Stunned"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_1041951480"
+                          ],
+                          "fractured": [
+                            "fractured.stat_1041951480"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Monsters cannot be Stunned"
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Monsters cannot be Stunned",
+                  "better": 1,
+                  "fromAreaMods": "yes",
+                  "matchers": [
+                    {
+                      "string": "Monsters cannot be Stunned"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_1041951480"
+                      ],
+                      "fractured": [
+                        "fractured.stat_1041951480"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Monsters cannot be Stunned"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Area is inhabited by Cultists of Kitava",
+            "better": 1,
+            "fromAreaMods": "yes",
+            "matchers": [
+              {
+                "string": "Area is inhabited by Cultists of Kitava"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_4252630904"
+                ],
+                "fractured": [
+                  "fractured.stat_4252630904"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "prefix",
+                  "name": "Feasting",
+                  "tier": 1,
+                  "tags": []
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Area is inhabited by Cultists of Kitava",
+                      "better": 1,
+                      "fromAreaMods": "yes",
+                      "matchers": [
+                        {
+                          "string": "Area is inhabited by Cultists of Kitava"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_4252630904"
+                          ],
+                          "fractured": [
+                            "fractured.stat_4252630904"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Area is inhabited by Cultists of Kitava"
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Area is inhabited by Cultists of Kitava",
+                  "better": 1,
+                  "fromAreaMods": "yes",
+                  "matchers": [
+                    {
+                      "string": "Area is inhabited by Cultists of Kitava"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_4252630904"
+                      ],
+                      "fractured": [
+                        "fractured.stat_4252630904"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Area is inhabited by Cultists of Kitava"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Players have #% increased effect of Non-Curse Auras from Skills",
+            "better": 1,
+            "fromAreaMods": "yes",
+            "matchers": [
+              {
+                "string": "Players have #% increased effect of Non-Curse Auras from Skills"
+              },
+              {
+                "string": "Players have #% reduced effect of Non-Curse Auras from Skills",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_2450628570"
+                ],
+                "fractured": [
+                  "fractured.stat_2450628570"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "suffix",
+                  "name": "of Doubt",
+                  "tier": 1,
+                  "tags": []
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Players have #% increased effect of Non-Curse Auras from Skills",
+                      "better": 1,
+                      "fromAreaMods": "yes",
+                      "matchers": [
+                        {
+                          "string": "Players have #% increased effect of Non-Curse Auras from Skills"
+                        },
+                        {
+                          "string": "Players have #% reduced effect of Non-Curse Auras from Skills",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_2450628570"
+                          ],
+                          "fractured": [
+                            "fractured.stat_2450628570"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Players have #% reduced effect of Non-Curse Auras from Skills",
+                      "negate": true
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": -60,
+                      "min": -60,
+                      "max": -60
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Players have #% increased effect of Non-Curse Auras from Skills",
+                  "better": 1,
+                  "fromAreaMods": "yes",
+                  "matchers": [
+                    {
+                      "string": "Players have #% increased effect of Non-Curse Auras from Skills"
+                    },
+                    {
+                      "string": "Players have #% reduced effect of Non-Curse Auras from Skills",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_2450628570"
+                      ],
+                      "fractured": [
+                        "fractured.stat_2450628570"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Players have #% reduced effect of Non-Curse Auras from Skills",
+                  "negate": true
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": -60,
+                  "min": -60,
+                  "max": -60
+                }
+              },
+              "contributes": {
+                "value": -60,
+                "min": -60,
+                "max": -60
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Players cannot inflict Exposure",
+            "better": 1,
+            "fromAreaMods": "yes",
+            "matchers": [
+              {
+                "string": "Players cannot inflict Exposure"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_1026390635"
+                ],
+                "fractured": [
+                  "fractured.stat_1026390635"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "suffix",
+                  "name": "of Balance",
+                  "tier": 1,
+                  "tags": [
+                    "Damage",
+                    "Elemental"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Players cannot inflict Exposure",
+                      "better": 1,
+                      "fromAreaMods": "yes",
+                      "matchers": [
+                        {
+                          "string": "Players cannot inflict Exposure"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_1026390635"
+                          ],
+                          "fractured": [
+                            "fractured.stat_1026390635"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Players cannot inflict Exposure"
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Players cannot inflict Exposure",
+                  "better": 1,
+                  "fromAreaMods": "yes",
+                  "matchers": [
+                    {
+                      "string": "Players cannot inflict Exposure"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_1026390635"
+                      ],
+                      "fractured": [
+                        "fractured.stat_1026390635"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Players cannot inflict Exposure"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Monsters take #% reduced Extra Damage from Critical Strikes",
+            "better": 1,
+            "fromAreaMods": "yes",
+            "matchers": [
+              {
+                "string": "Monsters take #% reduced Extra Damage from Critical Strikes"
+              },
+              {
+                "string": "Monsters take #% increased Extra Damage from Critical Strikes",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_337935900"
+                ],
+                "fractured": [
+                  "fractured.stat_337935900"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "suffix",
+                  "name": "of Toughness",
+                  "tier": 1,
+                  "tags": [
+                    "Damage",
+                    "Critical"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Monsters take #% reduced Extra Damage from Critical Strikes",
+                      "better": 1,
+                      "fromAreaMods": "yes",
+                      "matchers": [
+                        {
+                          "string": "Monsters take #% reduced Extra Damage from Critical Strikes"
+                        },
+                        {
+                          "string": "Monsters take #% increased Extra Damage from Critical Strikes",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_337935900"
+                          ],
+                          "fractured": [
+                            "fractured.stat_337935900"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Monsters take #% reduced Extra Damage from Critical Strikes"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 38,
+                      "min": 36,
+                      "max": 40
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Monsters take #% reduced Extra Damage from Critical Strikes",
+                  "better": 1,
+                  "fromAreaMods": "yes",
+                  "matchers": [
+                    {
+                      "string": "Monsters take #% reduced Extra Damage from Critical Strikes"
+                    },
+                    {
+                      "string": "Monsters take #% increased Extra Damage from Critical Strikes",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_337935900"
+                      ],
+                      "fractured": [
+                        "fractured.stat_337935900"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Monsters take #% reduced Extra Damage from Critical Strikes"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 38,
+                  "min": 36,
+                  "max": 40
+                }
+              },
+              "contributes": {
+                "value": 38,
+                "min": 36,
+                "max": 40
+              }
+            }
+          ]
+        }
+      ],
+      "unknownModifiers": [
+        {
+          "text": "Lanes of Blight Encounters have 25% chance for an additional Reward Chest",
+          "type": "enchant"
+        },
+        {
+          "text": "Encounter duration is 100 seconds shorter",
+          "type": "enchant"
+        },
+        {
+          "text": "Natural inhabitants of this area have been removed — Unscalable Value",
+          "type": "implicit"
+        }
+      ],
+      "influences": [],
+      "info": {
+        "name": "Blighted Map",
+        "refName": "Blighted Map",
+        "namespace": "ITEM",
+        "craftable": {
+          "category": "Map"
+        },
+        "icon": "/images/maps/blight1.png",
+        "tradeDisc": "blighted",
+        "area": {
+          "blighted": true
+        }
+      },
+      "infoVariants": [
+        {
+          "name": "Blighted Map",
+          "refName": "Blighted Map",
+          "namespace": "ITEM",
+          "craftable": {
+            "category": "Map"
+          },
+          "icon": "/images/maps/blight1.png",
+          "tradeDisc": "blighted",
+          "area": {
+            "blighted": true
+          }
+        }
+      ],
+      "rawText": "Item Class: Maps\nRarity: Rare\nDusk Bearings\nBlighted Map (Tier 14)\n--------\nMap Area: Promenade\nAtlas Drops: +78% (augmented)\nItem Rarity: +46% (augmented)\nMonster Pack Size: +48% (augmented)\n--------\nItem Level: 83\n--------\nMonster Level: 81\n--------\nBlight Monsters spawn 60% faster (enchant)\nLanes of Blight Encounters have 25% chance for an additional Reward Chest (enchant)\nEncounter duration is 100 seconds shorter (enchant)\n--------\n{ Implicit Modifier }\nArea is infested with Fungal Growths\nCan be Anointed up to 3 times — Unscalable Value\nNatural inhabitants of this area have been removed — Unscalable Value\n--------\n{ Prefix Modifier \"Freezing\" (Tier: 1) — Damage, Physical, Elemental, Cold }\nMonsters deal 92(90-110)% extra Physical Damage as Cold\n{ Prefix Modifier \"Unwavering\" (Tier: 1) — Life }\n30(25-30)% more Monster Life\nMonsters cannot be Stunned — Unscalable Value\n{ Prefix Modifier \"Feasting\" (Tier: 1) }\nArea is inhabited by Cultists of Kitava — Unscalable Value\n{ Suffix Modifier \"of Doubt\" (Tier: 1) }\nPlayers have 60% reduced effect of Non-Curse Auras from Skills\n{ Suffix Modifier \"of Balance\" (Tier: 1) — Damage, Elemental }\nPlayers cannot inflict Exposure — Unscalable Value\n{ Suffix Modifier \"of Toughness\" (Tier: 1) — Damage, Critical }\nMonsters take 38(36-40)% reduced Extra Damage from Critical Strikes\n--------\nTravel to a Map of this tier or lower by using this in a personal Map Device. Maps can only be used once. \n--------\nCorrupted\n",
+      "mapTier": 14,
+      "itemLevel": 83,
+      "isCorrupted": {},
+      "mapArea": {
+        "name": "Promenade",
+        "refName": "Promenade",
+        "namespace": "AREA",
+        "tradeDisc": "54757",
+        "icon": "",
+        "area": {
+          "screenshot": "https://i.imgur.com/Q8E3SQ5.jpg"
+        }
+      },
+      "areaAtlasDrops": 78,
+      "areaItemRarity": 46,
+      "areaPackSize": 48
+    }
+  },
+  "presets": {
+    "active": "filters.preset_bulk",
+    "presets": [
+      {
+        "id": "filters.preset_bulk",
+        "filters": {
+          "searchExact": {
+            "baseType": "Blighted Map",
+            "baseTypeTrade": "Map",
+            "discriminatorTrade": "map",
+            "sub": {
+              "baseType": "Promenade",
+              "baseTypeTrade": "54757",
+              "discriminatorTrade": "blighted",
+              "disabled": false
+            }
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": "chaos_divine",
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": true
+          },
+          "mapBlighted": {
+            "value": "Blighted"
+          },
+          "mapTier": {
+            "value": 14,
+            "disabled": false
+          },
+          "corrupted": {
+            "value": true,
+            "twice": false,
+            "exact": false
+          },
+          "rarity": {
+            "value": "nonunique",
+            "disabled": false
+          }
+        },
+        "stats": []
+      }
+    ]
+  },
+  "tradeMode": "trade",
+  "tradeQuery": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "and",
+          "filters": []
+        }
+      ],
+      "filters": {
+        "trade_filters": {
+          "filters": {
+            "price": {
+              "option": "chaos_divine"
+            },
+            "collapse": {
+              "option": "true"
+            }
+          }
+        },
+        "type_filters": {
+          "filters": {
+            "rarity": {
+              "option": "nonunique"
+            }
+          }
+        },
+        "misc_filters": {
+          "filters": {
+            "twice_corrupted": {
+              "option": "false"
+            }
+          }
+        },
+        "map_filters": {
+          "filters": {
+            "map_tier": {
+              "min": 14,
+              "max": 14
+            },
+            "map_blighted": {
+              "option": "true"
+            }
+          }
+        }
+      },
+      "type": {
+        "discriminator": "blighted",
+        "option": "54757"
+      }
+    },
+    "sort": {
+      "price": "asc"
+    }
+  }
+}

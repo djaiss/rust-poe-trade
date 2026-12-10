@@ -1,0 +1,20 @@
+Item Class: Stackable Currency
+Rarity: Currency
+Screaming Essence of Hatred
+--------
+Stack Size: 2/10
+--------
+Upgrades a normal item to rare or reforges a rare item, guaranteeing one property
+
+Bow: Adds (99-136) to (200-232) Cold Damage
+Quiver: (36-41)% to Cold Resistance
+Two Handed Melee Weapon: Adds (99-136) to (200-232) Cold Damage
+Other Weapon: Adds (54-74) to (108-126) Cold Damage
+
+Armour: (36-41)% to Cold Resistance
+
+Belt: (36-41)% to Cold Resistance
+Other Jewellery: (23-26)% increased Cold Damage
+--------
+Right click this item then left click a normal or rare item to apply it.
+Shift click to unstack.

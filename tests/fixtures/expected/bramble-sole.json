@@ -1,0 +1,3108 @@
+{
+  "parsed": {
+    "ok": {
+      "rarity": "Rare",
+      "category": "Boots",
+      "name": "Bramble Sole",
+      "baseType": "Runic Sabatons",
+      "isUnidentified": false,
+      "newMods": [
+        {
+          "info": {
+            "type": "implicit",
+            "mechanic": "eldritch",
+            "rank": 1,
+            "tags": []
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Drops Brittle Ground while moving, lasting # seconds",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "Drops Brittle Ground while moving, lasting # seconds"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "implicit": [
+                      "implicit.stat_984148407"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Drops Brittle Ground while moving, lasting # seconds"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 2,
+                "min": 2,
+                "max": 2
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "implicit",
+            "mechanic": "eldritch",
+            "rank": 1,
+            "tags": [
+              "Chaos",
+              "Ailment"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% chance to Avoid being Poisoned",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% chance to Avoid being Poisoned"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_4053951709"
+                    ],
+                    "implicit": [
+                      "implicit.stat_4053951709"
+                    ],
+                    "fractured": [
+                      "fractured.stat_4053951709"
+                    ],
+                    "enchant": [
+                      "enchant.stat_4053951709"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% chance to Avoid being Poisoned"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 34,
+                "min": 33,
+                "max": 35
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "prefix",
+            "name": "Athlete's",
+            "tier": 1,
+            "tags": [
+              "Life"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "+# to maximum Life",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "# to maximum Life"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_3299347043"
+                    ],
+                    "implicit": [
+                      "implicit.stat_3299347043"
+                    ],
+                    "fractured": [
+                      "fractured.stat_3299347043"
+                    ],
+                    "crafted": [
+                      "crafted.stat_3299347043"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "# to maximum Life"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 124,
+                "min": 115,
+                "max": 129
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "prefix",
+            "name": "Elegant",
+            "tier": 3,
+            "tags": [
+              "Defences"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% increased Ward",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% increased Ward"
+                  },
+                  {
+                    "string": "#% reduced Ward",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_830161081"
+                    ],
+                    "fractured": [
+                      "fractured.stat_830161081"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% increased Ward"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 28,
+                "min": 27,
+                "max": 32
+              }
+            },
+            {
+              "stat": {
+                "ref": "#% increased Stun and Block Recovery",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% increased Stun and Block Recovery"
+                  },
+                  {
+                    "string": "#% reduced Stun and Block Recovery",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_2511217560"
+                    ],
+                    "implicit": [
+                      "implicit.stat_2511217560"
+                    ],
+                    "fractured": [
+                      "fractured.stat_2511217560"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% increased Stun and Block Recovery"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 13,
+                "min": 12,
+                "max": 13
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "crafted",
+            "generation": "prefix",
+            "name": "Upgraded",
+            "rank": 3,
+            "tags": [
+              "Speed"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% increased Movement Speed",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% increased Movement Speed"
+                  },
+                  {
+                    "string": "#% reduced Movement Speed",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "pseudo": [
+                      "pseudo.pseudo_increased_movement_speed"
+                    ],
+                    "explicit": [
+                      "explicit.stat_2250533757"
+                    ],
+                    "implicit": [
+                      "implicit.stat_2250533757"
+                    ],
+                    "fractured": [
+                      "fractured.stat_2250533757"
+                    ],
+                    "enchant": [
+                      "enchant.stat_2250533757"
+                    ],
+                    "crafted": [
+                      "crafted.stat_2250533757"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% increased Movement Speed"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 21,
+                "min": 20,
+                "max": 24
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "suffix",
+            "name": "of the Volcano",
+            "tier": 3,
+            "tags": [
+              "Elemental",
+              "Fire",
+              "Resistance"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "+#% to Fire Resistance",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% to Fire Resistance"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_3372524247"
+                    ],
+                    "implicit": [
+                      "implicit.stat_3372524247"
+                    ],
+                    "fractured": [
+                      "fractured.stat_3372524247"
+                    ],
+                    "crafted": [
+                      "crafted.stat_3372524247"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% to Fire Resistance"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 40,
+                "min": 36,
+                "max": 41
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "suffix",
+            "name": "of the Squall",
+            "tier": 7,
+            "tags": [
+              "Elemental",
+              "Lightning",
+              "Resistance"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "+#% to Lightning Resistance",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% to Lightning Resistance"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_1671376347"
+                    ],
+                    "implicit": [
+                      "implicit.stat_1671376347"
+                    ],
+                    "fractured": [
+                      "fractured.stat_1671376347"
+                    ],
+                    "crafted": [
+                      "crafted.stat_1671376347"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% to Lightning Resistance"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 16,
+                "min": 12,
+                "max": 17
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "suffix",
+            "name": "of Craiceann",
+            "tags": []
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Grants Level # Aspect of the Crab",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "Grants Level # Aspect of the Crab"
+                  },
+                  {
+                    "string": "Grants Aspect of the Crab",
+                    "value": 1
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.effect_3385179923"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Grants Level # Aspect of the Crab"
+              },
+              "roll": {
+                "unscalable": true,
+                "dp": false,
+                "value": 20,
+                "min": 20,
+                "max": 20
+              }
+            }
+          ]
+        }
+      ],
+      "statsByType": [
+        {
+          "stat": {
+            "ref": "Drops Brittle Ground while moving, lasting # seconds",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "Drops Brittle Ground while moving, lasting # seconds"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "implicit": [
+                  "implicit.stat_984148407"
+                ]
+              }
+            }
+          },
+          "type": "implicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "implicit",
+                  "mechanic": "eldritch",
+                  "rank": 1,
+                  "tags": []
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Drops Brittle Ground while moving, lasting # seconds",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "Drops Brittle Ground while moving, lasting # seconds"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "implicit": [
+                            "implicit.stat_984148407"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Drops Brittle Ground while moving, lasting # seconds"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 2,
+                      "min": 2,
+                      "max": 2
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Drops Brittle Ground while moving, lasting # seconds",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "Drops Brittle Ground while moving, lasting # seconds"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "implicit": [
+                        "implicit.stat_984148407"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Drops Brittle Ground while moving, lasting # seconds"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 2,
+                  "min": 2,
+                  "max": 2
+                }
+              },
+              "contributes": {
+                "value": 2,
+                "min": 2,
+                "max": 2
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "#% chance to Avoid being Poisoned",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% chance to Avoid being Poisoned"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_4053951709"
+                ],
+                "implicit": [
+                  "implicit.stat_4053951709"
+                ],
+                "fractured": [
+                  "fractured.stat_4053951709"
+                ],
+                "enchant": [
+                  "enchant.stat_4053951709"
+                ]
+              }
+            }
+          },
+          "type": "implicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "implicit",
+                  "mechanic": "eldritch",
+                  "rank": 1,
+                  "tags": [
+                    "Chaos",
+                    "Ailment"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% chance to Avoid being Poisoned",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% chance to Avoid being Poisoned"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_4053951709"
+                          ],
+                          "implicit": [
+                            "implicit.stat_4053951709"
+                          ],
+                          "fractured": [
+                            "fractured.stat_4053951709"
+                          ],
+                          "enchant": [
+                            "enchant.stat_4053951709"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% chance to Avoid being Poisoned"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 34,
+                      "min": 33,
+                      "max": 35
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% chance to Avoid being Poisoned",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% chance to Avoid being Poisoned"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_4053951709"
+                      ],
+                      "implicit": [
+                        "implicit.stat_4053951709"
+                      ],
+                      "fractured": [
+                        "fractured.stat_4053951709"
+                      ],
+                      "enchant": [
+                        "enchant.stat_4053951709"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% chance to Avoid being Poisoned"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 34,
+                  "min": 33,
+                  "max": 35
+                }
+              },
+              "contributes": {
+                "value": 34,
+                "min": 33,
+                "max": 35
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "+# to maximum Life",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "# to maximum Life"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_3299347043"
+                ],
+                "implicit": [
+                  "implicit.stat_3299347043"
+                ],
+                "fractured": [
+                  "fractured.stat_3299347043"
+                ],
+                "crafted": [
+                  "crafted.stat_3299347043"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "prefix",
+                  "name": "Athlete's",
+                  "tier": 1,
+                  "tags": [
+                    "Life"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "+# to maximum Life",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "# to maximum Life"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_3299347043"
+                          ],
+                          "implicit": [
+                            "implicit.stat_3299347043"
+                          ],
+                          "fractured": [
+                            "fractured.stat_3299347043"
+                          ],
+                          "crafted": [
+                            "crafted.stat_3299347043"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "# to maximum Life"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 124,
+                      "min": 115,
+                      "max": 129
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "+# to maximum Life",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "# to maximum Life"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_3299347043"
+                      ],
+                      "implicit": [
+                        "implicit.stat_3299347043"
+                      ],
+                      "fractured": [
+                        "fractured.stat_3299347043"
+                      ],
+                      "crafted": [
+                        "crafted.stat_3299347043"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "# to maximum Life"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 124,
+                  "min": 115,
+                  "max": 129
+                }
+              },
+              "contributes": {
+                "value": 124,
+                "min": 115,
+                "max": 129
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "#% increased Ward",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% increased Ward"
+              },
+              {
+                "string": "#% reduced Ward",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_830161081"
+                ],
+                "fractured": [
+                  "fractured.stat_830161081"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "prefix",
+                  "name": "Elegant",
+                  "tier": 3,
+                  "tags": [
+                    "Defences"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% increased Ward",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Ward"
+                        },
+                        {
+                          "string": "#% reduced Ward",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_830161081"
+                          ],
+                          "fractured": [
+                            "fractured.stat_830161081"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased Ward"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 28,
+                      "min": 27,
+                      "max": 32
+                    }
+                  },
+                  {
+                    "stat": {
+                      "ref": "#% increased Stun and Block Recovery",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Stun and Block Recovery"
+                        },
+                        {
+                          "string": "#% reduced Stun and Block Recovery",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_2511217560"
+                          ],
+                          "implicit": [
+                            "implicit.stat_2511217560"
+                          ],
+                          "fractured": [
+                            "fractured.stat_2511217560"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased Stun and Block Recovery"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 13,
+                      "min": 12,
+                      "max": 13
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% increased Ward",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% increased Ward"
+                    },
+                    {
+                      "string": "#% reduced Ward",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_830161081"
+                      ],
+                      "fractured": [
+                        "fractured.stat_830161081"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% increased Ward"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 28,
+                  "min": 27,
+                  "max": 32
+                }
+              },
+              "contributes": {
+                "value": 28,
+                "min": 27,
+                "max": 32
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "#% increased Stun and Block Recovery",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% increased Stun and Block Recovery"
+              },
+              {
+                "string": "#% reduced Stun and Block Recovery",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_2511217560"
+                ],
+                "implicit": [
+                  "implicit.stat_2511217560"
+                ],
+                "fractured": [
+                  "fractured.stat_2511217560"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "prefix",
+                  "name": "Elegant",
+                  "tier": 3,
+                  "tags": [
+                    "Defences"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% increased Ward",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Ward"
+                        },
+                        {
+                          "string": "#% reduced Ward",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_830161081"
+                          ],
+                          "fractured": [
+                            "fractured.stat_830161081"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased Ward"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 28,
+                      "min": 27,
+                      "max": 32
+                    }
+                  },
+                  {
+                    "stat": {
+                      "ref": "#% increased Stun and Block Recovery",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Stun and Block Recovery"
+                        },
+                        {
+                          "string": "#% reduced Stun and Block Recovery",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_2511217560"
+                          ],
+                          "implicit": [
+                            "implicit.stat_2511217560"
+                          ],
+                          "fractured": [
+                            "fractured.stat_2511217560"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased Stun and Block Recovery"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 13,
+                      "min": 12,
+                      "max": 13
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% increased Stun and Block Recovery",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% increased Stun and Block Recovery"
+                    },
+                    {
+                      "string": "#% reduced Stun and Block Recovery",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_2511217560"
+                      ],
+                      "implicit": [
+                        "implicit.stat_2511217560"
+                      ],
+                      "fractured": [
+                        "fractured.stat_2511217560"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% increased Stun and Block Recovery"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 13,
+                  "min": 12,
+                  "max": 13
+                }
+              },
+              "contributes": {
+                "value": 13,
+                "min": 12,
+                "max": 13
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "#% increased Movement Speed",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% increased Movement Speed"
+              },
+              {
+                "string": "#% reduced Movement Speed",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "pseudo": [
+                  "pseudo.pseudo_increased_movement_speed"
+                ],
+                "explicit": [
+                  "explicit.stat_2250533757"
+                ],
+                "implicit": [
+                  "implicit.stat_2250533757"
+                ],
+                "fractured": [
+                  "fractured.stat_2250533757"
+                ],
+                "enchant": [
+                  "enchant.stat_2250533757"
+                ],
+                "crafted": [
+                  "crafted.stat_2250533757"
+                ]
+              }
+            }
+          },
+          "type": "crafted",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "crafted",
+                  "generation": "prefix",
+                  "name": "Upgraded",
+                  "rank": 3,
+                  "tags": [
+                    "Speed"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% increased Movement Speed",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Movement Speed"
+                        },
+                        {
+                          "string": "#% reduced Movement Speed",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "pseudo": [
+                            "pseudo.pseudo_increased_movement_speed"
+                          ],
+                          "explicit": [
+                            "explicit.stat_2250533757"
+                          ],
+                          "implicit": [
+                            "implicit.stat_2250533757"
+                          ],
+                          "fractured": [
+                            "fractured.stat_2250533757"
+                          ],
+                          "enchant": [
+                            "enchant.stat_2250533757"
+                          ],
+                          "crafted": [
+                            "crafted.stat_2250533757"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased Movement Speed"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 21,
+                      "min": 20,
+                      "max": 24
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% increased Movement Speed",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% increased Movement Speed"
+                    },
+                    {
+                      "string": "#% reduced Movement Speed",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "pseudo": [
+                        "pseudo.pseudo_increased_movement_speed"
+                      ],
+                      "explicit": [
+                        "explicit.stat_2250533757"
+                      ],
+                      "implicit": [
+                        "implicit.stat_2250533757"
+                      ],
+                      "fractured": [
+                        "fractured.stat_2250533757"
+                      ],
+                      "enchant": [
+                        "enchant.stat_2250533757"
+                      ],
+                      "crafted": [
+                        "crafted.stat_2250533757"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% increased Movement Speed"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 21,
+                  "min": 20,
+                  "max": 24
+                }
+              },
+              "contributes": {
+                "value": 21,
+                "min": 20,
+                "max": 24
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "+#% to Fire Resistance",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% to Fire Resistance"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_3372524247"
+                ],
+                "implicit": [
+                  "implicit.stat_3372524247"
+                ],
+                "fractured": [
+                  "fractured.stat_3372524247"
+                ],
+                "crafted": [
+                  "crafted.stat_3372524247"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "suffix",
+                  "name": "of the Volcano",
+                  "tier": 3,
+                  "tags": [
+                    "Elemental",
+                    "Fire",
+                    "Resistance"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "+#% to Fire Resistance",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% to Fire Resistance"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_3372524247"
+                          ],
+                          "implicit": [
+                            "implicit.stat_3372524247"
+                          ],
+                          "fractured": [
+                            "fractured.stat_3372524247"
+                          ],
+                          "crafted": [
+                            "crafted.stat_3372524247"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% to Fire Resistance"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 40,
+                      "min": 36,
+                      "max": 41
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "+#% to Fire Resistance",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% to Fire Resistance"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_3372524247"
+                      ],
+                      "implicit": [
+                        "implicit.stat_3372524247"
+                      ],
+                      "fractured": [
+                        "fractured.stat_3372524247"
+                      ],
+                      "crafted": [
+                        "crafted.stat_3372524247"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% to Fire Resistance"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 40,
+                  "min": 36,
+                  "max": 41
+                }
+              },
+              "contributes": {
+                "value": 40,
+                "min": 36,
+                "max": 41
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "+#% to Lightning Resistance",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% to Lightning Resistance"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_1671376347"
+                ],
+                "implicit": [
+                  "implicit.stat_1671376347"
+                ],
+                "fractured": [
+                  "fractured.stat_1671376347"
+                ],
+                "crafted": [
+                  "crafted.stat_1671376347"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "suffix",
+                  "name": "of the Squall",
+                  "tier": 7,
+                  "tags": [
+                    "Elemental",
+                    "Lightning",
+                    "Resistance"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "+#% to Lightning Resistance",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% to Lightning Resistance"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_1671376347"
+                          ],
+                          "implicit": [
+                            "implicit.stat_1671376347"
+                          ],
+                          "fractured": [
+                            "fractured.stat_1671376347"
+                          ],
+                          "crafted": [
+                            "crafted.stat_1671376347"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% to Lightning Resistance"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 16,
+                      "min": 12,
+                      "max": 17
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "+#% to Lightning Resistance",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% to Lightning Resistance"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_1671376347"
+                      ],
+                      "implicit": [
+                        "implicit.stat_1671376347"
+                      ],
+                      "fractured": [
+                        "fractured.stat_1671376347"
+                      ],
+                      "crafted": [
+                        "crafted.stat_1671376347"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% to Lightning Resistance"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 16,
+                  "min": 12,
+                  "max": 17
+                }
+              },
+              "contributes": {
+                "value": 16,
+                "min": 12,
+                "max": 17
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Grants Level # Aspect of the Crab",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "Grants Level # Aspect of the Crab"
+              },
+              {
+                "string": "Grants Aspect of the Crab",
+                "value": 1
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.effect_3385179923"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "suffix",
+                  "name": "of Craiceann",
+                  "tags": []
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Grants Level # Aspect of the Crab",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "Grants Level # Aspect of the Crab"
+                        },
+                        {
+                          "string": "Grants Aspect of the Crab",
+                          "value": 1
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.effect_3385179923"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Grants Level # Aspect of the Crab"
+                    },
+                    "roll": {
+                      "unscalable": true,
+                      "dp": false,
+                      "value": 20,
+                      "min": 20,
+                      "max": 20
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Grants Level # Aspect of the Crab",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "Grants Level # Aspect of the Crab"
+                    },
+                    {
+                      "string": "Grants Aspect of the Crab",
+                      "value": 1
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.effect_3385179923"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Grants Level # Aspect of the Crab"
+                },
+                "roll": {
+                  "unscalable": true,
+                  "dp": false,
+                  "value": 20,
+                  "min": 20,
+                  "max": 20
+                }
+              },
+              "contributes": {
+                "value": 20,
+                "min": 20,
+                "max": 20
+              }
+            }
+          ]
+        }
+      ],
+      "unknownModifiers": [],
+      "influences": [],
+      "info": {
+        "name": "Runic Sabatons",
+        "refName": "Runic Sabatons",
+        "namespace": "ITEM",
+        "craftable": {
+          "category": "Boots"
+        },
+        "armour": {
+          "ward": [
+            102,
+            117
+          ]
+        },
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb290cy9TcGlyaXRCb290c0Jhc2VUeXBlIiwidyI6MiwiaCI6Miwic2NhbGUiOjF9XQ/c6826fae52/SpiritBootsBaseType.png",
+        "w": 2,
+        "h": 2
+      },
+      "infoVariants": [
+        {
+          "name": "Runic Sabatons",
+          "refName": "Runic Sabatons",
+          "namespace": "ITEM",
+          "craftable": {
+            "category": "Boots"
+          },
+          "armour": {
+            "ward": [
+              102,
+              117
+            ]
+          },
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb290cy9TcGlyaXRCb290c0Jhc2VUeXBlIiwidyI6MiwiaCI6Miwic2NhbGUiOjF9XQ/c6826fae52/SpiritBootsBaseType.png",
+          "w": 2,
+          "h": 2
+        }
+      ],
+      "rawText": "Item Class: Boots\nRarity: Rare\nBramble Sole\nRunic Sabatons\n--------\nQuality: +20% (augmented)\nWard: 178 (augmented)\n--------\nRequirements:\nLevel: 69\nStr: 90 (unmet)\nDex: 151 (unmet)\nInt: 95\n--------\nSockets: W-B-R-W \n--------\nItem Level: 82\n--------\n{ Searing Exarch Implicit Modifier (Lesser) }\nDrops Brittle Ground while moving, lasting 2 seconds\n(Enemies on your Brittle Ground are Brittle. Hits have +2% Critical Strike Chance against them)\n{ Eater of Worlds Implicit Modifier (Lesser) — Chaos, Ailment }\n34(33-35)% chance to Avoid being Poisoned\n--------\n{ Prefix Modifier \"Athlete's\" (Tier: 1) — Life }\n+124(115-129) to maximum Life\n{ Prefix Modifier \"Elegant\" (Tier: 3) — Defences }\n28(27-32)% increased Ward\n13(12-13)% increased Stun and Block Recovery\n{ Master Crafted Prefix Modifier \"Upgraded\" (Rank: 3) — Speed }\n21(20-24)% increased Movement Speed\n{ Suffix Modifier \"of the Volcano\" (Tier: 3) — Elemental, Fire, Resistance }\n+40(36-41)% to Fire Resistance\n{ Suffix Modifier \"of the Squall\" (Tier: 7) — Elemental, Lightning, Resistance }\n+16(12-17)% to Lightning Resistance\n{ Suffix Modifier \"of Craiceann\" }\nGrants Level 20 ​Aspect of the Crab — Unscalable Value\nSearing Exarch Item\nEater of Worlds Item\n",
+      "itemLevel": 82,
+      "armourWARD": 178,
+      "quality": 20,
+      "sockets": {
+        "white": 2
+      },
+      "basePercentile": 93
+    }
+  },
+  "presets": {
+    "active": "filters.preset_pseudo",
+    "presets": [
+      {
+        "id": "filters.preset_pseudo",
+        "filters": {
+          "searchExact": {
+            "baseType": "Runic Sabatons",
+            "baseTypeTrade": "Runic Sabatons"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": null,
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": false
+          },
+          "searchRelaxed": {
+            "category": "Boots",
+            "disabled": false
+          },
+          "corrupted": {
+            "value": false,
+            "twice": false,
+            "exact": false
+          },
+          "rarity": {
+            "value": "nonunique",
+            "disabled": false
+          },
+          "mirrored": {
+            "disabled": true,
+            "hidden": true
+          },
+          "fractured": {
+            "value": false
+          },
+          "itemLevel": {
+            "value": 82,
+            "disabled": true
+          }
+        },
+        "stats": [
+          {
+            "tradeId": [
+              "item.ward"
+            ],
+            "statRef": "Ward: #",
+            "text": "Ward: #",
+            "tag": "property",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "prefix",
+                    "name": "Elegant",
+                    "tier": 3,
+                    "tags": [
+                      "Defences"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% increased Ward",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Ward"
+                          },
+                          {
+                            "string": "#% reduced Ward",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_830161081"
+                            ],
+                            "fractured": [
+                              "fractured.stat_830161081"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Ward"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 28,
+                        "min": 27,
+                        "max": 32
+                      }
+                    },
+                    {
+                      "stat": {
+                        "ref": "#% increased Stun and Block Recovery",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Stun and Block Recovery"
+                          },
+                          {
+                            "string": "#% reduced Stun and Block Recovery",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_2511217560"
+                            ],
+                            "implicit": [
+                              "implicit.stat_2511217560"
+                            ],
+                            "fractured": [
+                              "fractured.stat_2511217560"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Stun and Block Recovery"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 13,
+                        "min": 12,
+                        "max": 13
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% increased Ward",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% increased Ward"
+                      },
+                      {
+                        "string": "#% reduced Ward",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_830161081"
+                        ],
+                        "fractured": [
+                          "fractured.stat_830161081"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% increased Ward"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 28,
+                    "min": 27,
+                    "max": 32
+                  }
+                }
+              }
+            ],
+            "roll": {
+              "value": 178,
+              "min": 160,
+              "default": {
+                "min": 160,
+                "max": 186
+              },
+              "bounds": {
+                "min": 155,
+                "max": 186
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.75475234270415
+            },
+            "disabled": false
+          },
+          {
+            "tradeId": [
+              "pseudo.pseudo_total_elemental_resistance"
+            ],
+            "statRef": "+#% total Elemental Resistance",
+            "text": "+#% total Elemental Resistance ",
+            "tag": "pseudo",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "suffix",
+                    "name": "of the Volcano",
+                    "tier": 3,
+                    "tags": [
+                      "Elemental",
+                      "Fire",
+                      "Resistance"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "+#% to Fire Resistance",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% to Fire Resistance"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_3372524247"
+                            ],
+                            "implicit": [
+                              "implicit.stat_3372524247"
+                            ],
+                            "fractured": [
+                              "fractured.stat_3372524247"
+                            ],
+                            "crafted": [
+                              "crafted.stat_3372524247"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% to Fire Resistance"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 40,
+                        "min": 36,
+                        "max": 41
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "+#% to Fire Resistance",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% to Fire Resistance"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_3372524247"
+                        ],
+                        "implicit": [
+                          "implicit.stat_3372524247"
+                        ],
+                        "fractured": [
+                          "fractured.stat_3372524247"
+                        ],
+                        "crafted": [
+                          "crafted.stat_3372524247"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% to Fire Resistance"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 40,
+                    "min": 36,
+                    "max": 41
+                  }
+                },
+                "contributes": {
+                  "value": 40,
+                  "min": 36,
+                  "max": 41
+                }
+              },
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "suffix",
+                    "name": "of the Squall",
+                    "tier": 7,
+                    "tags": [
+                      "Elemental",
+                      "Lightning",
+                      "Resistance"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "+#% to Lightning Resistance",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% to Lightning Resistance"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_1671376347"
+                            ],
+                            "implicit": [
+                              "implicit.stat_1671376347"
+                            ],
+                            "fractured": [
+                              "fractured.stat_1671376347"
+                            ],
+                            "crafted": [
+                              "crafted.stat_1671376347"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% to Lightning Resistance"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 16,
+                        "min": 12,
+                        "max": 17
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "+#% to Lightning Resistance",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% to Lightning Resistance"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_1671376347"
+                        ],
+                        "implicit": [
+                          "implicit.stat_1671376347"
+                        ],
+                        "fractured": [
+                          "fractured.stat_1671376347"
+                        ],
+                        "crafted": [
+                          "crafted.stat_1671376347"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% to Lightning Resistance"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 16,
+                    "min": 12,
+                    "max": 17
+                  }
+                },
+                "contributes": {
+                  "value": 16,
+                  "min": 12,
+                  "max": 17
+                }
+              }
+            ],
+            "roll": {
+              "value": 56,
+              "min": 50,
+              "default": {
+                "min": 50,
+                "max": 58
+              },
+              "bounds": {
+                "min": 48,
+                "max": 58
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.8
+            },
+            "disabled": false
+          },
+          {
+            "tradeId": [
+              "pseudo.pseudo_total_fire_resistance"
+            ],
+            "statRef": "+#% total to Fire Resistance",
+            "text": "+#% total to Fire Resistance ",
+            "tag": "pseudo",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "suffix",
+                    "name": "of the Volcano",
+                    "tier": 3,
+                    "tags": [
+                      "Elemental",
+                      "Fire",
+                      "Resistance"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "+#% to Fire Resistance",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% to Fire Resistance"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_3372524247"
+                            ],
+                            "implicit": [
+                              "implicit.stat_3372524247"
+                            ],
+                            "fractured": [
+                              "fractured.stat_3372524247"
+                            ],
+                            "crafted": [
+                              "crafted.stat_3372524247"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% to Fire Resistance"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 40,
+                        "min": 36,
+                        "max": 41
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "+#% to Fire Resistance",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% to Fire Resistance"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_3372524247"
+                        ],
+                        "implicit": [
+                          "implicit.stat_3372524247"
+                        ],
+                        "fractured": [
+                          "fractured.stat_3372524247"
+                        ],
+                        "crafted": [
+                          "crafted.stat_3372524247"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% to Fire Resistance"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 40,
+                    "min": 36,
+                    "max": 41
+                  }
+                },
+                "contributes": {
+                  "value": 40,
+                  "min": 36,
+                  "max": 41
+                }
+              }
+            ],
+            "roll": {
+              "value": 40,
+              "min": 36,
+              "default": {
+                "min": 36,
+                "max": 41
+              },
+              "bounds": {
+                "min": 36,
+                "max": 41
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.8
+            },
+            "disabled": true,
+            "hidden": "filters.hide_ele_res"
+          },
+          {
+            "tradeId": [
+              "pseudo.pseudo_total_life"
+            ],
+            "statRef": "+# total maximum Life",
+            "text": "+# total maximum Life ",
+            "tag": "pseudo",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "prefix",
+                    "name": "Athlete's",
+                    "tier": 1,
+                    "tags": [
+                      "Life"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "+# to maximum Life",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "# to maximum Life"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_3299347043"
+                            ],
+                            "implicit": [
+                              "implicit.stat_3299347043"
+                            ],
+                            "fractured": [
+                              "fractured.stat_3299347043"
+                            ],
+                            "crafted": [
+                              "crafted.stat_3299347043"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "# to maximum Life"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 124,
+                        "min": 115,
+                        "max": 129
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "+# to maximum Life",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "# to maximum Life"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_3299347043"
+                        ],
+                        "implicit": [
+                          "implicit.stat_3299347043"
+                        ],
+                        "fractured": [
+                          "fractured.stat_3299347043"
+                        ],
+                        "crafted": [
+                          "crafted.stat_3299347043"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "# to maximum Life"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 124,
+                    "min": 115,
+                    "max": 129
+                  }
+                },
+                "contributes": {
+                  "value": 124,
+                  "min": 115,
+                  "max": 129
+                }
+              }
+            ],
+            "roll": {
+              "value": 124,
+              "min": 115,
+              "default": {
+                "min": 115,
+                "max": 129
+              },
+              "bounds": {
+                "min": 115,
+                "max": 129
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.6428571428571429
+            },
+            "disabled": false
+          },
+          {
+            "tradeId": [
+              "pseudo.pseudo_increased_movement_speed"
+            ],
+            "statRef": "#% increased Movement Speed",
+            "text": "#% increased Movement Speed",
+            "tag": "pseudo",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "crafted",
+                    "generation": "prefix",
+                    "name": "Upgraded",
+                    "rank": 3,
+                    "tags": [
+                      "Speed"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% increased Movement Speed",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Movement Speed"
+                          },
+                          {
+                            "string": "#% reduced Movement Speed",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "pseudo": [
+                              "pseudo.pseudo_increased_movement_speed"
+                            ],
+                            "explicit": [
+                              "explicit.stat_2250533757"
+                            ],
+                            "implicit": [
+                              "implicit.stat_2250533757"
+                            ],
+                            "fractured": [
+                              "fractured.stat_2250533757"
+                            ],
+                            "enchant": [
+                              "enchant.stat_2250533757"
+                            ],
+                            "crafted": [
+                              "crafted.stat_2250533757"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Movement Speed"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 21,
+                        "min": 20,
+                        "max": 24
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% increased Movement Speed",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% increased Movement Speed"
+                      },
+                      {
+                        "string": "#% reduced Movement Speed",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "pseudo": [
+                          "pseudo.pseudo_increased_movement_speed"
+                        ],
+                        "explicit": [
+                          "explicit.stat_2250533757"
+                        ],
+                        "implicit": [
+                          "implicit.stat_2250533757"
+                        ],
+                        "fractured": [
+                          "fractured.stat_2250533757"
+                        ],
+                        "enchant": [
+                          "enchant.stat_2250533757"
+                        ],
+                        "crafted": [
+                          "crafted.stat_2250533757"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% increased Movement Speed"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 21,
+                    "min": 20,
+                    "max": 24
+                  }
+                },
+                "contributes": {
+                  "value": 21,
+                  "min": 20,
+                  "max": 24
+                }
+              }
+            ],
+            "roll": {
+              "value": 21,
+              "min": 20,
+              "default": {
+                "min": 20,
+                "max": 24
+              },
+              "bounds": {
+                "min": 20,
+                "max": 24
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.25
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "implicit.stat_984148407"
+            ],
+            "statRef": "Drops Brittle Ground while moving, lasting # seconds",
+            "text": "Drops Brittle Ground while moving, lasting # seconds",
+            "tag": "eldritch",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "implicit",
+                    "mechanic": "eldritch",
+                    "rank": 1,
+                    "tags": []
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Drops Brittle Ground while moving, lasting # seconds",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "Drops Brittle Ground while moving, lasting # seconds"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "implicit": [
+                              "implicit.stat_984148407"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Drops Brittle Ground while moving, lasting # seconds"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 2,
+                        "min": 2,
+                        "max": 2
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Drops Brittle Ground while moving, lasting # seconds",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "Drops Brittle Ground while moving, lasting # seconds"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "implicit": [
+                          "implicit.stat_984148407"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Drops Brittle Ground while moving, lasting # seconds"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 2,
+                    "min": 2,
+                    "max": 2
+                  }
+                },
+                "contributes": {
+                  "value": 2,
+                  "min": 2,
+                  "max": 2
+                }
+              }
+            ],
+            "roll": {
+              "value": 2,
+              "min": 2,
+              "default": {
+                "min": 2,
+                "max": 2
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "implicit.stat_4053951709"
+            ],
+            "statRef": "#% chance to Avoid being Poisoned",
+            "text": "#% chance to Avoid being Poisoned",
+            "tag": "eldritch",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "implicit",
+                    "mechanic": "eldritch",
+                    "rank": 1,
+                    "tags": [
+                      "Chaos",
+                      "Ailment"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% chance to Avoid being Poisoned",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% chance to Avoid being Poisoned"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_4053951709"
+                            ],
+                            "implicit": [
+                              "implicit.stat_4053951709"
+                            ],
+                            "fractured": [
+                              "fractured.stat_4053951709"
+                            ],
+                            "enchant": [
+                              "enchant.stat_4053951709"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% chance to Avoid being Poisoned"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 34,
+                        "min": 33,
+                        "max": 35
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% chance to Avoid being Poisoned",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% chance to Avoid being Poisoned"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_4053951709"
+                        ],
+                        "implicit": [
+                          "implicit.stat_4053951709"
+                        ],
+                        "fractured": [
+                          "fractured.stat_4053951709"
+                        ],
+                        "enchant": [
+                          "enchant.stat_4053951709"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% chance to Avoid being Poisoned"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 34,
+                    "min": 33,
+                    "max": 35
+                  }
+                },
+                "contributes": {
+                  "value": 34,
+                  "min": 33,
+                  "max": 35
+                }
+              }
+            ],
+            "roll": {
+              "value": 34,
+              "min": 33,
+              "default": {
+                "min": 33,
+                "max": 35
+              },
+              "bounds": {
+                "min": 33,
+                "max": 35
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.5
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "explicit.stat_2511217560"
+            ],
+            "statRef": "#% increased Stun and Block Recovery",
+            "text": "#% increased Stun and Block Recovery",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "prefix",
+                    "name": "Elegant",
+                    "tier": 3,
+                    "tags": [
+                      "Defences"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% increased Ward",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Ward"
+                          },
+                          {
+                            "string": "#% reduced Ward",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_830161081"
+                            ],
+                            "fractured": [
+                              "fractured.stat_830161081"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Ward"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 28,
+                        "min": 27,
+                        "max": 32
+                      }
+                    },
+                    {
+                      "stat": {
+                        "ref": "#% increased Stun and Block Recovery",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Stun and Block Recovery"
+                          },
+                          {
+                            "string": "#% reduced Stun and Block Recovery",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_2511217560"
+                            ],
+                            "implicit": [
+                              "implicit.stat_2511217560"
+                            ],
+                            "fractured": [
+                              "fractured.stat_2511217560"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Stun and Block Recovery"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 13,
+                        "min": 12,
+                        "max": 13
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% increased Stun and Block Recovery",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% increased Stun and Block Recovery"
+                      },
+                      {
+                        "string": "#% reduced Stun and Block Recovery",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_2511217560"
+                        ],
+                        "implicit": [
+                          "implicit.stat_2511217560"
+                        ],
+                        "fractured": [
+                          "fractured.stat_2511217560"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% increased Stun and Block Recovery"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 13,
+                    "min": 12,
+                    "max": 13
+                  }
+                },
+                "contributes": {
+                  "value": 13,
+                  "min": 12,
+                  "max": 13
+                }
+              }
+            ],
+            "roll": {
+              "value": 13,
+              "min": 12,
+              "default": {
+                "min": 12,
+                "max": 13
+              },
+              "bounds": {
+                "min": 12,
+                "max": 13
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "explicit.effect_3385179923"
+            ],
+            "statRef": "Grants Level # Aspect of the Crab",
+            "text": "Grants Level # Aspect of the Crab",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "suffix",
+                    "name": "of Craiceann",
+                    "tags": []
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Grants Level # Aspect of the Crab",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "Grants Level # Aspect of the Crab"
+                          },
+                          {
+                            "string": "Grants Aspect of the Crab",
+                            "value": 1
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.effect_3385179923"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Grants Level # Aspect of the Crab"
+                      },
+                      "roll": {
+                        "unscalable": true,
+                        "dp": false,
+                        "value": 20,
+                        "min": 20,
+                        "max": 20
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Grants Level # Aspect of the Crab",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "Grants Level # Aspect of the Crab"
+                      },
+                      {
+                        "string": "Grants Aspect of the Crab",
+                        "value": 1
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.effect_3385179923"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Grants Level # Aspect of the Crab"
+                  },
+                  "roll": {
+                    "unscalable": true,
+                    "dp": false,
+                    "value": 20,
+                    "min": 20,
+                    "max": 20
+                  }
+                },
+                "contributes": {
+                  "value": 20,
+                  "min": 20,
+                  "max": 20
+                }
+              }
+            ],
+            "roll": {
+              "value": 20,
+              "min": 20,
+              "default": {
+                "min": 20,
+                "max": 20
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "item.has_empty_modifier"
+            ],
+            "text": "1 Empty or Crafted Modifier",
+            "statRef": "1 Empty or Crafted Modifier",
+            "disabled": true,
+            "hidden": "filters.hide_empty_mod",
+            "tag": "pseudo",
+            "sources": [],
+            "option": {
+              "value": 1
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "tradeMode": "trade",
+  "tradeQuery": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "and",
+          "filters": [
+            {
+              "id": "pseudo.pseudo_total_elemental_resistance",
+              "value": {
+                "min": 50
+              },
+              "disabled": false
+            },
+            {
+              "id": "pseudo.pseudo_total_fire_resistance",
+              "value": {
+                "min": 36
+              },
+              "disabled": true
+            },
+            {
+              "id": "pseudo.pseudo_total_life",
+              "value": {
+                "min": 115
+              },
+              "disabled": false
+            },
+            {
+              "id": "pseudo.pseudo_increased_movement_speed",
+              "value": {
+                "min": 20
+              },
+              "disabled": true
+            },
+            {
+              "id": "implicit.stat_984148407",
+              "value": {
+                "min": 2
+              },
+              "disabled": true
+            },
+            {
+              "id": "implicit.stat_4053951709",
+              "value": {
+                "min": 33
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2511217560",
+              "value": {
+                "min": 12
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.effect_3385179923",
+              "value": {
+                "min": 20
+              },
+              "disabled": true
+            }
+          ]
+        },
+        {
+          "type": "count",
+          "value": {
+            "min": 1,
+            "max": 1
+          },
+          "disabled": true,
+          "filters": [
+            {
+              "id": "pseudo.pseudo_number_of_empty_prefix_mods",
+              "value": {
+                "min": 1,
+                "max": 1
+              },
+              "disabled": true
+            },
+            {
+              "id": "pseudo.pseudo_number_of_crafted_prefix_mods",
+              "value": {
+                "min": 1
+              },
+              "disabled": true
+            }
+          ]
+        },
+        {
+          "type": "count",
+          "value": {
+            "min": 1,
+            "max": 1
+          },
+          "disabled": true,
+          "filters": [
+            {
+              "id": "pseudo.pseudo_number_of_empty_prefix_mods",
+              "value": {
+                "min": 1,
+                "max": 1
+              },
+              "disabled": true
+            },
+            {
+              "id": "pseudo.pseudo_number_of_affix_mods",
+              "value": {
+                "min": 6
+              },
+              "disabled": true
+            }
+          ]
+        }
+      ],
+      "filters": {
+        "type_filters": {
+          "filters": {
+            "rarity": {
+              "option": "nonunique"
+            },
+            "category": {
+              "option": "armour.boots"
+            }
+          }
+        },
+        "misc_filters": {
+          "filters": {
+            "corrupted": {
+              "option": "false"
+            },
+            "fractured_item": {
+              "option": "false"
+            },
+            "mirrored": {
+              "option": "false"
+            }
+          }
+        },
+        "armour_filters": {
+          "filters": {
+            "ward": {
+              "min": 160
+            }
+          }
+        }
+      }
+    },
+    "sort": {
+      "price": "asc"
+    }
+  }
+}

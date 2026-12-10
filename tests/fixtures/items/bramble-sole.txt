@@ -1,0 +1,39 @@
+Item Class: Boots
+Rarity: Rare
+Bramble Sole
+Runic Sabatons
+--------
+Quality: +20% (augmented)
+Ward: 178 (augmented)
+--------
+Requirements:
+Level: 69
+Str: 90 (unmet)
+Dex: 151 (unmet)
+Int: 95
+--------
+Sockets: W-B-R-W 
+--------
+Item Level: 82
+--------
+{ Searing Exarch Implicit Modifier (Lesser) }
+Drops Brittle Ground while moving, lasting 2 seconds
+(Enemies on your Brittle Ground are Brittle. Hits have +2% Critical Strike Chance against them)
+{ Eater of Worlds Implicit Modifier (Lesser) — Chaos, Ailment }
+34(33-35)% chance to Avoid being Poisoned
+--------
+{ Prefix Modifier "Athlete's" (Tier: 1) — Life }
++124(115-129) to maximum Life
+{ Prefix Modifier "Elegant" (Tier: 3) — Defences }
+28(27-32)% increased Ward
+13(12-13)% increased Stun and Block Recovery
+{ Master Crafted Prefix Modifier "Upgraded" (Rank: 3) — Speed }
+21(20-24)% increased Movement Speed
+{ Suffix Modifier "of the Volcano" (Tier: 3) — Elemental, Fire, Resistance }
++40(36-41)% to Fire Resistance
+{ Suffix Modifier "of the Squall" (Tier: 7) — Elemental, Lightning, Resistance }
++16(12-17)% to Lightning Resistance
+{ Suffix Modifier "of Craiceann" }
+Grants Level 20 ​Aspect of the Crab — Unscalable Value
+Searing Exarch Item
+Eater of Worlds Item

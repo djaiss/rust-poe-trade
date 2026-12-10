@@ -1,0 +1,11 @@
+Item Class: Viscera
+Greater Dessicated Head
+--------
+Head
+--------
+Item Level: 82
+--------
+{ Implicit Modifier }
++2(1-2) to maximum number of Raised Zombies
+--------
+Take this to the Wickerman in a town or hideout to attach it.

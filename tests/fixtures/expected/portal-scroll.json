@@ -1,0 +1,84 @@
+{
+  "parsed": {
+    "ok": {
+      "category": "Currency",
+      "name": "Portal Scroll",
+      "isUnidentified": false,
+      "newMods": [],
+      "statsByType": [],
+      "unknownModifiers": [],
+      "influences": [],
+      "info": {
+        "name": "Portal Scroll",
+        "refName": "Portal Scroll",
+        "namespace": "ITEM",
+        "tradeTag": "portal",
+        "exchangeable": true,
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lQb3J0YWwiLCJzY2FsZSI6MX1d/d92d3478a0/CurrencyPortal.png"
+      },
+      "infoVariants": [
+        {
+          "name": "Portal Scroll",
+          "refName": "Portal Scroll",
+          "namespace": "ITEM",
+          "tradeTag": "portal",
+          "exchangeable": true,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lQb3J0YWwiLCJzY2FsZSI6MX1d/d92d3478a0/CurrencyPortal.png"
+        }
+      ],
+      "rawText": "Item Class: Stackable Currency\nRarity: Currency\nPortal Scroll\n--------\nStack Size: 35/40\n--------\nCreates a portal to town\n--------\nRight click on this item to use it.\nShift click to unstack.\n",
+      "stackSize": {
+        "value": 35,
+        "max": 40
+      }
+    }
+  },
+  "presets": {
+    "active": "filters.preset_exact",
+    "presets": [
+      {
+        "id": "filters.preset_exact",
+        "filters": {
+          "searchExact": {
+            "baseType": "Portal Scroll",
+            "baseTypeTrade": "Portal Scroll"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": "chaos_divine",
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": true
+          },
+          "stackSize": {
+            "value": 35,
+            "disabled": true
+          }
+        },
+        "stats": []
+      }
+    ]
+  },
+  "tradeMode": "bulk",
+  "tradeQuery": {
+    "engine": "new",
+    "query": {
+      "have": [
+        "divine",
+        "chaos"
+      ],
+      "want": [
+        "portal"
+      ],
+      "status": {
+        "option": "online"
+      }
+    },
+    "sort": {
+      "have": "asc"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+Item Class: Helmets
+Rarity: Rare
+Brood Shelter
+Nightmare Bascinet
+--------
+Armour: 165
+Evasion Rating: 238
+--------
+Requirements:
+Level: 67
+Str: 62
+Dex: 85 (unmet)
+--------
+Sockets: W-W 
+--------
+Item Level: 72
+--------
+{ Fractured Prefix Modifier "Chosen" (Tier: 1) — Gem }
++2 to Level of Socketed Projectile Gems
+Projectiles Pierce an additional Target
+{ Prefix Modifier "Stalwart" (Tier: 7) — Life }
++44(40-54) to maximum Life
+{ Suffix Modifier "of the Cloud" (Tier: 8) — Elemental, Lightning, Resistance }
++10(6-11)% to Lightning Resistance
+{ Suffix Modifier "of the Volcano" (Tier: 3) — Elemental, Fire, Resistance }
++37(36-41)% to Fire Resistance
+{ Suffix Modifier "of the Lizard" (Tier: 8) — Life }
+Regenerate 2.1(2.1-8) Life per second
+--------
+Fractured Item

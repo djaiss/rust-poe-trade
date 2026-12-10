@@ -1,0 +1,20 @@
+Item Class: Stackable Currency
+Rarity: Currency
+Screaming Essence of Anger
+--------
+Stack Size: 2/10
+--------
+Upgrades a normal item to rare or reforges a rare item, guaranteeing one property
+
+Bow: Adds (110-150) to (223-260) Fire Damage
+Quiver: (36-41)% to Fire Resistance
+Two Handed Melee Weapon: Adds (110-150) to (223-260) Fire Damage
+Other Weapon: Adds (59-81) to (120-140) Fire Damage
+
+Armour: (36-41)% to Fire Resistance
+
+Belt: (36-41)% to Fire Resistance
+Other Jewellery: (23-26)% increased Fire Damage
+--------
+Right click this item then left click a normal or rare item to apply it.
+Shift click to unstack.

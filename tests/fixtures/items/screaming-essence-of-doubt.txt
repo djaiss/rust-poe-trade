@@ -1,0 +1,21 @@
+Item Class: Stackable Currency
+Rarity: Currency
+Screaming Essence of Doubt
+--------
+Stack Size: 2/10
+--------
+Upgrades a normal item to rare or reforges a rare item, guaranteeing one property
+
+Quiver: (251-350) to Accuracy Rating
+Weapon: (326-455) to Accuracy Rating
+
+Body Armour: (151-200) to Evasion Rating
+Helmet: (121-140) to Evasion Rating
+Shield: (151-225) to Evasion Rating
+Other Armour: (91-105) to Evasion Rating
+
+Amulet: (24-28)% increased Evasion Rating
+Other Jewellery: (81-120) to Evasion Rating
+--------
+Right click this item then left click a normal or rare item to apply it.
+Shift click to unstack.

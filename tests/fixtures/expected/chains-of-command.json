@@ -1,0 +1,2284 @@
+{
+  "parsed": {
+    "ok": {
+      "rarity": "Unique",
+      "category": "Body Armour",
+      "name": "Chains of Command",
+      "baseType": "Saintly Chainmail",
+      "isUnidentified": false,
+      "newMods": [
+        {
+          "info": {
+            "type": "explicit",
+            "tags": []
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% chance to Trigger Level 20 Animate Guardian's Weapon when Animated Guardian Kills an Enemy",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% chance to Trigger Level 20 Animate Guardian's Weapon when Animated Guardian Kills an Enemy"
+                  },
+                  {
+                    "string": "Trigger Level 20 Animate Guardian's Weapon when Animated Guardian Kills an Enemy",
+                    "value": 100
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_3682009780"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Trigger Level 20 Animate Guardian's Weapon when Animated Guardian Kills an Enemy",
+                "value": 100
+              },
+              "roll": {
+                "unscalable": true,
+                "dp": false,
+                "value": 100,
+                "min": 100,
+                "max": 100
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": [
+              "Minion"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "You cannot have Non-Animated, Non-Manifested Minions",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "You cannot have Non-Animated, Non-Manifested Minions"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_1220105149"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "You cannot have Non-Animated, Non-Manifested Minions"
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": [
+              "Minion"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Animated Guardian deals #% increased Damage per Animated Weapon",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "Animated Guardian deals #% increased Damage per Animated Weapon"
+                  },
+                  {
+                    "string": "Animated Guardian deals #% reduced Damage per Animated Weapon",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_759294825"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Animated Guardian deals #% increased Damage per Animated Weapon"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 5,
+                "min": 5,
+                "max": 5
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": [
+              "Minion"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Animated and Manifested Minions' Melee Strikes deal Splash\nDamage to surrounding targets",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "Animated and Manifested Minions' Melee Strikes deal Splash\nDamage to surrounding targets"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_91242932"
+                    ],
+                    "implicit": [
+                      "implicit.stat_91242932"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Animated and Manifested Minions' Melee Strikes deal Splash\nDamage to surrounding targets"
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": [
+              "Minion"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Animated and Manifested Minions' Melee Strikes deal #% less Splash Damage",
+                "better": -1,
+                "matchers": [
+                  {
+                    "string": "Animated and Manifested Minions' Melee Strikes deal #% more Splash Damage"
+                  },
+                  {
+                    "string": "Animated and Manifested Minions' Melee Strikes deal #% less Splash Damage",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_478698670"
+                    ]
+                  },
+                  "inverted": true
+                }
+              },
+              "translation": {
+                "string": "Animated and Manifested Minions' Melee Strikes deal #% less Splash Damage",
+                "negate": true
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": -50,
+                "min": -50,
+                "max": -50
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": [
+              "Defences",
+              "Armour",
+              "Energy Shield"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% increased Armour and Energy Shield",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% increased Armour and Energy Shield"
+                  },
+                  {
+                    "string": "#% reduced Armour and Energy Shield",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_3321629045"
+                    ],
+                    "fractured": [
+                      "fractured.stat_3321629045"
+                    ],
+                    "crafted": [
+                      "crafted.stat_3321629045"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% increased Armour and Energy Shield"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 170,
+                "min": 150,
+                "max": 190
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": [
+              "Life"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "+# to maximum Life",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "# to maximum Life"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_3299347043"
+                    ],
+                    "implicit": [
+                      "implicit.stat_3299347043"
+                    ],
+                    "fractured": [
+                      "fractured.stat_3299347043"
+                    ],
+                    "crafted": [
+                      "crafted.stat_3299347043"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "# to maximum Life"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 63,
+                "min": 60,
+                "max": 90
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": []
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% chance to Trigger Level 18 Animate Guardian's Weapon when Animated Weapon Kills an Enemy",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% chance to Trigger Level 18 Animate Guardian's Weapon when Animated Weapon Kills an Enemy"
+                  },
+                  {
+                    "string": "Trigger Level 18 Animate Guardian's Weapon when Animated Weapon Kills an Enemy",
+                    "value": 100
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_919960234"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% chance to Trigger Level 18 Animate Guardian's Weapon when Animated Weapon Kills an Enemy"
+              },
+              "roll": {
+                "unscalable": true,
+                "dp": false,
+                "value": 10,
+                "min": 10,
+                "max": 10
+              }
+            }
+          ]
+        }
+      ],
+      "statsByType": [
+        {
+          "stat": {
+            "ref": "#% chance to Trigger Level 20 Animate Guardian's Weapon when Animated Guardian Kills an Enemy",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% chance to Trigger Level 20 Animate Guardian's Weapon when Animated Guardian Kills an Enemy"
+              },
+              {
+                "string": "Trigger Level 20 Animate Guardian's Weapon when Animated Guardian Kills an Enemy",
+                "value": 100
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_3682009780"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": []
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% chance to Trigger Level 20 Animate Guardian's Weapon when Animated Guardian Kills an Enemy",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% chance to Trigger Level 20 Animate Guardian's Weapon when Animated Guardian Kills an Enemy"
+                        },
+                        {
+                          "string": "Trigger Level 20 Animate Guardian's Weapon when Animated Guardian Kills an Enemy",
+                          "value": 100
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_3682009780"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Trigger Level 20 Animate Guardian's Weapon when Animated Guardian Kills an Enemy",
+                      "value": 100
+                    },
+                    "roll": {
+                      "unscalable": true,
+                      "dp": false,
+                      "value": 100,
+                      "min": 100,
+                      "max": 100
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% chance to Trigger Level 20 Animate Guardian's Weapon when Animated Guardian Kills an Enemy",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% chance to Trigger Level 20 Animate Guardian's Weapon when Animated Guardian Kills an Enemy"
+                    },
+                    {
+                      "string": "Trigger Level 20 Animate Guardian's Weapon when Animated Guardian Kills an Enemy",
+                      "value": 100
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_3682009780"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Trigger Level 20 Animate Guardian's Weapon when Animated Guardian Kills an Enemy",
+                  "value": 100
+                },
+                "roll": {
+                  "unscalable": true,
+                  "dp": false,
+                  "value": 100,
+                  "min": 100,
+                  "max": 100
+                }
+              },
+              "contributes": {
+                "value": 100,
+                "min": 100,
+                "max": 100
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "You cannot have Non-Animated, Non-Manifested Minions",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "You cannot have Non-Animated, Non-Manifested Minions"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_1220105149"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": [
+                    "Minion"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "You cannot have Non-Animated, Non-Manifested Minions",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "You cannot have Non-Animated, Non-Manifested Minions"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_1220105149"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "You cannot have Non-Animated, Non-Manifested Minions"
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "You cannot have Non-Animated, Non-Manifested Minions",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "You cannot have Non-Animated, Non-Manifested Minions"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_1220105149"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "You cannot have Non-Animated, Non-Manifested Minions"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Animated Guardian deals #% increased Damage per Animated Weapon",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "Animated Guardian deals #% increased Damage per Animated Weapon"
+              },
+              {
+                "string": "Animated Guardian deals #% reduced Damage per Animated Weapon",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_759294825"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": [
+                    "Minion"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Animated Guardian deals #% increased Damage per Animated Weapon",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "Animated Guardian deals #% increased Damage per Animated Weapon"
+                        },
+                        {
+                          "string": "Animated Guardian deals #% reduced Damage per Animated Weapon",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_759294825"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Animated Guardian deals #% increased Damage per Animated Weapon"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 5,
+                      "min": 5,
+                      "max": 5
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Animated Guardian deals #% increased Damage per Animated Weapon",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "Animated Guardian deals #% increased Damage per Animated Weapon"
+                    },
+                    {
+                      "string": "Animated Guardian deals #% reduced Damage per Animated Weapon",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_759294825"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Animated Guardian deals #% increased Damage per Animated Weapon"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 5,
+                  "min": 5,
+                  "max": 5
+                }
+              },
+              "contributes": {
+                "value": 5,
+                "min": 5,
+                "max": 5
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Animated and Manifested Minions' Melee Strikes deal Splash\nDamage to surrounding targets",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "Animated and Manifested Minions' Melee Strikes deal Splash\nDamage to surrounding targets"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_91242932"
+                ],
+                "implicit": [
+                  "implicit.stat_91242932"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": [
+                    "Minion"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Animated and Manifested Minions' Melee Strikes deal Splash\nDamage to surrounding targets",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "Animated and Manifested Minions' Melee Strikes deal Splash\nDamage to surrounding targets"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_91242932"
+                          ],
+                          "implicit": [
+                            "implicit.stat_91242932"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Animated and Manifested Minions' Melee Strikes deal Splash\nDamage to surrounding targets"
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Animated and Manifested Minions' Melee Strikes deal Splash\nDamage to surrounding targets",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "Animated and Manifested Minions' Melee Strikes deal Splash\nDamage to surrounding targets"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_91242932"
+                      ],
+                      "implicit": [
+                        "implicit.stat_91242932"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Animated and Manifested Minions' Melee Strikes deal Splash\nDamage to surrounding targets"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Animated and Manifested Minions' Melee Strikes deal #% less Splash Damage",
+            "better": -1,
+            "matchers": [
+              {
+                "string": "Animated and Manifested Minions' Melee Strikes deal #% more Splash Damage"
+              },
+              {
+                "string": "Animated and Manifested Minions' Melee Strikes deal #% less Splash Damage",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_478698670"
+                ]
+              },
+              "inverted": true
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": [
+                    "Minion"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Animated and Manifested Minions' Melee Strikes deal #% less Splash Damage",
+                      "better": -1,
+                      "matchers": [
+                        {
+                          "string": "Animated and Manifested Minions' Melee Strikes deal #% more Splash Damage"
+                        },
+                        {
+                          "string": "Animated and Manifested Minions' Melee Strikes deal #% less Splash Damage",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_478698670"
+                          ]
+                        },
+                        "inverted": true
+                      }
+                    },
+                    "translation": {
+                      "string": "Animated and Manifested Minions' Melee Strikes deal #% less Splash Damage",
+                      "negate": true
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": -50,
+                      "min": -50,
+                      "max": -50
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Animated and Manifested Minions' Melee Strikes deal #% less Splash Damage",
+                  "better": -1,
+                  "matchers": [
+                    {
+                      "string": "Animated and Manifested Minions' Melee Strikes deal #% more Splash Damage"
+                    },
+                    {
+                      "string": "Animated and Manifested Minions' Melee Strikes deal #% less Splash Damage",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_478698670"
+                      ]
+                    },
+                    "inverted": true
+                  }
+                },
+                "translation": {
+                  "string": "Animated and Manifested Minions' Melee Strikes deal #% less Splash Damage",
+                  "negate": true
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": -50,
+                  "min": -50,
+                  "max": -50
+                }
+              },
+              "contributes": {
+                "value": -50,
+                "min": -50,
+                "max": -50
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "#% increased Armour and Energy Shield",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% increased Armour and Energy Shield"
+              },
+              {
+                "string": "#% reduced Armour and Energy Shield",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_3321629045"
+                ],
+                "fractured": [
+                  "fractured.stat_3321629045"
+                ],
+                "crafted": [
+                  "crafted.stat_3321629045"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": [
+                    "Defences",
+                    "Armour",
+                    "Energy Shield"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% increased Armour and Energy Shield",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Armour and Energy Shield"
+                        },
+                        {
+                          "string": "#% reduced Armour and Energy Shield",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_3321629045"
+                          ],
+                          "fractured": [
+                            "fractured.stat_3321629045"
+                          ],
+                          "crafted": [
+                            "crafted.stat_3321629045"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased Armour and Energy Shield"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 170,
+                      "min": 150,
+                      "max": 190
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% increased Armour and Energy Shield",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% increased Armour and Energy Shield"
+                    },
+                    {
+                      "string": "#% reduced Armour and Energy Shield",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_3321629045"
+                      ],
+                      "fractured": [
+                        "fractured.stat_3321629045"
+                      ],
+                      "crafted": [
+                        "crafted.stat_3321629045"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% increased Armour and Energy Shield"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 170,
+                  "min": 150,
+                  "max": 190
+                }
+              },
+              "contributes": {
+                "value": 170,
+                "min": 150,
+                "max": 190
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "+# to maximum Life",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "# to maximum Life"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_3299347043"
+                ],
+                "implicit": [
+                  "implicit.stat_3299347043"
+                ],
+                "fractured": [
+                  "fractured.stat_3299347043"
+                ],
+                "crafted": [
+                  "crafted.stat_3299347043"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": [
+                    "Life"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "+# to maximum Life",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "# to maximum Life"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_3299347043"
+                          ],
+                          "implicit": [
+                            "implicit.stat_3299347043"
+                          ],
+                          "fractured": [
+                            "fractured.stat_3299347043"
+                          ],
+                          "crafted": [
+                            "crafted.stat_3299347043"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "# to maximum Life"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 63,
+                      "min": 60,
+                      "max": 90
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "+# to maximum Life",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "# to maximum Life"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_3299347043"
+                      ],
+                      "implicit": [
+                        "implicit.stat_3299347043"
+                      ],
+                      "fractured": [
+                        "fractured.stat_3299347043"
+                      ],
+                      "crafted": [
+                        "crafted.stat_3299347043"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "# to maximum Life"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 63,
+                  "min": 60,
+                  "max": 90
+                }
+              },
+              "contributes": {
+                "value": 63,
+                "min": 60,
+                "max": 90
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "#% chance to Trigger Level 18 Animate Guardian's Weapon when Animated Weapon Kills an Enemy",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% chance to Trigger Level 18 Animate Guardian's Weapon when Animated Weapon Kills an Enemy"
+              },
+              {
+                "string": "Trigger Level 18 Animate Guardian's Weapon when Animated Weapon Kills an Enemy",
+                "value": 100
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_919960234"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": []
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% chance to Trigger Level 18 Animate Guardian's Weapon when Animated Weapon Kills an Enemy",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% chance to Trigger Level 18 Animate Guardian's Weapon when Animated Weapon Kills an Enemy"
+                        },
+                        {
+                          "string": "Trigger Level 18 Animate Guardian's Weapon when Animated Weapon Kills an Enemy",
+                          "value": 100
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_919960234"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% chance to Trigger Level 18 Animate Guardian's Weapon when Animated Weapon Kills an Enemy"
+                    },
+                    "roll": {
+                      "unscalable": true,
+                      "dp": false,
+                      "value": 10,
+                      "min": 10,
+                      "max": 10
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% chance to Trigger Level 18 Animate Guardian's Weapon when Animated Weapon Kills an Enemy",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% chance to Trigger Level 18 Animate Guardian's Weapon when Animated Weapon Kills an Enemy"
+                    },
+                    {
+                      "string": "Trigger Level 18 Animate Guardian's Weapon when Animated Weapon Kills an Enemy",
+                      "value": 100
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_919960234"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% chance to Trigger Level 18 Animate Guardian's Weapon when Animated Weapon Kills an Enemy"
+                },
+                "roll": {
+                  "unscalable": true,
+                  "dp": false,
+                  "value": 10,
+                  "min": 10,
+                  "max": 10
+                }
+              },
+              "contributes": {
+                "value": 10,
+                "min": 10,
+                "max": 10
+              }
+            }
+          ]
+        }
+      ],
+      "unknownModifiers": [],
+      "influences": [],
+      "info": {
+        "name": "Chains of Command",
+        "refName": "Chains of Command",
+        "namespace": "UNIQUE",
+        "unique": {
+          "base": "Saintly Chainmail",
+          "disenchantValue": 15.37
+        },
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9DaGFpbnNPZkNvbW1hbmQiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MX1d/3919d27d1b/ChainsOfCommand.png"
+      },
+      "infoVariants": [
+        {
+          "name": "Chains of Command",
+          "refName": "Chains of Command",
+          "namespace": "UNIQUE",
+          "unique": {
+            "base": "Saintly Chainmail",
+            "disenchantValue": 15.37
+          },
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9DaGFpbnNPZkNvbW1hbmQiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MX1d/3919d27d1b/ChainsOfCommand.png"
+        }
+      ],
+      "rawText": "Item Class: Body Armours\nRarity: Unique\nChains of Command\nSaintly Chainmail\n--------\nArmour: 1183 (augmented)\nEnergy Shield: 283 (augmented)\n--------\nRequirements:\nLevel: 76\nStr: 108 (unmet)\nDex: 52 (unmet)\nInt: 120\n--------\nSockets: R-B R-W G-R \n--------\nItem Level: 83\n--------\n{ Unique Modifier }\nTrigger Level 20 ​Animate Guardian's Weapon when Animated Guardian Kills an Enemy — Unscalable Value\n{ Unique Modifier — Minion }\nYou cannot have Non-Animated, Non-Manifested Minions — Unscalable Value\n{ Unique Modifier — Minion }\nAnimated Guardian deals 5% increased Damage per Animated Weapon\n{ Unique Modifier — Minion }\nAnimated and Manifested Minions' Melee Strikes deal Splash\nDamage to surrounding targets — Unscalable Value\n{ Unique Modifier — Minion }\nAnimated and Manifested Minions' Melee Strikes deal 50% less Splash Damage\n{ Unique Modifier — Defences, Armour, Energy Shield }\n170(150-190)% increased Armour and Energy Shield\n{ Unique Modifier — Life }\n+63(60-90) to maximum Life\n{ Unique Modifier }\n10% chance to Trigger Level 18 ​Animate Guardian's Weapon when Animated Weapon Kills an Enemy — Unscalable Value\n--------\nA general may carry his men to greatness, \nor be dragged beneath the mire by their burden.\n--------\nCorrupted\n",
+      "itemLevel": 83,
+      "armourAR": 1183,
+      "armourES": 283,
+      "isCorrupted": {},
+      "sockets": {
+        "white": 1
+      },
+      "uniqueBase": {
+        "name": "Saintly Chainmail",
+        "refName": "Saintly Chainmail",
+        "namespace": "ITEM",
+        "craftable": {
+          "category": "Body Armour"
+        },
+        "armour": {
+          "ar": [
+            401,
+            461
+          ],
+          "es": [
+            96,
+            110
+          ]
+        },
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9Cb2R5U3RySW50M0MiLCJ3IjoyLCJoIjozLCJzY2FsZSI6MX1d/900b4f2c03/BodyStrInt3C.png",
+        "w": 2,
+        "h": 3
+      },
+      "dustEquivalent": 36503,
+      "basePercentile": 62
+    }
+  },
+  "presets": {
+    "active": "filters.preset_pseudo",
+    "presets": [
+      {
+        "id": "filters.preset_pseudo",
+        "filters": {
+          "searchExact": {
+            "name": "Chains of Command",
+            "nameTrade": "Chains of Command",
+            "baseTypeTrade": "Saintly Chainmail"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": null,
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": false
+          },
+          "corrupted": {
+            "value": true,
+            "twice": false,
+            "exact": false
+          },
+          "foulborn": {
+            "value": false
+          },
+          "vestigial": {
+            "value": false
+          }
+        },
+        "stats": [
+          {
+            "tradeId": [
+              "item.armour"
+            ],
+            "statRef": "Armour: #",
+            "text": "Armour: #",
+            "tag": "property",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": [
+                      "Defences",
+                      "Armour",
+                      "Energy Shield"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% increased Armour and Energy Shield",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Armour and Energy Shield"
+                          },
+                          {
+                            "string": "#% reduced Armour and Energy Shield",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_3321629045"
+                            ],
+                            "fractured": [
+                              "fractured.stat_3321629045"
+                            ],
+                            "crafted": [
+                              "crafted.stat_3321629045"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Armour and Energy Shield"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 170,
+                        "min": 150,
+                        "max": 190
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% increased Armour and Energy Shield",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% increased Armour and Energy Shield"
+                      },
+                      {
+                        "string": "#% reduced Armour and Energy Shield",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_3321629045"
+                        ],
+                        "fractured": [
+                          "fractured.stat_3321629045"
+                        ],
+                        "crafted": [
+                          "crafted.stat_3321629045"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% increased Armour and Energy Shield"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 170,
+                    "min": 150,
+                    "max": 190
+                  }
+                }
+              }
+            ],
+            "roll": {
+              "value": 1419,
+              "min": 1379,
+              "default": {
+                "min": 1379,
+                "max": 1460
+              },
+              "bounds": {
+                "min": 1203,
+                "max": 1605
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.5397727272727274
+            },
+            "disabled": false
+          },
+          {
+            "tradeId": [
+              "item.energy_shield"
+            ],
+            "statRef": "Energy Shield: #",
+            "text": "Energy Shield: #",
+            "tag": "property",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": [
+                      "Defences",
+                      "Armour",
+                      "Energy Shield"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% increased Armour and Energy Shield",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Armour and Energy Shield"
+                          },
+                          {
+                            "string": "#% reduced Armour and Energy Shield",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_3321629045"
+                            ],
+                            "fractured": [
+                              "fractured.stat_3321629045"
+                            ],
+                            "crafted": [
+                              "crafted.stat_3321629045"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Armour and Energy Shield"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 170,
+                        "min": 150,
+                        "max": 190
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% increased Armour and Energy Shield",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% increased Armour and Energy Shield"
+                      },
+                      {
+                        "string": "#% reduced Armour and Energy Shield",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_3321629045"
+                        ],
+                        "fractured": [
+                          "fractured.stat_3321629045"
+                        ],
+                        "crafted": [
+                          "crafted.stat_3321629045"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% increased Armour and Energy Shield"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 170,
+                    "min": 150,
+                    "max": 190
+                  }
+                }
+              }
+            ],
+            "roll": {
+              "value": 339,
+              "min": 330,
+              "default": {
+                "min": 330,
+                "max": 350
+              },
+              "bounds": {
+                "min": 288,
+                "max": 383
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.544303797468354
+            },
+            "disabled": false
+          },
+          {
+            "tradeId": [
+              "item.base_percentile"
+            ],
+            "statRef": "Base Percentile: #%",
+            "text": "Base Percentile: #%",
+            "tag": "property",
+            "sources": [],
+            "roll": {
+              "value": 62,
+              "min": 52,
+              "default": {
+                "min": 52,
+                "max": 72
+              },
+              "bounds": {
+                "min": 0,
+                "max": 100
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.62
+            },
+            "disabled": true,
+            "hidden": "hide_redundant"
+          },
+          {
+            "tradeId": [
+              "explicit.stat_3682009780"
+            ],
+            "statRef": "#% chance to Trigger Level 20 Animate Guardian's Weapon when Animated Guardian Kills an Enemy",
+            "text": "Trigger Level 20 Animate Guardian's Weapon when Animated Guardian Kills an Enemy",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": []
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% chance to Trigger Level 20 Animate Guardian's Weapon when Animated Guardian Kills an Enemy",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% chance to Trigger Level 20 Animate Guardian's Weapon when Animated Guardian Kills an Enemy"
+                          },
+                          {
+                            "string": "Trigger Level 20 Animate Guardian's Weapon when Animated Guardian Kills an Enemy",
+                            "value": 100
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_3682009780"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Trigger Level 20 Animate Guardian's Weapon when Animated Guardian Kills an Enemy",
+                        "value": 100
+                      },
+                      "roll": {
+                        "unscalable": true,
+                        "dp": false,
+                        "value": 100,
+                        "min": 100,
+                        "max": 100
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% chance to Trigger Level 20 Animate Guardian's Weapon when Animated Guardian Kills an Enemy",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% chance to Trigger Level 20 Animate Guardian's Weapon when Animated Guardian Kills an Enemy"
+                      },
+                      {
+                        "string": "Trigger Level 20 Animate Guardian's Weapon when Animated Guardian Kills an Enemy",
+                        "value": 100
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_3682009780"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Trigger Level 20 Animate Guardian's Weapon when Animated Guardian Kills an Enemy",
+                    "value": 100
+                  },
+                  "roll": {
+                    "unscalable": true,
+                    "dp": false,
+                    "value": 100,
+                    "min": 100,
+                    "max": 100
+                  }
+                },
+                "contributes": {
+                  "value": 100,
+                  "min": 100,
+                  "max": 100
+                }
+              }
+            ],
+            "roll": {
+              "value": 100,
+              "default": {
+                "min": 100,
+                "max": 100
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true,
+            "hidden": "filters.hide_const_roll"
+          },
+          {
+            "tradeId": [
+              "explicit.stat_1220105149"
+            ],
+            "statRef": "You cannot have Non-Animated, Non-Manifested Minions",
+            "text": "You cannot have Non-Animated, Non-Manifested Minions",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": [
+                      "Minion"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "You cannot have Non-Animated, Non-Manifested Minions",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "You cannot have Non-Animated, Non-Manifested Minions"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_1220105149"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "You cannot have Non-Animated, Non-Manifested Minions"
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "You cannot have Non-Animated, Non-Manifested Minions",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "You cannot have Non-Animated, Non-Manifested Minions"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_1220105149"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "You cannot have Non-Animated, Non-Manifested Minions"
+                  }
+                }
+              }
+            ],
+            "disabled": true,
+            "hidden": "filters.hide_const_roll"
+          },
+          {
+            "tradeId": [
+              "explicit.stat_759294825"
+            ],
+            "statRef": "Animated Guardian deals #% increased Damage per Animated Weapon",
+            "text": "Animated Guardian deals #% increased Damage per Animated Weapon",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": [
+                      "Minion"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Animated Guardian deals #% increased Damage per Animated Weapon",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "Animated Guardian deals #% increased Damage per Animated Weapon"
+                          },
+                          {
+                            "string": "Animated Guardian deals #% reduced Damage per Animated Weapon",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_759294825"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Animated Guardian deals #% increased Damage per Animated Weapon"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 5,
+                        "min": 5,
+                        "max": 5
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Animated Guardian deals #% increased Damage per Animated Weapon",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "Animated Guardian deals #% increased Damage per Animated Weapon"
+                      },
+                      {
+                        "string": "Animated Guardian deals #% reduced Damage per Animated Weapon",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_759294825"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Animated Guardian deals #% increased Damage per Animated Weapon"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 5,
+                    "min": 5,
+                    "max": 5
+                  }
+                },
+                "contributes": {
+                  "value": 5,
+                  "min": 5,
+                  "max": 5
+                }
+              }
+            ],
+            "roll": {
+              "value": 5,
+              "min": 5,
+              "default": {
+                "min": 5,
+                "max": 5
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": false
+          },
+          {
+            "tradeId": [
+              "explicit.stat_91242932"
+            ],
+            "statRef": "Animated and Manifested Minions' Melee Strikes deal Splash\nDamage to surrounding targets",
+            "text": "Animated and Manifested Minions' Melee Strikes deal Splash\nDamage to surrounding targets",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": [
+                      "Minion"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Animated and Manifested Minions' Melee Strikes deal Splash\nDamage to surrounding targets",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "Animated and Manifested Minions' Melee Strikes deal Splash\nDamage to surrounding targets"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_91242932"
+                            ],
+                            "implicit": [
+                              "implicit.stat_91242932"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Animated and Manifested Minions' Melee Strikes deal Splash\nDamage to surrounding targets"
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Animated and Manifested Minions' Melee Strikes deal Splash\nDamage to surrounding targets",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "Animated and Manifested Minions' Melee Strikes deal Splash\nDamage to surrounding targets"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_91242932"
+                        ],
+                        "implicit": [
+                          "implicit.stat_91242932"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Animated and Manifested Minions' Melee Strikes deal Splash\nDamage to surrounding targets"
+                  }
+                }
+              }
+            ],
+            "disabled": true,
+            "hidden": "filters.hide_const_roll"
+          },
+          {
+            "tradeId": [
+              "explicit.stat_478698670"
+            ],
+            "statRef": "Animated and Manifested Minions' Melee Strikes deal #% less Splash Damage",
+            "text": "Animated and Manifested Minions' Melee Strikes deal #% less Splash Damage",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": [
+                      "Minion"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Animated and Manifested Minions' Melee Strikes deal #% less Splash Damage",
+                        "better": -1,
+                        "matchers": [
+                          {
+                            "string": "Animated and Manifested Minions' Melee Strikes deal #% more Splash Damage"
+                          },
+                          {
+                            "string": "Animated and Manifested Minions' Melee Strikes deal #% less Splash Damage",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_478698670"
+                            ]
+                          },
+                          "inverted": true
+                        }
+                      },
+                      "translation": {
+                        "string": "Animated and Manifested Minions' Melee Strikes deal #% less Splash Damage",
+                        "negate": true
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": -50,
+                        "min": -50,
+                        "max": -50
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Animated and Manifested Minions' Melee Strikes deal #% less Splash Damage",
+                    "better": -1,
+                    "matchers": [
+                      {
+                        "string": "Animated and Manifested Minions' Melee Strikes deal #% more Splash Damage"
+                      },
+                      {
+                        "string": "Animated and Manifested Minions' Melee Strikes deal #% less Splash Damage",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_478698670"
+                        ]
+                      },
+                      "inverted": true
+                    }
+                  },
+                  "translation": {
+                    "string": "Animated and Manifested Minions' Melee Strikes deal #% less Splash Damage",
+                    "negate": true
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": -50,
+                    "min": -50,
+                    "max": -50
+                  }
+                },
+                "contributes": {
+                  "value": -50,
+                  "min": -50,
+                  "max": -50
+                }
+              }
+            ],
+            "roll": {
+              "value": 50,
+              "min": 50,
+              "default": {
+                "min": 50,
+                "max": 50
+              },
+              "dp": false,
+              "isNegated": true,
+              "tradeInvert": false,
+              "goodness": 1
+            },
+            "disabled": false
+          },
+          {
+            "tradeId": [
+              "explicit.stat_3299347043"
+            ],
+            "statRef": "+# to maximum Life",
+            "text": "# to maximum Life",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": [
+                      "Life"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "+# to maximum Life",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "# to maximum Life"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_3299347043"
+                            ],
+                            "implicit": [
+                              "implicit.stat_3299347043"
+                            ],
+                            "fractured": [
+                              "fractured.stat_3299347043"
+                            ],
+                            "crafted": [
+                              "crafted.stat_3299347043"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "# to maximum Life"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 63,
+                        "min": 60,
+                        "max": 90
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "+# to maximum Life",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "# to maximum Life"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_3299347043"
+                        ],
+                        "implicit": [
+                          "implicit.stat_3299347043"
+                        ],
+                        "fractured": [
+                          "fractured.stat_3299347043"
+                        ],
+                        "crafted": [
+                          "crafted.stat_3299347043"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "# to maximum Life"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 63,
+                    "min": 60,
+                    "max": 90
+                  }
+                },
+                "contributes": {
+                  "value": 63,
+                  "min": 60,
+                  "max": 90
+                }
+              }
+            ],
+            "roll": {
+              "value": 63,
+              "min": 60,
+              "default": {
+                "min": 60,
+                "max": 66
+              },
+              "bounds": {
+                "min": 60,
+                "max": 90
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.1
+            },
+            "disabled": false
+          },
+          {
+            "tradeId": [
+              "explicit.stat_919960234"
+            ],
+            "statRef": "#% chance to Trigger Level 18 Animate Guardian's Weapon when Animated Weapon Kills an Enemy",
+            "text": "#% chance to Trigger Level 18 Animate Guardian's Weapon when Animated Weapon Kills an Enemy",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": []
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% chance to Trigger Level 18 Animate Guardian's Weapon when Animated Weapon Kills an Enemy",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% chance to Trigger Level 18 Animate Guardian's Weapon when Animated Weapon Kills an Enemy"
+                          },
+                          {
+                            "string": "Trigger Level 18 Animate Guardian's Weapon when Animated Weapon Kills an Enemy",
+                            "value": 100
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_919960234"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% chance to Trigger Level 18 Animate Guardian's Weapon when Animated Weapon Kills an Enemy"
+                      },
+                      "roll": {
+                        "unscalable": true,
+                        "dp": false,
+                        "value": 10,
+                        "min": 10,
+                        "max": 10
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% chance to Trigger Level 18 Animate Guardian's Weapon when Animated Weapon Kills an Enemy",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% chance to Trigger Level 18 Animate Guardian's Weapon when Animated Weapon Kills an Enemy"
+                      },
+                      {
+                        "string": "Trigger Level 18 Animate Guardian's Weapon when Animated Weapon Kills an Enemy",
+                        "value": 100
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_919960234"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% chance to Trigger Level 18 Animate Guardian's Weapon when Animated Weapon Kills an Enemy"
+                  },
+                  "roll": {
+                    "unscalable": true,
+                    "dp": false,
+                    "value": 10,
+                    "min": 10,
+                    "max": 10
+                  }
+                },
+                "contributes": {
+                  "value": 10,
+                  "min": 10,
+                  "max": 10
+                }
+              }
+            ],
+            "roll": {
+              "value": 10,
+              "default": {
+                "min": 10,
+                "max": 10
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true,
+            "hidden": "filters.hide_const_roll"
+          }
+        ]
+      }
+    ]
+  },
+  "tradeMode": "trade",
+  "tradeQuery": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "and",
+          "filters": [
+            {
+              "id": "explicit.stat_3682009780",
+              "value": {},
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1220105149",
+              "value": {},
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_759294825",
+              "value": {
+                "min": 5
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_91242932",
+              "value": {},
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_478698670",
+              "value": {
+                "min": 50
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3299347043",
+              "value": {
+                "min": 60
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_919960234",
+              "value": {},
+              "disabled": true
+            }
+          ]
+        }
+      ],
+      "filters": {
+        "misc_filters": {
+          "filters": {
+            "twice_corrupted": {
+              "option": "false"
+            },
+            "foulborn_item": {
+              "option": "false"
+            },
+            "vestigial": {
+              "option": "false"
+            }
+          }
+        },
+        "armour_filters": {
+          "filters": {
+            "ar": {
+              "min": 1379
+            },
+            "es": {
+              "min": 330
+            }
+          }
+        }
+      },
+      "name": "Chains of Command",
+      "type": "Saintly Chainmail"
+    },
+    "sort": {
+      "price": "asc"
+    }
+  }
+}

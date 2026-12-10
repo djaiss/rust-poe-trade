@@ -1,0 +1,1339 @@
+{
+  "parsed": {
+    "ok": {
+      "rarity": "Rare",
+      "category": "Map",
+      "name": "Terror Frontier",
+      "baseType": "Blighted Map",
+      "isUnidentified": false,
+      "newMods": [
+        {
+          "info": {
+            "type": "enchant",
+            "tags": []
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Blight Monsters spawn #% faster",
+                "better": 1,
+                "fromAreaMods": "yes",
+                "matchers": [
+                  {
+                    "string": "Blight Monsters spawn #% faster"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_1837341489"
+                    ],
+                    "enchant": [
+                      "enchant.stat_1837341489"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Blight Monsters spawn #% faster"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 60,
+                "min": 60,
+                "max": 60
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "implicit",
+            "tags": []
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Area is infested with Fungal Growths\nCan be Anointed up to 3 times",
+                "better": 1,
+                "fromAreaMods": "yes",
+                "matchers": [
+                  {
+                    "string": "Area is infested with Fungal Growths\nCan be Anointed up to # times"
+                  },
+                  {
+                    "string": "Area is infested with Fungal Growths\nCan be Anointed up to 3 times",
+                    "value": 1
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "implicit": [
+                      "implicit.stat_299373046"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Area is infested with Fungal Growths\nCan be Anointed up to 3 times",
+                "value": 1
+              },
+              "roll": {
+                "unscalable": true,
+                "dp": false,
+                "value": 1,
+                "min": 1,
+                "max": 1
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "prefix",
+            "name": "Ceremonial",
+            "tier": 1,
+            "tags": []
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Area contains many Totems",
+                "better": 1,
+                "fromAreaMods": "yes",
+                "matchers": [
+                  {
+                    "string": "Area contains many Totems"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_1000591322"
+                    ],
+                    "fractured": [
+                      "fractured.stat_1000591322"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Area contains many Totems"
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "prefix",
+            "name": "Fecund",
+            "tier": 1,
+            "tags": [
+              "Life"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% more Monster Life",
+                "better": 1,
+                "fromAreaMods": "yes",
+                "matchers": [
+                  {
+                    "string": "#% more Monster Life"
+                  },
+                  {
+                    "string": "#% less Monster Life",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_95249895"
+                    ],
+                    "implicit": [
+                      "implicit.stat_95249895"
+                    ],
+                    "fractured": [
+                      "fractured.stat_95249895"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% more Monster Life"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 43,
+                "min": 40,
+                "max": 49
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "prefix",
+            "name": "Lunar",
+            "tier": 1,
+            "tags": []
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Area is inhabited by Lunaris fanatics",
+                "better": 1,
+                "fromAreaMods": "yes",
+                "matchers": [
+                  {
+                    "string": "Area is inhabited by Lunaris fanatics"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_3134632618"
+                    ],
+                    "fractured": [
+                      "fractured.stat_3134632618"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Area is inhabited by Lunaris fanatics"
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "suffix",
+            "name": "of Vulnerability",
+            "tier": 1,
+            "tags": [
+              "Caster",
+              "Curse"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Players are Cursed with Vulnerability",
+                "better": 1,
+                "fromAreaMods": "yes",
+                "matchers": [
+                  {
+                    "string": "Players are Cursed with Vulnerability"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_1366534040"
+                    ],
+                    "fractured": [
+                      "fractured.stat_1366534040"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Players are Cursed with Vulnerability"
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "suffix",
+            "name": "of Stasis",
+            "tier": 1,
+            "tags": [
+              "Life",
+              "Mana",
+              "Defences",
+              "Energy Shield"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Players cannot Regenerate Life, Mana or Energy Shield",
+                "better": 1,
+                "fromAreaMods": "yes",
+                "matchers": [
+                  {
+                    "string": "Players cannot Regenerate Life, Mana or Energy Shield"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_1910157106"
+                    ],
+                    "fractured": [
+                      "fractured.stat_1910157106"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Players cannot Regenerate Life, Mana or Energy Shield"
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "suffix",
+            "name": "of Blinding",
+            "tier": 1,
+            "tags": []
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Monsters have #% chance to Blind on Hit",
+                "better": 1,
+                "fromAreaMods": "yes",
+                "matchers": [
+                  {
+                    "string": "Monsters have #% chance to Blind on Hit"
+                  },
+                  {
+                    "string": "Monsters Blind on Hit",
+                    "value": 100
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_1629869774"
+                    ],
+                    "fractured": [
+                      "fractured.stat_1629869774"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Monsters Blind on Hit",
+                "value": 100
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 100,
+                "min": 100,
+                "max": 100
+              }
+            }
+          ]
+        }
+      ],
+      "statsByType": [
+        {
+          "stat": {
+            "ref": "Blight Monsters spawn #% faster",
+            "better": 1,
+            "fromAreaMods": "yes",
+            "matchers": [
+              {
+                "string": "Blight Monsters spawn #% faster"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_1837341489"
+                ],
+                "enchant": [
+                  "enchant.stat_1837341489"
+                ]
+              }
+            }
+          },
+          "type": "enchant",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "enchant",
+                  "tags": []
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Blight Monsters spawn #% faster",
+                      "better": 1,
+                      "fromAreaMods": "yes",
+                      "matchers": [
+                        {
+                          "string": "Blight Monsters spawn #% faster"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_1837341489"
+                          ],
+                          "enchant": [
+                            "enchant.stat_1837341489"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Blight Monsters spawn #% faster"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 60,
+                      "min": 60,
+                      "max": 60
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Blight Monsters spawn #% faster",
+                  "better": 1,
+                  "fromAreaMods": "yes",
+                  "matchers": [
+                    {
+                      "string": "Blight Monsters spawn #% faster"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_1837341489"
+                      ],
+                      "enchant": [
+                        "enchant.stat_1837341489"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Blight Monsters spawn #% faster"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 60,
+                  "min": 60,
+                  "max": 60
+                }
+              },
+              "contributes": {
+                "value": 60,
+                "min": 60,
+                "max": 60
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Area is infested with Fungal Growths\nCan be Anointed up to 3 times",
+            "better": 1,
+            "fromAreaMods": "yes",
+            "matchers": [
+              {
+                "string": "Area is infested with Fungal Growths\nCan be Anointed up to # times"
+              },
+              {
+                "string": "Area is infested with Fungal Growths\nCan be Anointed up to 3 times",
+                "value": 1
+              }
+            ],
+            "trade": {
+              "ids": {
+                "implicit": [
+                  "implicit.stat_299373046"
+                ]
+              }
+            }
+          },
+          "type": "implicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "implicit",
+                  "tags": []
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Area is infested with Fungal Growths\nCan be Anointed up to 3 times",
+                      "better": 1,
+                      "fromAreaMods": "yes",
+                      "matchers": [
+                        {
+                          "string": "Area is infested with Fungal Growths\nCan be Anointed up to # times"
+                        },
+                        {
+                          "string": "Area is infested with Fungal Growths\nCan be Anointed up to 3 times",
+                          "value": 1
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "implicit": [
+                            "implicit.stat_299373046"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Area is infested with Fungal Growths\nCan be Anointed up to 3 times",
+                      "value": 1
+                    },
+                    "roll": {
+                      "unscalable": true,
+                      "dp": false,
+                      "value": 1,
+                      "min": 1,
+                      "max": 1
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Area is infested with Fungal Growths\nCan be Anointed up to 3 times",
+                  "better": 1,
+                  "fromAreaMods": "yes",
+                  "matchers": [
+                    {
+                      "string": "Area is infested with Fungal Growths\nCan be Anointed up to # times"
+                    },
+                    {
+                      "string": "Area is infested with Fungal Growths\nCan be Anointed up to 3 times",
+                      "value": 1
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "implicit": [
+                        "implicit.stat_299373046"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Area is infested with Fungal Growths\nCan be Anointed up to 3 times",
+                  "value": 1
+                },
+                "roll": {
+                  "unscalable": true,
+                  "dp": false,
+                  "value": 1,
+                  "min": 1,
+                  "max": 1
+                }
+              },
+              "contributes": {
+                "value": 1,
+                "min": 1,
+                "max": 1
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Area contains many Totems",
+            "better": 1,
+            "fromAreaMods": "yes",
+            "matchers": [
+              {
+                "string": "Area contains many Totems"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_1000591322"
+                ],
+                "fractured": [
+                  "fractured.stat_1000591322"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "prefix",
+                  "name": "Ceremonial",
+                  "tier": 1,
+                  "tags": []
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Area contains many Totems",
+                      "better": 1,
+                      "fromAreaMods": "yes",
+                      "matchers": [
+                        {
+                          "string": "Area contains many Totems"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_1000591322"
+                          ],
+                          "fractured": [
+                            "fractured.stat_1000591322"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Area contains many Totems"
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Area contains many Totems",
+                  "better": 1,
+                  "fromAreaMods": "yes",
+                  "matchers": [
+                    {
+                      "string": "Area contains many Totems"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_1000591322"
+                      ],
+                      "fractured": [
+                        "fractured.stat_1000591322"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Area contains many Totems"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "#% more Monster Life",
+            "better": 1,
+            "fromAreaMods": "yes",
+            "matchers": [
+              {
+                "string": "#% more Monster Life"
+              },
+              {
+                "string": "#% less Monster Life",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_95249895"
+                ],
+                "implicit": [
+                  "implicit.stat_95249895"
+                ],
+                "fractured": [
+                  "fractured.stat_95249895"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "prefix",
+                  "name": "Fecund",
+                  "tier": 1,
+                  "tags": [
+                    "Life"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% more Monster Life",
+                      "better": 1,
+                      "fromAreaMods": "yes",
+                      "matchers": [
+                        {
+                          "string": "#% more Monster Life"
+                        },
+                        {
+                          "string": "#% less Monster Life",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_95249895"
+                          ],
+                          "implicit": [
+                            "implicit.stat_95249895"
+                          ],
+                          "fractured": [
+                            "fractured.stat_95249895"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% more Monster Life"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 43,
+                      "min": 40,
+                      "max": 49
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% more Monster Life",
+                  "better": 1,
+                  "fromAreaMods": "yes",
+                  "matchers": [
+                    {
+                      "string": "#% more Monster Life"
+                    },
+                    {
+                      "string": "#% less Monster Life",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_95249895"
+                      ],
+                      "implicit": [
+                        "implicit.stat_95249895"
+                      ],
+                      "fractured": [
+                        "fractured.stat_95249895"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% more Monster Life"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 43,
+                  "min": 40,
+                  "max": 49
+                }
+              },
+              "contributes": {
+                "value": 43,
+                "min": 40,
+                "max": 49
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Area is inhabited by Lunaris fanatics",
+            "better": 1,
+            "fromAreaMods": "yes",
+            "matchers": [
+              {
+                "string": "Area is inhabited by Lunaris fanatics"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_3134632618"
+                ],
+                "fractured": [
+                  "fractured.stat_3134632618"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "prefix",
+                  "name": "Lunar",
+                  "tier": 1,
+                  "tags": []
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Area is inhabited by Lunaris fanatics",
+                      "better": 1,
+                      "fromAreaMods": "yes",
+                      "matchers": [
+                        {
+                          "string": "Area is inhabited by Lunaris fanatics"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_3134632618"
+                          ],
+                          "fractured": [
+                            "fractured.stat_3134632618"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Area is inhabited by Lunaris fanatics"
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Area is inhabited by Lunaris fanatics",
+                  "better": 1,
+                  "fromAreaMods": "yes",
+                  "matchers": [
+                    {
+                      "string": "Area is inhabited by Lunaris fanatics"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_3134632618"
+                      ],
+                      "fractured": [
+                        "fractured.stat_3134632618"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Area is inhabited by Lunaris fanatics"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Players are Cursed with Vulnerability",
+            "better": 1,
+            "fromAreaMods": "yes",
+            "matchers": [
+              {
+                "string": "Players are Cursed with Vulnerability"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_1366534040"
+                ],
+                "fractured": [
+                  "fractured.stat_1366534040"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "suffix",
+                  "name": "of Vulnerability",
+                  "tier": 1,
+                  "tags": [
+                    "Caster",
+                    "Curse"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Players are Cursed with Vulnerability",
+                      "better": 1,
+                      "fromAreaMods": "yes",
+                      "matchers": [
+                        {
+                          "string": "Players are Cursed with Vulnerability"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_1366534040"
+                          ],
+                          "fractured": [
+                            "fractured.stat_1366534040"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Players are Cursed with Vulnerability"
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Players are Cursed with Vulnerability",
+                  "better": 1,
+                  "fromAreaMods": "yes",
+                  "matchers": [
+                    {
+                      "string": "Players are Cursed with Vulnerability"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_1366534040"
+                      ],
+                      "fractured": [
+                        "fractured.stat_1366534040"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Players are Cursed with Vulnerability"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Players cannot Regenerate Life, Mana or Energy Shield",
+            "better": 1,
+            "fromAreaMods": "yes",
+            "matchers": [
+              {
+                "string": "Players cannot Regenerate Life, Mana or Energy Shield"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_1910157106"
+                ],
+                "fractured": [
+                  "fractured.stat_1910157106"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "suffix",
+                  "name": "of Stasis",
+                  "tier": 1,
+                  "tags": [
+                    "Life",
+                    "Mana",
+                    "Defences",
+                    "Energy Shield"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Players cannot Regenerate Life, Mana or Energy Shield",
+                      "better": 1,
+                      "fromAreaMods": "yes",
+                      "matchers": [
+                        {
+                          "string": "Players cannot Regenerate Life, Mana or Energy Shield"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_1910157106"
+                          ],
+                          "fractured": [
+                            "fractured.stat_1910157106"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Players cannot Regenerate Life, Mana or Energy Shield"
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Players cannot Regenerate Life, Mana or Energy Shield",
+                  "better": 1,
+                  "fromAreaMods": "yes",
+                  "matchers": [
+                    {
+                      "string": "Players cannot Regenerate Life, Mana or Energy Shield"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_1910157106"
+                      ],
+                      "fractured": [
+                        "fractured.stat_1910157106"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Players cannot Regenerate Life, Mana or Energy Shield"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Monsters have #% chance to Blind on Hit",
+            "better": 1,
+            "fromAreaMods": "yes",
+            "matchers": [
+              {
+                "string": "Monsters have #% chance to Blind on Hit"
+              },
+              {
+                "string": "Monsters Blind on Hit",
+                "value": 100
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_1629869774"
+                ],
+                "fractured": [
+                  "fractured.stat_1629869774"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "suffix",
+                  "name": "of Blinding",
+                  "tier": 1,
+                  "tags": []
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Monsters have #% chance to Blind on Hit",
+                      "better": 1,
+                      "fromAreaMods": "yes",
+                      "matchers": [
+                        {
+                          "string": "Monsters have #% chance to Blind on Hit"
+                        },
+                        {
+                          "string": "Monsters Blind on Hit",
+                          "value": 100
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_1629869774"
+                          ],
+                          "fractured": [
+                            "fractured.stat_1629869774"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Monsters Blind on Hit",
+                      "value": 100
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 100,
+                      "min": 100,
+                      "max": 100
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Monsters have #% chance to Blind on Hit",
+                  "better": 1,
+                  "fromAreaMods": "yes",
+                  "matchers": [
+                    {
+                      "string": "Monsters have #% chance to Blind on Hit"
+                    },
+                    {
+                      "string": "Monsters Blind on Hit",
+                      "value": 100
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_1629869774"
+                      ],
+                      "fractured": [
+                        "fractured.stat_1629869774"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Monsters Blind on Hit",
+                  "value": 100
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 100,
+                  "min": 100,
+                  "max": 100
+                }
+              },
+              "contributes": {
+                "value": 100,
+                "min": 100,
+                "max": 100
+              }
+            }
+          ]
+        }
+      ],
+      "unknownModifiers": [
+        {
+          "text": "Lanes of Blight Encounters have 25% chance for an additional Reward Chest",
+          "type": "enchant"
+        },
+        {
+          "text": "Encounter duration is 100 seconds shorter",
+          "type": "enchant"
+        },
+        {
+          "text": "Natural inhabitants of this area have been removed — Unscalable Value",
+          "type": "implicit"
+        }
+      ],
+      "influences": [],
+      "info": {
+        "name": "Blighted Map",
+        "refName": "Blighted Map",
+        "namespace": "ITEM",
+        "craftable": {
+          "category": "Map"
+        },
+        "icon": "/images/maps/blight1.png",
+        "tradeDisc": "blighted",
+        "area": {
+          "blighted": true
+        }
+      },
+      "infoVariants": [
+        {
+          "name": "Blighted Map",
+          "refName": "Blighted Map",
+          "namespace": "ITEM",
+          "craftable": {
+            "category": "Map"
+          },
+          "icon": "/images/maps/blight1.png",
+          "tradeDisc": "blighted",
+          "area": {
+            "blighted": true
+          }
+        }
+      ],
+      "rawText": "Item Class: Maps\nRarity: Rare\nTerror Frontier\nBlighted Map (Tier 13)\n--------\nMap Area: Grave Trough\nAtlas Drops: +75% (augmented)\nItem Rarity: +45% (augmented)\nMonster Pack Size: +47% (augmented)\n--------\nItem Level: 83\n--------\nMonster Level: 80\n--------\nBlight Monsters spawn 60% faster (enchant)\nLanes of Blight Encounters have 25% chance for an additional Reward Chest (enchant)\nEncounter duration is 100 seconds shorter (enchant)\n--------\n{ Implicit Modifier }\nArea is infested with Fungal Growths\nCan be Anointed up to 3 times — Unscalable Value\nNatural inhabitants of this area have been removed — Unscalable Value\n--------\n{ Prefix Modifier \"Ceremonial\" (Tier: 1) }\nArea contains many Totems — Unscalable Value\n{ Prefix Modifier \"Fecund\" (Tier: 1) — Life }\n43(40-49)% more Monster Life\n{ Prefix Modifier \"Lunar\" (Tier: 1) }\nArea is inhabited by Lunaris fanatics — Unscalable Value\n{ Suffix Modifier \"of Vulnerability\" (Tier: 1) — Caster, Curse }\nPlayers are Cursed with Vulnerability\n(Vulnerability is a Hex which increases Physical Damage taken by 15% and causes Hits to have +25% chance to inflict Bleeding on the target. It lasts 8 seconds)\n{ Suffix Modifier \"of Stasis\" (Tier: 1) — Life, Mana, Defences, Energy Shield }\nPlayers cannot Regenerate Life, Mana or Energy Shield — Unscalable Value\n{ Suffix Modifier \"of Blinding\" (Tier: 1) }\nMonsters Blind on Hit\n--------\nTravel to a Map of this tier or lower by using this in a personal Map Device. Maps can only be used once. \n--------\nCorrupted\n",
+      "mapTier": 13,
+      "itemLevel": 83,
+      "isCorrupted": {},
+      "mapArea": {
+        "name": "Grave Trough",
+        "refName": "Grave Trough",
+        "namespace": "AREA",
+        "tradeDisc": "34760",
+        "icon": "",
+        "area": {
+          "screenshot": "https://i.imgur.com/ee5davj.jpg"
+        }
+      },
+      "areaAtlasDrops": 75,
+      "areaItemRarity": 45,
+      "areaPackSize": 47
+    }
+  },
+  "presets": {
+    "active": "filters.preset_bulk",
+    "presets": [
+      {
+        "id": "filters.preset_bulk",
+        "filters": {
+          "searchExact": {
+            "baseType": "Blighted Map",
+            "baseTypeTrade": "Map",
+            "discriminatorTrade": "map",
+            "sub": {
+              "baseType": "Grave Trough",
+              "baseTypeTrade": "34760",
+              "discriminatorTrade": "blighted",
+              "disabled": false
+            }
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": "chaos_divine",
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": true
+          },
+          "mapBlighted": {
+            "value": "Blighted"
+          },
+          "mapTier": {
+            "value": 13,
+            "disabled": false
+          },
+          "corrupted": {
+            "value": true,
+            "twice": false,
+            "exact": false
+          },
+          "rarity": {
+            "value": "nonunique",
+            "disabled": false
+          }
+        },
+        "stats": []
+      }
+    ]
+  },
+  "tradeMode": "trade",
+  "tradeQuery": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "and",
+          "filters": []
+        }
+      ],
+      "filters": {
+        "trade_filters": {
+          "filters": {
+            "price": {
+              "option": "chaos_divine"
+            },
+            "collapse": {
+              "option": "true"
+            }
+          }
+        },
+        "type_filters": {
+          "filters": {
+            "rarity": {
+              "option": "nonunique"
+            }
+          }
+        },
+        "misc_filters": {
+          "filters": {
+            "twice_corrupted": {
+              "option": "false"
+            }
+          }
+        },
+        "map_filters": {
+          "filters": {
+            "map_tier": {
+              "min": 13,
+              "max": 13
+            },
+            "map_blighted": {
+              "option": "true"
+            }
+          }
+        }
+      },
+      "type": {
+        "discriminator": "blighted",
+        "option": "34760"
+      }
+    },
+    "sort": {
+      "price": "asc"
+    }
+  }
+}

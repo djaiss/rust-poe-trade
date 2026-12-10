@@ -1,0 +1,1341 @@
+{
+  "parsed": {
+    "ok": {
+      "rarity": "Rare",
+      "category": "Map",
+      "name": "Morbid Progression",
+      "baseType": "Blighted Map",
+      "isUnidentified": false,
+      "newMods": [
+        {
+          "info": {
+            "type": "enchant",
+            "tags": []
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Blight Monsters spawn #% faster",
+                "better": 1,
+                "fromAreaMods": "yes",
+                "matchers": [
+                  {
+                    "string": "Blight Monsters spawn #% faster"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_1837341489"
+                    ],
+                    "enchant": [
+                      "enchant.stat_1837341489"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Blight Monsters spawn #% faster"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 60,
+                "min": 60,
+                "max": 60
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "implicit",
+            "tags": []
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Area is infested with Fungal Growths\nCan be Anointed up to 3 times",
+                "better": 1,
+                "fromAreaMods": "yes",
+                "matchers": [
+                  {
+                    "string": "Area is infested with Fungal Growths\nCan be Anointed up to # times"
+                  },
+                  {
+                    "string": "Area is infested with Fungal Growths\nCan be Anointed up to 3 times",
+                    "value": 1
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "implicit": [
+                      "implicit.stat_299373046"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Area is infested with Fungal Growths\nCan be Anointed up to 3 times",
+                "value": 1
+              },
+              "roll": {
+                "unscalable": true,
+                "dp": false,
+                "value": 1,
+                "min": 1,
+                "max": 1
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "prefix",
+            "name": "Freezing",
+            "tier": 1,
+            "tags": [
+              "Damage",
+              "Physical",
+              "Elemental",
+              "Cold"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Monsters deal #% extra Physical Damage as Cold",
+                "better": 1,
+                "fromAreaMods": "yes",
+                "matchers": [
+                  {
+                    "string": "Monsters deal #% extra Physical Damage as Cold"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_3448216135"
+                    ],
+                    "fractured": [
+                      "fractured.stat_3448216135"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Monsters deal #% extra Physical Damage as Cold"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 90,
+                "min": 90,
+                "max": 110
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "prefix",
+            "name": "Hexwarded",
+            "tier": 1,
+            "tags": [
+              "Caster",
+              "Curse"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% less effect of Curses on Monsters",
+                "better": -1,
+                "fromAreaMods": "yes",
+                "matchers": [
+                  {
+                    "string": "#% more effect of Curses on Monsters"
+                  },
+                  {
+                    "string": "#% less effect of Curses on Monsters",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_3796523155"
+                    ],
+                    "fractured": [
+                      "fractured.stat_3796523155"
+                    ]
+                  },
+                  "inverted": true
+                }
+              },
+              "translation": {
+                "string": "#% less effect of Curses on Monsters",
+                "negate": true
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": -60,
+                "min": -60,
+                "max": -60
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "prefix",
+            "name": "Conflagrating",
+            "tier": 1,
+            "tags": [
+              "Elemental",
+              "Fire",
+              "Ailment"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "All Monster Damage from Hits always Ignites",
+                "better": 1,
+                "fromAreaMods": "yes",
+                "matchers": [
+                  {
+                    "string": "All Monster Damage from Hits always Ignites"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_816367946"
+                    ],
+                    "fractured": [
+                      "fractured.stat_816367946"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "All Monster Damage from Hits always Ignites"
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "suffix",
+            "name": "of Miring",
+            "tier": 1,
+            "tags": [
+              "Attack"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Monsters have #% increased Accuracy Rating",
+                "better": 1,
+                "fromAreaMods": "yes",
+                "matchers": [
+                  {
+                    "string": "Monsters have #% increased Accuracy Rating"
+                  },
+                  {
+                    "string": "Monsters have #% reduced Accuracy Rating",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_1588049749"
+                    ],
+                    "fractured": [
+                      "fractured.stat_1588049749"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Monsters have #% increased Accuracy Rating"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 50,
+                "min": 50,
+                "max": 50
+              }
+            },
+            {
+              "stat": {
+                "ref": "Players Prevent +#% of Suppressed Spell Damage",
+                "better": 1,
+                "fromAreaMods": "yes",
+                "matchers": [
+                  {
+                    "string": "Players have #% to amount of Suppressed Spell Damage Prevented"
+                  },
+                  {
+                    "string": "Players Prevent #% of Suppressed Spell Damage"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_286947568"
+                    ],
+                    "fractured": [
+                      "fractured.stat_286947568"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Players have #% to amount of Suppressed Spell Damage Prevented"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": -20,
+                "min": -20,
+                "max": -20
+              }
+            }
+          ]
+        }
+      ],
+      "statsByType": [
+        {
+          "stat": {
+            "ref": "Blight Monsters spawn #% faster",
+            "better": 1,
+            "fromAreaMods": "yes",
+            "matchers": [
+              {
+                "string": "Blight Monsters spawn #% faster"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_1837341489"
+                ],
+                "enchant": [
+                  "enchant.stat_1837341489"
+                ]
+              }
+            }
+          },
+          "type": "enchant",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "enchant",
+                  "tags": []
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Blight Monsters spawn #% faster",
+                      "better": 1,
+                      "fromAreaMods": "yes",
+                      "matchers": [
+                        {
+                          "string": "Blight Monsters spawn #% faster"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_1837341489"
+                          ],
+                          "enchant": [
+                            "enchant.stat_1837341489"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Blight Monsters spawn #% faster"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 60,
+                      "min": 60,
+                      "max": 60
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Blight Monsters spawn #% faster",
+                  "better": 1,
+                  "fromAreaMods": "yes",
+                  "matchers": [
+                    {
+                      "string": "Blight Monsters spawn #% faster"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_1837341489"
+                      ],
+                      "enchant": [
+                        "enchant.stat_1837341489"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Blight Monsters spawn #% faster"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 60,
+                  "min": 60,
+                  "max": 60
+                }
+              },
+              "contributes": {
+                "value": 60,
+                "min": 60,
+                "max": 60
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Area is infested with Fungal Growths\nCan be Anointed up to 3 times",
+            "better": 1,
+            "fromAreaMods": "yes",
+            "matchers": [
+              {
+                "string": "Area is infested with Fungal Growths\nCan be Anointed up to # times"
+              },
+              {
+                "string": "Area is infested with Fungal Growths\nCan be Anointed up to 3 times",
+                "value": 1
+              }
+            ],
+            "trade": {
+              "ids": {
+                "implicit": [
+                  "implicit.stat_299373046"
+                ]
+              }
+            }
+          },
+          "type": "implicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "implicit",
+                  "tags": []
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Area is infested with Fungal Growths\nCan be Anointed up to 3 times",
+                      "better": 1,
+                      "fromAreaMods": "yes",
+                      "matchers": [
+                        {
+                          "string": "Area is infested with Fungal Growths\nCan be Anointed up to # times"
+                        },
+                        {
+                          "string": "Area is infested with Fungal Growths\nCan be Anointed up to 3 times",
+                          "value": 1
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "implicit": [
+                            "implicit.stat_299373046"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Area is infested with Fungal Growths\nCan be Anointed up to 3 times",
+                      "value": 1
+                    },
+                    "roll": {
+                      "unscalable": true,
+                      "dp": false,
+                      "value": 1,
+                      "min": 1,
+                      "max": 1
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Area is infested with Fungal Growths\nCan be Anointed up to 3 times",
+                  "better": 1,
+                  "fromAreaMods": "yes",
+                  "matchers": [
+                    {
+                      "string": "Area is infested with Fungal Growths\nCan be Anointed up to # times"
+                    },
+                    {
+                      "string": "Area is infested with Fungal Growths\nCan be Anointed up to 3 times",
+                      "value": 1
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "implicit": [
+                        "implicit.stat_299373046"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Area is infested with Fungal Growths\nCan be Anointed up to 3 times",
+                  "value": 1
+                },
+                "roll": {
+                  "unscalable": true,
+                  "dp": false,
+                  "value": 1,
+                  "min": 1,
+                  "max": 1
+                }
+              },
+              "contributes": {
+                "value": 1,
+                "min": 1,
+                "max": 1
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Monsters deal #% extra Physical Damage as Cold",
+            "better": 1,
+            "fromAreaMods": "yes",
+            "matchers": [
+              {
+                "string": "Monsters deal #% extra Physical Damage as Cold"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_3448216135"
+                ],
+                "fractured": [
+                  "fractured.stat_3448216135"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "prefix",
+                  "name": "Freezing",
+                  "tier": 1,
+                  "tags": [
+                    "Damage",
+                    "Physical",
+                    "Elemental",
+                    "Cold"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Monsters deal #% extra Physical Damage as Cold",
+                      "better": 1,
+                      "fromAreaMods": "yes",
+                      "matchers": [
+                        {
+                          "string": "Monsters deal #% extra Physical Damage as Cold"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_3448216135"
+                          ],
+                          "fractured": [
+                            "fractured.stat_3448216135"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Monsters deal #% extra Physical Damage as Cold"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 90,
+                      "min": 90,
+                      "max": 110
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Monsters deal #% extra Physical Damage as Cold",
+                  "better": 1,
+                  "fromAreaMods": "yes",
+                  "matchers": [
+                    {
+                      "string": "Monsters deal #% extra Physical Damage as Cold"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_3448216135"
+                      ],
+                      "fractured": [
+                        "fractured.stat_3448216135"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Monsters deal #% extra Physical Damage as Cold"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 90,
+                  "min": 90,
+                  "max": 110
+                }
+              },
+              "contributes": {
+                "value": 90,
+                "min": 90,
+                "max": 110
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "#% less effect of Curses on Monsters",
+            "better": -1,
+            "fromAreaMods": "yes",
+            "matchers": [
+              {
+                "string": "#% more effect of Curses on Monsters"
+              },
+              {
+                "string": "#% less effect of Curses on Monsters",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_3796523155"
+                ],
+                "fractured": [
+                  "fractured.stat_3796523155"
+                ]
+              },
+              "inverted": true
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "prefix",
+                  "name": "Hexwarded",
+                  "tier": 1,
+                  "tags": [
+                    "Caster",
+                    "Curse"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% less effect of Curses on Monsters",
+                      "better": -1,
+                      "fromAreaMods": "yes",
+                      "matchers": [
+                        {
+                          "string": "#% more effect of Curses on Monsters"
+                        },
+                        {
+                          "string": "#% less effect of Curses on Monsters",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_3796523155"
+                          ],
+                          "fractured": [
+                            "fractured.stat_3796523155"
+                          ]
+                        },
+                        "inverted": true
+                      }
+                    },
+                    "translation": {
+                      "string": "#% less effect of Curses on Monsters",
+                      "negate": true
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": -60,
+                      "min": -60,
+                      "max": -60
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% less effect of Curses on Monsters",
+                  "better": -1,
+                  "fromAreaMods": "yes",
+                  "matchers": [
+                    {
+                      "string": "#% more effect of Curses on Monsters"
+                    },
+                    {
+                      "string": "#% less effect of Curses on Monsters",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_3796523155"
+                      ],
+                      "fractured": [
+                        "fractured.stat_3796523155"
+                      ]
+                    },
+                    "inverted": true
+                  }
+                },
+                "translation": {
+                  "string": "#% less effect of Curses on Monsters",
+                  "negate": true
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": -60,
+                  "min": -60,
+                  "max": -60
+                }
+              },
+              "contributes": {
+                "value": -60,
+                "min": -60,
+                "max": -60
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "All Monster Damage from Hits always Ignites",
+            "better": 1,
+            "fromAreaMods": "yes",
+            "matchers": [
+              {
+                "string": "All Monster Damage from Hits always Ignites"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_816367946"
+                ],
+                "fractured": [
+                  "fractured.stat_816367946"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "prefix",
+                  "name": "Conflagrating",
+                  "tier": 1,
+                  "tags": [
+                    "Elemental",
+                    "Fire",
+                    "Ailment"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "All Monster Damage from Hits always Ignites",
+                      "better": 1,
+                      "fromAreaMods": "yes",
+                      "matchers": [
+                        {
+                          "string": "All Monster Damage from Hits always Ignites"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_816367946"
+                          ],
+                          "fractured": [
+                            "fractured.stat_816367946"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "All Monster Damage from Hits always Ignites"
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "All Monster Damage from Hits always Ignites",
+                  "better": 1,
+                  "fromAreaMods": "yes",
+                  "matchers": [
+                    {
+                      "string": "All Monster Damage from Hits always Ignites"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_816367946"
+                      ],
+                      "fractured": [
+                        "fractured.stat_816367946"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "All Monster Damage from Hits always Ignites"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Monsters have #% increased Accuracy Rating",
+            "better": 1,
+            "fromAreaMods": "yes",
+            "matchers": [
+              {
+                "string": "Monsters have #% increased Accuracy Rating"
+              },
+              {
+                "string": "Monsters have #% reduced Accuracy Rating",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_1588049749"
+                ],
+                "fractured": [
+                  "fractured.stat_1588049749"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "suffix",
+                  "name": "of Miring",
+                  "tier": 1,
+                  "tags": [
+                    "Attack"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Monsters have #% increased Accuracy Rating",
+                      "better": 1,
+                      "fromAreaMods": "yes",
+                      "matchers": [
+                        {
+                          "string": "Monsters have #% increased Accuracy Rating"
+                        },
+                        {
+                          "string": "Monsters have #% reduced Accuracy Rating",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_1588049749"
+                          ],
+                          "fractured": [
+                            "fractured.stat_1588049749"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Monsters have #% increased Accuracy Rating"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 50,
+                      "min": 50,
+                      "max": 50
+                    }
+                  },
+                  {
+                    "stat": {
+                      "ref": "Players Prevent +#% of Suppressed Spell Damage",
+                      "better": 1,
+                      "fromAreaMods": "yes",
+                      "matchers": [
+                        {
+                          "string": "Players have #% to amount of Suppressed Spell Damage Prevented"
+                        },
+                        {
+                          "string": "Players Prevent #% of Suppressed Spell Damage"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_286947568"
+                          ],
+                          "fractured": [
+                            "fractured.stat_286947568"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Players have #% to amount of Suppressed Spell Damage Prevented"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": -20,
+                      "min": -20,
+                      "max": -20
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Monsters have #% increased Accuracy Rating",
+                  "better": 1,
+                  "fromAreaMods": "yes",
+                  "matchers": [
+                    {
+                      "string": "Monsters have #% increased Accuracy Rating"
+                    },
+                    {
+                      "string": "Monsters have #% reduced Accuracy Rating",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_1588049749"
+                      ],
+                      "fractured": [
+                        "fractured.stat_1588049749"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Monsters have #% increased Accuracy Rating"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 50,
+                  "min": 50,
+                  "max": 50
+                }
+              },
+              "contributes": {
+                "value": 50,
+                "min": 50,
+                "max": 50
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Players Prevent +#% of Suppressed Spell Damage",
+            "better": 1,
+            "fromAreaMods": "yes",
+            "matchers": [
+              {
+                "string": "Players have #% to amount of Suppressed Spell Damage Prevented"
+              },
+              {
+                "string": "Players Prevent #% of Suppressed Spell Damage"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_286947568"
+                ],
+                "fractured": [
+                  "fractured.stat_286947568"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "suffix",
+                  "name": "of Miring",
+                  "tier": 1,
+                  "tags": [
+                    "Attack"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Monsters have #% increased Accuracy Rating",
+                      "better": 1,
+                      "fromAreaMods": "yes",
+                      "matchers": [
+                        {
+                          "string": "Monsters have #% increased Accuracy Rating"
+                        },
+                        {
+                          "string": "Monsters have #% reduced Accuracy Rating",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_1588049749"
+                          ],
+                          "fractured": [
+                            "fractured.stat_1588049749"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Monsters have #% increased Accuracy Rating"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 50,
+                      "min": 50,
+                      "max": 50
+                    }
+                  },
+                  {
+                    "stat": {
+                      "ref": "Players Prevent +#% of Suppressed Spell Damage",
+                      "better": 1,
+                      "fromAreaMods": "yes",
+                      "matchers": [
+                        {
+                          "string": "Players have #% to amount of Suppressed Spell Damage Prevented"
+                        },
+                        {
+                          "string": "Players Prevent #% of Suppressed Spell Damage"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_286947568"
+                          ],
+                          "fractured": [
+                            "fractured.stat_286947568"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Players have #% to amount of Suppressed Spell Damage Prevented"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": -20,
+                      "min": -20,
+                      "max": -20
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Players Prevent +#% of Suppressed Spell Damage",
+                  "better": 1,
+                  "fromAreaMods": "yes",
+                  "matchers": [
+                    {
+                      "string": "Players have #% to amount of Suppressed Spell Damage Prevented"
+                    },
+                    {
+                      "string": "Players Prevent #% of Suppressed Spell Damage"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_286947568"
+                      ],
+                      "fractured": [
+                        "fractured.stat_286947568"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Players have #% to amount of Suppressed Spell Damage Prevented"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": -20,
+                  "min": -20,
+                  "max": -20
+                }
+              },
+              "contributes": {
+                "value": -20,
+                "min": -20,
+                "max": -20
+              }
+            }
+          ]
+        }
+      ],
+      "unknownModifiers": [
+        {
+          "text": "Lanes of Blight Encounters have 25% chance for an additional Reward Chest",
+          "type": "enchant"
+        },
+        {
+          "text": "Encounter duration is 100 seconds shorter",
+          "type": "enchant"
+        },
+        {
+          "text": "Natural inhabitants of this area have been removed — Unscalable Value",
+          "type": "implicit"
+        }
+      ],
+      "influences": [],
+      "info": {
+        "name": "Blighted Map",
+        "refName": "Blighted Map",
+        "namespace": "ITEM",
+        "craftable": {
+          "category": "Map"
+        },
+        "icon": "/images/maps/blight1.png",
+        "tradeDisc": "blighted",
+        "area": {
+          "blighted": true
+        }
+      },
+      "infoVariants": [
+        {
+          "name": "Blighted Map",
+          "refName": "Blighted Map",
+          "namespace": "ITEM",
+          "craftable": {
+            "category": "Map"
+          },
+          "icon": "/images/maps/blight1.png",
+          "tradeDisc": "blighted",
+          "area": {
+            "blighted": true
+          }
+        }
+      ],
+      "rawText": "Item Class: Maps\nRarity: Rare\nMorbid Progression\nBlighted Map (Tier 14)\n--------\nMap Area: Mineral Pools\nAtlas Drops: +52% (augmented)\nItem Rarity: +31% (augmented)\nMonster Pack Size: +38% (augmented)\n--------\nItem Level: 83\n--------\nMonster Level: 81\n--------\nBlight Monsters spawn 60% faster (enchant)\nLanes of Blight Encounters have 25% chance for an additional Reward Chest (enchant)\nEncounter duration is 100 seconds shorter (enchant)\n--------\n{ Implicit Modifier }\nArea is infested with Fungal Growths\nCan be Anointed up to 3 times — Unscalable Value\nNatural inhabitants of this area have been removed — Unscalable Value\n--------\n{ Prefix Modifier \"Freezing\" (Tier: 1) — Damage, Physical, Elemental, Cold }\nMonsters deal 90(90-110)% extra Physical Damage as Cold\n{ Prefix Modifier \"Hexwarded\" (Tier: 1) — Caster, Curse }\n60% less effect of Curses on Monsters\n{ Prefix Modifier \"Conflagrating\" (Tier: 1) — Elemental, Fire, Ailment }\nAll Monster Damage from Hits always Ignites — Unscalable Value\n(Ignite deals Fire Damage over time, based on the base Fire Damage of the Skill, for 4 seconds)\n{ Suffix Modifier \"of Miring\" (Tier: 1) — Attack }\nMonsters have 50% increased Accuracy Rating\nPlayers have -20% to amount of Suppressed Spell Damage Prevented\n(40% of Damage from Suppressed Hits and Ailments they inflict is prevented)\n--------\nTravel to a Map of this tier or lower by using this in a personal Map Device. Maps can only be used once. \n--------\nCorrupted\n",
+      "mapTier": 14,
+      "itemLevel": 83,
+      "isCorrupted": {},
+      "mapArea": {
+        "name": "Mineral Pools",
+        "refName": "Mineral Pools",
+        "namespace": "AREA",
+        "tradeDisc": "44313",
+        "icon": "",
+        "area": {
+          "screenshot": "https://i.imgur.com/AvgBb6c.jpg"
+        }
+      },
+      "areaAtlasDrops": 52,
+      "areaItemRarity": 31,
+      "areaPackSize": 38
+    }
+  },
+  "presets": {
+    "active": "filters.preset_bulk",
+    "presets": [
+      {
+        "id": "filters.preset_bulk",
+        "filters": {
+          "searchExact": {
+            "baseType": "Blighted Map",
+            "baseTypeTrade": "Map",
+            "discriminatorTrade": "map",
+            "sub": {
+              "baseType": "Mineral Pools",
+              "baseTypeTrade": "44313",
+              "discriminatorTrade": "blighted",
+              "disabled": false
+            }
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": "chaos_divine",
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": true
+          },
+          "mapBlighted": {
+            "value": "Blighted"
+          },
+          "mapTier": {
+            "value": 14,
+            "disabled": false
+          },
+          "corrupted": {
+            "value": true,
+            "twice": false,
+            "exact": false
+          },
+          "rarity": {
+            "value": "nonunique",
+            "disabled": false
+          }
+        },
+        "stats": []
+      }
+    ]
+  },
+  "tradeMode": "trade",
+  "tradeQuery": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "and",
+          "filters": []
+        }
+      ],
+      "filters": {
+        "trade_filters": {
+          "filters": {
+            "price": {
+              "option": "chaos_divine"
+            },
+            "collapse": {
+              "option": "true"
+            }
+          }
+        },
+        "type_filters": {
+          "filters": {
+            "rarity": {
+              "option": "nonunique"
+            }
+          }
+        },
+        "misc_filters": {
+          "filters": {
+            "twice_corrupted": {
+              "option": "false"
+            }
+          }
+        },
+        "map_filters": {
+          "filters": {
+            "map_tier": {
+              "min": 14,
+              "max": 14
+            },
+            "map_blighted": {
+              "option": "true"
+            }
+          }
+        }
+      },
+      "type": {
+        "discriminator": "blighted",
+        "option": "44313"
+      }
+    },
+    "sort": {
+      "price": "asc"
+    }
+  }
+}

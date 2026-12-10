@@ -1,0 +1,20 @@
+Item Class: Stackable Currency
+Rarity: Currency
+Wailing Essence of Wrath
+--------
+Stack Size: 1/10
+--------
+Upgrades a normal item to rare with one guaranteed property
+Properties restricted to level 75 and below
+
+Bow: Adds (11-14) to (208-242) Lightning Damage
+Quiver: (24-29)% to Lightning Resistance
+Two Handed Melee Weapon: Adds (11-14) to (208-242) Lightning Damage
+Other Weapon: Adds (5-8) to (112-131) Lightning Damage
+
+Armour: (24-29)% to Lightning Resistance
+
+Belt: (24-29)% to Lightning Resistance
+Other Jewellery: (16-18)% increased Lightning Damage
+--------
+Right click this item then left click a normal item to apply it.

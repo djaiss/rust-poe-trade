@@ -1,0 +1,105 @@
+{
+  "parsed": {
+    "ok": {
+      "category": "Gem",
+      "name": "More Duration Support",
+      "isUnidentified": false,
+      "newMods": [],
+      "statsByType": [],
+      "unknownModifiers": [],
+      "influences": [],
+      "info": {
+        "name": "More Duration Support",
+        "refName": "More Duration Support",
+        "namespace": "GEM",
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9TdXBwb3J0L0luY3JlYXNlZER1cmF0aW9uIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/a5db7ae0bd/IncreasedDuration.png",
+        "gem": {
+          "maxLevel": 20
+        }
+      },
+      "infoVariants": [
+        {
+          "name": "More Duration Support",
+          "refName": "More Duration Support",
+          "namespace": "GEM",
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9TdXBwb3J0L0luY3JlYXNlZER1cmF0aW9uIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/a5db7ae0bd/IncreasedDuration.png",
+          "gem": {
+            "maxLevel": 20
+          }
+        }
+      ],
+      "rawText": "Item Class: Support Gems\nRarity: Gem\nMore Duration Support\n--------\nSupport, Duration\nLevel: 19\nCost & Reservation Multiplier: 130%\n--------\nRequirements:\nLevel: 68\nStr: 108 (unmet)\n--------\nSupports any skill with a duration.\n--------\nSupported Skills have 39% more Skill Effect Duration\n\nAdditional Effects From Quality:\nSupported Skills have 0(0-10)% more Skill Effect Duration\n--------\nExperience: 191,825,757/211,508,743\n--------\nThis is a Support Gem. It does not grant a bonus to your character, but to skills in sockets connected to it. Place into an item socket connected to a socket containing the Skill Gem you wish to augment. Right click to remove from a socket.\n",
+      "gemLevel": 19
+    }
+  },
+  "presets": {
+    "active": "filters.preset_exact",
+    "presets": [
+      {
+        "id": "filters.preset_exact",
+        "filters": {
+          "searchExact": {
+            "baseType": "More Duration Support",
+            "baseTypeTrade": "More Duration Support"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": "chaos_divine",
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": true
+          },
+          "corrupted": {
+            "value": false,
+            "twice": false
+          },
+          "gemLevel": {
+            "value": 19,
+            "disabled": true
+          }
+        },
+        "stats": []
+      }
+    ]
+  },
+  "tradeMode": "trade",
+  "tradeQuery": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "and",
+          "filters": []
+        }
+      ],
+      "filters": {
+        "trade_filters": {
+          "filters": {
+            "price": {
+              "option": "chaos_divine"
+            },
+            "collapse": {
+              "option": "true"
+            }
+          }
+        },
+        "misc_filters": {
+          "filters": {
+            "corrupted": {
+              "option": "false"
+            }
+          }
+        }
+      },
+      "type": "More Duration Support"
+    },
+    "sort": {
+      "price": "asc"
+    }
+  }
+}

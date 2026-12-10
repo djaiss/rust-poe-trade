@@ -1,0 +1,20 @@
+Item Class: Stackable Currency
+Rarity: Currency
+Shrieking Essence of Anger
+--------
+Stack Size: 2/10
+--------
+Upgrades a normal item to rare or reforges a rare item, guaranteeing one property
+
+Bow: Adds (137-188) to (279-325) Fire Damage
+Quiver: (42-45)% to Fire Resistance
+Two Handed Melee Weapon: Adds (137-188) to (279-325) Fire Damage
+Other Weapon: Adds (74-101) to (150-175) Fire Damage
+
+Armour: (42-45)% to Fire Resistance
+
+Belt: (42-45)% to Fire Resistance
+Other Jewellery: (27-30)% increased Fire Damage
+--------
+Right click this item then left click a normal or rare item to apply it.
+Shift click to unstack.

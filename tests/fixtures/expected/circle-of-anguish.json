@@ -1,0 +1,2181 @@
+{
+  "parsed": {
+    "ok": {
+      "rarity": "Unique",
+      "category": "Ring",
+      "name": "Circle of Anguish",
+      "baseType": "Ruby Ring",
+      "isUnidentified": false,
+      "newMods": [
+        {
+          "info": {
+            "type": "implicit",
+            "mechanic": "synthesised",
+            "tags": [
+              "Attribute"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "+# to Strength",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "# to Strength"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_4080418644"
+                    ],
+                    "implicit": [
+                      "implicit.stat_4080418644"
+                    ],
+                    "fractured": [
+                      "fractured.stat_4080418644"
+                    ],
+                    "crafted": [
+                      "crafted.stat_4080418644"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "# to Strength"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 8,
+                "min": 6,
+                "max": 8
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "implicit",
+            "mechanic": "synthesised",
+            "tags": [
+              "Elemental",
+              "Lightning",
+              "Resistance"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "+#% to Lightning Resistance",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% to Lightning Resistance"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_1671376347"
+                    ],
+                    "implicit": [
+                      "implicit.stat_1671376347"
+                    ],
+                    "fractured": [
+                      "fractured.stat_1671376347"
+                    ],
+                    "crafted": [
+                      "crafted.stat_1671376347"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% to Lightning Resistance"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 9,
+                "min": 9,
+                "max": 10
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": [
+              "Attribute"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "+# to Strength",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "# to Strength"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_4080418644"
+                    ],
+                    "implicit": [
+                      "implicit.stat_4080418644"
+                    ],
+                    "fractured": [
+                      "fractured.stat_4080418644"
+                    ],
+                    "crafted": [
+                      "crafted.stat_4080418644"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "# to Strength"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 28,
+                "min": 20,
+                "max": 30
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": [
+              "Damage",
+              "Elemental",
+              "Fire"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Adds # to # Fire Damage",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "Adds # to # Fire Damage"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "pseudo": [
+                      "pseudo.pseudo_adds_fire_damage"
+                    ],
+                    "explicit": [
+                      "explicit.stat_321077055"
+                    ],
+                    "implicit": [
+                      "implicit.stat_321077055"
+                    ],
+                    "fractured": [
+                      "fractured.stat_321077055"
+                    ],
+                    "crafted": [
+                      "crafted.stat_321077055"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Adds # to # Fire Damage"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 26.5,
+                "min": 23,
+                "max": 30
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": [
+              "Elemental",
+              "Fire",
+              "Resistance"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "+#% to Fire Resistance",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% to Fire Resistance"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_3372524247"
+                    ],
+                    "implicit": [
+                      "implicit.stat_3372524247"
+                    ],
+                    "fractured": [
+                      "fractured.stat_3372524247"
+                    ],
+                    "crafted": [
+                      "crafted.stat_3372524247"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% to Fire Resistance"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 25,
+                "min": 20,
+                "max": 30
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": []
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Herald of Ash has #% increased Buff Effect",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "Herald of Ash has #% increased Buff Effect"
+                  },
+                  {
+                    "string": "Herald of Ash has #% reduced Buff Effect",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_2154349925"
+                    ],
+                    "implicit": [
+                      "implicit.stat_2154349925"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Herald of Ash has #% increased Buff Effect"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 58,
+                "min": 40,
+                "max": 60
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": [
+              "Damage",
+              "Elemental",
+              "Fire"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% increased Fire Damage while affected by Herald of Ash",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% increased Fire Damage while affected by Herald of Ash"
+                  },
+                  {
+                    "string": "#% reduced Fire Damage while affected by Herald of Ash",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_2775776604"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% increased Fire Damage while affected by Herald of Ash"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 60,
+                "min": 40,
+                "max": 60
+              }
+            }
+          ]
+        }
+      ],
+      "statsByType": [
+        {
+          "stat": {
+            "ref": "+# to Strength",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "# to Strength"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_4080418644"
+                ],
+                "implicit": [
+                  "implicit.stat_4080418644"
+                ],
+                "fractured": [
+                  "fractured.stat_4080418644"
+                ],
+                "crafted": [
+                  "crafted.stat_4080418644"
+                ]
+              }
+            }
+          },
+          "type": "implicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "implicit",
+                  "mechanic": "synthesised",
+                  "tags": [
+                    "Attribute"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "+# to Strength",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "# to Strength"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_4080418644"
+                          ],
+                          "implicit": [
+                            "implicit.stat_4080418644"
+                          ],
+                          "fractured": [
+                            "fractured.stat_4080418644"
+                          ],
+                          "crafted": [
+                            "crafted.stat_4080418644"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "# to Strength"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 8,
+                      "min": 6,
+                      "max": 8
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "+# to Strength",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "# to Strength"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_4080418644"
+                      ],
+                      "implicit": [
+                        "implicit.stat_4080418644"
+                      ],
+                      "fractured": [
+                        "fractured.stat_4080418644"
+                      ],
+                      "crafted": [
+                        "crafted.stat_4080418644"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "# to Strength"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 8,
+                  "min": 6,
+                  "max": 8
+                }
+              },
+              "contributes": {
+                "value": 8,
+                "min": 6,
+                "max": 8
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "+#% to Lightning Resistance",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% to Lightning Resistance"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_1671376347"
+                ],
+                "implicit": [
+                  "implicit.stat_1671376347"
+                ],
+                "fractured": [
+                  "fractured.stat_1671376347"
+                ],
+                "crafted": [
+                  "crafted.stat_1671376347"
+                ]
+              }
+            }
+          },
+          "type": "implicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "implicit",
+                  "mechanic": "synthesised",
+                  "tags": [
+                    "Elemental",
+                    "Lightning",
+                    "Resistance"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "+#% to Lightning Resistance",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% to Lightning Resistance"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_1671376347"
+                          ],
+                          "implicit": [
+                            "implicit.stat_1671376347"
+                          ],
+                          "fractured": [
+                            "fractured.stat_1671376347"
+                          ],
+                          "crafted": [
+                            "crafted.stat_1671376347"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% to Lightning Resistance"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 9,
+                      "min": 9,
+                      "max": 10
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "+#% to Lightning Resistance",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% to Lightning Resistance"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_1671376347"
+                      ],
+                      "implicit": [
+                        "implicit.stat_1671376347"
+                      ],
+                      "fractured": [
+                        "fractured.stat_1671376347"
+                      ],
+                      "crafted": [
+                        "crafted.stat_1671376347"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% to Lightning Resistance"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 9,
+                  "min": 9,
+                  "max": 10
+                }
+              },
+              "contributes": {
+                "value": 9,
+                "min": 9,
+                "max": 10
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "+# to Strength",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "# to Strength"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_4080418644"
+                ],
+                "implicit": [
+                  "implicit.stat_4080418644"
+                ],
+                "fractured": [
+                  "fractured.stat_4080418644"
+                ],
+                "crafted": [
+                  "crafted.stat_4080418644"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": [
+                    "Attribute"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "+# to Strength",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "# to Strength"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_4080418644"
+                          ],
+                          "implicit": [
+                            "implicit.stat_4080418644"
+                          ],
+                          "fractured": [
+                            "fractured.stat_4080418644"
+                          ],
+                          "crafted": [
+                            "crafted.stat_4080418644"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "# to Strength"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 28,
+                      "min": 20,
+                      "max": 30
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "+# to Strength",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "# to Strength"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_4080418644"
+                      ],
+                      "implicit": [
+                        "implicit.stat_4080418644"
+                      ],
+                      "fractured": [
+                        "fractured.stat_4080418644"
+                      ],
+                      "crafted": [
+                        "crafted.stat_4080418644"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "# to Strength"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 28,
+                  "min": 20,
+                  "max": 30
+                }
+              },
+              "contributes": {
+                "value": 28,
+                "min": 20,
+                "max": 30
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Adds # to # Fire Damage",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "Adds # to # Fire Damage"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "pseudo": [
+                  "pseudo.pseudo_adds_fire_damage"
+                ],
+                "explicit": [
+                  "explicit.stat_321077055"
+                ],
+                "implicit": [
+                  "implicit.stat_321077055"
+                ],
+                "fractured": [
+                  "fractured.stat_321077055"
+                ],
+                "crafted": [
+                  "crafted.stat_321077055"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": [
+                    "Damage",
+                    "Elemental",
+                    "Fire"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Adds # to # Fire Damage",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "Adds # to # Fire Damage"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "pseudo": [
+                            "pseudo.pseudo_adds_fire_damage"
+                          ],
+                          "explicit": [
+                            "explicit.stat_321077055"
+                          ],
+                          "implicit": [
+                            "implicit.stat_321077055"
+                          ],
+                          "fractured": [
+                            "fractured.stat_321077055"
+                          ],
+                          "crafted": [
+                            "crafted.stat_321077055"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Adds # to # Fire Damage"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 26.5,
+                      "min": 23,
+                      "max": 30
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Adds # to # Fire Damage",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "Adds # to # Fire Damage"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "pseudo": [
+                        "pseudo.pseudo_adds_fire_damage"
+                      ],
+                      "explicit": [
+                        "explicit.stat_321077055"
+                      ],
+                      "implicit": [
+                        "implicit.stat_321077055"
+                      ],
+                      "fractured": [
+                        "fractured.stat_321077055"
+                      ],
+                      "crafted": [
+                        "crafted.stat_321077055"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Adds # to # Fire Damage"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 26.5,
+                  "min": 23,
+                  "max": 30
+                }
+              },
+              "contributes": {
+                "value": 26.5,
+                "min": 23,
+                "max": 30
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "+#% to Fire Resistance",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% to Fire Resistance"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_3372524247"
+                ],
+                "implicit": [
+                  "implicit.stat_3372524247"
+                ],
+                "fractured": [
+                  "fractured.stat_3372524247"
+                ],
+                "crafted": [
+                  "crafted.stat_3372524247"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": [
+                    "Elemental",
+                    "Fire",
+                    "Resistance"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "+#% to Fire Resistance",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% to Fire Resistance"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_3372524247"
+                          ],
+                          "implicit": [
+                            "implicit.stat_3372524247"
+                          ],
+                          "fractured": [
+                            "fractured.stat_3372524247"
+                          ],
+                          "crafted": [
+                            "crafted.stat_3372524247"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% to Fire Resistance"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 25,
+                      "min": 20,
+                      "max": 30
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "+#% to Fire Resistance",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% to Fire Resistance"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_3372524247"
+                      ],
+                      "implicit": [
+                        "implicit.stat_3372524247"
+                      ],
+                      "fractured": [
+                        "fractured.stat_3372524247"
+                      ],
+                      "crafted": [
+                        "crafted.stat_3372524247"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% to Fire Resistance"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 25,
+                  "min": 20,
+                  "max": 30
+                }
+              },
+              "contributes": {
+                "value": 25,
+                "min": 20,
+                "max": 30
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Herald of Ash has #% increased Buff Effect",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "Herald of Ash has #% increased Buff Effect"
+              },
+              {
+                "string": "Herald of Ash has #% reduced Buff Effect",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_2154349925"
+                ],
+                "implicit": [
+                  "implicit.stat_2154349925"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": []
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Herald of Ash has #% increased Buff Effect",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "Herald of Ash has #% increased Buff Effect"
+                        },
+                        {
+                          "string": "Herald of Ash has #% reduced Buff Effect",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_2154349925"
+                          ],
+                          "implicit": [
+                            "implicit.stat_2154349925"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Herald of Ash has #% increased Buff Effect"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 58,
+                      "min": 40,
+                      "max": 60
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Herald of Ash has #% increased Buff Effect",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "Herald of Ash has #% increased Buff Effect"
+                    },
+                    {
+                      "string": "Herald of Ash has #% reduced Buff Effect",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_2154349925"
+                      ],
+                      "implicit": [
+                        "implicit.stat_2154349925"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Herald of Ash has #% increased Buff Effect"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 58,
+                  "min": 40,
+                  "max": 60
+                }
+              },
+              "contributes": {
+                "value": 58,
+                "min": 40,
+                "max": 60
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "#% increased Fire Damage while affected by Herald of Ash",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% increased Fire Damage while affected by Herald of Ash"
+              },
+              {
+                "string": "#% reduced Fire Damage while affected by Herald of Ash",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_2775776604"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": [
+                    "Damage",
+                    "Elemental",
+                    "Fire"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% increased Fire Damage while affected by Herald of Ash",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Fire Damage while affected by Herald of Ash"
+                        },
+                        {
+                          "string": "#% reduced Fire Damage while affected by Herald of Ash",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_2775776604"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased Fire Damage while affected by Herald of Ash"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 60,
+                      "min": 40,
+                      "max": 60
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% increased Fire Damage while affected by Herald of Ash",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% increased Fire Damage while affected by Herald of Ash"
+                    },
+                    {
+                      "string": "#% reduced Fire Damage while affected by Herald of Ash",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_2775776604"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% increased Fire Damage while affected by Herald of Ash"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 60,
+                  "min": 40,
+                  "max": 60
+                }
+              },
+              "contributes": {
+                "value": 60,
+                "min": 40,
+                "max": 60
+              }
+            }
+          ]
+        }
+      ],
+      "unknownModifiers": [],
+      "influences": [],
+      "info": {
+        "name": "Circle of Anguish",
+        "refName": "Circle of Anguish",
+        "namespace": "UNIQUE",
+        "unique": {
+          "base": "Ruby Ring",
+          "fixedStats": [
+            "Adds # to # Fire Damage"
+          ],
+          "disenchantValue": 3.12
+        },
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvU3ludGhlc2lzRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJzeW50aGVzaXNlZCI6dHJ1ZX1d/f64b382150/SynthesisFire.png"
+      },
+      "infoVariants": [
+        {
+          "name": "Circle of Anguish",
+          "refName": "Circle of Anguish",
+          "namespace": "UNIQUE",
+          "unique": {
+            "base": "Ruby Ring",
+            "fixedStats": [
+              "Adds # to # Fire Damage"
+            ],
+            "disenchantValue": 3.12
+          },
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvU3ludGhlc2lzRmlyZSIsInciOjEsImgiOjEsInNjYWxlIjoxLCJzeW50aGVzaXNlZCI6dHJ1ZX1d/f64b382150/SynthesisFire.png"
+        }
+      ],
+      "rawText": "Item Class: Rings\nRarity: Unique\nCircle of Anguish\nSynthesised Ruby Ring\n--------\nRequirements:\nLevel: 52\n--------\nItem Level: 83\n--------\n{ Implicit Modifier — Attribute }\n+8(6-8) to Strength\n{ Implicit Modifier — Elemental, Lightning, Resistance }\n+9(9-10)% to Lightning Resistance\n--------\n{ Unique Modifier — Attribute }\n+28(20-30) to Strength\n{ Unique Modifier — Damage, Elemental, Fire }\nAdds 25(20-25) to 28(26-35) Fire Damage\n{ Unique Modifier — Elemental, Fire, Resistance }\n+25(20-30)% to Fire Resistance\n{ Unique Modifier }\nHerald of Ash has 58(40-60)% increased Buff Effect\n{ Unique Modifier — Damage, Elemental, Fire }\n60(40-60)% increased Fire Damage while affected by Herald of Ash\n--------\nI condemned an innocent man to the pyres, but to admit this mistake is to condemn myself.\nMy only choice is to strive harder.\n--------\nSynthesised Item\n",
+      "isSynthesised": true,
+      "itemLevel": 83,
+      "uniqueBase": {
+        "name": "Ruby Ring",
+        "refName": "Ruby Ring",
+        "namespace": "ITEM",
+        "craftable": {
+          "category": "Ring"
+        },
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvUmluZzciLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/0e04df86a3/Ring7.png"
+      },
+      "dustEquivalent": 7410
+    }
+  },
+  "presets": {
+    "active": "filters.preset_pseudo",
+    "presets": [
+      {
+        "id": "filters.preset_pseudo",
+        "filters": {
+          "searchExact": {
+            "name": "Circle of Anguish",
+            "nameTrade": "Circle of Anguish",
+            "baseTypeTrade": "Ruby Ring"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": null,
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": false
+          },
+          "notCatalysed": {
+            "disabled": false
+          },
+          "corrupted": {
+            "value": false,
+            "twice": false,
+            "exact": false
+          },
+          "foulborn": {
+            "value": false
+          },
+          "vestigial": {
+            "value": false
+          }
+        },
+        "stats": [
+          {
+            "tradeId": [
+              "implicit.stat_4080418644"
+            ],
+            "statRef": "+# to Strength",
+            "text": "# to Strength",
+            "tag": "synthesised",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "implicit",
+                    "mechanic": "synthesised",
+                    "tags": [
+                      "Attribute"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "+# to Strength",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "# to Strength"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_4080418644"
+                            ],
+                            "implicit": [
+                              "implicit.stat_4080418644"
+                            ],
+                            "fractured": [
+                              "fractured.stat_4080418644"
+                            ],
+                            "crafted": [
+                              "crafted.stat_4080418644"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "# to Strength"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 8,
+                        "min": 6,
+                        "max": 8
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "+# to Strength",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "# to Strength"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_4080418644"
+                        ],
+                        "implicit": [
+                          "implicit.stat_4080418644"
+                        ],
+                        "fractured": [
+                          "fractured.stat_4080418644"
+                        ],
+                        "crafted": [
+                          "crafted.stat_4080418644"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "# to Strength"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 8,
+                    "min": 6,
+                    "max": 8
+                  }
+                },
+                "contributes": {
+                  "value": 8,
+                  "min": 6,
+                  "max": 8
+                }
+              }
+            ],
+            "roll": {
+              "value": 8,
+              "min": 8,
+              "default": {
+                "min": 8,
+                "max": 8
+              },
+              "bounds": {
+                "min": 6,
+                "max": 8
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "implicit.stat_1671376347"
+            ],
+            "statRef": "+#% to Lightning Resistance",
+            "text": "#% to Lightning Resistance",
+            "tag": "synthesised",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "implicit",
+                    "mechanic": "synthesised",
+                    "tags": [
+                      "Elemental",
+                      "Lightning",
+                      "Resistance"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "+#% to Lightning Resistance",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% to Lightning Resistance"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_1671376347"
+                            ],
+                            "implicit": [
+                              "implicit.stat_1671376347"
+                            ],
+                            "fractured": [
+                              "fractured.stat_1671376347"
+                            ],
+                            "crafted": [
+                              "crafted.stat_1671376347"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% to Lightning Resistance"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 9,
+                        "min": 9,
+                        "max": 10
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "+#% to Lightning Resistance",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% to Lightning Resistance"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_1671376347"
+                        ],
+                        "implicit": [
+                          "implicit.stat_1671376347"
+                        ],
+                        "fractured": [
+                          "fractured.stat_1671376347"
+                        ],
+                        "crafted": [
+                          "crafted.stat_1671376347"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% to Lightning Resistance"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 9,
+                    "min": 9,
+                    "max": 10
+                  }
+                },
+                "contributes": {
+                  "value": 9,
+                  "min": 9,
+                  "max": 10
+                }
+              }
+            ],
+            "roll": {
+              "value": 9,
+              "min": 9,
+              "default": {
+                "min": 9,
+                "max": 10
+              },
+              "bounds": {
+                "min": 9,
+                "max": 10
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "explicit.stat_4080418644"
+            ],
+            "statRef": "+# to Strength",
+            "text": "# to Strength",
+            "tag": "variant",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": [
+                      "Attribute"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "+# to Strength",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "# to Strength"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_4080418644"
+                            ],
+                            "implicit": [
+                              "implicit.stat_4080418644"
+                            ],
+                            "fractured": [
+                              "fractured.stat_4080418644"
+                            ],
+                            "crafted": [
+                              "crafted.stat_4080418644"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "# to Strength"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 28,
+                        "min": 20,
+                        "max": 30
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "+# to Strength",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "# to Strength"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_4080418644"
+                        ],
+                        "implicit": [
+                          "implicit.stat_4080418644"
+                        ],
+                        "fractured": [
+                          "fractured.stat_4080418644"
+                        ],
+                        "crafted": [
+                          "crafted.stat_4080418644"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "# to Strength"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 28,
+                    "min": 20,
+                    "max": 30
+                  }
+                },
+                "contributes": {
+                  "value": 28,
+                  "min": 20,
+                  "max": 30
+                }
+              }
+            ],
+            "roll": {
+              "value": 28,
+              "min": 27,
+              "default": {
+                "min": 27,
+                "max": 29
+              },
+              "bounds": {
+                "min": 20,
+                "max": 30
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.8
+            },
+            "disabled": false
+          },
+          {
+            "tradeId": [
+              "explicit.stat_321077055"
+            ],
+            "statRef": "Adds # to # Fire Damage",
+            "text": "Adds # to # Fire Damage",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": [
+                      "Damage",
+                      "Elemental",
+                      "Fire"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Adds # to # Fire Damage",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "Adds # to # Fire Damage"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "pseudo": [
+                              "pseudo.pseudo_adds_fire_damage"
+                            ],
+                            "explicit": [
+                              "explicit.stat_321077055"
+                            ],
+                            "implicit": [
+                              "implicit.stat_321077055"
+                            ],
+                            "fractured": [
+                              "fractured.stat_321077055"
+                            ],
+                            "crafted": [
+                              "crafted.stat_321077055"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Adds # to # Fire Damage"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 26.5,
+                        "min": 23,
+                        "max": 30
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Adds # to # Fire Damage",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "Adds # to # Fire Damage"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "pseudo": [
+                          "pseudo.pseudo_adds_fire_damage"
+                        ],
+                        "explicit": [
+                          "explicit.stat_321077055"
+                        ],
+                        "implicit": [
+                          "implicit.stat_321077055"
+                        ],
+                        "fractured": [
+                          "fractured.stat_321077055"
+                        ],
+                        "crafted": [
+                          "crafted.stat_321077055"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Adds # to # Fire Damage"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 26.5,
+                    "min": 23,
+                    "max": 30
+                  }
+                },
+                "contributes": {
+                  "value": 26.5,
+                  "min": 23,
+                  "max": 30
+                }
+              }
+            ],
+            "roll": {
+              "value": 26,
+              "min": 25,
+              "default": {
+                "min": 25,
+                "max": 28
+              },
+              "bounds": {
+                "min": 23,
+                "max": 30
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.5
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "explicit.stat_3372524247"
+            ],
+            "statRef": "+#% to Fire Resistance",
+            "text": "#% to Fire Resistance",
+            "tag": "variant",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": [
+                      "Elemental",
+                      "Fire",
+                      "Resistance"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "+#% to Fire Resistance",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% to Fire Resistance"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_3372524247"
+                            ],
+                            "implicit": [
+                              "implicit.stat_3372524247"
+                            ],
+                            "fractured": [
+                              "fractured.stat_3372524247"
+                            ],
+                            "crafted": [
+                              "crafted.stat_3372524247"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% to Fire Resistance"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 25,
+                        "min": 20,
+                        "max": 30
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "+#% to Fire Resistance",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% to Fire Resistance"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_3372524247"
+                        ],
+                        "implicit": [
+                          "implicit.stat_3372524247"
+                        ],
+                        "fractured": [
+                          "fractured.stat_3372524247"
+                        ],
+                        "crafted": [
+                          "crafted.stat_3372524247"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% to Fire Resistance"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 25,
+                    "min": 20,
+                    "max": 30
+                  }
+                },
+                "contributes": {
+                  "value": 25,
+                  "min": 20,
+                  "max": 30
+                }
+              }
+            ],
+            "roll": {
+              "value": 25,
+              "min": 24,
+              "default": {
+                "min": 24,
+                "max": 26
+              },
+              "bounds": {
+                "min": 20,
+                "max": 30
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.5
+            },
+            "disabled": false
+          },
+          {
+            "tradeId": [
+              "explicit.stat_2154349925"
+            ],
+            "statRef": "Herald of Ash has #% increased Buff Effect",
+            "text": "Herald of Ash has #% increased Buff Effect",
+            "tag": "variant",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": []
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Herald of Ash has #% increased Buff Effect",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "Herald of Ash has #% increased Buff Effect"
+                          },
+                          {
+                            "string": "Herald of Ash has #% reduced Buff Effect",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_2154349925"
+                            ],
+                            "implicit": [
+                              "implicit.stat_2154349925"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Herald of Ash has #% increased Buff Effect"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 58,
+                        "min": 40,
+                        "max": 60
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Herald of Ash has #% increased Buff Effect",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "Herald of Ash has #% increased Buff Effect"
+                      },
+                      {
+                        "string": "Herald of Ash has #% reduced Buff Effect",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_2154349925"
+                        ],
+                        "implicit": [
+                          "implicit.stat_2154349925"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Herald of Ash has #% increased Buff Effect"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 58,
+                    "min": 40,
+                    "max": 60
+                  }
+                },
+                "contributes": {
+                  "value": 58,
+                  "min": 40,
+                  "max": 60
+                }
+              }
+            ],
+            "roll": {
+              "value": 58,
+              "min": 56,
+              "default": {
+                "min": 56,
+                "max": 60
+              },
+              "bounds": {
+                "min": 40,
+                "max": 60
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.9
+            },
+            "disabled": false
+          },
+          {
+            "tradeId": [
+              "explicit.stat_2775776604"
+            ],
+            "statRef": "#% increased Fire Damage while affected by Herald of Ash",
+            "text": "#% increased Fire Damage while affected by Herald of Ash",
+            "tag": "variant",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": [
+                      "Damage",
+                      "Elemental",
+                      "Fire"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% increased Fire Damage while affected by Herald of Ash",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Fire Damage while affected by Herald of Ash"
+                          },
+                          {
+                            "string": "#% reduced Fire Damage while affected by Herald of Ash",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_2775776604"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Fire Damage while affected by Herald of Ash"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 60,
+                        "min": 40,
+                        "max": 60
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% increased Fire Damage while affected by Herald of Ash",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% increased Fire Damage while affected by Herald of Ash"
+                      },
+                      {
+                        "string": "#% reduced Fire Damage while affected by Herald of Ash",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_2775776604"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% increased Fire Damage while affected by Herald of Ash"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 60,
+                    "min": 40,
+                    "max": 60
+                  }
+                },
+                "contributes": {
+                  "value": 60,
+                  "min": 40,
+                  "max": 60
+                }
+              }
+            ],
+            "roll": {
+              "value": 60,
+              "min": 60,
+              "default": {
+                "min": 60,
+                "max": 60
+              },
+              "bounds": {
+                "min": 40,
+                "max": 60
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": false
+          }
+        ]
+      }
+    ]
+  },
+  "tradeMode": "trade",
+  "tradeQuery": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "and",
+          "filters": [
+            {
+              "id": "implicit.stat_4080418644",
+              "value": {
+                "min": 8
+              },
+              "disabled": true
+            },
+            {
+              "id": "implicit.stat_1671376347",
+              "value": {
+                "min": 9
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_4080418644",
+              "value": {
+                "min": 27
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_321077055",
+              "value": {
+                "min": 25
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3372524247",
+              "value": {
+                "min": 24
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2154349925",
+              "value": {
+                "min": 56
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_2775776604",
+              "value": {
+                "min": 60
+              },
+              "disabled": false
+            }
+          ]
+        }
+      ],
+      "filters": {
+        "misc_filters": {
+          "filters": {
+            "corrupted": {
+              "option": "false"
+            },
+            "foulborn_item": {
+              "option": "false"
+            },
+            "vestigial": {
+              "option": "false"
+            },
+            "quality": {
+              "max": 0
+            }
+          }
+        }
+      },
+      "name": "Circle of Anguish",
+      "type": "Ruby Ring"
+    },
+    "sort": {
+      "price": "asc"
+    }
+  }
+}

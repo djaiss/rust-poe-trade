@@ -1,0 +1,84 @@
+{
+  "parsed": {
+    "ok": {
+      "category": "Currency",
+      "name": "Screaming Essence of Greed",
+      "isUnidentified": false,
+      "newMods": [],
+      "statsByType": [],
+      "unknownModifiers": [],
+      "influences": [],
+      "info": {
+        "name": "Screaming Essence of Greed",
+        "refName": "Screaming Essence of Greed",
+        "namespace": "ITEM",
+        "tradeTag": "screaming-essence-of-greed",
+        "exchangeable": true,
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXNzZW5jZS9HcmVlZDUiLCJzY2FsZSI6MX1d/f78130ca89/Greed5.png"
+      },
+      "infoVariants": [
+        {
+          "name": "Screaming Essence of Greed",
+          "refName": "Screaming Essence of Greed",
+          "namespace": "ITEM",
+          "tradeTag": "screaming-essence-of-greed",
+          "exchangeable": true,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXNzZW5jZS9HcmVlZDUiLCJzY2FsZSI6MX1d/f78130ca89/Greed5.png"
+        }
+      ],
+      "rawText": "Item Class: Stackable Currency\nRarity: Currency\nScreaming Essence of Greed\n--------\nStack Size: 3/10\n--------\nUpgrades a normal item to rare or reforges a rare item, guaranteeing one property\n\nQuiver: (0.9-1.1)% of Physical Attack Damage Leeched as Life\nWeapon: (3.3-3.6)% of Physical Attack Damage Leeched as Life\n\nGloves: (61-75) to maximum Life\nBoots: (61-75) to maximum Life\nHelmet: (61-75) to maximum Life\nShield: (100-114) to maximum Life\nOther Armour: (130-144) to maximum Life\n\nBelt: (24-27)% increased Flask Life Recovery rate\nOther Jewellery: Regenerate (24.1-32) Life per second\n--------\nRight click this item then left click a normal or rare item to apply it.\nShift click to unstack.\n",
+      "stackSize": {
+        "value": 3,
+        "max": 10
+      }
+    }
+  },
+  "presets": {
+    "active": "filters.preset_exact",
+    "presets": [
+      {
+        "id": "filters.preset_exact",
+        "filters": {
+          "searchExact": {
+            "baseType": "Screaming Essence of Greed",
+            "baseTypeTrade": "Screaming Essence of Greed"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": "chaos_divine",
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": true
+          },
+          "stackSize": {
+            "value": 3,
+            "disabled": true
+          }
+        },
+        "stats": []
+      }
+    ]
+  },
+  "tradeMode": "bulk",
+  "tradeQuery": {
+    "engine": "new",
+    "query": {
+      "have": [
+        "divine",
+        "chaos"
+      ],
+      "want": [
+        "screaming-essence-of-greed"
+      ],
+      "status": {
+        "option": "online"
+      }
+    },
+    "sort": {
+      "have": "asc"
+    }
+  }
+}

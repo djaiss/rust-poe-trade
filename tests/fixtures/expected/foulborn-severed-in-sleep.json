@@ -1,0 +1,1489 @@
+{
+  "parsed": {
+    "ok": {
+      "rarity": "Unique",
+      "category": "One-Handed Sword",
+      "name": "Severed in Sleep",
+      "baseType": "Cutlass",
+      "isUnidentified": false,
+      "newMods": [
+        {
+          "info": {
+            "type": "implicit",
+            "tags": [
+              "Attack"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% increased Global Accuracy Rating",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% increased Global Accuracy Rating"
+                  },
+                  {
+                    "string": "#% reduced Global Accuracy Rating",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_624954515"
+                    ],
+                    "implicit": [
+                      "implicit.stat_624954515"
+                    ],
+                    "fractured": [
+                      "fractured.stat_624954515"
+                    ],
+                    "enchant": [
+                      "enchant.stat_624954515"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% increased Global Accuracy Rating"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 40,
+                "min": 40,
+                "max": 40
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": []
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Grants Level # Envy",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "Grants Level # Envy"
+                  },
+                  {
+                    "string": "Grants Envy",
+                    "value": 1
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.effect_2236653998"
+                    ],
+                    "enchant": [
+                      "enchant.effect_2236653998"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Grants Level # Envy"
+              },
+              "roll": {
+                "unscalable": true,
+                "dp": false,
+                "value": 25,
+                "min": 25,
+                "max": 25
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": []
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Minions have #% chance to inflict Withered on Hit",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "Minions have #% chance to inflict Withered on Hit"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_1387367793"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Minions have #% chance to inflict Withered on Hit"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 60,
+                "min": 60,
+                "max": 60
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": []
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Minions have +#% to Critical Strike Multiplier per Withered Debuff on Enemy",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "Minions have #% to Critical Strike Multiplier per Withered Debuff on Enemy"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_1494965559"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Minions have #% to Critical Strike Multiplier per Withered Debuff on Enemy"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 5,
+                "min": 5,
+                "max": 5
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "mechanic": "foulborn",
+            "tags": [
+              "Chaos",
+              "Minion"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Minions have #% chance to gain Unholy Might for 4 seconds on Kill",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "Minions have #% chance to gain Unholy Might for 4 seconds on Kill"
+                  },
+                  {
+                    "string": "Minions gain Unholy Might for 4 seconds on Kill",
+                    "value": 100
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_3131367308"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Minions have #% chance to gain Unholy Might for 4 seconds on Kill"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 25,
+                "min": 25,
+                "max": 25
+              }
+            }
+          ]
+        }
+      ],
+      "statsByType": [
+        {
+          "stat": {
+            "ref": "#% increased Global Accuracy Rating",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% increased Global Accuracy Rating"
+              },
+              {
+                "string": "#% reduced Global Accuracy Rating",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_624954515"
+                ],
+                "implicit": [
+                  "implicit.stat_624954515"
+                ],
+                "fractured": [
+                  "fractured.stat_624954515"
+                ],
+                "enchant": [
+                  "enchant.stat_624954515"
+                ]
+              }
+            }
+          },
+          "type": "implicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "implicit",
+                  "tags": [
+                    "Attack"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% increased Global Accuracy Rating",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Global Accuracy Rating"
+                        },
+                        {
+                          "string": "#% reduced Global Accuracy Rating",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_624954515"
+                          ],
+                          "implicit": [
+                            "implicit.stat_624954515"
+                          ],
+                          "fractured": [
+                            "fractured.stat_624954515"
+                          ],
+                          "enchant": [
+                            "enchant.stat_624954515"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased Global Accuracy Rating"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 40,
+                      "min": 40,
+                      "max": 40
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% increased Global Accuracy Rating",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% increased Global Accuracy Rating"
+                    },
+                    {
+                      "string": "#% reduced Global Accuracy Rating",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_624954515"
+                      ],
+                      "implicit": [
+                        "implicit.stat_624954515"
+                      ],
+                      "fractured": [
+                        "fractured.stat_624954515"
+                      ],
+                      "enchant": [
+                        "enchant.stat_624954515"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% increased Global Accuracy Rating"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 40,
+                  "min": 40,
+                  "max": 40
+                }
+              },
+              "contributes": {
+                "value": 40,
+                "min": 40,
+                "max": 40
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Grants Level # Envy",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "Grants Level # Envy"
+              },
+              {
+                "string": "Grants Envy",
+                "value": 1
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.effect_2236653998"
+                ],
+                "enchant": [
+                  "enchant.effect_2236653998"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": []
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Grants Level # Envy",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "Grants Level # Envy"
+                        },
+                        {
+                          "string": "Grants Envy",
+                          "value": 1
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.effect_2236653998"
+                          ],
+                          "enchant": [
+                            "enchant.effect_2236653998"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Grants Level # Envy"
+                    },
+                    "roll": {
+                      "unscalable": true,
+                      "dp": false,
+                      "value": 25,
+                      "min": 25,
+                      "max": 25
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Grants Level # Envy",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "Grants Level # Envy"
+                    },
+                    {
+                      "string": "Grants Envy",
+                      "value": 1
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.effect_2236653998"
+                      ],
+                      "enchant": [
+                        "enchant.effect_2236653998"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Grants Level # Envy"
+                },
+                "roll": {
+                  "unscalable": true,
+                  "dp": false,
+                  "value": 25,
+                  "min": 25,
+                  "max": 25
+                }
+              },
+              "contributes": {
+                "value": 25,
+                "min": 25,
+                "max": 25
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Minions have #% chance to inflict Withered on Hit",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "Minions have #% chance to inflict Withered on Hit"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_1387367793"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": []
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Minions have #% chance to inflict Withered on Hit",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "Minions have #% chance to inflict Withered on Hit"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_1387367793"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Minions have #% chance to inflict Withered on Hit"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 60,
+                      "min": 60,
+                      "max": 60
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Minions have #% chance to inflict Withered on Hit",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "Minions have #% chance to inflict Withered on Hit"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_1387367793"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Minions have #% chance to inflict Withered on Hit"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 60,
+                  "min": 60,
+                  "max": 60
+                }
+              },
+              "contributes": {
+                "value": 60,
+                "min": 60,
+                "max": 60
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Minions have +#% to Critical Strike Multiplier per Withered Debuff on Enemy",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "Minions have #% to Critical Strike Multiplier per Withered Debuff on Enemy"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_1494965559"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": []
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Minions have +#% to Critical Strike Multiplier per Withered Debuff on Enemy",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "Minions have #% to Critical Strike Multiplier per Withered Debuff on Enemy"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_1494965559"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Minions have #% to Critical Strike Multiplier per Withered Debuff on Enemy"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 5,
+                      "min": 5,
+                      "max": 5
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Minions have +#% to Critical Strike Multiplier per Withered Debuff on Enemy",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "Minions have #% to Critical Strike Multiplier per Withered Debuff on Enemy"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_1494965559"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Minions have #% to Critical Strike Multiplier per Withered Debuff on Enemy"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 5,
+                  "min": 5,
+                  "max": 5
+                }
+              },
+              "contributes": {
+                "value": 5,
+                "min": 5,
+                "max": 5
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Minions have #% chance to gain Unholy Might for 4 seconds on Kill",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "Minions have #% chance to gain Unholy Might for 4 seconds on Kill"
+              },
+              {
+                "string": "Minions gain Unholy Might for 4 seconds on Kill",
+                "value": 100
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_3131367308"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "mechanic": "foulborn",
+                  "tags": [
+                    "Chaos",
+                    "Minion"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Minions have #% chance to gain Unholy Might for 4 seconds on Kill",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "Minions have #% chance to gain Unholy Might for 4 seconds on Kill"
+                        },
+                        {
+                          "string": "Minions gain Unholy Might for 4 seconds on Kill",
+                          "value": 100
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_3131367308"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Minions have #% chance to gain Unholy Might for 4 seconds on Kill"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 25,
+                      "min": 25,
+                      "max": 25
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Minions have #% chance to gain Unholy Might for 4 seconds on Kill",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "Minions have #% chance to gain Unholy Might for 4 seconds on Kill"
+                    },
+                    {
+                      "string": "Minions gain Unholy Might for 4 seconds on Kill",
+                      "value": 100
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_3131367308"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Minions have #% chance to gain Unholy Might for 4 seconds on Kill"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 25,
+                  "min": 25,
+                  "max": 25
+                }
+              },
+              "contributes": {
+                "value": 25,
+                "min": 25,
+                "max": 25
+              }
+            }
+          ]
+        }
+      ],
+      "unknownModifiers": [],
+      "influences": [],
+      "info": {
+        "name": "Severed in Sleep",
+        "refName": "Severed in Sleep",
+        "namespace": "UNIQUE",
+        "unique": {
+          "base": "Cutlass",
+          "disenchantValue": 0.58
+        },
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9PbmVIYW5kU3dvcmRzL0V0ZXJuYWxTbGVlcDEiLCJ3IjoxLCJoIjozLCJzY2FsZSI6MX1d/60deeaccc5/EternalSleep1.png"
+      },
+      "infoVariants": [
+        {
+          "name": "Severed in Sleep",
+          "refName": "Severed in Sleep",
+          "namespace": "UNIQUE",
+          "unique": {
+            "base": "Cutlass",
+            "disenchantValue": 0.58
+          },
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9PbmVIYW5kU3dvcmRzL0V0ZXJuYWxTbGVlcDEiLCJ3IjoxLCJoIjozLCJzY2FsZSI6MX1d/60deeaccc5/EternalSleep1.png"
+        }
+      ],
+      "rawText": "Item Class: One Hand Swords\nRarity: Unique\nFoulborn Severed in Sleep\nCutlass\n--------\nOne Handed Sword\nPhysical Damage: 13-53\nCritical Strike Chance: 5.00%\nAttacks per Second: 1.55\nWeapon Range: 1.1 metres\n--------\nRequirements:\nLevel: 69\nStr: 55\nDex: 79 (unmet)\n--------\nSockets: W-W-W \n--------\nItem Level: 75\n--------\n{ Implicit Modifier — Attack }\n40% increased Global Accuracy Rating\n--------\n{ Unique Modifier }\nGrants Level 25 ​Envy — Unscalable Value\n{ Unique Modifier }\nMinions have 60% chance to inflict Withered on Hit\n(Withered applies 6% increased Chaos Damage Taken, and can be inflicted up to 15 times)\n{ Unique Modifier }\nMinions have +5% to Critical Strike Multiplier per Withered Debuff on Enemy\n{ Foulborn Unique Modifier — Chaos, Minion }\nMinions have 25% chance to gain Unholy Might for 4 seconds on Kill\n(Unholy Might grants 100% of Physical Damage converted to Chaos Damage and 25% chance to apply Withered on Hit)\n--------\nHis lucky thralls dream eternal,\nbut we must crawl on our own.\n",
+      "isFoulborn": true,
+      "itemLevel": 75,
+      "weaponPHYSICAL": 33,
+      "weaponCRIT": 5,
+      "weaponAS": 1.55,
+      "sockets": {
+        "white": 3
+      },
+      "uniqueBase": {
+        "name": "Cutlass",
+        "refName": "Cutlass",
+        "namespace": "ITEM",
+        "craftable": {
+          "category": "One-Handed Sword"
+        },
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9PbmVIYW5kU3dvcmRzL09uZUhhbmRTd29yZDMiLCJ3IjoxLCJoIjozLCJzY2FsZSI6MX1d/0aa55ff7a1/OneHandSword3.png",
+        "h": 3
+      },
+      "dustEquivalent": 797
+    }
+  },
+  "presets": {
+    "active": "filters.preset_pseudo",
+    "presets": [
+      {
+        "id": "filters.preset_pseudo",
+        "filters": {
+          "searchExact": {
+            "name": "Severed in Sleep",
+            "nameTrade": "Severed in Sleep",
+            "baseTypeTrade": "Cutlass"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": null,
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": false
+          },
+          "corrupted": {
+            "value": false,
+            "twice": false,
+            "exact": false
+          },
+          "foulborn": {
+            "value": true
+          },
+          "vestigial": {
+            "value": false
+          }
+        },
+        "stats": [
+          {
+            "tradeId": [
+              "item.physical_dps"
+            ],
+            "statRef": "Physical DPS: #",
+            "text": "Physical DPS: #",
+            "tag": "property",
+            "sources": [],
+            "roll": {
+              "value": 61,
+              "default": {
+                "min": 61,
+                "max": 62
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true,
+            "hidden": "filters.hide_const_roll"
+          },
+          {
+            "tradeId": [
+              "item.aps"
+            ],
+            "statRef": "Attacks per Second: #",
+            "text": "Attacks per Second: #",
+            "tag": "property",
+            "sources": [],
+            "roll": {
+              "value": 1.55,
+              "default": {
+                "min": 1.55,
+                "max": 1.56
+              },
+              "dp": true,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true,
+            "hidden": "filters.hide_const_roll"
+          },
+          {
+            "tradeId": [
+              "item.crit"
+            ],
+            "statRef": "Critical Strike Chance: #%",
+            "text": "Critical Strike Chance: #%",
+            "tag": "property",
+            "sources": [],
+            "roll": {
+              "value": 5,
+              "default": {
+                "min": 5,
+                "max": 5
+              },
+              "dp": true,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true,
+            "hidden": "filters.hide_const_roll"
+          },
+          {
+            "tradeId": [
+              "implicit.stat_624954515"
+            ],
+            "statRef": "#% increased Global Accuracy Rating",
+            "text": "#% increased Global Accuracy Rating",
+            "tag": "implicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "implicit",
+                    "tags": [
+                      "Attack"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% increased Global Accuracy Rating",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Global Accuracy Rating"
+                          },
+                          {
+                            "string": "#% reduced Global Accuracy Rating",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_624954515"
+                            ],
+                            "implicit": [
+                              "implicit.stat_624954515"
+                            ],
+                            "fractured": [
+                              "fractured.stat_624954515"
+                            ],
+                            "enchant": [
+                              "enchant.stat_624954515"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Global Accuracy Rating"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 40,
+                        "min": 40,
+                        "max": 40
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% increased Global Accuracy Rating",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% increased Global Accuracy Rating"
+                      },
+                      {
+                        "string": "#% reduced Global Accuracy Rating",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_624954515"
+                        ],
+                        "implicit": [
+                          "implicit.stat_624954515"
+                        ],
+                        "fractured": [
+                          "fractured.stat_624954515"
+                        ],
+                        "enchant": [
+                          "enchant.stat_624954515"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% increased Global Accuracy Rating"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 40,
+                    "min": 40,
+                    "max": 40
+                  }
+                },
+                "contributes": {
+                  "value": 40,
+                  "min": 40,
+                  "max": 40
+                }
+              }
+            ],
+            "roll": {
+              "value": 40,
+              "min": 40,
+              "default": {
+                "min": 40,
+                "max": 40
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true,
+            "hidden": "hide_unique_base_implicit"
+          },
+          {
+            "tradeId": [
+              "explicit.effect_2236653998"
+            ],
+            "statRef": "Grants Level # Envy",
+            "text": "Grants Level # Envy",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": []
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Grants Level # Envy",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "Grants Level # Envy"
+                          },
+                          {
+                            "string": "Grants Envy",
+                            "value": 1
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.effect_2236653998"
+                            ],
+                            "enchant": [
+                              "enchant.effect_2236653998"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Grants Level # Envy"
+                      },
+                      "roll": {
+                        "unscalable": true,
+                        "dp": false,
+                        "value": 25,
+                        "min": 25,
+                        "max": 25
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Grants Level # Envy",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "Grants Level # Envy"
+                      },
+                      {
+                        "string": "Grants Envy",
+                        "value": 1
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.effect_2236653998"
+                        ],
+                        "enchant": [
+                          "enchant.effect_2236653998"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Grants Level # Envy"
+                  },
+                  "roll": {
+                    "unscalable": true,
+                    "dp": false,
+                    "value": 25,
+                    "min": 25,
+                    "max": 25
+                  }
+                },
+                "contributes": {
+                  "value": 25,
+                  "min": 25,
+                  "max": 25
+                }
+              }
+            ],
+            "roll": {
+              "value": 25,
+              "default": {
+                "min": 25,
+                "max": 25
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": false,
+            "hidden": "filters.hide_const_roll"
+          },
+          {
+            "tradeId": [
+              "explicit.stat_1387367793"
+            ],
+            "statRef": "Minions have #% chance to inflict Withered on Hit",
+            "text": "Minions have #% chance to inflict Withered on Hit",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": []
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Minions have #% chance to inflict Withered on Hit",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "Minions have #% chance to inflict Withered on Hit"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_1387367793"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Minions have #% chance to inflict Withered on Hit"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 60,
+                        "min": 60,
+                        "max": 60
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Minions have #% chance to inflict Withered on Hit",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "Minions have #% chance to inflict Withered on Hit"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_1387367793"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Minions have #% chance to inflict Withered on Hit"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 60,
+                    "min": 60,
+                    "max": 60
+                  }
+                },
+                "contributes": {
+                  "value": 60,
+                  "min": 60,
+                  "max": 60
+                }
+              }
+            ],
+            "roll": {
+              "value": 60,
+              "default": {
+                "min": 60,
+                "max": 60
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": false,
+            "hidden": "filters.hide_const_roll"
+          },
+          {
+            "tradeId": [
+              "explicit.stat_1494965559"
+            ],
+            "statRef": "Minions have +#% to Critical Strike Multiplier per Withered Debuff on Enemy",
+            "text": "Minions have #% to Critical Strike Multiplier per Withered Debuff on Enemy",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": []
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Minions have +#% to Critical Strike Multiplier per Withered Debuff on Enemy",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "Minions have #% to Critical Strike Multiplier per Withered Debuff on Enemy"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_1494965559"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Minions have #% to Critical Strike Multiplier per Withered Debuff on Enemy"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 5,
+                        "min": 5,
+                        "max": 5
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Minions have +#% to Critical Strike Multiplier per Withered Debuff on Enemy",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "Minions have #% to Critical Strike Multiplier per Withered Debuff on Enemy"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_1494965559"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Minions have #% to Critical Strike Multiplier per Withered Debuff on Enemy"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 5,
+                    "min": 5,
+                    "max": 5
+                  }
+                },
+                "contributes": {
+                  "value": 5,
+                  "min": 5,
+                  "max": 5
+                }
+              }
+            ],
+            "roll": {
+              "value": 5,
+              "default": {
+                "min": 5,
+                "max": 5
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": false,
+            "hidden": "filters.hide_const_roll"
+          },
+          {
+            "tradeId": [
+              "explicit.stat_3131367308"
+            ],
+            "statRef": "Minions have #% chance to gain Unholy Might for 4 seconds on Kill",
+            "text": "Minions have #% chance to gain Unholy Might for 4 seconds on Kill",
+            "tag": "foulborn",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "mechanic": "foulborn",
+                    "tags": [
+                      "Chaos",
+                      "Minion"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Minions have #% chance to gain Unholy Might for 4 seconds on Kill",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "Minions have #% chance to gain Unholy Might for 4 seconds on Kill"
+                          },
+                          {
+                            "string": "Minions gain Unholy Might for 4 seconds on Kill",
+                            "value": 100
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_3131367308"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Minions have #% chance to gain Unholy Might for 4 seconds on Kill"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 25,
+                        "min": 25,
+                        "max": 25
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Minions have #% chance to gain Unholy Might for 4 seconds on Kill",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "Minions have #% chance to gain Unholy Might for 4 seconds on Kill"
+                      },
+                      {
+                        "string": "Minions gain Unholy Might for 4 seconds on Kill",
+                        "value": 100
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_3131367308"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Minions have #% chance to gain Unholy Might for 4 seconds on Kill"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 25,
+                    "min": 25,
+                    "max": 25
+                  }
+                },
+                "contributes": {
+                  "value": 25,
+                  "min": 25,
+                  "max": 25
+                }
+              }
+            ],
+            "roll": {
+              "value": 25,
+              "min": 25,
+              "default": {
+                "min": 25,
+                "max": 25
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": false
+          }
+        ]
+      }
+    ]
+  },
+  "tradeMode": "trade",
+  "tradeQuery": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "and",
+          "filters": [
+            {
+              "id": "implicit.stat_624954515",
+              "value": {
+                "min": 40
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.effect_2236653998",
+              "value": {},
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1387367793",
+              "value": {},
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1494965559",
+              "value": {},
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3131367308",
+              "value": {
+                "min": 25
+              },
+              "disabled": false
+            }
+          ]
+        }
+      ],
+      "filters": {
+        "misc_filters": {
+          "filters": {
+            "corrupted": {
+              "option": "false"
+            },
+            "vestigial": {
+              "option": "false"
+            }
+          }
+        }
+      },
+      "name": "Severed in Sleep",
+      "type": "Cutlass"
+    },
+    "sort": {
+      "price": "asc"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+Item Class: Support Gems
+Rarity: Gem
+Charged Mines Support
+--------
+Critical, Support, Mine
+Level: 19
+Cost & Reservation Multiplier: 140%
+Quality: +20% (augmented)
+--------
+Requirements:
+Level: 68
+Dex: 47 (unmet)
+Int: 68
+--------
+Supports skills which throw mines.
+--------
+Supported Skills have 8% increased Mine Throwing Speed per Frenzy Charge
+Supported Skills have 20% increased Critical Strike Chance per
+Power Charge when used by Mines
+29% chance to gain a Frenzy Charge when a Mine from Supported
+Skills is Detonated targeting an Enemy
+29% chance to gain a Power Charge when a Mine from Supported
+Skills is Detonated targeting an Enemy
+
+Additional Effects From Quality:
+10(0-10)% increased Mine Damage
+--------
+Experience: 124,246,122/211,508,743
+--------
+This is a Support Gem. It does not grant a bonus to your character, but to skills in sockets connected to it. Place into an item socket connected to a socket containing the Skill Gem you wish to augment. Right click to remove from a socket.

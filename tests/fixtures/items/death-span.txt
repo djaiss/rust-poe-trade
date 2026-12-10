@@ -1,0 +1,23 @@
+Item Class: Boots
+Rarity: Rare
+Death Span
+Leatherscale Boots
+--------
+Armour: 13
+Evasion Rating: 13
+--------
+Requirements:
+Level: 9
+--------
+Sockets: W 
+--------
+Item Level: 14
+--------
+{ Prefix Modifier "Healthy" (Tier: 8) — Life }
++22(10-24) to maximum Life
+{ Suffix Modifier "of Plunder" (Tier: 2) — Drop }
++9(6-10)% to Item Rarity
+{ Suffix Modifier "of the Salamander" (Tier: 7) — Elemental, Fire, Resistance }
++12(12-17)% to Fire Resistance
+{ Suffix Modifier "of Thick Skin" (Tier: 6) }
+11(11-13)% increased Stun and Block Recovery

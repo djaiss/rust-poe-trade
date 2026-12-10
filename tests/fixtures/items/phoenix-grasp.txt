@@ -1,0 +1,29 @@
+Item Class: Gloves
+Rarity: Rare
+Phoenix Grasp
+Zealot Gloves
+--------
+Armour: 126 (augmented)
+Energy Shield: 25 (augmented)
+--------
+Requirements:
+Level: 48
+Str: 34
+Int: 34
+--------
+Sockets: W W 
+--------
+Item Level: 72
+--------
+{ Prefix Modifier "Infused" (Tier: 4) — Defences, Armour, Energy Shield }
+58(56-67)% increased Armour and Energy Shield
+{ Prefix Modifier "Stalwart" (Tier: 6) — Life }
++43(40-54) to maximum Life
+{ Fractured Suffix Modifier "of the Order" (Tier: 1) — Caster }
+25(25-28)% increased Brand Attachment range
+{ Suffix Modifier "of the Lizard" (Tier: 7) — Life }
+Regenerate 3.5(2.1-8) Life per second
+{ Suffix Modifier "of the Cloud" (Tier: 8) — Elemental, Lightning, Resistance }
++6(6-11)% to Lightning Resistance
+--------
+Fractured Item

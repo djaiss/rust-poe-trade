@@ -1,0 +1,38 @@
+Item Class: One Hand Maces
+Rarity: Unique
+Cameria's Maul
+Gavel
+--------
+One Handed Mace
+Physical Damage: 140-263 (augmented)
+Elemental Damage: 18-41 (augmented)
+Critical Strike Chance: 6.80% (augmented)
+Attacks per Second: 1.15
+Weapon Range: 1.1 metres
+--------
+Requirements:
+Level: 60
+Str: 212 (unmet)
+--------
+Sockets: R-W 
+--------
+Item Level: 75
+--------
+{ Implicit Modifier }
+15% reduced Enemy Stun Threshold
+(The Stun Threshold determines how much Damage can Stun something)
+--------
+{ Unique Modifier — Damage, Physical, Attack }
+160(140-180)% increased Physical Damage
+{ Unique Modifier — Damage, Elemental, Cold, Attack }
+Adds 18(10-20) to 41(30-50) Cold Damage
+{ Unique Modifier — Attack, Critical }
+36(15-40)% increased Critical Strike Chance
+{ Unique Modifier — Damage, Elemental, Cold, Attack }
+34(30-40)% increased Cold Damage with Attack Skills
+{ Unique Modifier — Drop }
++40% to Rarity of Items Dropped by Frozen Enemies
+--------
+"You'll have my riches when you pry them
+from my cold, dead hands!"
+"That's how I prefer it."

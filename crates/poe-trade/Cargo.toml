@@ -1,0 +1,23 @@
+[package]
+name = "poe-trade"
+description = "Trade filters, queries, rate limiting and price sources"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+poe-data = { path = "../poe-data" }
+poe-parser = { path = "../poe-parser" }
+serde.workspace = true
+serde_json = { workspace = true, features = ["preserve_order"] }
+thiserror.workspace = true
+ureq = "3.6.0"
+
+[dev-dependencies]
+# exact float parsing of the expected JSON
+serde_json = { workspace = true, features = ["float_roundtrip"] }
+
+[lints]
+workspace = true

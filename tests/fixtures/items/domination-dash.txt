@@ -1,0 +1,28 @@
+Item Class: Boots
+Rarity: Rare
+Domination Dash
+Shagreen Boots
+--------
+Evasion Rating: 244 (augmented)
+--------
+Requirements:
+Level: 55
+Dex: 97 (unmet)
+--------
+Sockets: W-W-W-W 
+--------
+Item Level: 62
+--------
+{ Prefix Modifier "Gazelle's" (Tier: 3) — Speed }
+25% increased Movement Speed
+{ Prefix Modifier "Dragonfly's" (Tier: 2) — Defences, Evasion }
+34(33-38)% increased Evasion Rating
+15(14-15)% increased Stun and Block Recovery
+{ Prefix Modifier "Stout" (Tier: 5) — Life }
++69(55-69) to maximum Life
+{ Suffix Modifier "of Thick Skin" (Tier: 6) }
+12(11-13)% increased Stun and Block Recovery
+{ Suffix Modifier "of the Furnace" (Tier: 4) — Elemental, Fire, Resistance }
++31(30-35)% to Fire Resistance
+{ Suffix Modifier "of the Yeti" (Tier: 5) — Elemental, Cold, Resistance }
++26(24-29)% to Cold Resistance

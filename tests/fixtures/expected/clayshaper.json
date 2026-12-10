@@ -1,0 +1,1723 @@
+{
+  "parsed": {
+    "ok": {
+      "rarity": "Unique",
+      "category": "One-Handed Mace",
+      "name": "Clayshaper",
+      "baseType": "Rock Breaker",
+      "isUnidentified": false,
+      "newMods": [
+        {
+          "info": {
+            "type": "implicit",
+            "tags": []
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% reduced Enemy Stun Threshold",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% reduced Enemy Stun Threshold"
+                  },
+                  {
+                    "string": "#% increased Enemy Stun Threshold",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_1443060084"
+                    ],
+                    "implicit": [
+                      "implicit.stat_1443060084"
+                    ],
+                    "fractured": [
+                      "fractured.stat_1443060084"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% reduced Enemy Stun Threshold"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 15,
+                "min": 15,
+                "max": 15
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": [
+              "Minion"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "+# to maximum number of Summoned Golems",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "# to maximum number of Summoned Golems"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_2821079699"
+                    ],
+                    "enchant": [
+                      "enchant.stat_2821079699"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "# to maximum number of Summoned Golems"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 1,
+                "min": 1,
+                "max": 1
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": [
+              "Damage",
+              "Physical",
+              "Attack"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Adds # to # Physical Damage",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "Adds # to # Physical Damage"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "pseudo": [
+                      "pseudo.pseudo_adds_physical_damage"
+                    ],
+                    "explicit": [
+                      "explicit.stat_1940865751"
+                    ],
+                    "implicit": [
+                      "implicit.stat_1940865751"
+                    ],
+                    "fractured": [
+                      "fractured.stat_1940865751"
+                    ],
+                    "crafted": [
+                      "crafted.stat_1940865751"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Adds # to # Physical Damage"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 32.5,
+                "min": 29,
+                "max": 35
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": [
+              "Attack",
+              "Speed"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% increased Attack Speed",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% increased Attack Speed"
+                  },
+                  {
+                    "string": "#% reduced Attack Speed",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_210067635"
+                    ],
+                    "implicit": [
+                      "implicit.stat_210067635"
+                    ],
+                    "fractured": [
+                      "fractured.stat_210067635"
+                    ],
+                    "enchant": [
+                      "enchant.stat_210067635"
+                    ],
+                    "crafted": [
+                      "crafted.stat_210067635"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% increased Attack Speed"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 8,
+                "min": 8,
+                "max": 10
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": []
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Grants Level # Summon Stone Golem",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "Grants Level # Summon Stone Golem"
+                  },
+                  {
+                    "string": "Grants Summon Stone Golem",
+                    "value": 1
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.effect_2998965359"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Grants Level # Summon Stone Golem"
+              },
+              "roll": {
+                "unscalable": true,
+                "dp": false,
+                "value": 12,
+                "min": 12,
+                "max": 12
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": []
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Golems have # to # Added Attack Physical Damage",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "Golems have # to # Added Attack Physical Damage"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_1417394145"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Golems have # to # Added Attack Physical Damage"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 129.5,
+                "min": 114,
+                "max": 140
+              }
+            }
+          ]
+        }
+      ],
+      "statsByType": [
+        {
+          "stat": {
+            "ref": "#% reduced Enemy Stun Threshold",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% reduced Enemy Stun Threshold"
+              },
+              {
+                "string": "#% increased Enemy Stun Threshold",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_1443060084"
+                ],
+                "implicit": [
+                  "implicit.stat_1443060084"
+                ],
+                "fractured": [
+                  "fractured.stat_1443060084"
+                ]
+              }
+            }
+          },
+          "type": "implicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "implicit",
+                  "tags": []
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% reduced Enemy Stun Threshold",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% reduced Enemy Stun Threshold"
+                        },
+                        {
+                          "string": "#% increased Enemy Stun Threshold",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_1443060084"
+                          ],
+                          "implicit": [
+                            "implicit.stat_1443060084"
+                          ],
+                          "fractured": [
+                            "fractured.stat_1443060084"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% reduced Enemy Stun Threshold"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 15,
+                      "min": 15,
+                      "max": 15
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% reduced Enemy Stun Threshold",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% reduced Enemy Stun Threshold"
+                    },
+                    {
+                      "string": "#% increased Enemy Stun Threshold",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_1443060084"
+                      ],
+                      "implicit": [
+                        "implicit.stat_1443060084"
+                      ],
+                      "fractured": [
+                        "fractured.stat_1443060084"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% reduced Enemy Stun Threshold"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 15,
+                  "min": 15,
+                  "max": 15
+                }
+              },
+              "contributes": {
+                "value": 15,
+                "min": 15,
+                "max": 15
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "+# to maximum number of Summoned Golems",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "# to maximum number of Summoned Golems"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_2821079699"
+                ],
+                "enchant": [
+                  "enchant.stat_2821079699"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": [
+                    "Minion"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "+# to maximum number of Summoned Golems",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "# to maximum number of Summoned Golems"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_2821079699"
+                          ],
+                          "enchant": [
+                            "enchant.stat_2821079699"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "# to maximum number of Summoned Golems"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 1,
+                      "min": 1,
+                      "max": 1
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "+# to maximum number of Summoned Golems",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "# to maximum number of Summoned Golems"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_2821079699"
+                      ],
+                      "enchant": [
+                        "enchant.stat_2821079699"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "# to maximum number of Summoned Golems"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 1,
+                  "min": 1,
+                  "max": 1
+                }
+              },
+              "contributes": {
+                "value": 1,
+                "min": 1,
+                "max": 1
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Adds # to # Physical Damage",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "Adds # to # Physical Damage"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "pseudo": [
+                  "pseudo.pseudo_adds_physical_damage"
+                ],
+                "explicit": [
+                  "explicit.stat_1940865751"
+                ],
+                "implicit": [
+                  "implicit.stat_1940865751"
+                ],
+                "fractured": [
+                  "fractured.stat_1940865751"
+                ],
+                "crafted": [
+                  "crafted.stat_1940865751"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": [
+                    "Damage",
+                    "Physical",
+                    "Attack"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Adds # to # Physical Damage",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "Adds # to # Physical Damage"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "pseudo": [
+                            "pseudo.pseudo_adds_physical_damage"
+                          ],
+                          "explicit": [
+                            "explicit.stat_1940865751"
+                          ],
+                          "implicit": [
+                            "implicit.stat_1940865751"
+                          ],
+                          "fractured": [
+                            "fractured.stat_1940865751"
+                          ],
+                          "crafted": [
+                            "crafted.stat_1940865751"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Adds # to # Physical Damage"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 32.5,
+                      "min": 29,
+                      "max": 35
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Adds # to # Physical Damage",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "Adds # to # Physical Damage"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "pseudo": [
+                        "pseudo.pseudo_adds_physical_damage"
+                      ],
+                      "explicit": [
+                        "explicit.stat_1940865751"
+                      ],
+                      "implicit": [
+                        "implicit.stat_1940865751"
+                      ],
+                      "fractured": [
+                        "fractured.stat_1940865751"
+                      ],
+                      "crafted": [
+                        "crafted.stat_1940865751"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Adds # to # Physical Damage"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 32.5,
+                  "min": 29,
+                  "max": 35
+                }
+              },
+              "contributes": {
+                "value": 32.5,
+                "min": 29,
+                "max": 35
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "#% increased Attack Speed",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% increased Attack Speed"
+              },
+              {
+                "string": "#% reduced Attack Speed",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_210067635"
+                ],
+                "implicit": [
+                  "implicit.stat_210067635"
+                ],
+                "fractured": [
+                  "fractured.stat_210067635"
+                ],
+                "enchant": [
+                  "enchant.stat_210067635"
+                ],
+                "crafted": [
+                  "crafted.stat_210067635"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": [
+                    "Attack",
+                    "Speed"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% increased Attack Speed",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Attack Speed"
+                        },
+                        {
+                          "string": "#% reduced Attack Speed",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_210067635"
+                          ],
+                          "implicit": [
+                            "implicit.stat_210067635"
+                          ],
+                          "fractured": [
+                            "fractured.stat_210067635"
+                          ],
+                          "enchant": [
+                            "enchant.stat_210067635"
+                          ],
+                          "crafted": [
+                            "crafted.stat_210067635"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased Attack Speed"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 8,
+                      "min": 8,
+                      "max": 10
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% increased Attack Speed",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% increased Attack Speed"
+                    },
+                    {
+                      "string": "#% reduced Attack Speed",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_210067635"
+                      ],
+                      "implicit": [
+                        "implicit.stat_210067635"
+                      ],
+                      "fractured": [
+                        "fractured.stat_210067635"
+                      ],
+                      "enchant": [
+                        "enchant.stat_210067635"
+                      ],
+                      "crafted": [
+                        "crafted.stat_210067635"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% increased Attack Speed"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 8,
+                  "min": 8,
+                  "max": 10
+                }
+              },
+              "contributes": {
+                "value": 8,
+                "min": 8,
+                "max": 10
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Grants Level # Summon Stone Golem",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "Grants Level # Summon Stone Golem"
+              },
+              {
+                "string": "Grants Summon Stone Golem",
+                "value": 1
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.effect_2998965359"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": []
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Grants Level # Summon Stone Golem",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "Grants Level # Summon Stone Golem"
+                        },
+                        {
+                          "string": "Grants Summon Stone Golem",
+                          "value": 1
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.effect_2998965359"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Grants Level # Summon Stone Golem"
+                    },
+                    "roll": {
+                      "unscalable": true,
+                      "dp": false,
+                      "value": 12,
+                      "min": 12,
+                      "max": 12
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Grants Level # Summon Stone Golem",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "Grants Level # Summon Stone Golem"
+                    },
+                    {
+                      "string": "Grants Summon Stone Golem",
+                      "value": 1
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.effect_2998965359"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Grants Level # Summon Stone Golem"
+                },
+                "roll": {
+                  "unscalable": true,
+                  "dp": false,
+                  "value": 12,
+                  "min": 12,
+                  "max": 12
+                }
+              },
+              "contributes": {
+                "value": 12,
+                "min": 12,
+                "max": 12
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Golems have # to # Added Attack Physical Damage",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "Golems have # to # Added Attack Physical Damage"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_1417394145"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": []
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Golems have # to # Added Attack Physical Damage",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "Golems have # to # Added Attack Physical Damage"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_1417394145"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Golems have # to # Added Attack Physical Damage"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 129.5,
+                      "min": 114,
+                      "max": 140
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Golems have # to # Added Attack Physical Damage",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "Golems have # to # Added Attack Physical Damage"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_1417394145"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Golems have # to # Added Attack Physical Damage"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 129.5,
+                  "min": 114,
+                  "max": 140
+                }
+              },
+              "contributes": {
+                "value": 129.5,
+                "min": 114,
+                "max": 140
+              }
+            }
+          ]
+        }
+      ],
+      "unknownModifiers": [],
+      "influences": [],
+      "info": {
+        "name": "Clayshaper",
+        "refName": "Clayshaper",
+        "namespace": "UNIQUE",
+        "unique": {
+          "base": "Rock Breaker",
+          "disenchantValue": 3.26
+        },
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9PbmVIYW5kTWFjZXMvQ2xheVNoYXBlciIsInciOjIsImgiOjMsInNjYWxlIjoxfV0/9224ab6497/ClayShaper.png"
+      },
+      "infoVariants": [
+        {
+          "name": "Clayshaper",
+          "refName": "Clayshaper",
+          "namespace": "UNIQUE",
+          "unique": {
+            "base": "Rock Breaker",
+            "disenchantValue": 3.26
+          },
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9PbmVIYW5kTWFjZXMvQ2xheVNoYXBlciIsInciOjIsImgiOjMsInNjYWxlIjoxfV0/9224ab6497/ClayShaper.png"
+        }
+      ],
+      "rawText": "Item Class: One Hand Maces\nRarity: Unique\nClayshaper\nRock Breaker\n--------\nOne Handed Mace\nPhysical Damage: 66-105 (augmented)\nCritical Strike Chance: 5.00%\nAttacks per Second: 1.24 (augmented)\nWeapon Range: 1.1 metres\n--------\nRequirements:\nLevel: 41\nStr: 134 (unmet)\n--------\nSockets: W W \n--------\nItem Level: 76\n--------\n{ Implicit Modifier }\n15% reduced Enemy Stun Threshold\n(The Stun Threshold determines how much Damage can Stun something)\n--------\n{ Unique Modifier — Minion }\n+1 to maximum number of Summoned Golems\n{ Unique Modifier — Damage, Physical, Attack }\nAdds 29(24-30) to 36(34-40) Physical Damage\n{ Unique Modifier — Attack, Speed }\n8(8-10)% increased Attack Speed\n{ Unique Modifier }\nGrants Level 12 ​Summon Stone Golem — Unscalable Value\n{ Unique Modifier }\nGolems have 119(96-120) to 140(132-160) Added Attack Physical Damage\n--------\nThere is nothing, flesh, spirit, or stone\nFree from our hunger for dominion.\n",
+      "itemLevel": 76,
+      "weaponPHYSICAL": 85.5,
+      "weaponCRIT": 5,
+      "weaponAS": 1.24,
+      "sockets": {
+        "white": 2
+      },
+      "uniqueBase": {
+        "name": "Rock Breaker",
+        "refName": "Rock Breaker",
+        "namespace": "ITEM",
+        "craftable": {
+          "category": "One-Handed Mace"
+        },
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9PbmVIYW5kTWFjZXMvT25lSGFuZE1hY2U0IiwidyI6MiwiaCI6Mywic2NhbGUiOjF9XQ/b0b1a18a0c/OneHandMace4.png",
+        "w": 2,
+        "h": 3
+      },
+      "dustEquivalent": 4890
+    }
+  },
+  "presets": {
+    "active": "filters.preset_pseudo",
+    "presets": [
+      {
+        "id": "filters.preset_pseudo",
+        "filters": {
+          "searchExact": {
+            "name": "Clayshaper",
+            "nameTrade": "Clayshaper",
+            "baseTypeTrade": "Rock Breaker"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": null,
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": false
+          },
+          "corrupted": {
+            "value": false,
+            "twice": false,
+            "exact": false
+          },
+          "foulborn": {
+            "value": false
+          },
+          "vestigial": {
+            "value": false
+          }
+        },
+        "stats": [
+          {
+            "tradeId": [
+              "item.physical_dps"
+            ],
+            "statRef": "Physical DPS: #",
+            "text": "Physical DPS: #",
+            "tag": "property",
+            "sources": [],
+            "roll": {
+              "value": 127,
+              "min": 126,
+              "default": {
+                "min": 126,
+                "max": 129
+              },
+              "bounds": {
+                "min": 122,
+                "max": 134
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.4587378640776688
+            },
+            "disabled": false
+          },
+          {
+            "tradeId": [
+              "item.aps"
+            ],
+            "statRef": "Attacks per Second: #",
+            "text": "Attacks per Second: #",
+            "tag": "property",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": [
+                      "Attack",
+                      "Speed"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% increased Attack Speed",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Attack Speed"
+                          },
+                          {
+                            "string": "#% reduced Attack Speed",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_210067635"
+                            ],
+                            "implicit": [
+                              "implicit.stat_210067635"
+                            ],
+                            "fractured": [
+                              "fractured.stat_210067635"
+                            ],
+                            "enchant": [
+                              "enchant.stat_210067635"
+                            ],
+                            "crafted": [
+                              "crafted.stat_210067635"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Attack Speed"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 8,
+                        "min": 8,
+                        "max": 10
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% increased Attack Speed",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% increased Attack Speed"
+                      },
+                      {
+                        "string": "#% reduced Attack Speed",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_210067635"
+                        ],
+                        "implicit": [
+                          "implicit.stat_210067635"
+                        ],
+                        "fractured": [
+                          "fractured.stat_210067635"
+                        ],
+                        "enchant": [
+                          "enchant.stat_210067635"
+                        ],
+                        "crafted": [
+                          "crafted.stat_210067635"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% increased Attack Speed"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 8,
+                    "min": 8,
+                    "max": 10
+                  }
+                },
+                "contributes": {
+                  "value": 0.09185185185185185,
+                  "min": 0.09185185185185185,
+                  "max": 0.11481481481481481
+                }
+              }
+            ],
+            "roll": {
+              "value": 1.24,
+              "min": 1.24,
+              "default": {
+                "min": 1.24,
+                "max": 1.25
+              },
+              "bounds": {
+                "min": 1.24,
+                "max": 1.27
+              },
+              "dp": true,
+              "isNegated": false,
+              "goodness": 0
+            },
+            "disabled": false
+          },
+          {
+            "tradeId": [
+              "item.crit"
+            ],
+            "statRef": "Critical Strike Chance: #%",
+            "text": "Critical Strike Chance: #%",
+            "tag": "property",
+            "sources": [],
+            "roll": {
+              "value": 5,
+              "default": {
+                "min": 5,
+                "max": 5
+              },
+              "dp": true,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true,
+            "hidden": "filters.hide_const_roll"
+          },
+          {
+            "tradeId": [
+              "implicit.stat_1443060084"
+            ],
+            "statRef": "#% reduced Enemy Stun Threshold",
+            "text": "#% reduced Enemy Stun Threshold",
+            "tag": "implicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "implicit",
+                    "tags": []
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% reduced Enemy Stun Threshold",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% reduced Enemy Stun Threshold"
+                          },
+                          {
+                            "string": "#% increased Enemy Stun Threshold",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_1443060084"
+                            ],
+                            "implicit": [
+                              "implicit.stat_1443060084"
+                            ],
+                            "fractured": [
+                              "fractured.stat_1443060084"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% reduced Enemy Stun Threshold"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 15,
+                        "min": 15,
+                        "max": 15
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% reduced Enemy Stun Threshold",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% reduced Enemy Stun Threshold"
+                      },
+                      {
+                        "string": "#% increased Enemy Stun Threshold",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_1443060084"
+                        ],
+                        "implicit": [
+                          "implicit.stat_1443060084"
+                        ],
+                        "fractured": [
+                          "fractured.stat_1443060084"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% reduced Enemy Stun Threshold"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 15,
+                    "min": 15,
+                    "max": 15
+                  }
+                },
+                "contributes": {
+                  "value": 15,
+                  "min": 15,
+                  "max": 15
+                }
+              }
+            ],
+            "roll": {
+              "value": 15,
+              "min": 15,
+              "default": {
+                "min": 15,
+                "max": 15
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true,
+            "hidden": "hide_unique_base_implicit"
+          },
+          {
+            "tradeId": [
+              "explicit.stat_2821079699"
+            ],
+            "statRef": "+# to maximum number of Summoned Golems",
+            "text": "# to maximum number of Summoned Golems",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": [
+                      "Minion"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "+# to maximum number of Summoned Golems",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "# to maximum number of Summoned Golems"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_2821079699"
+                            ],
+                            "enchant": [
+                              "enchant.stat_2821079699"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "# to maximum number of Summoned Golems"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 1,
+                        "min": 1,
+                        "max": 1
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "+# to maximum number of Summoned Golems",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "# to maximum number of Summoned Golems"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_2821079699"
+                        ],
+                        "enchant": [
+                          "enchant.stat_2821079699"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "# to maximum number of Summoned Golems"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 1,
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                "contributes": {
+                  "value": 1,
+                  "min": 1,
+                  "max": 1
+                }
+              }
+            ],
+            "roll": {
+              "value": 1,
+              "default": {
+                "min": 1,
+                "max": 2
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true,
+            "hidden": "filters.hide_const_roll"
+          },
+          {
+            "tradeId": [
+              "explicit.effect_2998965359"
+            ],
+            "statRef": "Grants Level # Summon Stone Golem",
+            "text": "Grants Level # Summon Stone Golem",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": []
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Grants Level # Summon Stone Golem",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "Grants Level # Summon Stone Golem"
+                          },
+                          {
+                            "string": "Grants Summon Stone Golem",
+                            "value": 1
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.effect_2998965359"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Grants Level # Summon Stone Golem"
+                      },
+                      "roll": {
+                        "unscalable": true,
+                        "dp": false,
+                        "value": 12,
+                        "min": 12,
+                        "max": 12
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Grants Level # Summon Stone Golem",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "Grants Level # Summon Stone Golem"
+                      },
+                      {
+                        "string": "Grants Summon Stone Golem",
+                        "value": 1
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.effect_2998965359"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Grants Level # Summon Stone Golem"
+                  },
+                  "roll": {
+                    "unscalable": true,
+                    "dp": false,
+                    "value": 12,
+                    "min": 12,
+                    "max": 12
+                  }
+                },
+                "contributes": {
+                  "value": 12,
+                  "min": 12,
+                  "max": 12
+                }
+              }
+            ],
+            "roll": {
+              "value": 12,
+              "default": {
+                "min": 12,
+                "max": 12
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true,
+            "hidden": "filters.hide_const_roll"
+          },
+          {
+            "tradeId": [
+              "explicit.stat_1417394145"
+            ],
+            "statRef": "Golems have # to # Added Attack Physical Damage",
+            "text": "Golems have # to # Added Attack Physical Damage",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": []
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Golems have # to # Added Attack Physical Damage",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "Golems have # to # Added Attack Physical Damage"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_1417394145"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Golems have # to # Added Attack Physical Damage"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 129.5,
+                        "min": 114,
+                        "max": 140
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Golems have # to # Added Attack Physical Damage",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "Golems have # to # Added Attack Physical Damage"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_1417394145"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Golems have # to # Added Attack Physical Damage"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 129.5,
+                    "min": 114,
+                    "max": 140
+                  }
+                },
+                "contributes": {
+                  "value": 129.5,
+                  "min": 114,
+                  "max": 140
+                }
+              }
+            ],
+            "roll": {
+              "value": 129,
+              "min": 126,
+              "default": {
+                "min": 126,
+                "max": 133
+              },
+              "bounds": {
+                "min": 114,
+                "max": 140
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.5961538461538461
+            },
+            "disabled": false
+          }
+        ]
+      }
+    ]
+  },
+  "tradeMode": "trade",
+  "tradeQuery": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "and",
+          "filters": [
+            {
+              "id": "implicit.stat_1443060084",
+              "value": {
+                "min": 15
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2821079699",
+              "value": {},
+              "disabled": true
+            },
+            {
+              "id": "explicit.effect_2998965359",
+              "value": {},
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1417394145",
+              "value": {
+                "min": 126
+              },
+              "disabled": false
+            }
+          ]
+        }
+      ],
+      "filters": {
+        "misc_filters": {
+          "filters": {
+            "corrupted": {
+              "option": "false"
+            },
+            "foulborn_item": {
+              "option": "false"
+            },
+            "vestigial": {
+              "option": "false"
+            }
+          }
+        },
+        "weapon_filters": {
+          "filters": {
+            "pdps": {
+              "min": 126
+            },
+            "aps": {
+              "min": 1.24
+            }
+          }
+        }
+      },
+      "name": "Clayshaper",
+      "type": "Rock Breaker"
+    },
+    "sort": {
+      "price": "asc"
+    }
+  }
+}

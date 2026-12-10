@@ -1,0 +1,84 @@
+{
+  "parsed": {
+    "ok": {
+      "category": "Currency",
+      "name": "Wailing Essence of Loathing",
+      "isUnidentified": false,
+      "newMods": [],
+      "statsByType": [],
+      "unknownModifiers": [],
+      "influences": [],
+      "info": {
+        "name": "Wailing Essence of Loathing",
+        "refName": "Wailing Essence of Loathing",
+        "namespace": "ITEM",
+        "tradeTag": "wailing-essence-of-loathing",
+        "exchangeable": true,
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXNzZW5jZS9Mb2F0aGluZzQiLCJzY2FsZSI6MX1d/77278edd37/Loathing4.png"
+      },
+      "infoVariants": [
+        {
+          "name": "Wailing Essence of Loathing",
+          "refName": "Wailing Essence of Loathing",
+          "namespace": "ITEM",
+          "tradeTag": "wailing-essence-of-loathing",
+          "exchangeable": true,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXNzZW5jZS9Mb2F0aGluZzQiLCJzY2FsZSI6MX1d/77278edd37/Loathing4.png"
+        }
+      ],
+      "rawText": "Item Class: Stackable Currency\nRarity: Currency\nWailing Essence of Loathing\n--------\nStack Size: 1/10\n--------\nUpgrades a normal item to rare with one guaranteed property\nProperties restricted to level 75 and below\n\nQuiver: (25-29)% increased Global Critical Strike Chance\nWeapon: (20-24)% increased Critical Strike Chance\n\nGloves: (15-17)% increased Global Critical Strike Chance\nBoots: (16-20)% chance to Avoid Elemental Ailments\nShield: (52-57)% increased Chance to Block\nOther Armour: (3-4)% increased Mana Reservation Efficiency of Skills\n\nAmulet: (25-29)% increased Global Critical Strike Chance\nRing: (15-17)% increased Global Critical Strike Chance\nBelt: (21-25)% increased Stun Duration on Enemies\n--------\nRight click this item then left click a normal item to apply it.\n",
+      "stackSize": {
+        "value": 1,
+        "max": 10
+      }
+    }
+  },
+  "presets": {
+    "active": "filters.preset_exact",
+    "presets": [
+      {
+        "id": "filters.preset_exact",
+        "filters": {
+          "searchExact": {
+            "baseType": "Wailing Essence of Loathing",
+            "baseTypeTrade": "Wailing Essence of Loathing"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": "chaos_divine",
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": true
+          },
+          "stackSize": {
+            "value": 1,
+            "disabled": true
+          }
+        },
+        "stats": []
+      }
+    ]
+  },
+  "tradeMode": "bulk",
+  "tradeQuery": {
+    "engine": "new",
+    "query": {
+      "have": [
+        "divine",
+        "chaos"
+      ],
+      "want": [
+        "wailing-essence-of-loathing"
+      ],
+      "status": {
+        "option": "online"
+      }
+    },
+    "sort": {
+      "have": "asc"
+    }
+  }
+}

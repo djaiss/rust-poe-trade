@@ -1,0 +1,11 @@
+Item Class: Viscera
+Severed Rhoa Head
+--------
+Head
+--------
+Item Level: 82
+--------
+{ Implicit Modifier }
+28(20-30)% increased Chaos Damage
+--------
+Take this to the Wickerman in a town or hideout to attach it.

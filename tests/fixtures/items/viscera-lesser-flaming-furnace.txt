@@ -1,0 +1,12 @@
+Item Class: Viscera
+Lesser Flaming Furnace
+--------
+Torso
+--------
+Item Level: 42
+--------
+{ Implicit Modifier }
+12(8-12)% chance to inflict Fire Exposure on Hit
+(Fire Exposure applies -10% to Fire Resistance for 4 seconds)
+--------
+Take this to the Wickerman in a town or hideout to attach it.

@@ -1,0 +1,108 @@
+{
+  "parsed": {
+    "ok": {
+      "category": "Gem",
+      "name": "Void Manipulation Support",
+      "isUnidentified": false,
+      "newMods": [],
+      "statsByType": [],
+      "unknownModifiers": [],
+      "influences": [],
+      "info": {
+        "name": "Void Manipulation Support",
+        "refName": "Void Manipulation Support",
+        "namespace": "GEM",
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9TdXBwb3J0L1ZvaWRNYW5pcHVsYXRpb24iLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/d43a79f597/VoidManipulation.png",
+        "gem": {
+          "maxLevel": 20
+        }
+      },
+      "infoVariants": [
+        {
+          "name": "Void Manipulation Support",
+          "refName": "Void Manipulation Support",
+          "namespace": "GEM",
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9TdXBwb3J0L1ZvaWRNYW5pcHVsYXRpb24iLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MX1d/d43a79f597/VoidManipulation.png",
+          "gem": {
+            "maxLevel": 20
+          }
+        }
+      ],
+      "rawText": "Item Class: Support Gems\nRarity: Gem\nVoid Manipulation Support\n--------\nChaos, Support\nLevel: 20 (Max)\nCost & Reservation Multiplier: 130%\n--------\nRequirements:\nLevel: 70\nDex: 70 (unmet)\nInt: 48\n--------\nSupports any skill that deals damage.\n--------\nSupported Skills deal 34% more Chaos Damage\nSupported Skills deal no Elemental Damage\n\nAdditional Effects From Quality:\nSupported Skills deal 0(0-10)% increased Chaos Damage\n--------\nThis is a Support Gem. It does not grant a bonus to your character, but to skills in sockets connected to it. Place into an item socket connected to a socket containing the Skill Gem you wish to augment. Right click to remove from a socket.\n",
+      "gemLevel": 20
+    }
+  },
+  "presets": {
+    "active": "filters.preset_exact",
+    "presets": [
+      {
+        "id": "filters.preset_exact",
+        "filters": {
+          "searchExact": {
+            "baseType": "Void Manipulation Support",
+            "baseTypeTrade": "Void Manipulation Support"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": "chaos_divine",
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": true
+          },
+          "corrupted": {
+            "value": false,
+            "twice": false
+          },
+          "gemLevel": {
+            "value": 20,
+            "disabled": false
+          }
+        },
+        "stats": []
+      }
+    ]
+  },
+  "tradeMode": "trade",
+  "tradeQuery": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "and",
+          "filters": []
+        }
+      ],
+      "filters": {
+        "trade_filters": {
+          "filters": {
+            "price": {
+              "option": "chaos_divine"
+            },
+            "collapse": {
+              "option": "true"
+            }
+          }
+        },
+        "misc_filters": {
+          "filters": {
+            "corrupted": {
+              "option": "false"
+            },
+            "gem_level": {
+              "min": 20
+            }
+          }
+        }
+      },
+      "type": "Void Manipulation Support"
+    },
+    "sort": {
+      "price": "asc"
+    }
+  }
+}

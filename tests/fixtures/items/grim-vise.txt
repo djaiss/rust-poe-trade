@@ -1,0 +1,26 @@
+Item Class: Gloves
+Rarity: Rare
+Grim Vise
+Chimerascale Gauntlets
+--------
+Armour: 178
+Evasion Rating: 201 (augmented)
+--------
+Requirements:
+Level: 78
+Str: 70
+Dex: 70 (unmet)
+--------
+Sockets: W-W-W 
+--------
+Item Level: 80
+--------
+{ Prefix Modifier "Fawn's" (Tier: 1) — Life, Defences, Evasion }
++23(21-42) to Evasion Rating
++25(24-28) to maximum Life
+{ Prefix Modifier "Robust" (Tier: 4) — Life }
++84(70-84) to maximum Life
+{ Suffix Modifier "of Ryslatha" (Tier: 2) — Life }
+Regenerate 56.3(48.1-64) Life per second
+{ Suffix Modifier "of the Furnace" (Tier: 4) — Elemental, Fire, Resistance }
++31(30-35)% to Fire Resistance

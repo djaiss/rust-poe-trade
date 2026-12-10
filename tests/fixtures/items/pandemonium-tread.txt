@@ -1,0 +1,28 @@
+Item Class: Boots
+Rarity: Rare
+Pandemonium Tread
+Assassin's Boots
+--------
+Evasion Rating: 176 (augmented)
+Energy Shield: 36 (augmented)
+--------
+Requirements:
+Level: 63
+Dex: 62 (unmet)
+Int: 62
+--------
+Sockets: W-W-W-W 
+--------
+Item Level: 74
+--------
+{ Prefix Modifier "Cheetah's" (Tier: 2) — Speed }
+30% increased Movement Speed
+{ Prefix Modifier "Dragonfly's" (Tier: 2) — Defences, Evasion, Energy Shield }
+34(33-38)% increased Evasion and Energy Shield
+14(14-15)% increased Stun and Block Recovery
+{ Suffix Modifier "of the Savant" (Tier: 3) — Attribute }
++42(38-42) to Intelligence
+{ Suffix Modifier "of Steel Skin" (Tier: 3) }
+22(20-22)% increased Stun and Block Recovery
+{ Suffix Modifier "of the Phantom" (Tier: 2) — Attribute }
++46(43-50) to Dexterity

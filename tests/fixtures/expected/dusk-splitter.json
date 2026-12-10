@@ -1,0 +1,2737 @@
+{
+  "parsed": {
+    "ok": {
+      "rarity": "Rare",
+      "category": "Two-Handed Axe",
+      "name": "Dusk Splitter",
+      "baseType": "Fleshripper",
+      "isUnidentified": false,
+      "newMods": [
+        {
+          "info": {
+            "type": "implicit",
+            "tags": [
+              "Attack",
+              "Critical"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% increased Critical Strike Chance",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% increased Critical Strike Chance"
+                  },
+                  {
+                    "string": "#% reduced Critical Strike Chance",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_2375316951"
+                    ],
+                    "implicit": [
+                      "implicit.stat_2375316951"
+                    ],
+                    "fractured": [
+                      "fractured.stat_2375316951"
+                    ],
+                    "enchant": [
+                      "enchant.stat_2375316951"
+                    ],
+                    "crafted": [
+                      "crafted.stat_2375316951"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% increased Critical Strike Chance"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 50,
+                "min": 50,
+                "max": 50
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "prefix",
+            "mechanic": "explicit-veiled",
+            "name": "Chosen",
+            "tier": 1,
+            "tags": [
+              "Damage",
+              "Physical",
+              "Attack"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% increased Physical Damage",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "No Physical Damage",
+                    "value": -100
+                  },
+                  {
+                    "string": "#% increased Physical Damage"
+                  },
+                  {
+                    "string": "#% reduced Physical Damage",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_1509134228"
+                    ],
+                    "implicit": [
+                      "implicit.stat_1509134228"
+                    ],
+                    "fractured": [
+                      "fractured.stat_1509134228"
+                    ],
+                    "enchant": [
+                      "enchant.stat_1509134228"
+                    ],
+                    "crafted": [
+                      "crafted.stat_1509134228"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% increased Physical Damage"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 133,
+                "min": 120,
+                "max": 139
+              }
+            },
+            {
+              "stat": {
+                "ref": "#% chance to Blind Enemies on Hit",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% chance to Blind Enemies on Hit"
+                  },
+                  {
+                    "string": "Blind Enemies on Hit",
+                    "value": 100
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_2301191210"
+                    ],
+                    "fractured": [
+                      "fractured.stat_2301191210"
+                    ],
+                    "crafted": [
+                      "crafted.stat_2301191210"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% chance to Blind Enemies on Hit"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 23,
+                "min": 21,
+                "max": 25
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "prefix",
+            "name": "Icy",
+            "tier": 8,
+            "tags": [
+              "Damage",
+              "Elemental",
+              "Cold",
+              "Attack"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Adds # to # Cold Damage",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "Adds # to # Cold Damage"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "pseudo": [
+                      "pseudo.pseudo_adds_cold_damage"
+                    ],
+                    "explicit": [
+                      "explicit.stat_1037193709"
+                    ],
+                    "implicit": [
+                      "implicit.stat_1037193709"
+                    ],
+                    "fractured": [
+                      "fractured.stat_1037193709"
+                    ],
+                    "enchant": [
+                      "enchant.stat_1037193709"
+                    ],
+                    "crafted": [
+                      "crafted.stat_1037193709"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Adds # to # Cold Damage"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 34.5,
+                "min": 31.5,
+                "max": 38
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "suffix",
+            "mechanic": "explicit-veiled",
+            "name": "of the Order",
+            "tier": 1,
+            "tags": [
+              "Attack",
+              "Speed"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% chance to Trigger Level 1 Blood Rage when you Kill an Enemy",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% chance to Trigger Level 1 Blood Rage when you Kill an Enemy"
+                  },
+                  {
+                    "string": "Trigger Level 1 Blood Rage when you Kill an Enemy",
+                    "value": 100
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_205619502"
+                    ],
+                    "fractured": [
+                      "fractured.stat_205619502"
+                    ],
+                    "crafted": [
+                      "crafted.stat_205619502"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% chance to Trigger Level 1 Blood Rage when you Kill an Enemy"
+              },
+              "roll": {
+                "unscalable": true,
+                "dp": false,
+                "value": 15,
+                "min": 15,
+                "max": 15
+              }
+            },
+            {
+              "stat": {
+                "ref": "#% increased Attack Speed",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% increased Attack Speed"
+                  },
+                  {
+                    "string": "#% reduced Attack Speed",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_210067635"
+                    ],
+                    "implicit": [
+                      "implicit.stat_210067635"
+                    ],
+                    "fractured": [
+                      "fractured.stat_210067635"
+                    ],
+                    "enchant": [
+                      "enchant.stat_210067635"
+                    ],
+                    "crafted": [
+                      "crafted.stat_210067635"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% increased Attack Speed"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 20,
+                "min": 18,
+                "max": 22
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "suffix",
+            "name": "of Impact",
+            "tier": 5,
+            "tags": []
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% increased Stun Duration on Enemies",
+                "better": 1,
+                "fromAreaMods": "yes",
+                "matchers": [
+                  {
+                    "string": "#% increased Stun Duration on Enemies"
+                  },
+                  {
+                    "string": "#% reduced Stun Duration on Enemies",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_2517001139"
+                    ],
+                    "implicit": [
+                      "implicit.stat_2517001139"
+                    ],
+                    "fractured": [
+                      "fractured.stat_2517001139"
+                    ],
+                    "enchant": [
+                      "enchant.stat_2517001139"
+                    ],
+                    "crafted": [
+                      "crafted.stat_2517001139"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% increased Stun Duration on Enemies"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 13,
+                "min": 11,
+                "max": 15
+              }
+            }
+          ]
+        }
+      ],
+      "statsByType": [
+        {
+          "stat": {
+            "ref": "#% increased Critical Strike Chance",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% increased Critical Strike Chance"
+              },
+              {
+                "string": "#% reduced Critical Strike Chance",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_2375316951"
+                ],
+                "implicit": [
+                  "implicit.stat_2375316951"
+                ],
+                "fractured": [
+                  "fractured.stat_2375316951"
+                ],
+                "enchant": [
+                  "enchant.stat_2375316951"
+                ],
+                "crafted": [
+                  "crafted.stat_2375316951"
+                ]
+              }
+            }
+          },
+          "type": "implicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "implicit",
+                  "tags": [
+                    "Attack",
+                    "Critical"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% increased Critical Strike Chance",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Critical Strike Chance"
+                        },
+                        {
+                          "string": "#% reduced Critical Strike Chance",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_2375316951"
+                          ],
+                          "implicit": [
+                            "implicit.stat_2375316951"
+                          ],
+                          "fractured": [
+                            "fractured.stat_2375316951"
+                          ],
+                          "enchant": [
+                            "enchant.stat_2375316951"
+                          ],
+                          "crafted": [
+                            "crafted.stat_2375316951"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased Critical Strike Chance"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 50,
+                      "min": 50,
+                      "max": 50
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% increased Critical Strike Chance",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% increased Critical Strike Chance"
+                    },
+                    {
+                      "string": "#% reduced Critical Strike Chance",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_2375316951"
+                      ],
+                      "implicit": [
+                        "implicit.stat_2375316951"
+                      ],
+                      "fractured": [
+                        "fractured.stat_2375316951"
+                      ],
+                      "enchant": [
+                        "enchant.stat_2375316951"
+                      ],
+                      "crafted": [
+                        "crafted.stat_2375316951"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% increased Critical Strike Chance"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 50,
+                  "min": 50,
+                  "max": 50
+                }
+              },
+              "contributes": {
+                "value": 50,
+                "min": 50,
+                "max": 50
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "#% increased Physical Damage",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "No Physical Damage",
+                "value": -100
+              },
+              {
+                "string": "#% increased Physical Damage"
+              },
+              {
+                "string": "#% reduced Physical Damage",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_1509134228"
+                ],
+                "implicit": [
+                  "implicit.stat_1509134228"
+                ],
+                "fractured": [
+                  "fractured.stat_1509134228"
+                ],
+                "enchant": [
+                  "enchant.stat_1509134228"
+                ],
+                "crafted": [
+                  "crafted.stat_1509134228"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "prefix",
+                  "mechanic": "explicit-veiled",
+                  "name": "Chosen",
+                  "tier": 1,
+                  "tags": [
+                    "Damage",
+                    "Physical",
+                    "Attack"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% increased Physical Damage",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "No Physical Damage",
+                          "value": -100
+                        },
+                        {
+                          "string": "#% increased Physical Damage"
+                        },
+                        {
+                          "string": "#% reduced Physical Damage",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_1509134228"
+                          ],
+                          "implicit": [
+                            "implicit.stat_1509134228"
+                          ],
+                          "fractured": [
+                            "fractured.stat_1509134228"
+                          ],
+                          "enchant": [
+                            "enchant.stat_1509134228"
+                          ],
+                          "crafted": [
+                            "crafted.stat_1509134228"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased Physical Damage"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 133,
+                      "min": 120,
+                      "max": 139
+                    }
+                  },
+                  {
+                    "stat": {
+                      "ref": "#% chance to Blind Enemies on Hit",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% chance to Blind Enemies on Hit"
+                        },
+                        {
+                          "string": "Blind Enemies on Hit",
+                          "value": 100
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_2301191210"
+                          ],
+                          "fractured": [
+                            "fractured.stat_2301191210"
+                          ],
+                          "crafted": [
+                            "crafted.stat_2301191210"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% chance to Blind Enemies on Hit"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 23,
+                      "min": 21,
+                      "max": 25
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% increased Physical Damage",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "No Physical Damage",
+                      "value": -100
+                    },
+                    {
+                      "string": "#% increased Physical Damage"
+                    },
+                    {
+                      "string": "#% reduced Physical Damage",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_1509134228"
+                      ],
+                      "implicit": [
+                        "implicit.stat_1509134228"
+                      ],
+                      "fractured": [
+                        "fractured.stat_1509134228"
+                      ],
+                      "enchant": [
+                        "enchant.stat_1509134228"
+                      ],
+                      "crafted": [
+                        "crafted.stat_1509134228"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% increased Physical Damage"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 133,
+                  "min": 120,
+                  "max": 139
+                }
+              },
+              "contributes": {
+                "value": 133,
+                "min": 120,
+                "max": 139
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "#% chance to Blind Enemies on Hit",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% chance to Blind Enemies on Hit"
+              },
+              {
+                "string": "Blind Enemies on Hit",
+                "value": 100
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_2301191210"
+                ],
+                "fractured": [
+                  "fractured.stat_2301191210"
+                ],
+                "crafted": [
+                  "crafted.stat_2301191210"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "prefix",
+                  "mechanic": "explicit-veiled",
+                  "name": "Chosen",
+                  "tier": 1,
+                  "tags": [
+                    "Damage",
+                    "Physical",
+                    "Attack"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% increased Physical Damage",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "No Physical Damage",
+                          "value": -100
+                        },
+                        {
+                          "string": "#% increased Physical Damage"
+                        },
+                        {
+                          "string": "#% reduced Physical Damage",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_1509134228"
+                          ],
+                          "implicit": [
+                            "implicit.stat_1509134228"
+                          ],
+                          "fractured": [
+                            "fractured.stat_1509134228"
+                          ],
+                          "enchant": [
+                            "enchant.stat_1509134228"
+                          ],
+                          "crafted": [
+                            "crafted.stat_1509134228"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased Physical Damage"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 133,
+                      "min": 120,
+                      "max": 139
+                    }
+                  },
+                  {
+                    "stat": {
+                      "ref": "#% chance to Blind Enemies on Hit",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% chance to Blind Enemies on Hit"
+                        },
+                        {
+                          "string": "Blind Enemies on Hit",
+                          "value": 100
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_2301191210"
+                          ],
+                          "fractured": [
+                            "fractured.stat_2301191210"
+                          ],
+                          "crafted": [
+                            "crafted.stat_2301191210"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% chance to Blind Enemies on Hit"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 23,
+                      "min": 21,
+                      "max": 25
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% chance to Blind Enemies on Hit",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% chance to Blind Enemies on Hit"
+                    },
+                    {
+                      "string": "Blind Enemies on Hit",
+                      "value": 100
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_2301191210"
+                      ],
+                      "fractured": [
+                        "fractured.stat_2301191210"
+                      ],
+                      "crafted": [
+                        "crafted.stat_2301191210"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% chance to Blind Enemies on Hit"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 23,
+                  "min": 21,
+                  "max": 25
+                }
+              },
+              "contributes": {
+                "value": 23,
+                "min": 21,
+                "max": 25
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Adds # to # Cold Damage",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "Adds # to # Cold Damage"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "pseudo": [
+                  "pseudo.pseudo_adds_cold_damage"
+                ],
+                "explicit": [
+                  "explicit.stat_1037193709"
+                ],
+                "implicit": [
+                  "implicit.stat_1037193709"
+                ],
+                "fractured": [
+                  "fractured.stat_1037193709"
+                ],
+                "enchant": [
+                  "enchant.stat_1037193709"
+                ],
+                "crafted": [
+                  "crafted.stat_1037193709"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "prefix",
+                  "name": "Icy",
+                  "tier": 8,
+                  "tags": [
+                    "Damage",
+                    "Elemental",
+                    "Cold",
+                    "Attack"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Adds # to # Cold Damage",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "Adds # to # Cold Damage"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "pseudo": [
+                            "pseudo.pseudo_adds_cold_damage"
+                          ],
+                          "explicit": [
+                            "explicit.stat_1037193709"
+                          ],
+                          "implicit": [
+                            "implicit.stat_1037193709"
+                          ],
+                          "fractured": [
+                            "fractured.stat_1037193709"
+                          ],
+                          "enchant": [
+                            "enchant.stat_1037193709"
+                          ],
+                          "crafted": [
+                            "crafted.stat_1037193709"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Adds # to # Cold Damage"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 34.5,
+                      "min": 31.5,
+                      "max": 38
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Adds # to # Cold Damage",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "Adds # to # Cold Damage"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "pseudo": [
+                        "pseudo.pseudo_adds_cold_damage"
+                      ],
+                      "explicit": [
+                        "explicit.stat_1037193709"
+                      ],
+                      "implicit": [
+                        "implicit.stat_1037193709"
+                      ],
+                      "fractured": [
+                        "fractured.stat_1037193709"
+                      ],
+                      "enchant": [
+                        "enchant.stat_1037193709"
+                      ],
+                      "crafted": [
+                        "crafted.stat_1037193709"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Adds # to # Cold Damage"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 34.5,
+                  "min": 31.5,
+                  "max": 38
+                }
+              },
+              "contributes": {
+                "value": 34.5,
+                "min": 31.5,
+                "max": 38
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "#% chance to Trigger Level 1 Blood Rage when you Kill an Enemy",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% chance to Trigger Level 1 Blood Rage when you Kill an Enemy"
+              },
+              {
+                "string": "Trigger Level 1 Blood Rage when you Kill an Enemy",
+                "value": 100
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_205619502"
+                ],
+                "fractured": [
+                  "fractured.stat_205619502"
+                ],
+                "crafted": [
+                  "crafted.stat_205619502"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "suffix",
+                  "mechanic": "explicit-veiled",
+                  "name": "of the Order",
+                  "tier": 1,
+                  "tags": [
+                    "Attack",
+                    "Speed"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% chance to Trigger Level 1 Blood Rage when you Kill an Enemy",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% chance to Trigger Level 1 Blood Rage when you Kill an Enemy"
+                        },
+                        {
+                          "string": "Trigger Level 1 Blood Rage when you Kill an Enemy",
+                          "value": 100
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_205619502"
+                          ],
+                          "fractured": [
+                            "fractured.stat_205619502"
+                          ],
+                          "crafted": [
+                            "crafted.stat_205619502"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% chance to Trigger Level 1 Blood Rage when you Kill an Enemy"
+                    },
+                    "roll": {
+                      "unscalable": true,
+                      "dp": false,
+                      "value": 15,
+                      "min": 15,
+                      "max": 15
+                    }
+                  },
+                  {
+                    "stat": {
+                      "ref": "#% increased Attack Speed",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Attack Speed"
+                        },
+                        {
+                          "string": "#% reduced Attack Speed",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_210067635"
+                          ],
+                          "implicit": [
+                            "implicit.stat_210067635"
+                          ],
+                          "fractured": [
+                            "fractured.stat_210067635"
+                          ],
+                          "enchant": [
+                            "enchant.stat_210067635"
+                          ],
+                          "crafted": [
+                            "crafted.stat_210067635"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased Attack Speed"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 20,
+                      "min": 18,
+                      "max": 22
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% chance to Trigger Level 1 Blood Rage when you Kill an Enemy",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% chance to Trigger Level 1 Blood Rage when you Kill an Enemy"
+                    },
+                    {
+                      "string": "Trigger Level 1 Blood Rage when you Kill an Enemy",
+                      "value": 100
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_205619502"
+                      ],
+                      "fractured": [
+                        "fractured.stat_205619502"
+                      ],
+                      "crafted": [
+                        "crafted.stat_205619502"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% chance to Trigger Level 1 Blood Rage when you Kill an Enemy"
+                },
+                "roll": {
+                  "unscalable": true,
+                  "dp": false,
+                  "value": 15,
+                  "min": 15,
+                  "max": 15
+                }
+              },
+              "contributes": {
+                "value": 15,
+                "min": 15,
+                "max": 15
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "#% increased Attack Speed",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% increased Attack Speed"
+              },
+              {
+                "string": "#% reduced Attack Speed",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_210067635"
+                ],
+                "implicit": [
+                  "implicit.stat_210067635"
+                ],
+                "fractured": [
+                  "fractured.stat_210067635"
+                ],
+                "enchant": [
+                  "enchant.stat_210067635"
+                ],
+                "crafted": [
+                  "crafted.stat_210067635"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "suffix",
+                  "mechanic": "explicit-veiled",
+                  "name": "of the Order",
+                  "tier": 1,
+                  "tags": [
+                    "Attack",
+                    "Speed"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% chance to Trigger Level 1 Blood Rage when you Kill an Enemy",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% chance to Trigger Level 1 Blood Rage when you Kill an Enemy"
+                        },
+                        {
+                          "string": "Trigger Level 1 Blood Rage when you Kill an Enemy",
+                          "value": 100
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_205619502"
+                          ],
+                          "fractured": [
+                            "fractured.stat_205619502"
+                          ],
+                          "crafted": [
+                            "crafted.stat_205619502"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% chance to Trigger Level 1 Blood Rage when you Kill an Enemy"
+                    },
+                    "roll": {
+                      "unscalable": true,
+                      "dp": false,
+                      "value": 15,
+                      "min": 15,
+                      "max": 15
+                    }
+                  },
+                  {
+                    "stat": {
+                      "ref": "#% increased Attack Speed",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Attack Speed"
+                        },
+                        {
+                          "string": "#% reduced Attack Speed",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_210067635"
+                          ],
+                          "implicit": [
+                            "implicit.stat_210067635"
+                          ],
+                          "fractured": [
+                            "fractured.stat_210067635"
+                          ],
+                          "enchant": [
+                            "enchant.stat_210067635"
+                          ],
+                          "crafted": [
+                            "crafted.stat_210067635"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased Attack Speed"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 20,
+                      "min": 18,
+                      "max": 22
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% increased Attack Speed",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% increased Attack Speed"
+                    },
+                    {
+                      "string": "#% reduced Attack Speed",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_210067635"
+                      ],
+                      "implicit": [
+                        "implicit.stat_210067635"
+                      ],
+                      "fractured": [
+                        "fractured.stat_210067635"
+                      ],
+                      "enchant": [
+                        "enchant.stat_210067635"
+                      ],
+                      "crafted": [
+                        "crafted.stat_210067635"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% increased Attack Speed"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 20,
+                  "min": 18,
+                  "max": 22
+                }
+              },
+              "contributes": {
+                "value": 20,
+                "min": 18,
+                "max": 22
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "#% increased Stun Duration on Enemies",
+            "better": 1,
+            "fromAreaMods": "yes",
+            "matchers": [
+              {
+                "string": "#% increased Stun Duration on Enemies"
+              },
+              {
+                "string": "#% reduced Stun Duration on Enemies",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_2517001139"
+                ],
+                "implicit": [
+                  "implicit.stat_2517001139"
+                ],
+                "fractured": [
+                  "fractured.stat_2517001139"
+                ],
+                "enchant": [
+                  "enchant.stat_2517001139"
+                ],
+                "crafted": [
+                  "crafted.stat_2517001139"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "suffix",
+                  "name": "of Impact",
+                  "tier": 5,
+                  "tags": []
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% increased Stun Duration on Enemies",
+                      "better": 1,
+                      "fromAreaMods": "yes",
+                      "matchers": [
+                        {
+                          "string": "#% increased Stun Duration on Enemies"
+                        },
+                        {
+                          "string": "#% reduced Stun Duration on Enemies",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_2517001139"
+                          ],
+                          "implicit": [
+                            "implicit.stat_2517001139"
+                          ],
+                          "fractured": [
+                            "fractured.stat_2517001139"
+                          ],
+                          "enchant": [
+                            "enchant.stat_2517001139"
+                          ],
+                          "crafted": [
+                            "crafted.stat_2517001139"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased Stun Duration on Enemies"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 13,
+                      "min": 11,
+                      "max": 15
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% increased Stun Duration on Enemies",
+                  "better": 1,
+                  "fromAreaMods": "yes",
+                  "matchers": [
+                    {
+                      "string": "#% increased Stun Duration on Enemies"
+                    },
+                    {
+                      "string": "#% reduced Stun Duration on Enemies",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_2517001139"
+                      ],
+                      "implicit": [
+                        "implicit.stat_2517001139"
+                      ],
+                      "fractured": [
+                        "fractured.stat_2517001139"
+                      ],
+                      "enchant": [
+                        "enchant.stat_2517001139"
+                      ],
+                      "crafted": [
+                        "crafted.stat_2517001139"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% increased Stun Duration on Enemies"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 13,
+                  "min": 11,
+                  "max": 15
+                }
+              },
+              "contributes": {
+                "value": 13,
+                "min": 11,
+                "max": 15
+              }
+            }
+          ]
+        }
+      ],
+      "unknownModifiers": [],
+      "influences": [],
+      "info": {
+        "name": "Fleshripper",
+        "refName": "Fleshripper",
+        "namespace": "ITEM",
+        "craftable": {
+          "category": "Two-Handed Axe"
+        },
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Ud29IYW5kQXhlcy9Ud29IYW5kQXhlOCIsInciOjIsImgiOjQsInNjYWxlIjoxfV0/ba1d6734bb/TwoHandAxe8.png",
+        "w": 2,
+        "h": 4
+      },
+      "infoVariants": [
+        {
+          "name": "Fleshripper",
+          "refName": "Fleshripper",
+          "namespace": "ITEM",
+          "craftable": {
+            "category": "Two-Handed Axe"
+          },
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Ud29IYW5kQXhlcy9Ud29IYW5kQXhlOCIsInciOjIsImgiOjQsInNjYWxlIjoxfV0/ba1d6734bb/TwoHandAxe8.png",
+          "w": 2,
+          "h": 4
+        }
+      ],
+      "rawText": "Item Class: Two Hand Axes\nRarity: Rare\nDusk Splitter\nFleshripper\n--------\nTwo Handed Axe\nPhysical Damage: 226-354 (augmented)\nElemental Damage: 24-45 (augmented)\nCritical Strike Chance: 7.50% (augmented)\nAttacks per Second: 1.44 (augmented)\nWeapon Range: 1.3 metres\n--------\nRequirements:\nLevel: 70\nStr: 156 (unmet)\nDex: 84 (unmet)\n--------\nSockets: W-W W R \n--------\nItem Level: 83\n--------\n{ Implicit Modifier — Attack, Critical }\n50% increased Critical Strike Chance\n--------\n{ Prefix Modifier \"Chosen\" (Tier: 1) — Damage, Physical, Attack }\n133(120-139)% increased Physical Damage\n23(21-25)% chance to Blind Enemies on Hit\n{ Prefix Modifier \"Icy\" (Tier: 8) — Damage, Elemental, Cold, Attack }\nAdds 24(21-28) to 45(42-48) Cold Damage\n{ Suffix Modifier \"of the Order\" (Tier: 1) — Attack, Speed }\n15% chance to Trigger Level 1 ​Blood Rage when you Kill an Enemy — Unscalable Value\n20(18-22)% increased Attack Speed\n{ Suffix Modifier \"of Impact\" (Tier: 5) }\n13(11-15)% increased Stun Duration on Enemies\n",
+      "itemLevel": 83,
+      "weaponPHYSICAL": 290,
+      "weaponELEMENTAL": 34.5,
+      "weaponCRIT": 7.5,
+      "weaponAS": 1.44,
+      "sockets": {
+        "white": 3
+      }
+    }
+  },
+  "presets": {
+    "active": "filters.preset_pseudo",
+    "presets": [
+      {
+        "id": "filters.preset_pseudo",
+        "filters": {
+          "searchExact": {
+            "baseType": "Fleshripper",
+            "baseTypeTrade": "Fleshripper"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": null,
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": false
+          },
+          "searchRelaxed": {
+            "category": "Two-Handed Axe",
+            "disabled": false
+          },
+          "corrupted": {
+            "value": false,
+            "twice": false,
+            "exact": false
+          },
+          "rarity": {
+            "value": "nonunique",
+            "disabled": false
+          },
+          "mirrored": {
+            "disabled": true,
+            "hidden": true
+          },
+          "fractured": {
+            "value": false
+          },
+          "itemLevel": {
+            "value": 83,
+            "disabled": true
+          }
+        },
+        "stats": [
+          {
+            "tradeId": [
+              "item.total_dps"
+            ],
+            "statRef": "Total DPS: #",
+            "text": "Total DPS: #",
+            "tag": "property",
+            "sources": [],
+            "roll": {
+              "value": 550,
+              "min": 509,
+              "default": {
+                "min": 509,
+                "max": 579
+              },
+              "bounds": {
+                "min": 509,
+                "max": 579
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.5987493886729106
+            },
+            "disabled": false
+          },
+          {
+            "tradeId": [
+              "item.elemental_dps"
+            ],
+            "statRef": "Elemental DPS: #",
+            "text": "Elemental DPS: #",
+            "tag": "property",
+            "sources": [],
+            "roll": {
+              "value": 49,
+              "min": 44,
+              "default": {
+                "min": 44,
+                "max": 55
+              },
+              "bounds": {
+                "min": 44,
+                "max": 56
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.4602829162132754
+            },
+            "disabled": true,
+            "hidden": "filters.hide_ele_dps"
+          },
+          {
+            "tradeId": [
+              "item.physical_dps"
+            ],
+            "statRef": "Physical DPS: #",
+            "text": "Physical DPS: #",
+            "tag": "property",
+            "sources": [],
+            "roll": {
+              "value": 501,
+              "min": 465,
+              "default": {
+                "min": 465,
+                "max": 523
+              },
+              "bounds": {
+                "min": 465,
+                "max": 523
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.6253908692933097
+            },
+            "disabled": false
+          },
+          {
+            "tradeId": [
+              "item.aps"
+            ],
+            "statRef": "Attacks per Second: #",
+            "text": "Attacks per Second: #",
+            "tag": "property",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "suffix",
+                    "mechanic": "explicit-veiled",
+                    "name": "of the Order",
+                    "tier": 1,
+                    "tags": [
+                      "Attack",
+                      "Speed"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% chance to Trigger Level 1 Blood Rage when you Kill an Enemy",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% chance to Trigger Level 1 Blood Rage when you Kill an Enemy"
+                          },
+                          {
+                            "string": "Trigger Level 1 Blood Rage when you Kill an Enemy",
+                            "value": 100
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_205619502"
+                            ],
+                            "fractured": [
+                              "fractured.stat_205619502"
+                            ],
+                            "crafted": [
+                              "crafted.stat_205619502"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% chance to Trigger Level 1 Blood Rage when you Kill an Enemy"
+                      },
+                      "roll": {
+                        "unscalable": true,
+                        "dp": false,
+                        "value": 15,
+                        "min": 15,
+                        "max": 15
+                      }
+                    },
+                    {
+                      "stat": {
+                        "ref": "#% increased Attack Speed",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Attack Speed"
+                          },
+                          {
+                            "string": "#% reduced Attack Speed",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_210067635"
+                            ],
+                            "implicit": [
+                              "implicit.stat_210067635"
+                            ],
+                            "fractured": [
+                              "fractured.stat_210067635"
+                            ],
+                            "enchant": [
+                              "enchant.stat_210067635"
+                            ],
+                            "crafted": [
+                              "crafted.stat_210067635"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Attack Speed"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 20,
+                        "min": 18,
+                        "max": 22
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% increased Attack Speed",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% increased Attack Speed"
+                      },
+                      {
+                        "string": "#% reduced Attack Speed",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_210067635"
+                        ],
+                        "implicit": [
+                          "implicit.stat_210067635"
+                        ],
+                        "fractured": [
+                          "fractured.stat_210067635"
+                        ],
+                        "enchant": [
+                          "enchant.stat_210067635"
+                        ],
+                        "crafted": [
+                          "crafted.stat_210067635"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% increased Attack Speed"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 20,
+                    "min": 18,
+                    "max": 22
+                  }
+                },
+                "contributes": {
+                  "value": 0.24,
+                  "min": 0.21599999999999997,
+                  "max": 0.264
+                }
+              }
+            ],
+            "roll": {
+              "value": 1.44,
+              "min": 1.41,
+              "default": {
+                "min": 1.41,
+                "max": 1.47
+              },
+              "bounds": {
+                "min": 1.41,
+                "max": 1.47
+              },
+              "dp": true,
+              "isNegated": false,
+              "goodness": 0.5
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "item.crit"
+            ],
+            "statRef": "Critical Strike Chance: #%",
+            "text": "Critical Strike Chance: #%",
+            "tag": "property",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "implicit",
+                    "tags": [
+                      "Attack",
+                      "Critical"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% increased Critical Strike Chance",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Critical Strike Chance"
+                          },
+                          {
+                            "string": "#% reduced Critical Strike Chance",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_2375316951"
+                            ],
+                            "implicit": [
+                              "implicit.stat_2375316951"
+                            ],
+                            "fractured": [
+                              "fractured.stat_2375316951"
+                            ],
+                            "enchant": [
+                              "enchant.stat_2375316951"
+                            ],
+                            "crafted": [
+                              "crafted.stat_2375316951"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Critical Strike Chance"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 50,
+                        "min": 50,
+                        "max": 50
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% increased Critical Strike Chance",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% increased Critical Strike Chance"
+                      },
+                      {
+                        "string": "#% reduced Critical Strike Chance",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_2375316951"
+                        ],
+                        "implicit": [
+                          "implicit.stat_2375316951"
+                        ],
+                        "fractured": [
+                          "fractured.stat_2375316951"
+                        ],
+                        "enchant": [
+                          "enchant.stat_2375316951"
+                        ],
+                        "crafted": [
+                          "crafted.stat_2375316951"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% increased Critical Strike Chance"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 50,
+                    "min": 50,
+                    "max": 50
+                  }
+                },
+                "contributes": {
+                  "value": 2.5,
+                  "min": 2.5,
+                  "max": 2.5
+                }
+              }
+            ],
+            "roll": {
+              "value": 7.5,
+              "min": 7.5,
+              "default": {
+                "min": 7.5,
+                "max": 7.5
+              },
+              "dp": true,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "explicit.stat_2301191210"
+            ],
+            "statRef": "#% chance to Blind Enemies on Hit",
+            "text": "#% chance to Blind Enemies on Hit",
+            "tag": "explicit-veiled",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "prefix",
+                    "mechanic": "explicit-veiled",
+                    "name": "Chosen",
+                    "tier": 1,
+                    "tags": [
+                      "Damage",
+                      "Physical",
+                      "Attack"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% increased Physical Damage",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "No Physical Damage",
+                            "value": -100
+                          },
+                          {
+                            "string": "#% increased Physical Damage"
+                          },
+                          {
+                            "string": "#% reduced Physical Damage",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_1509134228"
+                            ],
+                            "implicit": [
+                              "implicit.stat_1509134228"
+                            ],
+                            "fractured": [
+                              "fractured.stat_1509134228"
+                            ],
+                            "enchant": [
+                              "enchant.stat_1509134228"
+                            ],
+                            "crafted": [
+                              "crafted.stat_1509134228"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Physical Damage"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 133,
+                        "min": 120,
+                        "max": 139
+                      }
+                    },
+                    {
+                      "stat": {
+                        "ref": "#% chance to Blind Enemies on Hit",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% chance to Blind Enemies on Hit"
+                          },
+                          {
+                            "string": "Blind Enemies on Hit",
+                            "value": 100
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_2301191210"
+                            ],
+                            "fractured": [
+                              "fractured.stat_2301191210"
+                            ],
+                            "crafted": [
+                              "crafted.stat_2301191210"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% chance to Blind Enemies on Hit"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 23,
+                        "min": 21,
+                        "max": 25
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% chance to Blind Enemies on Hit",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% chance to Blind Enemies on Hit"
+                      },
+                      {
+                        "string": "Blind Enemies on Hit",
+                        "value": 100
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_2301191210"
+                        ],
+                        "fractured": [
+                          "fractured.stat_2301191210"
+                        ],
+                        "crafted": [
+                          "crafted.stat_2301191210"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% chance to Blind Enemies on Hit"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 23,
+                    "min": 21,
+                    "max": 25
+                  }
+                },
+                "contributes": {
+                  "value": 23,
+                  "min": 21,
+                  "max": 25
+                }
+              }
+            ],
+            "roll": {
+              "value": 23,
+              "min": 21,
+              "default": {
+                "min": 21,
+                "max": 25
+              },
+              "bounds": {
+                "min": 21,
+                "max": 25
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.5
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "explicit.stat_205619502"
+            ],
+            "statRef": "#% chance to Trigger Level 1 Blood Rage when you Kill an Enemy",
+            "text": "#% chance to Trigger Level 1 Blood Rage when you Kill an Enemy",
+            "tag": "explicit-veiled",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "suffix",
+                    "mechanic": "explicit-veiled",
+                    "name": "of the Order",
+                    "tier": 1,
+                    "tags": [
+                      "Attack",
+                      "Speed"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% chance to Trigger Level 1 Blood Rage when you Kill an Enemy",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% chance to Trigger Level 1 Blood Rage when you Kill an Enemy"
+                          },
+                          {
+                            "string": "Trigger Level 1 Blood Rage when you Kill an Enemy",
+                            "value": 100
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_205619502"
+                            ],
+                            "fractured": [
+                              "fractured.stat_205619502"
+                            ],
+                            "crafted": [
+                              "crafted.stat_205619502"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% chance to Trigger Level 1 Blood Rage when you Kill an Enemy"
+                      },
+                      "roll": {
+                        "unscalable": true,
+                        "dp": false,
+                        "value": 15,
+                        "min": 15,
+                        "max": 15
+                      }
+                    },
+                    {
+                      "stat": {
+                        "ref": "#% increased Attack Speed",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Attack Speed"
+                          },
+                          {
+                            "string": "#% reduced Attack Speed",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_210067635"
+                            ],
+                            "implicit": [
+                              "implicit.stat_210067635"
+                            ],
+                            "fractured": [
+                              "fractured.stat_210067635"
+                            ],
+                            "enchant": [
+                              "enchant.stat_210067635"
+                            ],
+                            "crafted": [
+                              "crafted.stat_210067635"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Attack Speed"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 20,
+                        "min": 18,
+                        "max": 22
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% chance to Trigger Level 1 Blood Rage when you Kill an Enemy",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% chance to Trigger Level 1 Blood Rage when you Kill an Enemy"
+                      },
+                      {
+                        "string": "Trigger Level 1 Blood Rage when you Kill an Enemy",
+                        "value": 100
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_205619502"
+                        ],
+                        "fractured": [
+                          "fractured.stat_205619502"
+                        ],
+                        "crafted": [
+                          "crafted.stat_205619502"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% chance to Trigger Level 1 Blood Rage when you Kill an Enemy"
+                  },
+                  "roll": {
+                    "unscalable": true,
+                    "dp": false,
+                    "value": 15,
+                    "min": 15,
+                    "max": 15
+                  }
+                },
+                "contributes": {
+                  "value": 15,
+                  "min": 15,
+                  "max": 15
+                }
+              }
+            ],
+            "roll": {
+              "value": 15,
+              "min": 15,
+              "default": {
+                "min": 15,
+                "max": 15
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "explicit.stat_2517001139"
+            ],
+            "statRef": "#% increased Stun Duration on Enemies",
+            "text": "#% increased Stun Duration on Enemies",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "suffix",
+                    "name": "of Impact",
+                    "tier": 5,
+                    "tags": []
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% increased Stun Duration on Enemies",
+                        "better": 1,
+                        "fromAreaMods": "yes",
+                        "matchers": [
+                          {
+                            "string": "#% increased Stun Duration on Enemies"
+                          },
+                          {
+                            "string": "#% reduced Stun Duration on Enemies",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_2517001139"
+                            ],
+                            "implicit": [
+                              "implicit.stat_2517001139"
+                            ],
+                            "fractured": [
+                              "fractured.stat_2517001139"
+                            ],
+                            "enchant": [
+                              "enchant.stat_2517001139"
+                            ],
+                            "crafted": [
+                              "crafted.stat_2517001139"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Stun Duration on Enemies"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 13,
+                        "min": 11,
+                        "max": 15
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% increased Stun Duration on Enemies",
+                    "better": 1,
+                    "fromAreaMods": "yes",
+                    "matchers": [
+                      {
+                        "string": "#% increased Stun Duration on Enemies"
+                      },
+                      {
+                        "string": "#% reduced Stun Duration on Enemies",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_2517001139"
+                        ],
+                        "implicit": [
+                          "implicit.stat_2517001139"
+                        ],
+                        "fractured": [
+                          "fractured.stat_2517001139"
+                        ],
+                        "enchant": [
+                          "enchant.stat_2517001139"
+                        ],
+                        "crafted": [
+                          "crafted.stat_2517001139"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% increased Stun Duration on Enemies"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 13,
+                    "min": 11,
+                    "max": 15
+                  }
+                },
+                "contributes": {
+                  "value": 13,
+                  "min": 11,
+                  "max": 15
+                }
+              }
+            ],
+            "roll": {
+              "value": 13,
+              "min": 11,
+              "default": {
+                "min": 11,
+                "max": 15
+              },
+              "bounds": {
+                "min": 11,
+                "max": 15
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.5
+            },
+            "disabled": true
+          }
+        ]
+      },
+      {
+        "id": "filters.preset_base_item",
+        "filters": {
+          "searchExact": {
+            "baseType": "Fleshripper",
+            "baseTypeTrade": "Fleshripper"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": null,
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": false
+          },
+          "searchRelaxed": {
+            "category": "Two-Handed Axe",
+            "disabled": true
+          },
+          "corrupted": {
+            "value": false,
+            "twice": false,
+            "exact": false
+          },
+          "rarity": {
+            "value": "nonunique",
+            "disabled": false
+          },
+          "mirrored": {
+            "disabled": true,
+            "hidden": true
+          },
+          "split": {
+            "disabled": true,
+            "hidden": true
+          },
+          "fractured": {
+            "value": false
+          },
+          "itemLevel": {
+            "value": 83,
+            "disabled": false
+          }
+        },
+        "stats": [
+          {
+            "tradeId": [
+              "implicit.stat_2375316951"
+            ],
+            "statRef": "#% increased Critical Strike Chance",
+            "text": "#% increased Critical Strike Chance",
+            "tag": "implicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "implicit",
+                    "tags": [
+                      "Attack",
+                      "Critical"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% increased Critical Strike Chance",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Critical Strike Chance"
+                          },
+                          {
+                            "string": "#% reduced Critical Strike Chance",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_2375316951"
+                            ],
+                            "implicit": [
+                              "implicit.stat_2375316951"
+                            ],
+                            "fractured": [
+                              "fractured.stat_2375316951"
+                            ],
+                            "enchant": [
+                              "enchant.stat_2375316951"
+                            ],
+                            "crafted": [
+                              "crafted.stat_2375316951"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Critical Strike Chance"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 50,
+                        "min": 50,
+                        "max": 50
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% increased Critical Strike Chance",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% increased Critical Strike Chance"
+                      },
+                      {
+                        "string": "#% reduced Critical Strike Chance",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_2375316951"
+                        ],
+                        "implicit": [
+                          "implicit.stat_2375316951"
+                        ],
+                        "fractured": [
+                          "fractured.stat_2375316951"
+                        ],
+                        "enchant": [
+                          "enchant.stat_2375316951"
+                        ],
+                        "crafted": [
+                          "crafted.stat_2375316951"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% increased Critical Strike Chance"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 50,
+                    "min": 50,
+                    "max": 50
+                  }
+                },
+                "contributes": {
+                  "value": 50,
+                  "min": 50,
+                  "max": 50
+                }
+              }
+            ],
+            "roll": {
+              "value": 50,
+              "min": 50,
+              "default": {
+                "min": 50,
+                "max": 50
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": false
+          }
+        ]
+      }
+    ]
+  },
+  "tradeMode": "trade",
+  "tradeQuery": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "and",
+          "filters": [
+            {
+              "id": "explicit.stat_2301191210",
+              "value": {
+                "min": 21
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_205619502",
+              "value": {
+                "min": 15
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2517001139",
+              "value": {
+                "min": 11
+              },
+              "disabled": true
+            }
+          ]
+        }
+      ],
+      "filters": {
+        "type_filters": {
+          "filters": {
+            "rarity": {
+              "option": "nonunique"
+            },
+            "category": {
+              "option": "weapon.twoaxe"
+            }
+          }
+        },
+        "misc_filters": {
+          "filters": {
+            "corrupted": {
+              "option": "false"
+            },
+            "fractured_item": {
+              "option": "false"
+            },
+            "mirrored": {
+              "option": "false"
+            }
+          }
+        },
+        "weapon_filters": {
+          "filters": {
+            "dps": {
+              "min": 509
+            },
+            "pdps": {
+              "min": 465
+            }
+          }
+        }
+      }
+    },
+    "sort": {
+      "price": "asc"
+    }
+  }
+}

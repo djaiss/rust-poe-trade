@@ -1,0 +1,512 @@
+{
+  "parsed": {
+    "ok": {
+      "rarity": "Magic",
+      "category": "Gloves",
+      "name": "Slink Gloves",
+      "isUnidentified": false,
+      "newMods": [
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "suffix",
+            "name": "of Grandmastery",
+            "tier": 1,
+            "tags": [
+              "Attack",
+              "Speed"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% increased Attack Speed",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% increased Attack Speed"
+                  },
+                  {
+                    "string": "#% reduced Attack Speed",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_681332047"
+                    ],
+                    "implicit": [
+                      "implicit.stat_681332047"
+                    ],
+                    "fractured": [
+                      "fractured.stat_681332047"
+                    ],
+                    "crafted": [
+                      "crafted.stat_681332047"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% increased Attack Speed"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 16,
+                "min": 14,
+                "max": 16
+              }
+            }
+          ]
+        }
+      ],
+      "statsByType": [
+        {
+          "stat": {
+            "ref": "#% increased Attack Speed",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% increased Attack Speed"
+              },
+              {
+                "string": "#% reduced Attack Speed",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_681332047"
+                ],
+                "implicit": [
+                  "implicit.stat_681332047"
+                ],
+                "fractured": [
+                  "fractured.stat_681332047"
+                ],
+                "crafted": [
+                  "crafted.stat_681332047"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "suffix",
+                  "name": "of Grandmastery",
+                  "tier": 1,
+                  "tags": [
+                    "Attack",
+                    "Speed"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% increased Attack Speed",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Attack Speed"
+                        },
+                        {
+                          "string": "#% reduced Attack Speed",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_681332047"
+                          ],
+                          "implicit": [
+                            "implicit.stat_681332047"
+                          ],
+                          "fractured": [
+                            "fractured.stat_681332047"
+                          ],
+                          "crafted": [
+                            "crafted.stat_681332047"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased Attack Speed"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 16,
+                      "min": 14,
+                      "max": 16
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% increased Attack Speed",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% increased Attack Speed"
+                    },
+                    {
+                      "string": "#% reduced Attack Speed",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_681332047"
+                      ],
+                      "implicit": [
+                        "implicit.stat_681332047"
+                      ],
+                      "fractured": [
+                        "fractured.stat_681332047"
+                      ],
+                      "crafted": [
+                        "crafted.stat_681332047"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% increased Attack Speed"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 16,
+                  "min": 14,
+                  "max": 16
+                }
+              },
+              "contributes": {
+                "value": 16,
+                "min": 14,
+                "max": 16
+              }
+            }
+          ]
+        }
+      ],
+      "unknownModifiers": [],
+      "influences": [],
+      "info": {
+        "name": "Slink Gloves",
+        "refName": "Slink Gloves",
+        "namespace": "ITEM",
+        "craftable": {
+          "category": "Gloves"
+        },
+        "armour": {
+          "ev": [
+            242,
+            278
+          ]
+        },
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9HbG92ZXMvR2xvdmVzRGV4NCIsInciOjIsImgiOjIsInNjYWxlIjoxfV0/05a8c03e95/GlovesDex4.png",
+        "w": 2,
+        "h": 2
+      },
+      "infoVariants": [
+        {
+          "name": "Slink Gloves",
+          "refName": "Slink Gloves",
+          "namespace": "ITEM",
+          "craftable": {
+            "category": "Gloves"
+          },
+          "armour": {
+            "ev": [
+              242,
+              278
+            ]
+          },
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9HbG92ZXMvR2xvdmVzRGV4NCIsInciOjIsImgiOjIsInNjYWxlIjoxfV0/05a8c03e95/GlovesDex4.png",
+          "w": 2,
+          "h": 2
+        }
+      ],
+      "rawText": "Item Class: Gloves\nRarity: Magic\nSlink Gloves of Grandmastery\n--------\nEvasion Rating: 248\n--------\nRequirements:\nLevel: 70\nDex: 95 (unmet)\n--------\nSockets: W-W-W-W \n--------\nItem Level: 81\n--------\n{ Suffix Modifier \"of Grandmastery\" (Tier: 1) — Attack, Speed }\n16(14-16)% increased Attack Speed\n",
+      "itemLevel": 81,
+      "armourEV": 248,
+      "sockets": {
+        "white": 4
+      },
+      "basePercentile": 17
+    }
+  },
+  "presets": {
+    "active": "filters.preset_pseudo",
+    "presets": [
+      {
+        "id": "filters.preset_pseudo",
+        "filters": {
+          "searchExact": {
+            "baseType": "Slink Gloves",
+            "baseTypeTrade": "Slink Gloves"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": null,
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": false
+          },
+          "searchRelaxed": {
+            "category": "Gloves",
+            "disabled": false
+          },
+          "corrupted": {
+            "value": false,
+            "twice": false,
+            "exact": false
+          },
+          "rarity": {
+            "value": "nonunique",
+            "disabled": false
+          },
+          "mirrored": {
+            "disabled": true,
+            "hidden": true
+          },
+          "fractured": {
+            "value": false
+          },
+          "itemLevel": {
+            "value": 81,
+            "disabled": true
+          }
+        },
+        "stats": [
+          {
+            "tradeId": [
+              "item.evasion_rating"
+            ],
+            "statRef": "Evasion Rating: #",
+            "text": "Evasion Rating: #",
+            "tag": "property",
+            "sources": [],
+            "roll": {
+              "value": 297,
+              "min": 290,
+              "default": {
+                "min": 290,
+                "max": 328
+              },
+              "bounds": {
+                "min": 290,
+                "max": 334
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.16666666666666644
+            },
+            "disabled": false
+          },
+          {
+            "tradeId": [
+              "pseudo.pseudo_total_attack_speed"
+            ],
+            "statRef": "+#% total Attack Speed",
+            "text": "+#% total Attack Speed ",
+            "tag": "pseudo",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "suffix",
+                    "name": "of Grandmastery",
+                    "tier": 1,
+                    "tags": [
+                      "Attack",
+                      "Speed"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% increased Attack Speed",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Attack Speed"
+                          },
+                          {
+                            "string": "#% reduced Attack Speed",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_681332047"
+                            ],
+                            "implicit": [
+                              "implicit.stat_681332047"
+                            ],
+                            "fractured": [
+                              "fractured.stat_681332047"
+                            ],
+                            "crafted": [
+                              "crafted.stat_681332047"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Attack Speed"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 16,
+                        "min": 14,
+                        "max": 16
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% increased Attack Speed",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% increased Attack Speed"
+                      },
+                      {
+                        "string": "#% reduced Attack Speed",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_681332047"
+                        ],
+                        "implicit": [
+                          "implicit.stat_681332047"
+                        ],
+                        "fractured": [
+                          "fractured.stat_681332047"
+                        ],
+                        "crafted": [
+                          "crafted.stat_681332047"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% increased Attack Speed"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 16,
+                    "min": 14,
+                    "max": 16
+                  }
+                },
+                "contributes": {
+                  "value": 16,
+                  "min": 14,
+                  "max": 16
+                }
+              }
+            ],
+            "roll": {
+              "value": 16,
+              "min": 14,
+              "default": {
+                "min": 14,
+                "max": 16
+              },
+              "bounds": {
+                "min": 14,
+                "max": 16
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true
+          }
+        ]
+      }
+    ]
+  },
+  "tradeMode": "trade",
+  "tradeQuery": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "and",
+          "filters": [
+            {
+              "id": "pseudo.pseudo_total_attack_speed",
+              "value": {
+                "min": 14
+              },
+              "disabled": true
+            }
+          ]
+        }
+      ],
+      "filters": {
+        "type_filters": {
+          "filters": {
+            "rarity": {
+              "option": "nonunique"
+            },
+            "category": {
+              "option": "armour.gloves"
+            }
+          }
+        },
+        "misc_filters": {
+          "filters": {
+            "corrupted": {
+              "option": "false"
+            },
+            "fractured_item": {
+              "option": "false"
+            },
+            "mirrored": {
+              "option": "false"
+            }
+          }
+        },
+        "armour_filters": {
+          "filters": {
+            "ev": {
+              "min": 290
+            }
+          }
+        }
+      }
+    },
+    "sort": {
+      "price": "asc"
+    }
+  }
+}

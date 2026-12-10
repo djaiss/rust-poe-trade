@@ -1,0 +1,2003 @@
+{
+  "parsed": {
+    "ok": {
+      "rarity": "Unique",
+      "category": "Sceptre",
+      "name": "Balefire",
+      "baseType": "Opal Sceptre",
+      "isUnidentified": false,
+      "newMods": [
+        {
+          "info": {
+            "type": "implicit",
+            "tags": [
+              "Damage",
+              "Elemental"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% increased Elemental Damage",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% increased Elemental Damage"
+                  },
+                  {
+                    "string": "#% reduced Elemental Damage",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "pseudo": [
+                      "pseudo.pseudo_increased_elemental_damage"
+                    ],
+                    "explicit": [
+                      "explicit.stat_3141070085"
+                    ],
+                    "implicit": [
+                      "implicit.stat_3141070085"
+                    ],
+                    "fractured": [
+                      "fractured.stat_3141070085"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% increased Elemental Damage"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 40,
+                "min": 40,
+                "max": 40
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": [
+              "Life"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Recover #% of Life on Kill",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "Recover #% of Life on Kill"
+                  },
+                  {
+                    "string": "Lose #% of Life on Kill",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_2023107756"
+                    ],
+                    "implicit": [
+                      "implicit.stat_2023107756"
+                    ],
+                    "fractured": [
+                      "fractured.stat_2023107756"
+                    ],
+                    "enchant": [
+                      "enchant.stat_2023107756"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Recover #% of Life on Kill"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 2,
+                "min": 1,
+                "max": 3
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": [
+              "Mana"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Recover #% of Mana on Kill",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "Recover #% of Mana on Kill"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_1604736568",
+                      "explicit.stat_1030153674"
+                    ],
+                    "implicit": [
+                      "implicit.stat_1030153674"
+                    ],
+                    "fractured": [
+                      "fractured.stat_1030153674"
+                    ],
+                    "enchant": [
+                      "enchant.stat_1030153674"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Recover #% of Mana on Kill"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 3,
+                "min": 1,
+                "max": 3
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": []
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Grants Level # Scorching Ray",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "Grants Level # Scorching Ray"
+                  },
+                  {
+                    "string": "Grants Scorching Ray",
+                    "value": 1
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.effect_4004746559"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Grants Level # Scorching Ray"
+              },
+              "roll": {
+                "unscalable": true,
+                "dp": false,
+                "value": 25,
+                "min": 25,
+                "max": 25
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": [
+              "Caster",
+              "Speed"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% increased Cast Speed",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% increased Cast Speed"
+                  },
+                  {
+                    "string": "#% reduced Cast Speed",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_2891184298"
+                    ],
+                    "implicit": [
+                      "implicit.stat_2891184298"
+                    ],
+                    "fractured": [
+                      "fractured.stat_2891184298"
+                    ],
+                    "enchant": [
+                      "enchant.stat_2891184298"
+                    ],
+                    "crafted": [
+                      "crafted.stat_2891184298"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% increased Cast Speed"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 18,
+                "min": 12,
+                "max": 20
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": [
+              "Caster"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% increased Scorching Ray beam length",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% increased Scorching Ray beam length"
+                  },
+                  {
+                    "string": "#% reduced Scorching Ray beam length",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_702909553"
+                    ],
+                    "enchant": [
+                      "enchant.stat_702909553"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% increased Scorching Ray beam length"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 10,
+                "min": 10,
+                "max": 10
+              }
+            }
+          ]
+        }
+      ],
+      "statsByType": [
+        {
+          "stat": {
+            "ref": "#% increased Elemental Damage",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% increased Elemental Damage"
+              },
+              {
+                "string": "#% reduced Elemental Damage",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "pseudo": [
+                  "pseudo.pseudo_increased_elemental_damage"
+                ],
+                "explicit": [
+                  "explicit.stat_3141070085"
+                ],
+                "implicit": [
+                  "implicit.stat_3141070085"
+                ],
+                "fractured": [
+                  "fractured.stat_3141070085"
+                ]
+              }
+            }
+          },
+          "type": "implicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "implicit",
+                  "tags": [
+                    "Damage",
+                    "Elemental"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% increased Elemental Damage",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Elemental Damage"
+                        },
+                        {
+                          "string": "#% reduced Elemental Damage",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "pseudo": [
+                            "pseudo.pseudo_increased_elemental_damage"
+                          ],
+                          "explicit": [
+                            "explicit.stat_3141070085"
+                          ],
+                          "implicit": [
+                            "implicit.stat_3141070085"
+                          ],
+                          "fractured": [
+                            "fractured.stat_3141070085"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased Elemental Damage"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 40,
+                      "min": 40,
+                      "max": 40
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% increased Elemental Damage",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% increased Elemental Damage"
+                    },
+                    {
+                      "string": "#% reduced Elemental Damage",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "pseudo": [
+                        "pseudo.pseudo_increased_elemental_damage"
+                      ],
+                      "explicit": [
+                        "explicit.stat_3141070085"
+                      ],
+                      "implicit": [
+                        "implicit.stat_3141070085"
+                      ],
+                      "fractured": [
+                        "fractured.stat_3141070085"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% increased Elemental Damage"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 40,
+                  "min": 40,
+                  "max": 40
+                }
+              },
+              "contributes": {
+                "value": 40,
+                "min": 40,
+                "max": 40
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Recover #% of Life on Kill",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "Recover #% of Life on Kill"
+              },
+              {
+                "string": "Lose #% of Life on Kill",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_2023107756"
+                ],
+                "implicit": [
+                  "implicit.stat_2023107756"
+                ],
+                "fractured": [
+                  "fractured.stat_2023107756"
+                ],
+                "enchant": [
+                  "enchant.stat_2023107756"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": [
+                    "Life"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Recover #% of Life on Kill",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "Recover #% of Life on Kill"
+                        },
+                        {
+                          "string": "Lose #% of Life on Kill",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_2023107756"
+                          ],
+                          "implicit": [
+                            "implicit.stat_2023107756"
+                          ],
+                          "fractured": [
+                            "fractured.stat_2023107756"
+                          ],
+                          "enchant": [
+                            "enchant.stat_2023107756"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Recover #% of Life on Kill"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 2,
+                      "min": 1,
+                      "max": 3
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Recover #% of Life on Kill",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "Recover #% of Life on Kill"
+                    },
+                    {
+                      "string": "Lose #% of Life on Kill",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_2023107756"
+                      ],
+                      "implicit": [
+                        "implicit.stat_2023107756"
+                      ],
+                      "fractured": [
+                        "fractured.stat_2023107756"
+                      ],
+                      "enchant": [
+                        "enchant.stat_2023107756"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Recover #% of Life on Kill"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 2,
+                  "min": 1,
+                  "max": 3
+                }
+              },
+              "contributes": {
+                "value": 2,
+                "min": 1,
+                "max": 3
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Recover #% of Mana on Kill",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "Recover #% of Mana on Kill"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_1604736568",
+                  "explicit.stat_1030153674"
+                ],
+                "implicit": [
+                  "implicit.stat_1030153674"
+                ],
+                "fractured": [
+                  "fractured.stat_1030153674"
+                ],
+                "enchant": [
+                  "enchant.stat_1030153674"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": [
+                    "Mana"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Recover #% of Mana on Kill",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "Recover #% of Mana on Kill"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_1604736568",
+                            "explicit.stat_1030153674"
+                          ],
+                          "implicit": [
+                            "implicit.stat_1030153674"
+                          ],
+                          "fractured": [
+                            "fractured.stat_1030153674"
+                          ],
+                          "enchant": [
+                            "enchant.stat_1030153674"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Recover #% of Mana on Kill"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 3,
+                      "min": 1,
+                      "max": 3
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Recover #% of Mana on Kill",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "Recover #% of Mana on Kill"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_1604736568",
+                        "explicit.stat_1030153674"
+                      ],
+                      "implicit": [
+                        "implicit.stat_1030153674"
+                      ],
+                      "fractured": [
+                        "fractured.stat_1030153674"
+                      ],
+                      "enchant": [
+                        "enchant.stat_1030153674"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Recover #% of Mana on Kill"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 3,
+                  "min": 1,
+                  "max": 3
+                }
+              },
+              "contributes": {
+                "value": 3,
+                "min": 1,
+                "max": 3
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Grants Level # Scorching Ray",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "Grants Level # Scorching Ray"
+              },
+              {
+                "string": "Grants Scorching Ray",
+                "value": 1
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.effect_4004746559"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": []
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Grants Level # Scorching Ray",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "Grants Level # Scorching Ray"
+                        },
+                        {
+                          "string": "Grants Scorching Ray",
+                          "value": 1
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.effect_4004746559"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Grants Level # Scorching Ray"
+                    },
+                    "roll": {
+                      "unscalable": true,
+                      "dp": false,
+                      "value": 25,
+                      "min": 25,
+                      "max": 25
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Grants Level # Scorching Ray",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "Grants Level # Scorching Ray"
+                    },
+                    {
+                      "string": "Grants Scorching Ray",
+                      "value": 1
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.effect_4004746559"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Grants Level # Scorching Ray"
+                },
+                "roll": {
+                  "unscalable": true,
+                  "dp": false,
+                  "value": 25,
+                  "min": 25,
+                  "max": 25
+                }
+              },
+              "contributes": {
+                "value": 25,
+                "min": 25,
+                "max": 25
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "#% increased Cast Speed",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% increased Cast Speed"
+              },
+              {
+                "string": "#% reduced Cast Speed",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_2891184298"
+                ],
+                "implicit": [
+                  "implicit.stat_2891184298"
+                ],
+                "fractured": [
+                  "fractured.stat_2891184298"
+                ],
+                "enchant": [
+                  "enchant.stat_2891184298"
+                ],
+                "crafted": [
+                  "crafted.stat_2891184298"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": [
+                    "Caster",
+                    "Speed"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% increased Cast Speed",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Cast Speed"
+                        },
+                        {
+                          "string": "#% reduced Cast Speed",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_2891184298"
+                          ],
+                          "implicit": [
+                            "implicit.stat_2891184298"
+                          ],
+                          "fractured": [
+                            "fractured.stat_2891184298"
+                          ],
+                          "enchant": [
+                            "enchant.stat_2891184298"
+                          ],
+                          "crafted": [
+                            "crafted.stat_2891184298"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased Cast Speed"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 18,
+                      "min": 12,
+                      "max": 20
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% increased Cast Speed",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% increased Cast Speed"
+                    },
+                    {
+                      "string": "#% reduced Cast Speed",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_2891184298"
+                      ],
+                      "implicit": [
+                        "implicit.stat_2891184298"
+                      ],
+                      "fractured": [
+                        "fractured.stat_2891184298"
+                      ],
+                      "enchant": [
+                        "enchant.stat_2891184298"
+                      ],
+                      "crafted": [
+                        "crafted.stat_2891184298"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% increased Cast Speed"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 18,
+                  "min": 12,
+                  "max": 20
+                }
+              },
+              "contributes": {
+                "value": 18,
+                "min": 12,
+                "max": 20
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "#% increased Scorching Ray beam length",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% increased Scorching Ray beam length"
+              },
+              {
+                "string": "#% reduced Scorching Ray beam length",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_702909553"
+                ],
+                "enchant": [
+                  "enchant.stat_702909553"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": [
+                    "Caster"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% increased Scorching Ray beam length",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Scorching Ray beam length"
+                        },
+                        {
+                          "string": "#% reduced Scorching Ray beam length",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_702909553"
+                          ],
+                          "enchant": [
+                            "enchant.stat_702909553"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased Scorching Ray beam length"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 10,
+                      "min": 10,
+                      "max": 10
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% increased Scorching Ray beam length",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% increased Scorching Ray beam length"
+                    },
+                    {
+                      "string": "#% reduced Scorching Ray beam length",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_702909553"
+                      ],
+                      "enchant": [
+                        "enchant.stat_702909553"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% increased Scorching Ray beam length"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 10,
+                  "min": 10,
+                  "max": 10
+                }
+              },
+              "contributes": {
+                "value": 10,
+                "min": 10,
+                "max": 10
+              }
+            }
+          ]
+        }
+      ],
+      "unknownModifiers": [],
+      "influences": [],
+      "info": {
+        "name": "Balefire",
+        "refName": "Balefire",
+        "namespace": "UNIQUE",
+        "unique": {
+          "base": "Opal Sceptre",
+          "disenchantValue": 5.72
+        },
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9TY2VwdGVycy9CYWVsZmlyZSIsInciOjIsImgiOjMsInNjYWxlIjoxfV0/082c0ee423/Baelfire.png"
+      },
+      "infoVariants": [
+        {
+          "name": "Balefire",
+          "refName": "Balefire",
+          "namespace": "UNIQUE",
+          "unique": {
+            "base": "Opal Sceptre",
+            "disenchantValue": 5.72
+          },
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9TY2VwdGVycy9CYWVsZmlyZSIsInciOjIsImgiOjMsInNjYWxlIjoxfV0/082c0ee423/Baelfire.png"
+        }
+      ],
+      "rawText": "Item Class: Sceptres\nRarity: Unique\nBalefire\nOpal Sceptre\n--------\nSceptre\nPhysical Damage: 49-73\nCritical Strike Chance: 8.00%\nAttacks per Second: 1.25\nWeapon Range: 1.1 metres\n--------\nRequirements:\nLevel: 60\nStr: 95 (unmet)\nInt: 131\n--------\nSockets: W \n--------\nItem Level: 68\n--------\n{ Implicit Modifier — Damage, Elemental }\n40% increased Elemental Damage\n--------\n{ Unique Modifier — Life }\nRecover 2(1-3)% of Life on Kill\n{ Unique Modifier — Mana }\nRecover 3(1-3)% of Mana on Kill\n{ Unique Modifier }\nGrants Level 25 ​Scorching Ray — Unscalable Value\n{ Unique Modifier — Caster, Speed }\n18(12-20)% increased Cast Speed\n{ Unique Modifier — Caster }\n10% increased Scorching Ray beam length\n--------\nAfter the fires swept down from the sky and swallowed the city,\nall that lingered, as if locked in time,\nwas a memory of that which was gone, a whisper of deeds undone.\n",
+      "itemLevel": 68,
+      "weaponPHYSICAL": 61,
+      "weaponCRIT": 8,
+      "weaponAS": 1.25,
+      "sockets": {
+        "white": 1
+      },
+      "uniqueBase": {
+        "name": "Opal Sceptre",
+        "refName": "Opal Sceptre",
+        "namespace": "ITEM",
+        "craftable": {
+          "category": "Sceptre"
+        },
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9TY2VwdGVycy9zY2VwdGVyNCIsInciOjIsImgiOjMsInNjYWxlIjoxfV0/c986bafb78/scepter4.png",
+        "w": 2,
+        "h": 3
+      },
+      "dustEquivalent": 2860
+    }
+  },
+  "presets": {
+    "active": "filters.preset_pseudo",
+    "presets": [
+      {
+        "id": "filters.preset_pseudo",
+        "filters": {
+          "searchExact": {
+            "name": "Balefire",
+            "nameTrade": "Balefire",
+            "baseTypeTrade": "Opal Sceptre"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": null,
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": false
+          },
+          "corrupted": {
+            "value": false,
+            "twice": false,
+            "exact": false
+          },
+          "foulborn": {
+            "value": false
+          },
+          "vestigial": {
+            "value": false
+          }
+        },
+        "stats": [
+          {
+            "tradeId": [
+              "item.physical_dps"
+            ],
+            "statRef": "Physical DPS: #",
+            "text": "Physical DPS: #",
+            "tag": "property",
+            "sources": [],
+            "roll": {
+              "value": 91,
+              "default": {
+                "min": 91,
+                "max": 92
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true,
+            "hidden": "filters.hide_const_roll"
+          },
+          {
+            "tradeId": [
+              "item.aps"
+            ],
+            "statRef": "Attacks per Second: #",
+            "text": "Attacks per Second: #",
+            "tag": "property",
+            "sources": [],
+            "roll": {
+              "value": 1.25,
+              "default": {
+                "min": 1.25,
+                "max": 1.26
+              },
+              "dp": true,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true,
+            "hidden": "filters.hide_const_roll"
+          },
+          {
+            "tradeId": [
+              "item.crit"
+            ],
+            "statRef": "Critical Strike Chance: #%",
+            "text": "Critical Strike Chance: #%",
+            "tag": "property",
+            "sources": [],
+            "roll": {
+              "value": 8,
+              "default": {
+                "min": 8,
+                "max": 8
+              },
+              "dp": true,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true,
+            "hidden": "filters.hide_const_roll"
+          },
+          {
+            "tradeId": [
+              "implicit.stat_3141070085"
+            ],
+            "statRef": "#% increased Elemental Damage",
+            "text": "#% increased Elemental Damage",
+            "tag": "implicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "implicit",
+                    "tags": [
+                      "Damage",
+                      "Elemental"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% increased Elemental Damage",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Elemental Damage"
+                          },
+                          {
+                            "string": "#% reduced Elemental Damage",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "pseudo": [
+                              "pseudo.pseudo_increased_elemental_damage"
+                            ],
+                            "explicit": [
+                              "explicit.stat_3141070085"
+                            ],
+                            "implicit": [
+                              "implicit.stat_3141070085"
+                            ],
+                            "fractured": [
+                              "fractured.stat_3141070085"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Elemental Damage"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 40,
+                        "min": 40,
+                        "max": 40
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% increased Elemental Damage",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% increased Elemental Damage"
+                      },
+                      {
+                        "string": "#% reduced Elemental Damage",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "pseudo": [
+                          "pseudo.pseudo_increased_elemental_damage"
+                        ],
+                        "explicit": [
+                          "explicit.stat_3141070085"
+                        ],
+                        "implicit": [
+                          "implicit.stat_3141070085"
+                        ],
+                        "fractured": [
+                          "fractured.stat_3141070085"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% increased Elemental Damage"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 40,
+                    "min": 40,
+                    "max": 40
+                  }
+                },
+                "contributes": {
+                  "value": 40,
+                  "min": 40,
+                  "max": 40
+                }
+              }
+            ],
+            "roll": {
+              "value": 40,
+              "min": 40,
+              "default": {
+                "min": 40,
+                "max": 40
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true,
+            "hidden": "hide_unique_base_implicit"
+          },
+          {
+            "tradeId": [
+              "explicit.stat_2023107756"
+            ],
+            "statRef": "Recover #% of Life on Kill",
+            "text": "Recover #% of Life on Kill",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": [
+                      "Life"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Recover #% of Life on Kill",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "Recover #% of Life on Kill"
+                          },
+                          {
+                            "string": "Lose #% of Life on Kill",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_2023107756"
+                            ],
+                            "implicit": [
+                              "implicit.stat_2023107756"
+                            ],
+                            "fractured": [
+                              "fractured.stat_2023107756"
+                            ],
+                            "enchant": [
+                              "enchant.stat_2023107756"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Recover #% of Life on Kill"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 2,
+                        "min": 1,
+                        "max": 3
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Recover #% of Life on Kill",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "Recover #% of Life on Kill"
+                      },
+                      {
+                        "string": "Lose #% of Life on Kill",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_2023107756"
+                        ],
+                        "implicit": [
+                          "implicit.stat_2023107756"
+                        ],
+                        "fractured": [
+                          "fractured.stat_2023107756"
+                        ],
+                        "enchant": [
+                          "enchant.stat_2023107756"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Recover #% of Life on Kill"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 2,
+                    "min": 1,
+                    "max": 3
+                  }
+                },
+                "contributes": {
+                  "value": 2,
+                  "min": 1,
+                  "max": 3
+                }
+              }
+            ],
+            "roll": {
+              "value": 2,
+              "min": 1,
+              "default": {
+                "min": 1,
+                "max": 3
+              },
+              "bounds": {
+                "min": 1,
+                "max": 3
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.5
+            },
+            "disabled": false
+          },
+          {
+            "tradeId": [
+              "explicit.stat_1604736568",
+              "explicit.stat_1030153674"
+            ],
+            "statRef": "Recover #% of Mana on Kill",
+            "text": "Recover #% of Mana on Kill",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": [
+                      "Mana"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Recover #% of Mana on Kill",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "Recover #% of Mana on Kill"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_1604736568",
+                              "explicit.stat_1030153674"
+                            ],
+                            "implicit": [
+                              "implicit.stat_1030153674"
+                            ],
+                            "fractured": [
+                              "fractured.stat_1030153674"
+                            ],
+                            "enchant": [
+                              "enchant.stat_1030153674"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Recover #% of Mana on Kill"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 3,
+                        "min": 1,
+                        "max": 3
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Recover #% of Mana on Kill",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "Recover #% of Mana on Kill"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_1604736568",
+                          "explicit.stat_1030153674"
+                        ],
+                        "implicit": [
+                          "implicit.stat_1030153674"
+                        ],
+                        "fractured": [
+                          "fractured.stat_1030153674"
+                        ],
+                        "enchant": [
+                          "enchant.stat_1030153674"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Recover #% of Mana on Kill"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 3,
+                    "min": 1,
+                    "max": 3
+                  }
+                },
+                "contributes": {
+                  "value": 3,
+                  "min": 1,
+                  "max": 3
+                }
+              }
+            ],
+            "roll": {
+              "value": 3,
+              "min": 3,
+              "default": {
+                "min": 3,
+                "max": 3
+              },
+              "bounds": {
+                "min": 1,
+                "max": 3
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": false
+          },
+          {
+            "tradeId": [
+              "explicit.effect_4004746559"
+            ],
+            "statRef": "Grants Level # Scorching Ray",
+            "text": "Grants Level # Scorching Ray",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": []
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Grants Level # Scorching Ray",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "Grants Level # Scorching Ray"
+                          },
+                          {
+                            "string": "Grants Scorching Ray",
+                            "value": 1
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.effect_4004746559"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Grants Level # Scorching Ray"
+                      },
+                      "roll": {
+                        "unscalable": true,
+                        "dp": false,
+                        "value": 25,
+                        "min": 25,
+                        "max": 25
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Grants Level # Scorching Ray",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "Grants Level # Scorching Ray"
+                      },
+                      {
+                        "string": "Grants Scorching Ray",
+                        "value": 1
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.effect_4004746559"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Grants Level # Scorching Ray"
+                  },
+                  "roll": {
+                    "unscalable": true,
+                    "dp": false,
+                    "value": 25,
+                    "min": 25,
+                    "max": 25
+                  }
+                },
+                "contributes": {
+                  "value": 25,
+                  "min": 25,
+                  "max": 25
+                }
+              }
+            ],
+            "roll": {
+              "value": 25,
+              "default": {
+                "min": 25,
+                "max": 25
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true,
+            "hidden": "filters.hide_const_roll"
+          },
+          {
+            "tradeId": [
+              "explicit.stat_2891184298"
+            ],
+            "statRef": "#% increased Cast Speed",
+            "text": "#% increased Cast Speed",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": [
+                      "Caster",
+                      "Speed"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% increased Cast Speed",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Cast Speed"
+                          },
+                          {
+                            "string": "#% reduced Cast Speed",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_2891184298"
+                            ],
+                            "implicit": [
+                              "implicit.stat_2891184298"
+                            ],
+                            "fractured": [
+                              "fractured.stat_2891184298"
+                            ],
+                            "enchant": [
+                              "enchant.stat_2891184298"
+                            ],
+                            "crafted": [
+                              "crafted.stat_2891184298"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Cast Speed"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 18,
+                        "min": 12,
+                        "max": 20
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% increased Cast Speed",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% increased Cast Speed"
+                      },
+                      {
+                        "string": "#% reduced Cast Speed",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_2891184298"
+                        ],
+                        "implicit": [
+                          "implicit.stat_2891184298"
+                        ],
+                        "fractured": [
+                          "fractured.stat_2891184298"
+                        ],
+                        "enchant": [
+                          "enchant.stat_2891184298"
+                        ],
+                        "crafted": [
+                          "crafted.stat_2891184298"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% increased Cast Speed"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 18,
+                    "min": 12,
+                    "max": 20
+                  }
+                },
+                "contributes": {
+                  "value": 18,
+                  "min": 12,
+                  "max": 20
+                }
+              }
+            ],
+            "roll": {
+              "value": 18,
+              "min": 17,
+              "default": {
+                "min": 17,
+                "max": 19
+              },
+              "bounds": {
+                "min": 12,
+                "max": 20
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.75
+            },
+            "disabled": false
+          },
+          {
+            "tradeId": [
+              "explicit.stat_702909553"
+            ],
+            "statRef": "#% increased Scorching Ray beam length",
+            "text": "#% increased Scorching Ray beam length",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": [
+                      "Caster"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% increased Scorching Ray beam length",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Scorching Ray beam length"
+                          },
+                          {
+                            "string": "#% reduced Scorching Ray beam length",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_702909553"
+                            ],
+                            "enchant": [
+                              "enchant.stat_702909553"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Scorching Ray beam length"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 10,
+                        "min": 10,
+                        "max": 10
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% increased Scorching Ray beam length",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% increased Scorching Ray beam length"
+                      },
+                      {
+                        "string": "#% reduced Scorching Ray beam length",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_702909553"
+                        ],
+                        "enchant": [
+                          "enchant.stat_702909553"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% increased Scorching Ray beam length"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 10,
+                    "min": 10,
+                    "max": 10
+                  }
+                },
+                "contributes": {
+                  "value": 10,
+                  "min": 10,
+                  "max": 10
+                }
+              }
+            ],
+            "roll": {
+              "value": 10,
+              "default": {
+                "min": 10,
+                "max": 10
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true,
+            "hidden": "filters.hide_const_roll"
+          }
+        ]
+      }
+    ]
+  },
+  "tradeMode": "trade",
+  "tradeQuery": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "and",
+          "filters": [
+            {
+              "id": "implicit.stat_3141070085",
+              "value": {
+                "min": 40
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2023107756",
+              "value": {
+                "min": 1
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.effect_4004746559",
+              "value": {},
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2891184298",
+              "value": {
+                "min": 17
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_702909553",
+              "value": {},
+              "disabled": true
+            }
+          ]
+        },
+        {
+          "type": "count",
+          "value": {
+            "min": 1
+          },
+          "disabled": false,
+          "filters": [
+            {
+              "id": "explicit.stat_1604736568",
+              "value": {
+                "min": 3
+              },
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_1030153674",
+              "value": {
+                "min": 3
+              },
+              "disabled": false
+            }
+          ]
+        }
+      ],
+      "filters": {
+        "misc_filters": {
+          "filters": {
+            "corrupted": {
+              "option": "false"
+            },
+            "foulborn_item": {
+              "option": "false"
+            },
+            "vestigial": {
+              "option": "false"
+            }
+          }
+        }
+      },
+      "name": "Balefire",
+      "type": "Opal Sceptre"
+    },
+    "sort": {
+      "price": "asc"
+    }
+  }
+}

@@ -1,0 +1,1972 @@
+{
+  "parsed": {
+    "ok": {
+      "rarity": "Unique",
+      "category": "Helmet",
+      "name": "Black Sun Crest",
+      "baseType": "Lacquered Helmet",
+      "isUnidentified": false,
+      "newMods": [
+        {
+          "info": {
+            "type": "explicit",
+            "tags": [
+              "Attribute"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% increased Strength",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% increased Strength"
+                  },
+                  {
+                    "string": "#% reduced Strength",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_734614379"
+                    ],
+                    "implicit": [
+                      "implicit.stat_734614379"
+                    ],
+                    "fractured": [
+                      "fractured.stat_734614379"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% increased Strength"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 7,
+                "min": 5,
+                "max": 15
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": [
+              "Attribute"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% increased Intelligence",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% increased Intelligence"
+                  },
+                  {
+                    "string": "#% reduced Intelligence",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_656461285"
+                    ],
+                    "implicit": [
+                      "implicit.stat_656461285"
+                    ],
+                    "fractured": [
+                      "fractured.stat_656461285"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% increased Intelligence"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 13,
+                "min": 5,
+                "max": 15
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": [
+              "Attribute"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% increased Dexterity",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% increased Dexterity"
+                  },
+                  {
+                    "string": "#% reduced Dexterity",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_4139681126"
+                    ],
+                    "implicit": [
+                      "implicit.stat_4139681126"
+                    ],
+                    "fractured": [
+                      "fractured.stat_4139681126"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% increased Dexterity"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 8,
+                "min": 5,
+                "max": 15
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": [
+              "Gem"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "+# to Level of Socketed Gems",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "# to Level of Socketed Gems"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_2843100721"
+                    ],
+                    "implicit": [
+                      "implicit.stat_2843100721"
+                    ],
+                    "fractured": [
+                      "fractured.stat_2843100721"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "# to Level of Socketed Gems"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 1,
+                "min": 1,
+                "max": 1
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": [
+              "Defences",
+              "Armour"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% increased Armour",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% increased Armour"
+                  },
+                  {
+                    "string": "#% reduced Armour",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_1062208444"
+                    ],
+                    "implicit": [
+                      "implicit.stat_1062208444"
+                    ],
+                    "fractured": [
+                      "fractured.stat_1062208444"
+                    ],
+                    "crafted": [
+                      "crafted.stat_1062208444"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% increased Armour"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 100,
+                "min": 100,
+                "max": 150
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": []
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% increased Light Radius",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% increased Light Radius"
+                  },
+                  {
+                    "string": "#% reduced Light Radius",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_1263695895"
+                    ],
+                    "implicit": [
+                      "implicit.stat_1263695895"
+                    ],
+                    "fractured": [
+                      "fractured.stat_1263695895"
+                    ],
+                    "enchant": [
+                      "enchant.stat_1263695895"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% reduced Light Radius",
+                "negate": true
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": -40,
+                "min": -40,
+                "max": -40
+              }
+            }
+          ]
+        }
+      ],
+      "statsByType": [
+        {
+          "stat": {
+            "ref": "#% increased Strength",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% increased Strength"
+              },
+              {
+                "string": "#% reduced Strength",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_734614379"
+                ],
+                "implicit": [
+                  "implicit.stat_734614379"
+                ],
+                "fractured": [
+                  "fractured.stat_734614379"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": [
+                    "Attribute"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% increased Strength",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Strength"
+                        },
+                        {
+                          "string": "#% reduced Strength",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_734614379"
+                          ],
+                          "implicit": [
+                            "implicit.stat_734614379"
+                          ],
+                          "fractured": [
+                            "fractured.stat_734614379"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased Strength"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 7,
+                      "min": 5,
+                      "max": 15
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% increased Strength",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% increased Strength"
+                    },
+                    {
+                      "string": "#% reduced Strength",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_734614379"
+                      ],
+                      "implicit": [
+                        "implicit.stat_734614379"
+                      ],
+                      "fractured": [
+                        "fractured.stat_734614379"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% increased Strength"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 7,
+                  "min": 5,
+                  "max": 15
+                }
+              },
+              "contributes": {
+                "value": 7,
+                "min": 5,
+                "max": 15
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "#% increased Intelligence",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% increased Intelligence"
+              },
+              {
+                "string": "#% reduced Intelligence",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_656461285"
+                ],
+                "implicit": [
+                  "implicit.stat_656461285"
+                ],
+                "fractured": [
+                  "fractured.stat_656461285"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": [
+                    "Attribute"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% increased Intelligence",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Intelligence"
+                        },
+                        {
+                          "string": "#% reduced Intelligence",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_656461285"
+                          ],
+                          "implicit": [
+                            "implicit.stat_656461285"
+                          ],
+                          "fractured": [
+                            "fractured.stat_656461285"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased Intelligence"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 13,
+                      "min": 5,
+                      "max": 15
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% increased Intelligence",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% increased Intelligence"
+                    },
+                    {
+                      "string": "#% reduced Intelligence",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_656461285"
+                      ],
+                      "implicit": [
+                        "implicit.stat_656461285"
+                      ],
+                      "fractured": [
+                        "fractured.stat_656461285"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% increased Intelligence"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 13,
+                  "min": 5,
+                  "max": 15
+                }
+              },
+              "contributes": {
+                "value": 13,
+                "min": 5,
+                "max": 15
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "#% increased Dexterity",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% increased Dexterity"
+              },
+              {
+                "string": "#% reduced Dexterity",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_4139681126"
+                ],
+                "implicit": [
+                  "implicit.stat_4139681126"
+                ],
+                "fractured": [
+                  "fractured.stat_4139681126"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": [
+                    "Attribute"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% increased Dexterity",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Dexterity"
+                        },
+                        {
+                          "string": "#% reduced Dexterity",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_4139681126"
+                          ],
+                          "implicit": [
+                            "implicit.stat_4139681126"
+                          ],
+                          "fractured": [
+                            "fractured.stat_4139681126"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased Dexterity"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 8,
+                      "min": 5,
+                      "max": 15
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% increased Dexterity",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% increased Dexterity"
+                    },
+                    {
+                      "string": "#% reduced Dexterity",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_4139681126"
+                      ],
+                      "implicit": [
+                        "implicit.stat_4139681126"
+                      ],
+                      "fractured": [
+                        "fractured.stat_4139681126"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% increased Dexterity"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 8,
+                  "min": 5,
+                  "max": 15
+                }
+              },
+              "contributes": {
+                "value": 8,
+                "min": 5,
+                "max": 15
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "+# to Level of Socketed Gems",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "# to Level of Socketed Gems"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_2843100721"
+                ],
+                "implicit": [
+                  "implicit.stat_2843100721"
+                ],
+                "fractured": [
+                  "fractured.stat_2843100721"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": [
+                    "Gem"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "+# to Level of Socketed Gems",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "# to Level of Socketed Gems"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_2843100721"
+                          ],
+                          "implicit": [
+                            "implicit.stat_2843100721"
+                          ],
+                          "fractured": [
+                            "fractured.stat_2843100721"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "# to Level of Socketed Gems"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 1,
+                      "min": 1,
+                      "max": 1
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "+# to Level of Socketed Gems",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "# to Level of Socketed Gems"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_2843100721"
+                      ],
+                      "implicit": [
+                        "implicit.stat_2843100721"
+                      ],
+                      "fractured": [
+                        "fractured.stat_2843100721"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "# to Level of Socketed Gems"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 1,
+                  "min": 1,
+                  "max": 1
+                }
+              },
+              "contributes": {
+                "value": 1,
+                "min": 1,
+                "max": 1
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "#% increased Armour",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% increased Armour"
+              },
+              {
+                "string": "#% reduced Armour",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_1062208444"
+                ],
+                "implicit": [
+                  "implicit.stat_1062208444"
+                ],
+                "fractured": [
+                  "fractured.stat_1062208444"
+                ],
+                "crafted": [
+                  "crafted.stat_1062208444"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": [
+                    "Defences",
+                    "Armour"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% increased Armour",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Armour"
+                        },
+                        {
+                          "string": "#% reduced Armour",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_1062208444"
+                          ],
+                          "implicit": [
+                            "implicit.stat_1062208444"
+                          ],
+                          "fractured": [
+                            "fractured.stat_1062208444"
+                          ],
+                          "crafted": [
+                            "crafted.stat_1062208444"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased Armour"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 100,
+                      "min": 100,
+                      "max": 150
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% increased Armour",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% increased Armour"
+                    },
+                    {
+                      "string": "#% reduced Armour",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_1062208444"
+                      ],
+                      "implicit": [
+                        "implicit.stat_1062208444"
+                      ],
+                      "fractured": [
+                        "fractured.stat_1062208444"
+                      ],
+                      "crafted": [
+                        "crafted.stat_1062208444"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% increased Armour"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 100,
+                  "min": 100,
+                  "max": 150
+                }
+              },
+              "contributes": {
+                "value": 100,
+                "min": 100,
+                "max": 150
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "#% increased Light Radius",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% increased Light Radius"
+              },
+              {
+                "string": "#% reduced Light Radius",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_1263695895"
+                ],
+                "implicit": [
+                  "implicit.stat_1263695895"
+                ],
+                "fractured": [
+                  "fractured.stat_1263695895"
+                ],
+                "enchant": [
+                  "enchant.stat_1263695895"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": []
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% increased Light Radius",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Light Radius"
+                        },
+                        {
+                          "string": "#% reduced Light Radius",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_1263695895"
+                          ],
+                          "implicit": [
+                            "implicit.stat_1263695895"
+                          ],
+                          "fractured": [
+                            "fractured.stat_1263695895"
+                          ],
+                          "enchant": [
+                            "enchant.stat_1263695895"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% reduced Light Radius",
+                      "negate": true
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": -40,
+                      "min": -40,
+                      "max": -40
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% increased Light Radius",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% increased Light Radius"
+                    },
+                    {
+                      "string": "#% reduced Light Radius",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_1263695895"
+                      ],
+                      "implicit": [
+                        "implicit.stat_1263695895"
+                      ],
+                      "fractured": [
+                        "fractured.stat_1263695895"
+                      ],
+                      "enchant": [
+                        "enchant.stat_1263695895"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% reduced Light Radius",
+                  "negate": true
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": -40,
+                  "min": -40,
+                  "max": -40
+                }
+              },
+              "contributes": {
+                "value": -40,
+                "min": -40,
+                "max": -40
+              }
+            }
+          ]
+        }
+      ],
+      "unknownModifiers": [],
+      "influences": [],
+      "info": {
+        "name": "Black Sun Crest",
+        "refName": "Black Sun Crest",
+        "namespace": "UNIQUE",
+        "unique": {
+          "base": "Lacquered Helmet",
+          "disenchantValue": 4.38
+        },
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL0JsYWNrc3VuY3Jlc3QiLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MX1d/d5c3617a52/Blacksuncrest.png"
+      },
+      "infoVariants": [
+        {
+          "name": "Black Sun Crest",
+          "refName": "Black Sun Crest",
+          "namespace": "UNIQUE",
+          "unique": {
+            "base": "Lacquered Helmet",
+            "disenchantValue": 4.38
+          },
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL0JsYWNrc3VuY3Jlc3QiLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MX1d/d5c3617a52/Blacksuncrest.png"
+        }
+      ],
+      "rawText": "Item Class: Helmets\nRarity: Unique\nBlack Sun Crest\nLacquered Helmet\n--------\nArmour: 300 (augmented)\nEvasion Rating: 150\n--------\nRequirements:\nLevel: 51\nStr: 57\nDex: 57 (unmet)\n--------\nSockets: W \n--------\nItem Level: 73\n--------\n{ Unique Modifier — Attribute }\n7(5-15)% increased Strength\n{ Unique Modifier — Attribute }\n13(5-15)% increased Intelligence\n{ Unique Modifier — Attribute }\n8(5-15)% increased Dexterity\n{ Unique Modifier — Gem }\n+1 to Level of Socketed Gems\n{ Unique Modifier — Defences, Armour }\n100(100-150)% increased Armour\n{ Unique Modifier }\n40% reduced Light Radius\n--------\nThe beasts we fear the most\nare the ones who dwell in total darkness.\n",
+      "itemLevel": 73,
+      "armourAR": 300,
+      "armourEV": 150,
+      "sockets": {
+        "white": 1
+      },
+      "uniqueBase": {
+        "name": "Lacquered Helmet",
+        "refName": "Lacquered Helmet",
+        "namespace": "ITEM",
+        "craftable": {
+          "category": "Helmet"
+        },
+        "armour": {
+          "ar": [
+            138,
+            155
+          ],
+          "ev": [
+            138,
+            155
+          ]
+        },
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL0hlbG1ldFN0ckRleDciLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MX1d/0884b27765/HelmetStrDex7.png",
+        "w": 2,
+        "h": 2
+      },
+      "dustEquivalent": 4927,
+      "basePercentile": 71
+    }
+  },
+  "presets": {
+    "active": "filters.preset_pseudo",
+    "presets": [
+      {
+        "id": "filters.preset_pseudo",
+        "filters": {
+          "searchExact": {
+            "name": "Black Sun Crest",
+            "nameTrade": "Black Sun Crest",
+            "baseTypeTrade": "Lacquered Helmet"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": null,
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": false
+          },
+          "corrupted": {
+            "value": false,
+            "twice": false,
+            "exact": false
+          },
+          "foulborn": {
+            "value": false
+          },
+          "vestigial": {
+            "value": false
+          }
+        },
+        "stats": [
+          {
+            "tradeId": [
+              "item.armour"
+            ],
+            "statRef": "Armour: #",
+            "text": "Armour: #",
+            "tag": "property",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": [
+                      "Defences",
+                      "Armour"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% increased Armour",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Armour"
+                          },
+                          {
+                            "string": "#% reduced Armour",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_1062208444"
+                            ],
+                            "implicit": [
+                              "implicit.stat_1062208444"
+                            ],
+                            "fractured": [
+                              "fractured.stat_1062208444"
+                            ],
+                            "crafted": [
+                              "crafted.stat_1062208444"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Armour"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 100,
+                        "min": 100,
+                        "max": 150
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% increased Armour",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% increased Armour"
+                      },
+                      {
+                        "string": "#% reduced Armour",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_1062208444"
+                        ],
+                        "implicit": [
+                          "implicit.stat_1062208444"
+                        ],
+                        "fractured": [
+                          "fractured.stat_1062208444"
+                        ],
+                        "crafted": [
+                          "crafted.stat_1062208444"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% increased Armour"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 100,
+                    "min": 100,
+                    "max": 150
+                  }
+                }
+              }
+            ],
+            "roll": {
+              "value": 360,
+              "min": 346,
+              "default": {
+                "min": 346,
+                "max": 374
+              },
+              "bounds": {
+                "min": 331,
+                "max": 465
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.21524663677130051
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "item.evasion_rating"
+            ],
+            "statRef": "Evasion Rating: #",
+            "text": "Evasion Rating: #",
+            "tag": "property",
+            "sources": [],
+            "roll": {
+              "value": 180,
+              "default": {
+                "min": 177,
+                "max": 183
+              },
+              "bounds": {
+                "min": 165,
+                "max": 186
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.7058823529411765
+            },
+            "disabled": true,
+            "hidden": "hide_variable_by_base_percentile_only"
+          },
+          {
+            "tradeId": [
+              "item.base_percentile"
+            ],
+            "statRef": "Base Percentile: #%",
+            "text": "Base Percentile: #%",
+            "tag": "property",
+            "sources": [],
+            "roll": {
+              "value": 71,
+              "min": 61,
+              "default": {
+                "min": 61,
+                "max": 81
+              },
+              "bounds": {
+                "min": 0,
+                "max": 100
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.71
+            },
+            "disabled": true,
+            "hidden": "hide_redundant"
+          },
+          {
+            "tradeId": [
+              "explicit.stat_734614379"
+            ],
+            "statRef": "#% increased Strength",
+            "text": "#% increased Strength",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": [
+                      "Attribute"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% increased Strength",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Strength"
+                          },
+                          {
+                            "string": "#% reduced Strength",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_734614379"
+                            ],
+                            "implicit": [
+                              "implicit.stat_734614379"
+                            ],
+                            "fractured": [
+                              "fractured.stat_734614379"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Strength"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 7,
+                        "min": 5,
+                        "max": 15
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% increased Strength",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% increased Strength"
+                      },
+                      {
+                        "string": "#% reduced Strength",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_734614379"
+                        ],
+                        "implicit": [
+                          "implicit.stat_734614379"
+                        ],
+                        "fractured": [
+                          "fractured.stat_734614379"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% increased Strength"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 7,
+                    "min": 5,
+                    "max": 15
+                  }
+                },
+                "contributes": {
+                  "value": 7,
+                  "min": 5,
+                  "max": 15
+                }
+              }
+            ],
+            "roll": {
+              "value": 7,
+              "min": 6,
+              "default": {
+                "min": 6,
+                "max": 8
+              },
+              "bounds": {
+                "min": 5,
+                "max": 15
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.2
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "explicit.stat_656461285"
+            ],
+            "statRef": "#% increased Intelligence",
+            "text": "#% increased Intelligence",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": [
+                      "Attribute"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% increased Intelligence",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Intelligence"
+                          },
+                          {
+                            "string": "#% reduced Intelligence",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_656461285"
+                            ],
+                            "implicit": [
+                              "implicit.stat_656461285"
+                            ],
+                            "fractured": [
+                              "fractured.stat_656461285"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Intelligence"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 13,
+                        "min": 5,
+                        "max": 15
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% increased Intelligence",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% increased Intelligence"
+                      },
+                      {
+                        "string": "#% reduced Intelligence",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_656461285"
+                        ],
+                        "implicit": [
+                          "implicit.stat_656461285"
+                        ],
+                        "fractured": [
+                          "fractured.stat_656461285"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% increased Intelligence"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 13,
+                    "min": 5,
+                    "max": 15
+                  }
+                },
+                "contributes": {
+                  "value": 13,
+                  "min": 5,
+                  "max": 15
+                }
+              }
+            ],
+            "roll": {
+              "value": 13,
+              "min": 12,
+              "default": {
+                "min": 12,
+                "max": 14
+              },
+              "bounds": {
+                "min": 5,
+                "max": 15
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.8
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "explicit.stat_4139681126"
+            ],
+            "statRef": "#% increased Dexterity",
+            "text": "#% increased Dexterity",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": [
+                      "Attribute"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% increased Dexterity",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Dexterity"
+                          },
+                          {
+                            "string": "#% reduced Dexterity",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_4139681126"
+                            ],
+                            "implicit": [
+                              "implicit.stat_4139681126"
+                            ],
+                            "fractured": [
+                              "fractured.stat_4139681126"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Dexterity"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 8,
+                        "min": 5,
+                        "max": 15
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% increased Dexterity",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% increased Dexterity"
+                      },
+                      {
+                        "string": "#% reduced Dexterity",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_4139681126"
+                        ],
+                        "implicit": [
+                          "implicit.stat_4139681126"
+                        ],
+                        "fractured": [
+                          "fractured.stat_4139681126"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% increased Dexterity"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 8,
+                    "min": 5,
+                    "max": 15
+                  }
+                },
+                "contributes": {
+                  "value": 8,
+                  "min": 5,
+                  "max": 15
+                }
+              }
+            ],
+            "roll": {
+              "value": 8,
+              "min": 7,
+              "default": {
+                "min": 7,
+                "max": 9
+              },
+              "bounds": {
+                "min": 5,
+                "max": 15
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.3
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "explicit.stat_2843100721"
+            ],
+            "statRef": "+# to Level of Socketed Gems",
+            "text": "# to Level of Socketed Gems",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": [
+                      "Gem"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "+# to Level of Socketed Gems",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "# to Level of Socketed Gems"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_2843100721"
+                            ],
+                            "implicit": [
+                              "implicit.stat_2843100721"
+                            ],
+                            "fractured": [
+                              "fractured.stat_2843100721"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "# to Level of Socketed Gems"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 1,
+                        "min": 1,
+                        "max": 1
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "+# to Level of Socketed Gems",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "# to Level of Socketed Gems"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_2843100721"
+                        ],
+                        "implicit": [
+                          "implicit.stat_2843100721"
+                        ],
+                        "fractured": [
+                          "fractured.stat_2843100721"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "# to Level of Socketed Gems"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 1,
+                    "min": 1,
+                    "max": 1
+                  }
+                },
+                "contributes": {
+                  "value": 1,
+                  "min": 1,
+                  "max": 1
+                }
+              }
+            ],
+            "roll": {
+              "value": 1,
+              "default": {
+                "min": 1,
+                "max": 2
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true,
+            "hidden": "filters.hide_const_roll"
+          },
+          {
+            "tradeId": [
+              "explicit.stat_1263695895"
+            ],
+            "statRef": "#% increased Light Radius",
+            "text": "#% reduced Light Radius",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": []
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% increased Light Radius",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Light Radius"
+                          },
+                          {
+                            "string": "#% reduced Light Radius",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_1263695895"
+                            ],
+                            "implicit": [
+                              "implicit.stat_1263695895"
+                            ],
+                            "fractured": [
+                              "fractured.stat_1263695895"
+                            ],
+                            "enchant": [
+                              "enchant.stat_1263695895"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% reduced Light Radius",
+                        "negate": true
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": -40,
+                        "min": -40,
+                        "max": -40
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% increased Light Radius",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% increased Light Radius"
+                      },
+                      {
+                        "string": "#% reduced Light Radius",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_1263695895"
+                        ],
+                        "implicit": [
+                          "implicit.stat_1263695895"
+                        ],
+                        "fractured": [
+                          "fractured.stat_1263695895"
+                        ],
+                        "enchant": [
+                          "enchant.stat_1263695895"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% reduced Light Radius",
+                    "negate": true
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": -40,
+                    "min": -40,
+                    "max": -40
+                  }
+                },
+                "contributes": {
+                  "value": -40,
+                  "min": -40,
+                  "max": -40
+                }
+              }
+            ],
+            "roll": {
+              "value": 40,
+              "default": {
+                "min": 40,
+                "max": 40
+              },
+              "dp": false,
+              "isNegated": true,
+              "tradeInvert": true,
+              "goodness": 1
+            },
+            "disabled": true,
+            "hidden": "filters.hide_const_roll"
+          }
+        ]
+      }
+    ]
+  },
+  "tradeMode": "trade",
+  "tradeQuery": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "and",
+          "filters": [
+            {
+              "id": "explicit.stat_734614379",
+              "value": {
+                "min": 6
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_656461285",
+              "value": {
+                "min": 12
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_4139681126",
+              "value": {
+                "min": 7
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2843100721",
+              "value": {},
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1263695895",
+              "value": {},
+              "disabled": true
+            }
+          ]
+        }
+      ],
+      "filters": {
+        "misc_filters": {
+          "filters": {
+            "corrupted": {
+              "option": "false"
+            },
+            "foulborn_item": {
+              "option": "false"
+            },
+            "vestigial": {
+              "option": "false"
+            }
+          }
+        }
+      },
+      "name": "Black Sun Crest",
+      "type": "Lacquered Helmet"
+    },
+    "sort": {
+      "price": "asc"
+    }
+  }
+}

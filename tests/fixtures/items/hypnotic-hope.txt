@@ -1,0 +1,26 @@
+Item Class: Jewels
+Rarity: Rare
+Hypnotic Hope
+Small Cluster Jewel
+--------
+Requirements:
+Level: 62
+--------
+Item Level: 78
+--------
+Adds 2 Passive Skills (enchant)
+(Added Passive Skills are never considered to be in Radius by other Jewels) (enchant)
+(All Added Passive Skills are Small unless otherwise specified) (enchant)
+Added Small Passive Skills grant: 6% increased maximum Energy Shield (enchant)
+(Passive Skills that are not Notable, Masteries, Keystones, or Jewel Sockets are Small) (enchant)
+--------
+{ Prefix Modifier "Notable" (Tier: 1) — Mana }
+1 Added Passive Skill is Self-Control — Unscalable Value
+{ Prefix Modifier "Studded" (Tier: 4) — Defences, Armour }
+Added Small Passive Skills also grant: +25(21-30) to Armour
+{ Suffix Modifier "of the Cloud" (Tier: 5) — Elemental, Lightning, Resistance }
+Added Small Passive Skills also grant: +2(2-3)% to Lightning Resistance
+{ Suffix Modifier "of the Yeti" (Tier: 2) — Elemental, Cold, Resistance }
+Added Small Passive Skills also grant: +9(8-9)% to Cold Resistance
+--------
+Place into an allocated Small, Medium or Large Jewel Socket on the Passive Skill Tree. Added passives do not interact with jewel radiuses. Right click to remove from the Socket.

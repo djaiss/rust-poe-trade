@@ -1,0 +1,20 @@
+Item Class: Stackable Currency
+Rarity: Currency
+Screaming Essence of Scorn
+--------
+Stack Size: 1/10
+--------
+Upgrades a normal item to rare or reforges a rare item, guaranteeing one property
+
+Quiver: (25-29)% to Global Critical Strike Multiplier
+Weapon: (80-89)% increased Spell Critical Strike Chance
+
+Body Armour: (31-39)% increased Stun Threshold
+Shield: (80-89)% increased Spell Critical Strike Chance
+Other Armour: (23-26)% chance to Avoid being Stunned
+
+Amulet: (25-29)% to Global Critical Strike Multiplier
+Ring: (15-17)% to Global Critical Strike Multiplier
+Belt: (12-13)% reduced Enemy Stun Threshold
+--------
+Right click this item then left click a normal or rare item to apply it.

@@ -1,0 +1,84 @@
+{
+  "parsed": {
+    "ok": {
+      "category": "Currency",
+      "name": "Screaming Essence of Scorn",
+      "isUnidentified": false,
+      "newMods": [],
+      "statsByType": [],
+      "unknownModifiers": [],
+      "influences": [],
+      "info": {
+        "name": "Screaming Essence of Scorn",
+        "refName": "Screaming Essence of Scorn",
+        "namespace": "ITEM",
+        "tradeTag": "screaming-essence-of-scorn",
+        "exchangeable": true,
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXNzZW5jZS9TY29ybjUiLCJzY2FsZSI6MX1d/0325ed7212/Scorn5.png"
+      },
+      "infoVariants": [
+        {
+          "name": "Screaming Essence of Scorn",
+          "refName": "Screaming Essence of Scorn",
+          "namespace": "ITEM",
+          "tradeTag": "screaming-essence-of-scorn",
+          "exchangeable": true,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXNzZW5jZS9TY29ybjUiLCJzY2FsZSI6MX1d/0325ed7212/Scorn5.png"
+        }
+      ],
+      "rawText": "Item Class: Stackable Currency\nRarity: Currency\nScreaming Essence of Scorn\n--------\nStack Size: 1/10\n--------\nUpgrades a normal item to rare or reforges a rare item, guaranteeing one property\n\nQuiver: (25-29)% to Global Critical Strike Multiplier\nWeapon: (80-89)% increased Spell Critical Strike Chance\n\nBody Armour: (31-39)% increased Stun Threshold\nShield: (80-89)% increased Spell Critical Strike Chance\nOther Armour: (23-26)% chance to Avoid being Stunned\n\nAmulet: (25-29)% to Global Critical Strike Multiplier\nRing: (15-17)% to Global Critical Strike Multiplier\nBelt: (12-13)% reduced Enemy Stun Threshold\n--------\nRight click this item then left click a normal or rare item to apply it.\n",
+      "stackSize": {
+        "value": 1,
+        "max": 10
+      }
+    }
+  },
+  "presets": {
+    "active": "filters.preset_exact",
+    "presets": [
+      {
+        "id": "filters.preset_exact",
+        "filters": {
+          "searchExact": {
+            "baseType": "Screaming Essence of Scorn",
+            "baseTypeTrade": "Screaming Essence of Scorn"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": "chaos_divine",
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": true
+          },
+          "stackSize": {
+            "value": 1,
+            "disabled": true
+          }
+        },
+        "stats": []
+      }
+    ]
+  },
+  "tradeMode": "bulk",
+  "tradeQuery": {
+    "engine": "new",
+    "query": {
+      "have": [
+        "divine",
+        "chaos"
+      ],
+      "want": [
+        "screaming-essence-of-scorn"
+      ],
+      "status": {
+        "option": "online"
+      }
+    },
+    "sort": {
+      "have": "asc"
+    }
+  }
+}

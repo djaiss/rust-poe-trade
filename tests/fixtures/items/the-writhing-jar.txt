@@ -1,0 +1,32 @@
+Item Class: Hybrid Flasks
+Rarity: Unique
+The Writhing Jar
+Hallowed Hybrid Flask
+--------
+Quality: +26% (augmented)
+Recovers 723 (augmented) Life over 5 Seconds
+Recovers 200 (augmented) Mana over 5 Seconds
+Consumes 16 (augmented) of 40 Charges on use
+Currently has 40 Charges
+--------
+Requirements:
+Level: 60
+--------
+Item Level: 80
+--------
+{ Unique Modifier }
+67(75-65)% reduced Amount Recovered
+Instant Recovery — Unscalable Value
+{ Unique Modifier }
+19(20-10)% reduced Charges per use
+{ Unique Modifier }
+2 Enemy Writhing Worms escape the Flask when used
+Writhing Worms are destroyed when Hit
+--------
+To achieve godhood, they would cast off all that god has gifted us.
+Mortality, compassion, even the sanctity of flesh.
+ - High Templar Voll
+--------
+Right click to drink. Can only hold charges while in belt. Refills as you kill monsters.
+--------
+Corrupted

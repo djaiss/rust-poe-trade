@@ -1,0 +1,29 @@
+Item Class: Maps
+Rarity: Rare
+Secluded Choice
+Map (Tier 16)
+--------
+Atlas Drops: +65% (augmented)
+Item Rarity: +38% (augmented)
+Monster Pack Size: +25% (augmented)
+--------
+Item Level: 83
+--------
+Monster Level: 83
+--------
+{ Implicit Modifier }
+Area is influenced by The Elder — Unscalable Value
+Map is occupied by The Enslaver(...) — Unscalable Value
+--------
+{ Prefix Modifier "Multifarious" (Tier: 1) }
+Area has increased monster variety — Unscalable Value
+{ Prefix Modifier "Burning" (Tier: 1) — Damage, Physical, Elemental, Fire }
+Monsters deal 108(90-110)% extra Physical Damage as Fire
+{ Suffix Modifier "of Power" (Tier: 1) }
+Monsters gain a Power Charge on Hit
+{ Suffix Modifier "of Bloodlines" (Tier: 1) }
+27(20-30)% increased Magic Monsters
+{ Suffix Modifier "of Smothering" (Tier: 1) — Life, Defences, Energy Shield }
+Players have 60% less Recovery Rate of Life and Energy Shield
+--------
+Travel to a Map of this tier or lower by using this in a personal Map Device. Maps can only be used once. 

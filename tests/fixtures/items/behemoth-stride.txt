@@ -1,0 +1,22 @@
+Item Class: Boots
+Rarity: Rare
+Behemoth Stride
+Iron Greaves
+--------
+Armour: 87 (augmented)
+--------
+Requirements:
+Level: 18
+--------
+Sockets: W-W 
+--------
+Item Level: 25
+--------
+{ Prefix Modifier "Runner's" (Tier: 6) — Speed }
+10% increased Movement Speed
+{ Prefix Modifier "Fortified" (Tier: 4) — Defences, Armour }
++79(64-82) to Armour
+{ Suffix Modifier "of the Lizard" (Tier: 7) — Life }
+Regenerate 7.6(2.1-8) Life per second
+{ Suffix Modifier "of the Squall" (Tier: 7) — Elemental, Lightning, Resistance }
++17(12-17)% to Lightning Resistance

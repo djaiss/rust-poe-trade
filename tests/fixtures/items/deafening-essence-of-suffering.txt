@@ -1,0 +1,22 @@
+Item Class: Stackable Currency
+Rarity: Currency
+Deafening Essence of Suffering
+--------
+Stack Size: 2/10
+--------
+Upgrades a normal item to rare or reforges a rare item, guaranteeing one property
+
+Quiver: Adds (36-50) to (74-86) Cold Damage to Attacks
+One Handed Weapon: Adds (52-69) to (103-118) Cold Damage to Spells
+Two Handed Weapon: Adds (96-129) to (190-223) Cold Damage to Spells
+
+Gloves: Adds (10-13) to (20-24) Cold Damage to Attacks
+Body Armour: (9-10)% chance to Avoid Cold Damage from Hits
+Shield: (9-10)% chance to Avoid Cold Damage from Hits
+Other Armour: (56-60)% chance to Avoid being Frozen
+
+Belt: (56-60)% chance to Avoid being Frozen
+Other Jewellery: Adds (20-24) to (38-44) Cold Damage to Attacks
+--------
+Right click this item then left click a normal or rare item to apply it.
+Shift click to unstack.

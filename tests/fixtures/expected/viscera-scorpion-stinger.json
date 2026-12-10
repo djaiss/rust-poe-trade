@@ -1,0 +1,346 @@
+{
+  "parsed": {
+    "ok": {
+      "category": "Torso Viscera",
+      "name": "Viscera",
+      "isUnidentified": false,
+      "newMods": [
+        {
+          "info": {
+            "type": "implicit",
+            "tags": []
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Poisons you inflict on non-Poisoned Enemies deal #% increased Damage",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "Poisons you inflict on non-Poisoned Enemies deal #% increased Damage"
+                  },
+                  {
+                    "string": "Poisons you inflict on non-Poisoned Enemies deal #% reduced Damage",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "implicit": [
+                      "implicit.stat_3750544543"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Poisons you inflict on non-Poisoned Enemies deal #% increased Damage"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 84,
+                "min": 75,
+                "max": 100
+              }
+            }
+          ]
+        }
+      ],
+      "statsByType": [
+        {
+          "stat": {
+            "ref": "Poisons you inflict on non-Poisoned Enemies deal #% increased Damage",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "Poisons you inflict on non-Poisoned Enemies deal #% increased Damage"
+              },
+              {
+                "string": "Poisons you inflict on non-Poisoned Enemies deal #% reduced Damage",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "implicit": [
+                  "implicit.stat_3750544543"
+                ]
+              }
+            }
+          },
+          "type": "implicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "implicit",
+                  "tags": []
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Poisons you inflict on non-Poisoned Enemies deal #% increased Damage",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "Poisons you inflict on non-Poisoned Enemies deal #% increased Damage"
+                        },
+                        {
+                          "string": "Poisons you inflict on non-Poisoned Enemies deal #% reduced Damage",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "implicit": [
+                            "implicit.stat_3750544543"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Poisons you inflict on non-Poisoned Enemies deal #% increased Damage"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 84,
+                      "min": 75,
+                      "max": 100
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Poisons you inflict on non-Poisoned Enemies deal #% increased Damage",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "Poisons you inflict on non-Poisoned Enemies deal #% increased Damage"
+                    },
+                    {
+                      "string": "Poisons you inflict on non-Poisoned Enemies deal #% reduced Damage",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "implicit": [
+                        "implicit.stat_3750544543"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Poisons you inflict on non-Poisoned Enemies deal #% increased Damage"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 84,
+                  "min": 75,
+                  "max": 100
+                }
+              },
+              "contributes": {
+                "value": 84,
+                "min": 75,
+                "max": 100
+              }
+            }
+          ]
+        }
+      ],
+      "unknownModifiers": [],
+      "influences": [],
+      "info": {
+        "name": "Viscera",
+        "refName": "Viscera",
+        "namespace": "ITEM",
+        "icon": ""
+      },
+      "infoVariants": [
+        {
+          "name": "Viscera",
+          "refName": "Viscera",
+          "namespace": "ITEM",
+          "icon": ""
+        }
+      ],
+      "rawText": "Item Class: Viscera\nScorpion Stinger\n--------\nTorso\n--------\nItem Level: 78\n--------\n{ Implicit Modifier }\nPoisons you inflict on non-Poisoned Enemies deal 84(75-100)% increased Damage\n--------\nTake this to the Wickerman in a town or hideout to attach it.\n",
+      "itemLevel": 78
+    }
+  },
+  "presets": {
+    "active": "filters.preset_exact",
+    "presets": [
+      {
+        "id": "filters.preset_exact",
+        "filters": {
+          "searchExact": {
+            "category": "Torso Viscera"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": "chaos_divine",
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": false
+          }
+        },
+        "stats": [
+          {
+            "tradeId": [
+              "implicit.stat_3750544543"
+            ],
+            "statRef": "Poisons you inflict on non-Poisoned Enemies deal #% increased Damage",
+            "text": "Poisons you inflict on non-Poisoned Enemies deal #% increased Damage",
+            "tag": "implicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "implicit",
+                    "tags": []
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Poisons you inflict on non-Poisoned Enemies deal #% increased Damage",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "Poisons you inflict on non-Poisoned Enemies deal #% increased Damage"
+                          },
+                          {
+                            "string": "Poisons you inflict on non-Poisoned Enemies deal #% reduced Damage",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "implicit": [
+                              "implicit.stat_3750544543"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Poisons you inflict on non-Poisoned Enemies deal #% increased Damage"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 84,
+                        "min": 75,
+                        "max": 100
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Poisons you inflict on non-Poisoned Enemies deal #% increased Damage",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "Poisons you inflict on non-Poisoned Enemies deal #% increased Damage"
+                      },
+                      {
+                        "string": "Poisons you inflict on non-Poisoned Enemies deal #% reduced Damage",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "implicit": [
+                          "implicit.stat_3750544543"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Poisons you inflict on non-Poisoned Enemies deal #% increased Damage"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 84,
+                    "min": 75,
+                    "max": 100
+                  }
+                },
+                "contributes": {
+                  "value": 84,
+                  "min": 75,
+                  "max": 100
+                }
+              }
+            ],
+            "roll": {
+              "value": 84,
+              "min": 84,
+              "default": {
+                "min": 84,
+                "max": 84
+              },
+              "bounds": {
+                "min": 75,
+                "max": 100
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.36
+            },
+            "disabled": false
+          }
+        ]
+      }
+    ]
+  },
+  "tradeMode": "trade",
+  "tradeQuery": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "and",
+          "filters": [
+            {
+              "id": "implicit.stat_3750544543",
+              "value": {
+                "min": 84
+              },
+              "disabled": false
+            }
+          ]
+        }
+      ],
+      "filters": {
+        "trade_filters": {
+          "filters": {
+            "price": {
+              "option": "chaos_divine"
+            }
+          }
+        },
+        "type_filters": {
+          "filters": {
+            "category": {
+              "option": "viscera.body"
+            }
+          }
+        }
+      }
+    },
+    "sort": {
+      "price": "asc"
+    }
+  }
+}

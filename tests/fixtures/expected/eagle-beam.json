@@ -1,0 +1,2014 @@
+{
+  "parsed": {
+    "ok": {
+      "rarity": "Rare",
+      "category": "Staff",
+      "name": "Eagle Beam",
+      "baseType": "Lathi",
+      "isUnidentified": false,
+      "newMods": [
+        {
+          "info": {
+            "type": "implicit",
+            "tags": []
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% Chance to Block Spell Damage",
+                "better": 1,
+                "fromAreaMods": "yes",
+                "matchers": [
+                  {
+                    "string": "#% Chance to Block Spell Damage"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_561307714",
+                      "explicit.stat_19803471"
+                    ],
+                    "implicit": [
+                      "implicit.stat_561307714",
+                      "implicit.stat_19803471"
+                    ],
+                    "fractured": [
+                      "fractured.stat_561307714",
+                      "fractured.stat_19803471"
+                    ],
+                    "crafted": [
+                      "crafted.stat_561307714",
+                      "crafted.stat_19803471"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% Chance to Block Spell Damage"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 25,
+                "min": 25,
+                "max": 25
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "prefix",
+            "name": "Splintermind's",
+            "tier": 2,
+            "tags": [
+              "Chaos",
+              "Caster",
+              "Gem"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "+# to Level of all Chaos Spell Skill Gems",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "# to Level of all Chaos Spell Skill Gems"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_4226189338"
+                    ],
+                    "implicit": [
+                      "implicit.stat_4226189338"
+                    ],
+                    "fractured": [
+                      "fractured.stat_4226189338"
+                    ],
+                    "enchant": [
+                      "enchant.stat_4226189338"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "# to Level of all Chaos Spell Skill Gems"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 3,
+                "min": 3,
+                "max": 3
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "suffix",
+            "name": "of the Genius",
+            "tier": 1,
+            "tags": [
+              "Attribute"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "+# to Intelligence",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "# to Intelligence"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_328541901"
+                    ],
+                    "implicit": [
+                      "implicit.stat_328541901"
+                    ],
+                    "fractured": [
+                      "fractured.stat_328541901"
+                    ],
+                    "crafted": [
+                      "crafted.stat_328541901"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "# to Intelligence"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 55,
+                "min": 51,
+                "max": 55
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "suffix",
+            "name": "of Disintegrating",
+            "tier": 1,
+            "tags": [
+              "Damage",
+              "Chaos"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "+#% to Chaos Damage over Time Multiplier",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% to Chaos Damage over Time Multiplier"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_4055307827"
+                    ],
+                    "implicit": [
+                      "implicit.stat_4055307827"
+                    ],
+                    "fractured": [
+                      "fractured.stat_4055307827"
+                    ],
+                    "crafted": [
+                      "crafted.stat_4055307827"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% to Chaos Damage over Time Multiplier"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 71,
+                "min": 66,
+                "max": 75
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "suffix",
+            "name": "of Zapping",
+            "tier": 2,
+            "tags": [
+              "Elemental",
+              "Lightning",
+              "Ailment"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% chance to Shock",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% chance to Shock"
+                  },
+                  {
+                    "string": "Always Shock",
+                    "value": 100
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_1538773178"
+                    ],
+                    "implicit": [
+                      "implicit.stat_1538773178"
+                    ],
+                    "fractured": [
+                      "fractured.stat_1538773178"
+                    ],
+                    "enchant": [
+                      "enchant.stat_1538773178"
+                    ],
+                    "crafted": [
+                      "crafted.stat_1538773178"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% chance to Shock"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 42,
+                "min": 33,
+                "max": 42
+              }
+            }
+          ]
+        }
+      ],
+      "statsByType": [
+        {
+          "stat": {
+            "ref": "#% Chance to Block Spell Damage",
+            "better": 1,
+            "fromAreaMods": "yes",
+            "matchers": [
+              {
+                "string": "#% Chance to Block Spell Damage"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_561307714",
+                  "explicit.stat_19803471"
+                ],
+                "implicit": [
+                  "implicit.stat_561307714",
+                  "implicit.stat_19803471"
+                ],
+                "fractured": [
+                  "fractured.stat_561307714",
+                  "fractured.stat_19803471"
+                ],
+                "crafted": [
+                  "crafted.stat_561307714",
+                  "crafted.stat_19803471"
+                ]
+              }
+            }
+          },
+          "type": "implicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "implicit",
+                  "tags": []
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% Chance to Block Spell Damage",
+                      "better": 1,
+                      "fromAreaMods": "yes",
+                      "matchers": [
+                        {
+                          "string": "#% Chance to Block Spell Damage"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_561307714",
+                            "explicit.stat_19803471"
+                          ],
+                          "implicit": [
+                            "implicit.stat_561307714",
+                            "implicit.stat_19803471"
+                          ],
+                          "fractured": [
+                            "fractured.stat_561307714",
+                            "fractured.stat_19803471"
+                          ],
+                          "crafted": [
+                            "crafted.stat_561307714",
+                            "crafted.stat_19803471"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% Chance to Block Spell Damage"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 25,
+                      "min": 25,
+                      "max": 25
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% Chance to Block Spell Damage",
+                  "better": 1,
+                  "fromAreaMods": "yes",
+                  "matchers": [
+                    {
+                      "string": "#% Chance to Block Spell Damage"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_561307714",
+                        "explicit.stat_19803471"
+                      ],
+                      "implicit": [
+                        "implicit.stat_561307714",
+                        "implicit.stat_19803471"
+                      ],
+                      "fractured": [
+                        "fractured.stat_561307714",
+                        "fractured.stat_19803471"
+                      ],
+                      "crafted": [
+                        "crafted.stat_561307714",
+                        "crafted.stat_19803471"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% Chance to Block Spell Damage"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 25,
+                  "min": 25,
+                  "max": 25
+                }
+              },
+              "contributes": {
+                "value": 25,
+                "min": 25,
+                "max": 25
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "+# to Level of all Chaos Spell Skill Gems",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "# to Level of all Chaos Spell Skill Gems"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_4226189338"
+                ],
+                "implicit": [
+                  "implicit.stat_4226189338"
+                ],
+                "fractured": [
+                  "fractured.stat_4226189338"
+                ],
+                "enchant": [
+                  "enchant.stat_4226189338"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "prefix",
+                  "name": "Splintermind's",
+                  "tier": 2,
+                  "tags": [
+                    "Chaos",
+                    "Caster",
+                    "Gem"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "+# to Level of all Chaos Spell Skill Gems",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "# to Level of all Chaos Spell Skill Gems"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_4226189338"
+                          ],
+                          "implicit": [
+                            "implicit.stat_4226189338"
+                          ],
+                          "fractured": [
+                            "fractured.stat_4226189338"
+                          ],
+                          "enchant": [
+                            "enchant.stat_4226189338"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "# to Level of all Chaos Spell Skill Gems"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 3,
+                      "min": 3,
+                      "max": 3
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "+# to Level of all Chaos Spell Skill Gems",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "# to Level of all Chaos Spell Skill Gems"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_4226189338"
+                      ],
+                      "implicit": [
+                        "implicit.stat_4226189338"
+                      ],
+                      "fractured": [
+                        "fractured.stat_4226189338"
+                      ],
+                      "enchant": [
+                        "enchant.stat_4226189338"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "# to Level of all Chaos Spell Skill Gems"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 3,
+                  "min": 3,
+                  "max": 3
+                }
+              },
+              "contributes": {
+                "value": 3,
+                "min": 3,
+                "max": 3
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "+# to Intelligence",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "# to Intelligence"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_328541901"
+                ],
+                "implicit": [
+                  "implicit.stat_328541901"
+                ],
+                "fractured": [
+                  "fractured.stat_328541901"
+                ],
+                "crafted": [
+                  "crafted.stat_328541901"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "suffix",
+                  "name": "of the Genius",
+                  "tier": 1,
+                  "tags": [
+                    "Attribute"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "+# to Intelligence",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "# to Intelligence"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_328541901"
+                          ],
+                          "implicit": [
+                            "implicit.stat_328541901"
+                          ],
+                          "fractured": [
+                            "fractured.stat_328541901"
+                          ],
+                          "crafted": [
+                            "crafted.stat_328541901"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "# to Intelligence"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 55,
+                      "min": 51,
+                      "max": 55
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "+# to Intelligence",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "# to Intelligence"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_328541901"
+                      ],
+                      "implicit": [
+                        "implicit.stat_328541901"
+                      ],
+                      "fractured": [
+                        "fractured.stat_328541901"
+                      ],
+                      "crafted": [
+                        "crafted.stat_328541901"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "# to Intelligence"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 55,
+                  "min": 51,
+                  "max": 55
+                }
+              },
+              "contributes": {
+                "value": 55,
+                "min": 51,
+                "max": 55
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "+#% to Chaos Damage over Time Multiplier",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% to Chaos Damage over Time Multiplier"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_4055307827"
+                ],
+                "implicit": [
+                  "implicit.stat_4055307827"
+                ],
+                "fractured": [
+                  "fractured.stat_4055307827"
+                ],
+                "crafted": [
+                  "crafted.stat_4055307827"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "suffix",
+                  "name": "of Disintegrating",
+                  "tier": 1,
+                  "tags": [
+                    "Damage",
+                    "Chaos"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "+#% to Chaos Damage over Time Multiplier",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% to Chaos Damage over Time Multiplier"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_4055307827"
+                          ],
+                          "implicit": [
+                            "implicit.stat_4055307827"
+                          ],
+                          "fractured": [
+                            "fractured.stat_4055307827"
+                          ],
+                          "crafted": [
+                            "crafted.stat_4055307827"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% to Chaos Damage over Time Multiplier"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 71,
+                      "min": 66,
+                      "max": 75
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "+#% to Chaos Damage over Time Multiplier",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% to Chaos Damage over Time Multiplier"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_4055307827"
+                      ],
+                      "implicit": [
+                        "implicit.stat_4055307827"
+                      ],
+                      "fractured": [
+                        "fractured.stat_4055307827"
+                      ],
+                      "crafted": [
+                        "crafted.stat_4055307827"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% to Chaos Damage over Time Multiplier"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 71,
+                  "min": 66,
+                  "max": 75
+                }
+              },
+              "contributes": {
+                "value": 71,
+                "min": 66,
+                "max": 75
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "#% chance to Shock",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% chance to Shock"
+              },
+              {
+                "string": "Always Shock",
+                "value": 100
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_1538773178"
+                ],
+                "implicit": [
+                  "implicit.stat_1538773178"
+                ],
+                "fractured": [
+                  "fractured.stat_1538773178"
+                ],
+                "enchant": [
+                  "enchant.stat_1538773178"
+                ],
+                "crafted": [
+                  "crafted.stat_1538773178"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "suffix",
+                  "name": "of Zapping",
+                  "tier": 2,
+                  "tags": [
+                    "Elemental",
+                    "Lightning",
+                    "Ailment"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% chance to Shock",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% chance to Shock"
+                        },
+                        {
+                          "string": "Always Shock",
+                          "value": 100
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_1538773178"
+                          ],
+                          "implicit": [
+                            "implicit.stat_1538773178"
+                          ],
+                          "fractured": [
+                            "fractured.stat_1538773178"
+                          ],
+                          "enchant": [
+                            "enchant.stat_1538773178"
+                          ],
+                          "crafted": [
+                            "crafted.stat_1538773178"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% chance to Shock"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 42,
+                      "min": 33,
+                      "max": 42
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% chance to Shock",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% chance to Shock"
+                    },
+                    {
+                      "string": "Always Shock",
+                      "value": 100
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_1538773178"
+                      ],
+                      "implicit": [
+                        "implicit.stat_1538773178"
+                      ],
+                      "fractured": [
+                        "fractured.stat_1538773178"
+                      ],
+                      "enchant": [
+                        "enchant.stat_1538773178"
+                      ],
+                      "crafted": [
+                        "crafted.stat_1538773178"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% chance to Shock"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 42,
+                  "min": 33,
+                  "max": 42
+                }
+              },
+              "contributes": {
+                "value": 42,
+                "min": 33,
+                "max": 42
+              }
+            }
+          ]
+        }
+      ],
+      "unknownModifiers": [],
+      "influences": [],
+      "info": {
+        "name": "Lathi",
+        "refName": "Lathi",
+        "namespace": "ITEM",
+        "craftable": {
+          "category": "Staff"
+        },
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9TdGF2ZXMvU3RhZmYzIiwidyI6MiwiaCI6NCwic2NhbGUiOjF9XQ/9bc79ef01c/Staff3.png",
+        "w": 2,
+        "h": 4
+      },
+      "infoVariants": [
+        {
+          "name": "Lathi",
+          "refName": "Lathi",
+          "namespace": "ITEM",
+          "craftable": {
+            "category": "Staff"
+          },
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9TdGF2ZXMvU3RhZmYzIiwidyI6MiwiaCI6NCwic2NhbGUiOjF9XQ/9bc79ef01c/Staff3.png",
+          "w": 2,
+          "h": 4
+        }
+      ],
+      "rawText": "Item Class: Staves\nRarity: Rare\nEagle Beam\nLathi\n--------\nStaff\nPhysical Damage: 72-120\nCritical Strike Chance: 7.50%\nAttacks per Second: 1.30\nWeapon Range: 1.3 metres\nMemory Strands: 28\n--------\nRequirements:\nLevel: 65\nStr: 113 (unmet)\nInt: 113\n--------\nSockets: W-W-W-R R \n--------\nItem Level: 85\n--------\n{ Implicit Modifier }\n+25% Chance to Block Spell Damage\n--------\n{ Prefix Modifier \"Splintermind's\" (Tier: 2) — Chaos, Caster, Gem }\n+3 to Level of all Chaos Spell Skill Gems\n{ Suffix Modifier \"of the Genius\" (Tier: 1) — Attribute }\n+55(51-55) to Intelligence\n{ Suffix Modifier \"of Disintegrating\" (Tier: 1) — Damage, Chaos }\n+71(66-75)% to Chaos Damage over Time Multiplier\n{ Suffix Modifier \"of Zapping\" (Tier: 2) — Elemental, Lightning, Ailment }\n42(33-42)% chance to Shock\n(Shock increases Damage taken by up to 50%, depending on the amount of Lightning Damage in the hit, for 2 seconds)\n",
+      "itemLevel": 85,
+      "weaponPHYSICAL": 96,
+      "weaponCRIT": 7.5,
+      "weaponAS": 1.3,
+      "memoryStrands": 28,
+      "sockets": {
+        "white": 3
+      }
+    }
+  },
+  "presets": {
+    "active": "filters.preset_pseudo",
+    "presets": [
+      {
+        "id": "filters.preset_pseudo",
+        "filters": {
+          "searchExact": {
+            "baseType": "Lathi",
+            "baseTypeTrade": "Lathi"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": null,
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": false
+          },
+          "searchRelaxed": {
+            "category": "Staff",
+            "disabled": false
+          },
+          "corrupted": {
+            "value": false,
+            "twice": false,
+            "exact": false
+          },
+          "rarity": {
+            "value": "nonunique",
+            "disabled": false
+          },
+          "mirrored": {
+            "disabled": true,
+            "hidden": true
+          },
+          "fractured": {
+            "value": false
+          },
+          "itemLevel": {
+            "value": 85,
+            "disabled": true
+          }
+        },
+        "stats": [
+          {
+            "tradeId": [
+              "item.physical_dps"
+            ],
+            "statRef": "Physical DPS: #",
+            "text": "Physical DPS: #",
+            "tag": "property",
+            "sources": [],
+            "roll": {
+              "value": 149,
+              "min": 149,
+              "default": {
+                "min": 149,
+                "max": 150
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "item.aps"
+            ],
+            "statRef": "Attacks per Second: #",
+            "text": "Attacks per Second: #",
+            "tag": "property",
+            "sources": [],
+            "roll": {
+              "value": 1.3,
+              "min": 1.3,
+              "default": {
+                "min": 1.3,
+                "max": 1.31
+              },
+              "dp": true,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "item.crit"
+            ],
+            "statRef": "Critical Strike Chance: #%",
+            "text": "Critical Strike Chance: #%",
+            "tag": "property",
+            "sources": [],
+            "roll": {
+              "value": 7.5,
+              "min": 7.5,
+              "default": {
+                "min": 7.5,
+                "max": 7.5
+              },
+              "dp": true,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "item.memory_strands"
+            ],
+            "statRef": "Memory Strands: #",
+            "text": "Memory Strands: #",
+            "tag": "property",
+            "sources": [],
+            "roll": {
+              "value": 28,
+              "min": 25,
+              "default": {
+                "min": 25,
+                "max": 31
+              },
+              "bounds": {
+                "min": 0,
+                "max": 100
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.28
+            },
+            "disabled": true,
+            "hidden": "hide_memory_strands"
+          },
+          {
+            "tradeId": [
+              "pseudo.pseudo_total_intelligence"
+            ],
+            "statRef": "+# total to Intelligence",
+            "text": "+# total to Intelligence ",
+            "tag": "pseudo",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "suffix",
+                    "name": "of the Genius",
+                    "tier": 1,
+                    "tags": [
+                      "Attribute"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "+# to Intelligence",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "# to Intelligence"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_328541901"
+                            ],
+                            "implicit": [
+                              "implicit.stat_328541901"
+                            ],
+                            "fractured": [
+                              "fractured.stat_328541901"
+                            ],
+                            "crafted": [
+                              "crafted.stat_328541901"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "# to Intelligence"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 55,
+                        "min": 51,
+                        "max": 55
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "+# to Intelligence",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "# to Intelligence"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_328541901"
+                        ],
+                        "implicit": [
+                          "implicit.stat_328541901"
+                        ],
+                        "fractured": [
+                          "fractured.stat_328541901"
+                        ],
+                        "crafted": [
+                          "crafted.stat_328541901"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "# to Intelligence"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 55,
+                    "min": 51,
+                    "max": 55
+                  }
+                },
+                "contributes": {
+                  "value": 55,
+                  "min": 51,
+                  "max": 55
+                }
+              }
+            ],
+            "roll": {
+              "value": 55,
+              "min": 51,
+              "default": {
+                "min": 51,
+                "max": 55
+              },
+              "bounds": {
+                "min": 51,
+                "max": 55
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "implicit.stat_561307714",
+              "implicit.stat_19803471"
+            ],
+            "statRef": "#% Chance to Block Spell Damage",
+            "text": "#% Chance to Block Spell Damage",
+            "tag": "implicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "implicit",
+                    "tags": []
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% Chance to Block Spell Damage",
+                        "better": 1,
+                        "fromAreaMods": "yes",
+                        "matchers": [
+                          {
+                            "string": "#% Chance to Block Spell Damage"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_561307714",
+                              "explicit.stat_19803471"
+                            ],
+                            "implicit": [
+                              "implicit.stat_561307714",
+                              "implicit.stat_19803471"
+                            ],
+                            "fractured": [
+                              "fractured.stat_561307714",
+                              "fractured.stat_19803471"
+                            ],
+                            "crafted": [
+                              "crafted.stat_561307714",
+                              "crafted.stat_19803471"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% Chance to Block Spell Damage"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 25,
+                        "min": 25,
+                        "max": 25
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% Chance to Block Spell Damage",
+                    "better": 1,
+                    "fromAreaMods": "yes",
+                    "matchers": [
+                      {
+                        "string": "#% Chance to Block Spell Damage"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_561307714",
+                          "explicit.stat_19803471"
+                        ],
+                        "implicit": [
+                          "implicit.stat_561307714",
+                          "implicit.stat_19803471"
+                        ],
+                        "fractured": [
+                          "fractured.stat_561307714",
+                          "fractured.stat_19803471"
+                        ],
+                        "crafted": [
+                          "crafted.stat_561307714",
+                          "crafted.stat_19803471"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% Chance to Block Spell Damage"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 25,
+                    "min": 25,
+                    "max": 25
+                  }
+                },
+                "contributes": {
+                  "value": 25,
+                  "min": 25,
+                  "max": 25
+                }
+              }
+            ],
+            "roll": {
+              "value": 25,
+              "min": 25,
+              "default": {
+                "min": 25,
+                "max": 25
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "explicit.stat_4226189338"
+            ],
+            "statRef": "+# to Level of all Chaos Spell Skill Gems",
+            "text": "# to Level of all Chaos Spell Skill Gems",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "prefix",
+                    "name": "Splintermind's",
+                    "tier": 2,
+                    "tags": [
+                      "Chaos",
+                      "Caster",
+                      "Gem"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "+# to Level of all Chaos Spell Skill Gems",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "# to Level of all Chaos Spell Skill Gems"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_4226189338"
+                            ],
+                            "implicit": [
+                              "implicit.stat_4226189338"
+                            ],
+                            "fractured": [
+                              "fractured.stat_4226189338"
+                            ],
+                            "enchant": [
+                              "enchant.stat_4226189338"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "# to Level of all Chaos Spell Skill Gems"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 3,
+                        "min": 3,
+                        "max": 3
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "+# to Level of all Chaos Spell Skill Gems",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "# to Level of all Chaos Spell Skill Gems"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_4226189338"
+                        ],
+                        "implicit": [
+                          "implicit.stat_4226189338"
+                        ],
+                        "fractured": [
+                          "fractured.stat_4226189338"
+                        ],
+                        "enchant": [
+                          "enchant.stat_4226189338"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "# to Level of all Chaos Spell Skill Gems"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 3,
+                    "min": 3,
+                    "max": 3
+                  }
+                },
+                "contributes": {
+                  "value": 3,
+                  "min": 3,
+                  "max": 3
+                }
+              }
+            ],
+            "roll": {
+              "value": 3,
+              "min": 3,
+              "default": {
+                "min": 3,
+                "max": 3
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "explicit.stat_4055307827"
+            ],
+            "statRef": "+#% to Chaos Damage over Time Multiplier",
+            "text": "#% to Chaos Damage over Time Multiplier",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "suffix",
+                    "name": "of Disintegrating",
+                    "tier": 1,
+                    "tags": [
+                      "Damage",
+                      "Chaos"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "+#% to Chaos Damage over Time Multiplier",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% to Chaos Damage over Time Multiplier"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_4055307827"
+                            ],
+                            "implicit": [
+                              "implicit.stat_4055307827"
+                            ],
+                            "fractured": [
+                              "fractured.stat_4055307827"
+                            ],
+                            "crafted": [
+                              "crafted.stat_4055307827"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% to Chaos Damage over Time Multiplier"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 71,
+                        "min": 66,
+                        "max": 75
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "+#% to Chaos Damage over Time Multiplier",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% to Chaos Damage over Time Multiplier"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_4055307827"
+                        ],
+                        "implicit": [
+                          "implicit.stat_4055307827"
+                        ],
+                        "fractured": [
+                          "fractured.stat_4055307827"
+                        ],
+                        "crafted": [
+                          "crafted.stat_4055307827"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% to Chaos Damage over Time Multiplier"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 71,
+                    "min": 66,
+                    "max": 75
+                  }
+                },
+                "contributes": {
+                  "value": 71,
+                  "min": 66,
+                  "max": 75
+                }
+              }
+            ],
+            "roll": {
+              "value": 71,
+              "min": 66,
+              "default": {
+                "min": 66,
+                "max": 75
+              },
+              "bounds": {
+                "min": 66,
+                "max": 75
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.5555555555555556
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "explicit.stat_1538773178"
+            ],
+            "statRef": "#% chance to Shock",
+            "text": "#% chance to Shock",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "suffix",
+                    "name": "of Zapping",
+                    "tier": 2,
+                    "tags": [
+                      "Elemental",
+                      "Lightning",
+                      "Ailment"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% chance to Shock",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% chance to Shock"
+                          },
+                          {
+                            "string": "Always Shock",
+                            "value": 100
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_1538773178"
+                            ],
+                            "implicit": [
+                              "implicit.stat_1538773178"
+                            ],
+                            "fractured": [
+                              "fractured.stat_1538773178"
+                            ],
+                            "enchant": [
+                              "enchant.stat_1538773178"
+                            ],
+                            "crafted": [
+                              "crafted.stat_1538773178"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% chance to Shock"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 42,
+                        "min": 33,
+                        "max": 42
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% chance to Shock",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% chance to Shock"
+                      },
+                      {
+                        "string": "Always Shock",
+                        "value": 100
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_1538773178"
+                        ],
+                        "implicit": [
+                          "implicit.stat_1538773178"
+                        ],
+                        "fractured": [
+                          "fractured.stat_1538773178"
+                        ],
+                        "enchant": [
+                          "enchant.stat_1538773178"
+                        ],
+                        "crafted": [
+                          "crafted.stat_1538773178"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% chance to Shock"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 42,
+                    "min": 33,
+                    "max": 42
+                  }
+                },
+                "contributes": {
+                  "value": 42,
+                  "min": 33,
+                  "max": 42
+                }
+              }
+            ],
+            "roll": {
+              "value": 42,
+              "min": 37,
+              "default": {
+                "min": 37,
+                "max": 42
+              },
+              "bounds": {
+                "min": 33,
+                "max": 42
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true
+          }
+        ]
+      },
+      {
+        "id": "filters.preset_base_item",
+        "filters": {
+          "searchExact": {
+            "baseType": "Lathi",
+            "baseTypeTrade": "Lathi"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": null,
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": false
+          },
+          "searchRelaxed": {
+            "category": "Staff",
+            "disabled": true
+          },
+          "corrupted": {
+            "value": false,
+            "twice": false,
+            "exact": false
+          },
+          "rarity": {
+            "value": "nonunique",
+            "disabled": false
+          },
+          "mirrored": {
+            "disabled": true,
+            "hidden": true
+          },
+          "split": {
+            "disabled": true,
+            "hidden": true
+          },
+          "fractured": {
+            "value": false
+          },
+          "itemLevel": {
+            "value": 85,
+            "disabled": false
+          }
+        },
+        "stats": [
+          {
+            "tradeId": [
+              "item.memory_strands"
+            ],
+            "statRef": "Memory Strands: #",
+            "text": "Memory Strands: #",
+            "tag": "property",
+            "sources": [],
+            "roll": {
+              "value": 28,
+              "min": 27,
+              "default": {
+                "min": 27,
+                "max": 29
+              },
+              "bounds": {
+                "min": 0,
+                "max": 100
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.28
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "implicit.stat_561307714",
+              "implicit.stat_19803471"
+            ],
+            "statRef": "#% Chance to Block Spell Damage",
+            "text": "#% Chance to Block Spell Damage",
+            "tag": "implicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "implicit",
+                    "tags": []
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% Chance to Block Spell Damage",
+                        "better": 1,
+                        "fromAreaMods": "yes",
+                        "matchers": [
+                          {
+                            "string": "#% Chance to Block Spell Damage"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_561307714",
+                              "explicit.stat_19803471"
+                            ],
+                            "implicit": [
+                              "implicit.stat_561307714",
+                              "implicit.stat_19803471"
+                            ],
+                            "fractured": [
+                              "fractured.stat_561307714",
+                              "fractured.stat_19803471"
+                            ],
+                            "crafted": [
+                              "crafted.stat_561307714",
+                              "crafted.stat_19803471"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% Chance to Block Spell Damage"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 25,
+                        "min": 25,
+                        "max": 25
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% Chance to Block Spell Damage",
+                    "better": 1,
+                    "fromAreaMods": "yes",
+                    "matchers": [
+                      {
+                        "string": "#% Chance to Block Spell Damage"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_561307714",
+                          "explicit.stat_19803471"
+                        ],
+                        "implicit": [
+                          "implicit.stat_561307714",
+                          "implicit.stat_19803471"
+                        ],
+                        "fractured": [
+                          "fractured.stat_561307714",
+                          "fractured.stat_19803471"
+                        ],
+                        "crafted": [
+                          "crafted.stat_561307714",
+                          "crafted.stat_19803471"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% Chance to Block Spell Damage"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 25,
+                    "min": 25,
+                    "max": 25
+                  }
+                },
+                "contributes": {
+                  "value": 25,
+                  "min": 25,
+                  "max": 25
+                }
+              }
+            ],
+            "roll": {
+              "value": 25,
+              "min": 25,
+              "default": {
+                "min": 25,
+                "max": 25
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": false
+          }
+        ]
+      }
+    ]
+  },
+  "tradeMode": "trade",
+  "tradeQuery": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "and",
+          "filters": [
+            {
+              "id": "pseudo.pseudo_total_intelligence",
+              "value": {
+                "min": 51
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_4226189338",
+              "value": {
+                "min": 3
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_4055307827",
+              "value": {
+                "min": 66
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_1538773178",
+              "value": {
+                "min": 37
+              },
+              "disabled": true
+            }
+          ]
+        },
+        {
+          "type": "count",
+          "value": {
+            "min": 1
+          },
+          "disabled": true,
+          "filters": [
+            {
+              "id": "implicit.stat_561307714",
+              "value": {
+                "min": 25
+              },
+              "disabled": true
+            },
+            {
+              "id": "implicit.stat_19803471",
+              "value": {
+                "min": 25
+              },
+              "disabled": true
+            }
+          ]
+        }
+      ],
+      "filters": {
+        "type_filters": {
+          "filters": {
+            "rarity": {
+              "option": "nonunique"
+            },
+            "category": {
+              "option": "weapon.staff"
+            }
+          }
+        },
+        "misc_filters": {
+          "filters": {
+            "corrupted": {
+              "option": "false"
+            },
+            "fractured_item": {
+              "option": "false"
+            },
+            "mirrored": {
+              "option": "false"
+            }
+          }
+        }
+      }
+    },
+    "sort": {
+      "price": "asc"
+    }
+  }
+}

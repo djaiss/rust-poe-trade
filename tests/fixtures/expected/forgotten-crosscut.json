@@ -1,0 +1,1461 @@
+{
+  "parsed": {
+    "ok": {
+      "rarity": "Rare",
+      "category": "Map",
+      "name": "Forgotten Crosscut",
+      "baseType": "Map",
+      "isUnidentified": false,
+      "newMods": [
+        {
+          "info": {
+            "type": "implicit",
+            "tags": []
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Area is influenced by The Elder",
+                "better": 0,
+                "matchers": [
+                  {
+                    "string": "Area is influenced by The Elder"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "implicit": [
+                      "implicit.stat_1792283443|2"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Area is influenced by The Elder"
+              }
+            },
+            {
+              "stat": {
+                "ref": "Map is occupied by The Enslaver",
+                "better": 0,
+                "matchers": [
+                  {
+                    "string": "Map is occupied by The Enslaver"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "implicit": [
+                      "implicit.stat_3624393862|1"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Map is occupied by The Enslaver"
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "prefix",
+            "name": "Enthralled",
+            "tier": 1,
+            "tags": []
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Unique Bosses are Possessed",
+                "better": 1,
+                "fromAreaMods": "yes",
+                "matchers": [
+                  {
+                    "string": "Unique Bosses are Possessed"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_2588474575"
+                    ],
+                    "fractured": [
+                      "fractured.stat_2588474575"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Unique Bosses are Possessed"
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "prefix",
+            "name": "Burning",
+            "tier": 1,
+            "tags": [
+              "Damage",
+              "Physical",
+              "Elemental",
+              "Fire"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Monsters deal #% extra Physical Damage as Fire",
+                "better": 1,
+                "fromAreaMods": "yes",
+                "matchers": [
+                  {
+                    "string": "Monsters deal #% extra Physical Damage as Fire"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_1497673356"
+                    ],
+                    "fractured": [
+                      "fractured.stat_1497673356"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Monsters deal #% extra Physical Damage as Fire"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 101,
+                "min": 90,
+                "max": 110
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "prefix",
+            "name": "Shocking",
+            "tier": 1,
+            "tags": [
+              "Damage",
+              "Physical",
+              "Elemental",
+              "Lightning"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Monsters deal #% extra Physical Damage as Lightning",
+                "better": 1,
+                "fromAreaMods": "yes",
+                "matchers": [
+                  {
+                    "string": "Monsters deal #% extra Physical Damage as Lightning"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_3416853625"
+                    ],
+                    "fractured": [
+                      "fractured.stat_3416853625"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Monsters deal #% extra Physical Damage as Lightning"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 91,
+                "min": 90,
+                "max": 110
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "suffix",
+            "name": "of Temporal Chains",
+            "tier": 1,
+            "tags": [
+              "Caster",
+              "Curse"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Players are Cursed with Temporal Chains",
+                "better": 1,
+                "fromAreaMods": "yes",
+                "matchers": [
+                  {
+                    "string": "Players are Cursed with Temporal Chains"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_2326202293"
+                    ],
+                    "fractured": [
+                      "fractured.stat_2326202293"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Players are Cursed with Temporal Chains"
+              }
+            }
+          ]
+        }
+      ],
+      "statsByType": [
+        {
+          "stat": {
+            "ref": "Area is influenced by The Elder",
+            "better": 0,
+            "matchers": [
+              {
+                "string": "Area is influenced by The Elder"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "implicit": [
+                  "implicit.stat_1792283443|2"
+                ]
+              }
+            }
+          },
+          "type": "implicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "implicit",
+                  "tags": []
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Area is influenced by The Elder",
+                      "better": 0,
+                      "matchers": [
+                        {
+                          "string": "Area is influenced by The Elder"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "implicit": [
+                            "implicit.stat_1792283443|2"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Area is influenced by The Elder"
+                    }
+                  },
+                  {
+                    "stat": {
+                      "ref": "Map is occupied by The Enslaver",
+                      "better": 0,
+                      "matchers": [
+                        {
+                          "string": "Map is occupied by The Enslaver"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "implicit": [
+                            "implicit.stat_3624393862|1"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Map is occupied by The Enslaver"
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Area is influenced by The Elder",
+                  "better": 0,
+                  "matchers": [
+                    {
+                      "string": "Area is influenced by The Elder"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "implicit": [
+                        "implicit.stat_1792283443|2"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Area is influenced by The Elder"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Map is occupied by The Enslaver",
+            "better": 0,
+            "matchers": [
+              {
+                "string": "Map is occupied by The Enslaver"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "implicit": [
+                  "implicit.stat_3624393862|1"
+                ]
+              }
+            }
+          },
+          "type": "implicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "implicit",
+                  "tags": []
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Area is influenced by The Elder",
+                      "better": 0,
+                      "matchers": [
+                        {
+                          "string": "Area is influenced by The Elder"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "implicit": [
+                            "implicit.stat_1792283443|2"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Area is influenced by The Elder"
+                    }
+                  },
+                  {
+                    "stat": {
+                      "ref": "Map is occupied by The Enslaver",
+                      "better": 0,
+                      "matchers": [
+                        {
+                          "string": "Map is occupied by The Enslaver"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "implicit": [
+                            "implicit.stat_3624393862|1"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Map is occupied by The Enslaver"
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Map is occupied by The Enslaver",
+                  "better": 0,
+                  "matchers": [
+                    {
+                      "string": "Map is occupied by The Enslaver"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "implicit": [
+                        "implicit.stat_3624393862|1"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Map is occupied by The Enslaver"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Unique Bosses are Possessed",
+            "better": 1,
+            "fromAreaMods": "yes",
+            "matchers": [
+              {
+                "string": "Unique Bosses are Possessed"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_2588474575"
+                ],
+                "fractured": [
+                  "fractured.stat_2588474575"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "prefix",
+                  "name": "Enthralled",
+                  "tier": 1,
+                  "tags": []
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Unique Bosses are Possessed",
+                      "better": 1,
+                      "fromAreaMods": "yes",
+                      "matchers": [
+                        {
+                          "string": "Unique Bosses are Possessed"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_2588474575"
+                          ],
+                          "fractured": [
+                            "fractured.stat_2588474575"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Unique Bosses are Possessed"
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Unique Bosses are Possessed",
+                  "better": 1,
+                  "fromAreaMods": "yes",
+                  "matchers": [
+                    {
+                      "string": "Unique Bosses are Possessed"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_2588474575"
+                      ],
+                      "fractured": [
+                        "fractured.stat_2588474575"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Unique Bosses are Possessed"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Monsters deal #% extra Physical Damage as Fire",
+            "better": 1,
+            "fromAreaMods": "yes",
+            "matchers": [
+              {
+                "string": "Monsters deal #% extra Physical Damage as Fire"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_1497673356"
+                ],
+                "fractured": [
+                  "fractured.stat_1497673356"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "prefix",
+                  "name": "Burning",
+                  "tier": 1,
+                  "tags": [
+                    "Damage",
+                    "Physical",
+                    "Elemental",
+                    "Fire"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Monsters deal #% extra Physical Damage as Fire",
+                      "better": 1,
+                      "fromAreaMods": "yes",
+                      "matchers": [
+                        {
+                          "string": "Monsters deal #% extra Physical Damage as Fire"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_1497673356"
+                          ],
+                          "fractured": [
+                            "fractured.stat_1497673356"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Monsters deal #% extra Physical Damage as Fire"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 101,
+                      "min": 90,
+                      "max": 110
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Monsters deal #% extra Physical Damage as Fire",
+                  "better": 1,
+                  "fromAreaMods": "yes",
+                  "matchers": [
+                    {
+                      "string": "Monsters deal #% extra Physical Damage as Fire"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_1497673356"
+                      ],
+                      "fractured": [
+                        "fractured.stat_1497673356"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Monsters deal #% extra Physical Damage as Fire"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 101,
+                  "min": 90,
+                  "max": 110
+                }
+              },
+              "contributes": {
+                "value": 101,
+                "min": 90,
+                "max": 110
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Monsters deal #% extra Physical Damage as Lightning",
+            "better": 1,
+            "fromAreaMods": "yes",
+            "matchers": [
+              {
+                "string": "Monsters deal #% extra Physical Damage as Lightning"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_3416853625"
+                ],
+                "fractured": [
+                  "fractured.stat_3416853625"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "prefix",
+                  "name": "Shocking",
+                  "tier": 1,
+                  "tags": [
+                    "Damage",
+                    "Physical",
+                    "Elemental",
+                    "Lightning"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Monsters deal #% extra Physical Damage as Lightning",
+                      "better": 1,
+                      "fromAreaMods": "yes",
+                      "matchers": [
+                        {
+                          "string": "Monsters deal #% extra Physical Damage as Lightning"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_3416853625"
+                          ],
+                          "fractured": [
+                            "fractured.stat_3416853625"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Monsters deal #% extra Physical Damage as Lightning"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 91,
+                      "min": 90,
+                      "max": 110
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Monsters deal #% extra Physical Damage as Lightning",
+                  "better": 1,
+                  "fromAreaMods": "yes",
+                  "matchers": [
+                    {
+                      "string": "Monsters deal #% extra Physical Damage as Lightning"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_3416853625"
+                      ],
+                      "fractured": [
+                        "fractured.stat_3416853625"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Monsters deal #% extra Physical Damage as Lightning"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 91,
+                  "min": 90,
+                  "max": 110
+                }
+              },
+              "contributes": {
+                "value": 91,
+                "min": 90,
+                "max": 110
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Players are Cursed with Temporal Chains",
+            "better": 1,
+            "fromAreaMods": "yes",
+            "matchers": [
+              {
+                "string": "Players are Cursed with Temporal Chains"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_2326202293"
+                ],
+                "fractured": [
+                  "fractured.stat_2326202293"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "suffix",
+                  "name": "of Temporal Chains",
+                  "tier": 1,
+                  "tags": [
+                    "Caster",
+                    "Curse"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Players are Cursed with Temporal Chains",
+                      "better": 1,
+                      "fromAreaMods": "yes",
+                      "matchers": [
+                        {
+                          "string": "Players are Cursed with Temporal Chains"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_2326202293"
+                          ],
+                          "fractured": [
+                            "fractured.stat_2326202293"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Players are Cursed with Temporal Chains"
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Players are Cursed with Temporal Chains",
+                  "better": 1,
+                  "fromAreaMods": "yes",
+                  "matchers": [
+                    {
+                      "string": "Players are Cursed with Temporal Chains"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_2326202293"
+                      ],
+                      "fractured": [
+                        "fractured.stat_2326202293"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Players are Cursed with Temporal Chains"
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "unknownModifiers": [],
+      "influences": [],
+      "info": {
+        "name": "Map",
+        "refName": "Map",
+        "namespace": "ITEM",
+        "craftable": {
+          "category": "Map"
+        },
+        "icon": "/images/maps/normal.png",
+        "area": {}
+      },
+      "infoVariants": [
+        {
+          "name": "Map",
+          "refName": "Map",
+          "namespace": "ITEM",
+          "craftable": {
+            "category": "Map"
+          },
+          "icon": "/images/maps/normal.png",
+          "area": {}
+        }
+      ],
+      "rawText": "Item Class: Maps\nRarity: Rare\nForgotten Crosscut\nMap (Tier 16)\n--------\nAtlas Drops: +61% (augmented)\nItem Rarity: +35% (augmented)\nMonster Pack Size: +23% (augmented)\n--------\nItem Level: 83\n--------\nMonster Level: 83\n--------\n{ Implicit Modifier }\nArea is influenced by The Elder — Unscalable Value\nMap is occupied by The Enslaver(...) — Unscalable Value\n--------\n{ Prefix Modifier \"Enthralled\" (Tier: 1) }\nUnique Bosses are Possessed\n{ Prefix Modifier \"Burning\" (Tier: 1) — Damage, Physical, Elemental, Fire }\nMonsters deal 101(90-110)% extra Physical Damage as Fire\n{ Prefix Modifier \"Shocking\" (Tier: 1) — Damage, Physical, Elemental, Lightning }\nMonsters deal 91(90-110)% extra Physical Damage as Lightning\n{ Suffix Modifier \"of Temporal Chains\" (Tier: 1) — Caster, Curse }\nPlayers are Cursed with Temporal Chains\n(Temporal Chains is a Hex which reduces Action Speed by 15%, or 9% on Rare or Unique targets, and makes other effects on the target expire 40% slower. It has 50% less effect on Players and lasts 5 seconds)\n--------\nTravel to a Map of this tier or lower by using this in a personal Map Device. Maps can only be used once. \n",
+      "mapTier": 16,
+      "itemLevel": 83,
+      "areaAtlasDrops": 61,
+      "areaItemRarity": 35,
+      "areaPackSize": 23
+    }
+  },
+  "presets": {
+    "active": "filters.preset_pseudo",
+    "presets": [
+      {
+        "id": "filters.preset_pseudo",
+        "filters": {
+          "searchExact": {
+            "baseType": "Map",
+            "baseTypeTrade": "Map",
+            "discriminatorTrade": "map"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": "chaos_divine",
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": true
+          },
+          "mapBlighted": {
+            "value": false
+          },
+          "mapTier": {
+            "value": 16,
+            "disabled": false
+          },
+          "corrupted": {
+            "value": false,
+            "twice": false,
+            "exact": false
+          },
+          "rarity": {
+            "value": "nonunique",
+            "disabled": false
+          },
+          "mirrored": {
+            "disabled": true,
+            "hidden": true
+          },
+          "split": {
+            "disabled": true,
+            "hidden": true
+          },
+          "fractured": {
+            "value": false
+          }
+        },
+        "stats": [
+          {
+            "tradeId": [
+              "item.map_atlas_drops"
+            ],
+            "statRef": "Atlas Drops: +#%",
+            "text": "Atlas Drops: +#%",
+            "tag": "property",
+            "sources": [],
+            "roll": {
+              "value": 61,
+              "min": 54,
+              "default": {
+                "min": 54,
+                "max": 68
+              },
+              "bounds": {
+                "min": 0,
+                "max": 9007199254740991
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 6.772360450213456e-15
+            },
+            "disabled": false
+          },
+          {
+            "tradeId": [
+              "item.map_item_rarity"
+            ],
+            "statRef": "Item Rarity: +#%",
+            "text": "Item Rarity: +#%",
+            "tag": "property",
+            "sources": [],
+            "roll": {
+              "value": 35,
+              "min": 31,
+              "default": {
+                "min": 31,
+                "max": 39
+              },
+              "bounds": {
+                "min": 0,
+                "max": 9007199254740991
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 3.885780586188049e-15
+            },
+            "disabled": false
+          },
+          {
+            "tradeId": [
+              "item.map_pack_size"
+            ],
+            "statRef": "Monster Pack Size: +#%",
+            "text": "Monster Pack Size: +#%",
+            "tag": "property",
+            "sources": [],
+            "roll": {
+              "value": 23,
+              "min": 20,
+              "default": {
+                "min": 20,
+                "max": 26
+              },
+              "bounds": {
+                "min": 0,
+                "max": 9007199254740991
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 2.5535129566378604e-15
+            },
+            "disabled": false
+          },
+          {
+            "tradeId": [
+              "implicit.stat_1792283443|2"
+            ],
+            "statRef": "Area is influenced by The Elder",
+            "text": "Area is influenced by The Elder",
+            "tag": "variant",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "implicit",
+                    "tags": []
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Area is influenced by The Elder",
+                        "better": 0,
+                        "matchers": [
+                          {
+                            "string": "Area is influenced by The Elder"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "implicit": [
+                              "implicit.stat_1792283443|2"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Area is influenced by The Elder"
+                      }
+                    },
+                    {
+                      "stat": {
+                        "ref": "Map is occupied by The Enslaver",
+                        "better": 0,
+                        "matchers": [
+                          {
+                            "string": "Map is occupied by The Enslaver"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "implicit": [
+                              "implicit.stat_3624393862|1"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Map is occupied by The Enslaver"
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Area is influenced by The Elder",
+                    "better": 0,
+                    "matchers": [
+                      {
+                        "string": "Area is influenced by The Elder"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "implicit": [
+                          "implicit.stat_1792283443|2"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Area is influenced by The Elder"
+                  }
+                }
+              }
+            ],
+            "disabled": false
+          },
+          {
+            "tradeId": [
+              "implicit.stat_3624393862|1"
+            ],
+            "statRef": "Map is occupied by The Enslaver",
+            "text": "Map is occupied by The Enslaver",
+            "tag": "variant",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "implicit",
+                    "tags": []
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Area is influenced by The Elder",
+                        "better": 0,
+                        "matchers": [
+                          {
+                            "string": "Area is influenced by The Elder"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "implicit": [
+                              "implicit.stat_1792283443|2"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Area is influenced by The Elder"
+                      }
+                    },
+                    {
+                      "stat": {
+                        "ref": "Map is occupied by The Enslaver",
+                        "better": 0,
+                        "matchers": [
+                          {
+                            "string": "Map is occupied by The Enslaver"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "implicit": [
+                              "implicit.stat_3624393862|1"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Map is occupied by The Enslaver"
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Map is occupied by The Enslaver",
+                    "better": 0,
+                    "matchers": [
+                      {
+                        "string": "Map is occupied by The Enslaver"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "implicit": [
+                          "implicit.stat_3624393862|1"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Map is occupied by The Enslaver"
+                  }
+                }
+              }
+            ],
+            "disabled": false
+          }
+        ]
+      },
+      {
+        "id": "filters.preset_bulk",
+        "filters": {
+          "searchExact": {
+            "baseType": "Map",
+            "baseTypeTrade": "Map",
+            "discriminatorTrade": "map"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": "chaos_divine",
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": true
+          },
+          "mapBlighted": {
+            "value": false
+          },
+          "mapTier": {
+            "value": 16,
+            "disabled": false
+          },
+          "corrupted": {
+            "value": false,
+            "twice": false,
+            "exact": false
+          },
+          "rarity": {
+            "value": "nonunique",
+            "disabled": false
+          },
+          "mirrored": {
+            "disabled": true,
+            "hidden": true
+          },
+          "split": {
+            "disabled": true,
+            "hidden": true
+          },
+          "fractured": {
+            "value": false
+          }
+        },
+        "stats": [
+          {
+            "tradeId": [
+              "implicit.stat_1792283443|2"
+            ],
+            "statRef": "Area is influenced by The Elder",
+            "text": "Area is influenced by The Elder",
+            "tag": "variant",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "implicit",
+                    "tags": []
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Area is influenced by The Elder",
+                        "better": 0,
+                        "matchers": [
+                          {
+                            "string": "Area is influenced by The Elder"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "implicit": [
+                              "implicit.stat_1792283443|2"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Area is influenced by The Elder"
+                      }
+                    },
+                    {
+                      "stat": {
+                        "ref": "Map is occupied by The Enslaver",
+                        "better": 0,
+                        "matchers": [
+                          {
+                            "string": "Map is occupied by The Enslaver"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "implicit": [
+                              "implicit.stat_3624393862|1"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Map is occupied by The Enslaver"
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Area is influenced by The Elder",
+                    "better": 0,
+                    "matchers": [
+                      {
+                        "string": "Area is influenced by The Elder"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "implicit": [
+                          "implicit.stat_1792283443|2"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Area is influenced by The Elder"
+                  }
+                }
+              }
+            ],
+            "disabled": false
+          },
+          {
+            "tradeId": [
+              "implicit.stat_3624393862|1"
+            ],
+            "statRef": "Map is occupied by The Enslaver",
+            "text": "Map is occupied by The Enslaver",
+            "tag": "variant",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "implicit",
+                    "tags": []
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Area is influenced by The Elder",
+                        "better": 0,
+                        "matchers": [
+                          {
+                            "string": "Area is influenced by The Elder"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "implicit": [
+                              "implicit.stat_1792283443|2"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Area is influenced by The Elder"
+                      }
+                    },
+                    {
+                      "stat": {
+                        "ref": "Map is occupied by The Enslaver",
+                        "better": 0,
+                        "matchers": [
+                          {
+                            "string": "Map is occupied by The Enslaver"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "implicit": [
+                              "implicit.stat_3624393862|1"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Map is occupied by The Enslaver"
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Map is occupied by The Enslaver",
+                    "better": 0,
+                    "matchers": [
+                      {
+                        "string": "Map is occupied by The Enslaver"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "implicit": [
+                          "implicit.stat_3624393862|1"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Map is occupied by The Enslaver"
+                  }
+                }
+              }
+            ],
+            "disabled": false
+          }
+        ]
+      }
+    ]
+  },
+  "tradeMode": "trade",
+  "tradeQuery": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "and",
+          "filters": [
+            {
+              "id": "implicit.stat_1792283443|2",
+              "value": {},
+              "disabled": false
+            },
+            {
+              "id": "implicit.stat_3624393862|1",
+              "value": {},
+              "disabled": false
+            }
+          ]
+        }
+      ],
+      "filters": {
+        "trade_filters": {
+          "filters": {
+            "price": {
+              "option": "chaos_divine"
+            },
+            "collapse": {
+              "option": "true"
+            }
+          }
+        },
+        "type_filters": {
+          "filters": {
+            "rarity": {
+              "option": "nonunique"
+            }
+          }
+        },
+        "misc_filters": {
+          "filters": {
+            "corrupted": {
+              "option": "false"
+            },
+            "fractured_item": {
+              "option": "false"
+            },
+            "split": {
+              "option": "false"
+            },
+            "mirrored": {
+              "option": "false"
+            }
+          }
+        },
+        "map_filters": {
+          "filters": {
+            "map_tier": {
+              "min": 16,
+              "max": 16
+            },
+            "map_blighted": {
+              "option": "false"
+            },
+            "map_uberblighted": {
+              "option": "false"
+            },
+            "map_bonus": {
+              "min": 54
+            },
+            "map_iir": {
+              "min": 31
+            },
+            "map_packsize": {
+              "min": 20
+            }
+          }
+        }
+      },
+      "type": {
+        "discriminator": "map",
+        "option": "Map"
+      }
+    },
+    "sort": {
+      "price": "asc"
+    }
+  }
+}

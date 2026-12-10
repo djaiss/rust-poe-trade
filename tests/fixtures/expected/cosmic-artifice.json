@@ -1,0 +1,1081 @@
+{
+  "parsed": {
+    "ok": {
+      "rarity": "Rare",
+      "category": "Map",
+      "name": "Cosmic Artifice",
+      "baseType": "Shaper Guardian Map",
+      "isUnidentified": false,
+      "newMods": [
+        {
+          "info": {
+            "type": "implicit",
+            "tags": []
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Area is influenced by The Shaper",
+                "better": 0,
+                "matchers": [
+                  {
+                    "string": "Area is influenced by The Shaper"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "implicit": [
+                      "implicit.stat_1792283443|1"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Area is influenced by The Shaper"
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "prefix",
+            "name": "Antagonist's",
+            "tier": 1,
+            "tags": []
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% increased number of Rare Monsters",
+                "better": 1,
+                "fromAreaMods": "yes",
+                "matchers": [
+                  {
+                    "string": "#% increased number of Rare Monsters"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_3126771445"
+                    ],
+                    "fractured": [
+                      "fractured.stat_3126771445"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% increased number of Rare Monsters"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 26,
+                "min": 20,
+                "max": 30
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "prefix",
+            "name": "Conflagrating",
+            "tier": 1,
+            "tags": [
+              "Elemental",
+              "Fire",
+              "Ailment"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "All Monster Damage from Hits always Ignites",
+                "better": 1,
+                "fromAreaMods": "yes",
+                "matchers": [
+                  {
+                    "string": "All Monster Damage from Hits always Ignites"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_816367946"
+                    ],
+                    "fractured": [
+                      "fractured.stat_816367946"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "All Monster Damage from Hits always Ignites"
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "prefix",
+            "name": "Enthralled",
+            "tier": 1,
+            "tags": []
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Unique Bosses are Possessed",
+                "better": 1,
+                "fromAreaMods": "yes",
+                "matchers": [
+                  {
+                    "string": "Unique Bosses are Possessed"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_2588474575"
+                    ],
+                    "fractured": [
+                      "fractured.stat_2588474575"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Unique Bosses are Possessed"
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "suffix",
+            "name": "of Impedance",
+            "tier": 1,
+            "tags": []
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Monsters have #% chance to Hinder on Hit with Spells",
+                "better": 1,
+                "fromAreaMods": "yes",
+                "matchers": [
+                  {
+                    "string": "Monsters have #% chance to Hinder on Hit with Spells"
+                  },
+                  {
+                    "string": "Monsters Hinder on Hit with Spells",
+                    "value": 100
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_962720646"
+                    ],
+                    "fractured": [
+                      "fractured.stat_962720646"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Monsters Hinder on Hit with Spells",
+                "value": 100
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 100,
+                "min": 100,
+                "max": 100
+              }
+            }
+          ]
+        }
+      ],
+      "statsByType": [
+        {
+          "stat": {
+            "ref": "Area is influenced by The Shaper",
+            "better": 0,
+            "matchers": [
+              {
+                "string": "Area is influenced by The Shaper"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "implicit": [
+                  "implicit.stat_1792283443|1"
+                ]
+              }
+            }
+          },
+          "type": "implicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "implicit",
+                  "tags": []
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Area is influenced by The Shaper",
+                      "better": 0,
+                      "matchers": [
+                        {
+                          "string": "Area is influenced by The Shaper"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "implicit": [
+                            "implicit.stat_1792283443|1"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Area is influenced by The Shaper"
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Area is influenced by The Shaper",
+                  "better": 0,
+                  "matchers": [
+                    {
+                      "string": "Area is influenced by The Shaper"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "implicit": [
+                        "implicit.stat_1792283443|1"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Area is influenced by The Shaper"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "#% increased number of Rare Monsters",
+            "better": 1,
+            "fromAreaMods": "yes",
+            "matchers": [
+              {
+                "string": "#% increased number of Rare Monsters"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_3126771445"
+                ],
+                "fractured": [
+                  "fractured.stat_3126771445"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "prefix",
+                  "name": "Antagonist's",
+                  "tier": 1,
+                  "tags": []
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% increased number of Rare Monsters",
+                      "better": 1,
+                      "fromAreaMods": "yes",
+                      "matchers": [
+                        {
+                          "string": "#% increased number of Rare Monsters"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_3126771445"
+                          ],
+                          "fractured": [
+                            "fractured.stat_3126771445"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased number of Rare Monsters"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 26,
+                      "min": 20,
+                      "max": 30
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% increased number of Rare Monsters",
+                  "better": 1,
+                  "fromAreaMods": "yes",
+                  "matchers": [
+                    {
+                      "string": "#% increased number of Rare Monsters"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_3126771445"
+                      ],
+                      "fractured": [
+                        "fractured.stat_3126771445"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% increased number of Rare Monsters"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 26,
+                  "min": 20,
+                  "max": 30
+                }
+              },
+              "contributes": {
+                "value": 26,
+                "min": 20,
+                "max": 30
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "All Monster Damage from Hits always Ignites",
+            "better": 1,
+            "fromAreaMods": "yes",
+            "matchers": [
+              {
+                "string": "All Monster Damage from Hits always Ignites"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_816367946"
+                ],
+                "fractured": [
+                  "fractured.stat_816367946"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "prefix",
+                  "name": "Conflagrating",
+                  "tier": 1,
+                  "tags": [
+                    "Elemental",
+                    "Fire",
+                    "Ailment"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "All Monster Damage from Hits always Ignites",
+                      "better": 1,
+                      "fromAreaMods": "yes",
+                      "matchers": [
+                        {
+                          "string": "All Monster Damage from Hits always Ignites"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_816367946"
+                          ],
+                          "fractured": [
+                            "fractured.stat_816367946"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "All Monster Damage from Hits always Ignites"
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "All Monster Damage from Hits always Ignites",
+                  "better": 1,
+                  "fromAreaMods": "yes",
+                  "matchers": [
+                    {
+                      "string": "All Monster Damage from Hits always Ignites"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_816367946"
+                      ],
+                      "fractured": [
+                        "fractured.stat_816367946"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "All Monster Damage from Hits always Ignites"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Unique Bosses are Possessed",
+            "better": 1,
+            "fromAreaMods": "yes",
+            "matchers": [
+              {
+                "string": "Unique Bosses are Possessed"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_2588474575"
+                ],
+                "fractured": [
+                  "fractured.stat_2588474575"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "prefix",
+                  "name": "Enthralled",
+                  "tier": 1,
+                  "tags": []
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Unique Bosses are Possessed",
+                      "better": 1,
+                      "fromAreaMods": "yes",
+                      "matchers": [
+                        {
+                          "string": "Unique Bosses are Possessed"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_2588474575"
+                          ],
+                          "fractured": [
+                            "fractured.stat_2588474575"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Unique Bosses are Possessed"
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Unique Bosses are Possessed",
+                  "better": 1,
+                  "fromAreaMods": "yes",
+                  "matchers": [
+                    {
+                      "string": "Unique Bosses are Possessed"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_2588474575"
+                      ],
+                      "fractured": [
+                        "fractured.stat_2588474575"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Unique Bosses are Possessed"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Monsters have #% chance to Hinder on Hit with Spells",
+            "better": 1,
+            "fromAreaMods": "yes",
+            "matchers": [
+              {
+                "string": "Monsters have #% chance to Hinder on Hit with Spells"
+              },
+              {
+                "string": "Monsters Hinder on Hit with Spells",
+                "value": 100
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_962720646"
+                ],
+                "fractured": [
+                  "fractured.stat_962720646"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "suffix",
+                  "name": "of Impedance",
+                  "tier": 1,
+                  "tags": []
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Monsters have #% chance to Hinder on Hit with Spells",
+                      "better": 1,
+                      "fromAreaMods": "yes",
+                      "matchers": [
+                        {
+                          "string": "Monsters have #% chance to Hinder on Hit with Spells"
+                        },
+                        {
+                          "string": "Monsters Hinder on Hit with Spells",
+                          "value": 100
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_962720646"
+                          ],
+                          "fractured": [
+                            "fractured.stat_962720646"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Monsters Hinder on Hit with Spells",
+                      "value": 100
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 100,
+                      "min": 100,
+                      "max": 100
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Monsters have #% chance to Hinder on Hit with Spells",
+                  "better": 1,
+                  "fromAreaMods": "yes",
+                  "matchers": [
+                    {
+                      "string": "Monsters have #% chance to Hinder on Hit with Spells"
+                    },
+                    {
+                      "string": "Monsters Hinder on Hit with Spells",
+                      "value": 100
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_962720646"
+                      ],
+                      "fractured": [
+                        "fractured.stat_962720646"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Monsters Hinder on Hit with Spells",
+                  "value": 100
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 100,
+                  "min": 100,
+                  "max": 100
+                }
+              },
+              "contributes": {
+                "value": 100,
+                "min": 100,
+                "max": 100
+              }
+            }
+          ]
+        }
+      ],
+      "unknownModifiers": [],
+      "influences": [],
+      "info": {
+        "name": "Shaper Guardian Map",
+        "refName": "Shaper Guardian Map",
+        "namespace": "ITEM",
+        "craftable": {
+          "category": "Map"
+        },
+        "icon": "https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9BdGxhczJNYXBzL05ldy9TaGFwZXJHdWFyZGlhblN5bWJvbCIsInciOjEsImgiOjEsInNjYWxlIjoxLCJtbiI6MjQsIm10IjowLCJtaSI6MX1d/b5e61824db/ShaperGuardianSymbol.png",
+        "area": {}
+      },
+      "infoVariants": [
+        {
+          "name": "Shaper Guardian Map",
+          "refName": "Shaper Guardian Map",
+          "namespace": "ITEM",
+          "craftable": {
+            "category": "Map"
+          },
+          "icon": "https://web.poecdn.com/gen/image/WzI4LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9BdGxhczJNYXBzL05ldy9TaGFwZXJHdWFyZGlhblN5bWJvbCIsInciOjEsImgiOjEsInNjYWxlIjoxLCJtbiI6MjQsIm10IjowLCJtaSI6MX1d/b5e61824db/ShaperGuardianSymbol.png",
+          "area": {}
+        }
+      ],
+      "rawText": "Item Class: Maps\nRarity: Rare\nCosmic Artifice\nShaper Guardian Map\n--------\nAtlas Drops: +49% (augmented)\nItem Rarity: +29% (augmented)\nMonster Pack Size: +19% (augmented)\n--------\nItem Level: 83\n--------\nMonster Level: 83\n--------\n{ Implicit Modifier }\nArea is influenced by The Shaper — Unscalable Value\n--------\n{ Prefix Modifier \"Antagonist's\" (Tier: 1) }\n26(20-30)% increased number of Rare Monsters\n{ Prefix Modifier \"Conflagrating\" (Tier: 1) — Elemental, Fire, Ailment }\nAll Monster Damage from Hits always Ignites — Unscalable Value\n(Ignite deals Fire Damage over time, based on the base Fire Damage of the Skill, for 4 seconds)\n{ Prefix Modifier \"Enthralled\" (Tier: 1) }\nUnique Bosses are Possessed\n{ Suffix Modifier \"of Impedance\" (Tier: 1) }\nMonsters Hinder on Hit with Spells\n(Hinder reduces movement speed by 30% for 4 seconds)\n--------\nTravel to a Map of this tier or lower by using this in a personal Map Device. Maps can only be used once. \n",
+      "itemLevel": 83,
+      "areaAtlasDrops": 49,
+      "areaItemRarity": 29,
+      "areaPackSize": 19
+    }
+  },
+  "presets": {
+    "active": "filters.preset_pseudo",
+    "presets": [
+      {
+        "id": "filters.preset_pseudo",
+        "filters": {
+          "searchExact": {
+            "baseType": "Shaper Guardian Map",
+            "baseTypeTrade": "Shaper Guardian Map"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": "chaos_divine",
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": true
+          },
+          "corrupted": {
+            "value": false,
+            "twice": false,
+            "exact": false
+          },
+          "rarity": {
+            "value": "nonunique",
+            "disabled": false
+          },
+          "mirrored": {
+            "disabled": true,
+            "hidden": true
+          },
+          "split": {
+            "disabled": true,
+            "hidden": true
+          },
+          "fractured": {
+            "value": false
+          }
+        },
+        "stats": [
+          {
+            "tradeId": [
+              "item.map_atlas_drops"
+            ],
+            "statRef": "Atlas Drops: +#%",
+            "text": "Atlas Drops: +#%",
+            "tag": "property",
+            "sources": [],
+            "roll": {
+              "value": 49,
+              "min": 44,
+              "default": {
+                "min": 44,
+                "max": 54
+              },
+              "bounds": {
+                "min": 0,
+                "max": 9007199254740991
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 5.440092820663268e-15
+            },
+            "disabled": false
+          },
+          {
+            "tradeId": [
+              "item.map_item_rarity"
+            ],
+            "statRef": "Item Rarity: +#%",
+            "text": "Item Rarity: +#%",
+            "tag": "property",
+            "sources": [],
+            "roll": {
+              "value": 29,
+              "min": 26,
+              "default": {
+                "min": 26,
+                "max": 32
+              },
+              "bounds": {
+                "min": 0,
+                "max": 9007199254740991
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 3.2196467714129544e-15
+            },
+            "disabled": false
+          },
+          {
+            "tradeId": [
+              "item.map_pack_size"
+            ],
+            "statRef": "Monster Pack Size: +#%",
+            "text": "Monster Pack Size: +#%",
+            "tag": "property",
+            "sources": [],
+            "roll": {
+              "value": 19,
+              "min": 17,
+              "default": {
+                "min": 17,
+                "max": 21
+              },
+              "bounds": {
+                "min": 0,
+                "max": 9007199254740991
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 2.109423746787798e-15
+            },
+            "disabled": false
+          },
+          {
+            "tradeId": [
+              "implicit.stat_1792283443|1"
+            ],
+            "statRef": "Area is influenced by The Shaper",
+            "text": "Area is influenced by The Shaper",
+            "tag": "variant",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "implicit",
+                    "tags": []
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Area is influenced by The Shaper",
+                        "better": 0,
+                        "matchers": [
+                          {
+                            "string": "Area is influenced by The Shaper"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "implicit": [
+                              "implicit.stat_1792283443|1"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Area is influenced by The Shaper"
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Area is influenced by The Shaper",
+                    "better": 0,
+                    "matchers": [
+                      {
+                        "string": "Area is influenced by The Shaper"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "implicit": [
+                          "implicit.stat_1792283443|1"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Area is influenced by The Shaper"
+                  }
+                }
+              }
+            ],
+            "disabled": false
+          }
+        ]
+      },
+      {
+        "id": "filters.preset_bulk",
+        "filters": {
+          "searchExact": {
+            "baseType": "Shaper Guardian Map",
+            "baseTypeTrade": "Shaper Guardian Map"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": "chaos_divine",
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": true
+          },
+          "corrupted": {
+            "value": false,
+            "twice": false,
+            "exact": false
+          },
+          "rarity": {
+            "value": "nonunique",
+            "disabled": false
+          },
+          "mirrored": {
+            "disabled": true,
+            "hidden": true
+          },
+          "split": {
+            "disabled": true,
+            "hidden": true
+          },
+          "fractured": {
+            "value": false
+          }
+        },
+        "stats": [
+          {
+            "tradeId": [
+              "implicit.stat_1792283443|1"
+            ],
+            "statRef": "Area is influenced by The Shaper",
+            "text": "Area is influenced by The Shaper",
+            "tag": "variant",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "implicit",
+                    "tags": []
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Area is influenced by The Shaper",
+                        "better": 0,
+                        "matchers": [
+                          {
+                            "string": "Area is influenced by The Shaper"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "implicit": [
+                              "implicit.stat_1792283443|1"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Area is influenced by The Shaper"
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Area is influenced by The Shaper",
+                    "better": 0,
+                    "matchers": [
+                      {
+                        "string": "Area is influenced by The Shaper"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "implicit": [
+                          "implicit.stat_1792283443|1"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Area is influenced by The Shaper"
+                  }
+                }
+              }
+            ],
+            "disabled": false
+          }
+        ]
+      }
+    ]
+  },
+  "tradeMode": "trade",
+  "tradeQuery": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "and",
+          "filters": [
+            {
+              "id": "implicit.stat_1792283443|1",
+              "value": {},
+              "disabled": false
+            }
+          ]
+        }
+      ],
+      "filters": {
+        "trade_filters": {
+          "filters": {
+            "price": {
+              "option": "chaos_divine"
+            },
+            "collapse": {
+              "option": "true"
+            }
+          }
+        },
+        "type_filters": {
+          "filters": {
+            "rarity": {
+              "option": "nonunique"
+            }
+          }
+        },
+        "misc_filters": {
+          "filters": {
+            "corrupted": {
+              "option": "false"
+            },
+            "fractured_item": {
+              "option": "false"
+            },
+            "split": {
+              "option": "false"
+            },
+            "mirrored": {
+              "option": "false"
+            }
+          }
+        },
+        "map_filters": {
+          "filters": {
+            "map_bonus": {
+              "min": 44
+            },
+            "map_iir": {
+              "min": 26
+            },
+            "map_packsize": {
+              "min": 17
+            }
+          }
+        }
+      },
+      "type": "Shaper Guardian Map"
+    },
+    "sort": {
+      "price": "asc"
+    }
+  }
+}

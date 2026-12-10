@@ -1,0 +1,1964 @@
+{
+  "parsed": {
+    "ok": {
+      "rarity": "Rare",
+      "category": "Cluster Jewel",
+      "name": "Hypnotic Hope",
+      "baseType": "Small Cluster Jewel",
+      "isUnidentified": false,
+      "newMods": [
+        {
+          "info": {
+            "type": "enchant",
+            "tags": []
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Adds # Passive Skills",
+                "better": -1,
+                "matchers": [
+                  {
+                    "string": "Adds # Passive Skills"
+                  },
+                  {
+                    "string": "Adds 1 Passive Skill",
+                    "value": 1
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_3086156145"
+                    ],
+                    "enchant": [
+                      "enchant.stat_3086156145"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Adds # Passive Skills"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 2,
+                "min": 2,
+                "max": 2
+              }
+            },
+            {
+              "stat": {
+                "ref": "Added Small Passive Skills grant: 6% increased maximum Energy Shield",
+                "better": 0,
+                "matchers": [
+                  {
+                    "string": "Added Small Passive Skills grant: 6% increased maximum Energy Shield"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "enchant": [
+                      "enchant.stat_3948993189|40"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Added Small Passive Skills grant: 6% increased maximum Energy Shield"
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "prefix",
+            "name": "Notable",
+            "tier": 1,
+            "tags": [
+              "Mana"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "1 Added Passive Skill is Self-Control",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "1 Added Passive Skill is Self-Control"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_3025453294"
+                    ],
+                    "fractured": [
+                      "fractured.stat_3025453294"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "1 Added Passive Skill is Self-Control"
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "prefix",
+            "name": "Studded",
+            "tier": 4,
+            "tags": [
+              "Defences",
+              "Armour"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Added Small Passive Skills also grant: +# to Armour",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "Added Small Passive Skills also grant: # to Armour"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_2554466725"
+                    ],
+                    "fractured": [
+                      "fractured.stat_2554466725"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Added Small Passive Skills also grant: # to Armour"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 25,
+                "min": 21,
+                "max": 30
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "suffix",
+            "name": "of the Cloud",
+            "tier": 5,
+            "tags": [
+              "Elemental",
+              "Lightning",
+              "Resistance"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Added Small Passive Skills also grant: +#% to Lightning Resistance",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "Added Small Passive Skills also grant: #% to Lightning Resistance"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_2250780084"
+                    ],
+                    "fractured": [
+                      "fractured.stat_2250780084"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Added Small Passive Skills also grant: #% to Lightning Resistance"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 2,
+                "min": 2,
+                "max": 3
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "generation": "suffix",
+            "name": "of the Yeti",
+            "tier": 2,
+            "tags": [
+              "Elemental",
+              "Cold",
+              "Resistance"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Added Small Passive Skills also grant: +#% to Cold Resistance",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "Added Small Passive Skills also grant: #% to Cold Resistance"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_2709692542"
+                    ],
+                    "fractured": [
+                      "fractured.stat_2709692542"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Added Small Passive Skills also grant: #% to Cold Resistance"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 9,
+                "min": 8,
+                "max": 9
+              }
+            }
+          ]
+        }
+      ],
+      "statsByType": [
+        {
+          "stat": {
+            "ref": "Adds # Passive Skills",
+            "better": -1,
+            "matchers": [
+              {
+                "string": "Adds # Passive Skills"
+              },
+              {
+                "string": "Adds 1 Passive Skill",
+                "value": 1
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_3086156145"
+                ],
+                "enchant": [
+                  "enchant.stat_3086156145"
+                ]
+              }
+            }
+          },
+          "type": "enchant",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "enchant",
+                  "tags": []
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Adds # Passive Skills",
+                      "better": -1,
+                      "matchers": [
+                        {
+                          "string": "Adds # Passive Skills"
+                        },
+                        {
+                          "string": "Adds 1 Passive Skill",
+                          "value": 1
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_3086156145"
+                          ],
+                          "enchant": [
+                            "enchant.stat_3086156145"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Adds # Passive Skills"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 2,
+                      "min": 2,
+                      "max": 2
+                    }
+                  },
+                  {
+                    "stat": {
+                      "ref": "Added Small Passive Skills grant: 6% increased maximum Energy Shield",
+                      "better": 0,
+                      "matchers": [
+                        {
+                          "string": "Added Small Passive Skills grant: 6% increased maximum Energy Shield"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "enchant": [
+                            "enchant.stat_3948993189|40"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Added Small Passive Skills grant: 6% increased maximum Energy Shield"
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Adds # Passive Skills",
+                  "better": -1,
+                  "matchers": [
+                    {
+                      "string": "Adds # Passive Skills"
+                    },
+                    {
+                      "string": "Adds 1 Passive Skill",
+                      "value": 1
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_3086156145"
+                      ],
+                      "enchant": [
+                        "enchant.stat_3086156145"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Adds # Passive Skills"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 2,
+                  "min": 2,
+                  "max": 2
+                }
+              },
+              "contributes": {
+                "value": 2,
+                "min": 2,
+                "max": 2
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Added Small Passive Skills grant: 6% increased maximum Energy Shield",
+            "better": 0,
+            "matchers": [
+              {
+                "string": "Added Small Passive Skills grant: 6% increased maximum Energy Shield"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "enchant": [
+                  "enchant.stat_3948993189|40"
+                ]
+              }
+            }
+          },
+          "type": "enchant",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "enchant",
+                  "tags": []
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Adds # Passive Skills",
+                      "better": -1,
+                      "matchers": [
+                        {
+                          "string": "Adds # Passive Skills"
+                        },
+                        {
+                          "string": "Adds 1 Passive Skill",
+                          "value": 1
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_3086156145"
+                          ],
+                          "enchant": [
+                            "enchant.stat_3086156145"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Adds # Passive Skills"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 2,
+                      "min": 2,
+                      "max": 2
+                    }
+                  },
+                  {
+                    "stat": {
+                      "ref": "Added Small Passive Skills grant: 6% increased maximum Energy Shield",
+                      "better": 0,
+                      "matchers": [
+                        {
+                          "string": "Added Small Passive Skills grant: 6% increased maximum Energy Shield"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "enchant": [
+                            "enchant.stat_3948993189|40"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Added Small Passive Skills grant: 6% increased maximum Energy Shield"
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Added Small Passive Skills grant: 6% increased maximum Energy Shield",
+                  "better": 0,
+                  "matchers": [
+                    {
+                      "string": "Added Small Passive Skills grant: 6% increased maximum Energy Shield"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "enchant": [
+                        "enchant.stat_3948993189|40"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Added Small Passive Skills grant: 6% increased maximum Energy Shield"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "1 Added Passive Skill is Self-Control",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "1 Added Passive Skill is Self-Control"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_3025453294"
+                ],
+                "fractured": [
+                  "fractured.stat_3025453294"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "prefix",
+                  "name": "Notable",
+                  "tier": 1,
+                  "tags": [
+                    "Mana"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "1 Added Passive Skill is Self-Control",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "1 Added Passive Skill is Self-Control"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_3025453294"
+                          ],
+                          "fractured": [
+                            "fractured.stat_3025453294"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "1 Added Passive Skill is Self-Control"
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "1 Added Passive Skill is Self-Control",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "1 Added Passive Skill is Self-Control"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_3025453294"
+                      ],
+                      "fractured": [
+                        "fractured.stat_3025453294"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "1 Added Passive Skill is Self-Control"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Added Small Passive Skills also grant: +# to Armour",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "Added Small Passive Skills also grant: # to Armour"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_2554466725"
+                ],
+                "fractured": [
+                  "fractured.stat_2554466725"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "prefix",
+                  "name": "Studded",
+                  "tier": 4,
+                  "tags": [
+                    "Defences",
+                    "Armour"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Added Small Passive Skills also grant: +# to Armour",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "Added Small Passive Skills also grant: # to Armour"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_2554466725"
+                          ],
+                          "fractured": [
+                            "fractured.stat_2554466725"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Added Small Passive Skills also grant: # to Armour"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 25,
+                      "min": 21,
+                      "max": 30
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Added Small Passive Skills also grant: +# to Armour",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "Added Small Passive Skills also grant: # to Armour"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_2554466725"
+                      ],
+                      "fractured": [
+                        "fractured.stat_2554466725"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Added Small Passive Skills also grant: # to Armour"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 25,
+                  "min": 21,
+                  "max": 30
+                }
+              },
+              "contributes": {
+                "value": 25,
+                "min": 21,
+                "max": 30
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Added Small Passive Skills also grant: +#% to Lightning Resistance",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "Added Small Passive Skills also grant: #% to Lightning Resistance"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_2250780084"
+                ],
+                "fractured": [
+                  "fractured.stat_2250780084"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "suffix",
+                  "name": "of the Cloud",
+                  "tier": 5,
+                  "tags": [
+                    "Elemental",
+                    "Lightning",
+                    "Resistance"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Added Small Passive Skills also grant: +#% to Lightning Resistance",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "Added Small Passive Skills also grant: #% to Lightning Resistance"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_2250780084"
+                          ],
+                          "fractured": [
+                            "fractured.stat_2250780084"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Added Small Passive Skills also grant: #% to Lightning Resistance"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 2,
+                      "min": 2,
+                      "max": 3
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Added Small Passive Skills also grant: +#% to Lightning Resistance",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "Added Small Passive Skills also grant: #% to Lightning Resistance"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_2250780084"
+                      ],
+                      "fractured": [
+                        "fractured.stat_2250780084"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Added Small Passive Skills also grant: #% to Lightning Resistance"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 2,
+                  "min": 2,
+                  "max": 3
+                }
+              },
+              "contributes": {
+                "value": 2,
+                "min": 2,
+                "max": 3
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Added Small Passive Skills also grant: +#% to Cold Resistance",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "Added Small Passive Skills also grant: #% to Cold Resistance"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_2709692542"
+                ],
+                "fractured": [
+                  "fractured.stat_2709692542"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "generation": "suffix",
+                  "name": "of the Yeti",
+                  "tier": 2,
+                  "tags": [
+                    "Elemental",
+                    "Cold",
+                    "Resistance"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Added Small Passive Skills also grant: +#% to Cold Resistance",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "Added Small Passive Skills also grant: #% to Cold Resistance"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_2709692542"
+                          ],
+                          "fractured": [
+                            "fractured.stat_2709692542"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Added Small Passive Skills also grant: #% to Cold Resistance"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 9,
+                      "min": 8,
+                      "max": 9
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Added Small Passive Skills also grant: +#% to Cold Resistance",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "Added Small Passive Skills also grant: #% to Cold Resistance"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_2709692542"
+                      ],
+                      "fractured": [
+                        "fractured.stat_2709692542"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Added Small Passive Skills also grant: #% to Cold Resistance"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 9,
+                  "min": 8,
+                  "max": 9
+                }
+              },
+              "contributes": {
+                "value": 9,
+                "min": 8,
+                "max": 9
+              }
+            }
+          ]
+        }
+      ],
+      "unknownModifiers": [],
+      "influences": [],
+      "info": {
+        "name": "Small Cluster Jewel",
+        "refName": "Small Cluster Jewel",
+        "namespace": "ITEM",
+        "craftable": {
+          "category": "Cluster Jewel"
+        },
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL05ld0dlbUJhc2UxIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/0eb1a9d981/NewGemBase1.png"
+      },
+      "infoVariants": [
+        {
+          "name": "Small Cluster Jewel",
+          "refName": "Small Cluster Jewel",
+          "namespace": "ITEM",
+          "craftable": {
+            "category": "Cluster Jewel"
+          },
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL05ld0dlbUJhc2UxIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/0eb1a9d981/NewGemBase1.png"
+        }
+      ],
+      "rawText": "Item Class: Jewels\nRarity: Rare\nHypnotic Hope\nSmall Cluster Jewel\n--------\nRequirements:\nLevel: 62\n--------\nItem Level: 78\n--------\nAdds 2 Passive Skills (enchant)\n(Added Passive Skills are never considered to be in Radius by other Jewels) (enchant)\n(All Added Passive Skills are Small unless otherwise specified) (enchant)\nAdded Small Passive Skills grant: 6% increased maximum Energy Shield (enchant)\n(Passive Skills that are not Notable, Masteries, Keystones, or Jewel Sockets are Small) (enchant)\n--------\n{ Prefix Modifier \"Notable\" (Tier: 1) — Mana }\n1 Added Passive Skill is Self-Control — Unscalable Value\n{ Prefix Modifier \"Studded\" (Tier: 4) — Defences, Armour }\nAdded Small Passive Skills also grant: +25(21-30) to Armour\n{ Suffix Modifier \"of the Cloud\" (Tier: 5) — Elemental, Lightning, Resistance }\nAdded Small Passive Skills also grant: +2(2-3)% to Lightning Resistance\n{ Suffix Modifier \"of the Yeti\" (Tier: 2) — Elemental, Cold, Resistance }\nAdded Small Passive Skills also grant: +9(8-9)% to Cold Resistance\n--------\nPlace into an allocated Small, Medium or Large Jewel Socket on the Passive Skill Tree. Added passives do not interact with jewel radiuses. Right click to remove from the Socket.\n",
+      "itemLevel": 78
+    }
+  },
+  "presets": {
+    "active": "filters.preset_pseudo",
+    "presets": [
+      {
+        "id": "filters.preset_pseudo",
+        "filters": {
+          "searchExact": {
+            "baseType": "Small Cluster Jewel",
+            "baseTypeTrade": "Small Cluster Jewel"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": null,
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": false
+          },
+          "searchRelaxed": {
+            "category": "Cluster Jewel",
+            "disabled": true
+          },
+          "corrupted": {
+            "value": false,
+            "twice": false,
+            "exact": false
+          },
+          "rarity": {
+            "value": "nonunique",
+            "disabled": false
+          },
+          "mirrored": {
+            "disabled": true,
+            "hidden": true
+          },
+          "fractured": {
+            "value": false
+          },
+          "itemLevel": {
+            "value": 75,
+            "max": 100,
+            "disabled": true
+          }
+        },
+        "stats": [
+          {
+            "tradeId": [
+              "enchant.stat_3086156145"
+            ],
+            "statRef": "Adds # Passive Skills",
+            "text": "Adds # Passive Skills",
+            "tag": "enchant",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "enchant",
+                    "tags": []
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Adds # Passive Skills",
+                        "better": -1,
+                        "matchers": [
+                          {
+                            "string": "Adds # Passive Skills"
+                          },
+                          {
+                            "string": "Adds 1 Passive Skill",
+                            "value": 1
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_3086156145"
+                            ],
+                            "enchant": [
+                              "enchant.stat_3086156145"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Adds # Passive Skills"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 2,
+                        "min": 2,
+                        "max": 2
+                      }
+                    },
+                    {
+                      "stat": {
+                        "ref": "Added Small Passive Skills grant: 6% increased maximum Energy Shield",
+                        "better": 0,
+                        "matchers": [
+                          {
+                            "string": "Added Small Passive Skills grant: 6% increased maximum Energy Shield"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "enchant": [
+                              "enchant.stat_3948993189|40"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Added Small Passive Skills grant: 6% increased maximum Energy Shield"
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Adds # Passive Skills",
+                    "better": -1,
+                    "matchers": [
+                      {
+                        "string": "Adds # Passive Skills"
+                      },
+                      {
+                        "string": "Adds 1 Passive Skill",
+                        "value": 1
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_3086156145"
+                        ],
+                        "enchant": [
+                          "enchant.stat_3086156145"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Adds # Passive Skills"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 2,
+                    "min": 2,
+                    "max": 2
+                  }
+                },
+                "contributes": {
+                  "value": 2,
+                  "min": 2,
+                  "max": 2
+                }
+              }
+            ],
+            "roll": {
+              "value": 2,
+              "max": 2,
+              "default": {
+                "min": 2,
+                "max": 2
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": false
+          },
+          {
+            "tradeId": [
+              "enchant.stat_3948993189|40"
+            ],
+            "statRef": "Added Small Passive Skills grant: 6% increased maximum Energy Shield",
+            "text": "Added Small Passive Skills grant: 6% increased maximum Energy Shield",
+            "tag": "enchant",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "enchant",
+                    "tags": []
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Adds # Passive Skills",
+                        "better": -1,
+                        "matchers": [
+                          {
+                            "string": "Adds # Passive Skills"
+                          },
+                          {
+                            "string": "Adds 1 Passive Skill",
+                            "value": 1
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_3086156145"
+                            ],
+                            "enchant": [
+                              "enchant.stat_3086156145"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Adds # Passive Skills"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 2,
+                        "min": 2,
+                        "max": 2
+                      }
+                    },
+                    {
+                      "stat": {
+                        "ref": "Added Small Passive Skills grant: 6% increased maximum Energy Shield",
+                        "better": 0,
+                        "matchers": [
+                          {
+                            "string": "Added Small Passive Skills grant: 6% increased maximum Energy Shield"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "enchant": [
+                              "enchant.stat_3948993189|40"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Added Small Passive Skills grant: 6% increased maximum Energy Shield"
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Added Small Passive Skills grant: 6% increased maximum Energy Shield",
+                    "better": 0,
+                    "matchers": [
+                      {
+                        "string": "Added Small Passive Skills grant: 6% increased maximum Energy Shield"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "enchant": [
+                          "enchant.stat_3948993189|40"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Added Small Passive Skills grant: 6% increased maximum Energy Shield"
+                  }
+                }
+              }
+            ],
+            "disabled": false
+          },
+          {
+            "tradeId": [
+              "explicit.stat_3025453294"
+            ],
+            "statRef": "1 Added Passive Skill is Self-Control",
+            "text": "1 Added Passive Skill is Self-Control",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "prefix",
+                    "name": "Notable",
+                    "tier": 1,
+                    "tags": [
+                      "Mana"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "1 Added Passive Skill is Self-Control",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "1 Added Passive Skill is Self-Control"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_3025453294"
+                            ],
+                            "fractured": [
+                              "fractured.stat_3025453294"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "1 Added Passive Skill is Self-Control"
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "1 Added Passive Skill is Self-Control",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "1 Added Passive Skill is Self-Control"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_3025453294"
+                        ],
+                        "fractured": [
+                          "fractured.stat_3025453294"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "1 Added Passive Skill is Self-Control"
+                  }
+                }
+              }
+            ],
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "explicit.stat_2554466725"
+            ],
+            "statRef": "Added Small Passive Skills also grant: +# to Armour",
+            "text": "Added Small Passive Skills also grant: # to Armour",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "prefix",
+                    "name": "Studded",
+                    "tier": 4,
+                    "tags": [
+                      "Defences",
+                      "Armour"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Added Small Passive Skills also grant: +# to Armour",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "Added Small Passive Skills also grant: # to Armour"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_2554466725"
+                            ],
+                            "fractured": [
+                              "fractured.stat_2554466725"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Added Small Passive Skills also grant: # to Armour"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 25,
+                        "min": 21,
+                        "max": 30
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Added Small Passive Skills also grant: +# to Armour",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "Added Small Passive Skills also grant: # to Armour"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_2554466725"
+                        ],
+                        "fractured": [
+                          "fractured.stat_2554466725"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Added Small Passive Skills also grant: # to Armour"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 25,
+                    "min": 21,
+                    "max": 30
+                  }
+                },
+                "contributes": {
+                  "value": 25,
+                  "min": 21,
+                  "max": 30
+                }
+              }
+            ],
+            "roll": {
+              "value": 25,
+              "min": 22,
+              "default": {
+                "min": 22,
+                "max": 28
+              },
+              "bounds": {
+                "min": 21,
+                "max": 30
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.4444444444444444
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "explicit.stat_2250780084"
+            ],
+            "statRef": "Added Small Passive Skills also grant: +#% to Lightning Resistance",
+            "text": "Added Small Passive Skills also grant: #% to Lightning Resistance",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "suffix",
+                    "name": "of the Cloud",
+                    "tier": 5,
+                    "tags": [
+                      "Elemental",
+                      "Lightning",
+                      "Resistance"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Added Small Passive Skills also grant: +#% to Lightning Resistance",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "Added Small Passive Skills also grant: #% to Lightning Resistance"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_2250780084"
+                            ],
+                            "fractured": [
+                              "fractured.stat_2250780084"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Added Small Passive Skills also grant: #% to Lightning Resistance"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 2,
+                        "min": 2,
+                        "max": 3
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Added Small Passive Skills also grant: +#% to Lightning Resistance",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "Added Small Passive Skills also grant: #% to Lightning Resistance"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_2250780084"
+                        ],
+                        "fractured": [
+                          "fractured.stat_2250780084"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Added Small Passive Skills also grant: #% to Lightning Resistance"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 2,
+                    "min": 2,
+                    "max": 3
+                  }
+                },
+                "contributes": {
+                  "value": 2,
+                  "min": 2,
+                  "max": 3
+                }
+              }
+            ],
+            "roll": {
+              "value": 2,
+              "min": 2,
+              "default": {
+                "min": 2,
+                "max": 3
+              },
+              "bounds": {
+                "min": 2,
+                "max": 3
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0
+            },
+            "disabled": true
+          },
+          {
+            "tradeId": [
+              "explicit.stat_2709692542"
+            ],
+            "statRef": "Added Small Passive Skills also grant: +#% to Cold Resistance",
+            "text": "Added Small Passive Skills also grant: #% to Cold Resistance",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "generation": "suffix",
+                    "name": "of the Yeti",
+                    "tier": 2,
+                    "tags": [
+                      "Elemental",
+                      "Cold",
+                      "Resistance"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Added Small Passive Skills also grant: +#% to Cold Resistance",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "Added Small Passive Skills also grant: #% to Cold Resistance"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_2709692542"
+                            ],
+                            "fractured": [
+                              "fractured.stat_2709692542"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Added Small Passive Skills also grant: #% to Cold Resistance"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 9,
+                        "min": 8,
+                        "max": 9
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Added Small Passive Skills also grant: +#% to Cold Resistance",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "Added Small Passive Skills also grant: #% to Cold Resistance"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_2709692542"
+                        ],
+                        "fractured": [
+                          "fractured.stat_2709692542"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Added Small Passive Skills also grant: #% to Cold Resistance"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 9,
+                    "min": 8,
+                    "max": 9
+                  }
+                },
+                "contributes": {
+                  "value": 9,
+                  "min": 8,
+                  "max": 9
+                }
+              }
+            ],
+            "roll": {
+              "value": 9,
+              "min": 8,
+              "default": {
+                "min": 8,
+                "max": 9
+              },
+              "bounds": {
+                "min": 8,
+                "max": 9
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true
+          }
+        ]
+      },
+      {
+        "id": "filters.preset_base_item",
+        "filters": {
+          "searchExact": {
+            "baseType": "Small Cluster Jewel",
+            "baseTypeTrade": "Small Cluster Jewel"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": null,
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": false
+          },
+          "searchRelaxed": {
+            "category": "Cluster Jewel",
+            "disabled": true
+          },
+          "corrupted": {
+            "value": false,
+            "twice": false,
+            "exact": false
+          },
+          "rarity": {
+            "value": "nonunique",
+            "disabled": false
+          },
+          "mirrored": {
+            "disabled": true,
+            "hidden": true
+          },
+          "split": {
+            "disabled": true,
+            "hidden": true
+          },
+          "fractured": {
+            "value": false
+          },
+          "itemLevel": {
+            "value": 75,
+            "max": 100,
+            "disabled": false
+          }
+        },
+        "stats": [
+          {
+            "tradeId": [
+              "enchant.stat_3086156145"
+            ],
+            "statRef": "Adds # Passive Skills",
+            "text": "Adds # Passive Skills",
+            "tag": "enchant",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "enchant",
+                    "tags": []
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Adds # Passive Skills",
+                        "better": -1,
+                        "matchers": [
+                          {
+                            "string": "Adds # Passive Skills"
+                          },
+                          {
+                            "string": "Adds 1 Passive Skill",
+                            "value": 1
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_3086156145"
+                            ],
+                            "enchant": [
+                              "enchant.stat_3086156145"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Adds # Passive Skills"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 2,
+                        "min": 2,
+                        "max": 2
+                      }
+                    },
+                    {
+                      "stat": {
+                        "ref": "Added Small Passive Skills grant: 6% increased maximum Energy Shield",
+                        "better": 0,
+                        "matchers": [
+                          {
+                            "string": "Added Small Passive Skills grant: 6% increased maximum Energy Shield"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "enchant": [
+                              "enchant.stat_3948993189|40"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Added Small Passive Skills grant: 6% increased maximum Energy Shield"
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Adds # Passive Skills",
+                    "better": -1,
+                    "matchers": [
+                      {
+                        "string": "Adds # Passive Skills"
+                      },
+                      {
+                        "string": "Adds 1 Passive Skill",
+                        "value": 1
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_3086156145"
+                        ],
+                        "enchant": [
+                          "enchant.stat_3086156145"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Adds # Passive Skills"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 2,
+                    "min": 2,
+                    "max": 2
+                  }
+                },
+                "contributes": {
+                  "value": 2,
+                  "min": 2,
+                  "max": 2
+                }
+              }
+            ],
+            "roll": {
+              "value": 2,
+              "max": 2,
+              "default": {
+                "min": 2,
+                "max": 2
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": false
+          },
+          {
+            "tradeId": [
+              "enchant.stat_3948993189|40"
+            ],
+            "statRef": "Added Small Passive Skills grant: 6% increased maximum Energy Shield",
+            "text": "Added Small Passive Skills grant: 6% increased maximum Energy Shield",
+            "tag": "enchant",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "enchant",
+                    "tags": []
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Adds # Passive Skills",
+                        "better": -1,
+                        "matchers": [
+                          {
+                            "string": "Adds # Passive Skills"
+                          },
+                          {
+                            "string": "Adds 1 Passive Skill",
+                            "value": 1
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_3086156145"
+                            ],
+                            "enchant": [
+                              "enchant.stat_3086156145"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Adds # Passive Skills"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 2,
+                        "min": 2,
+                        "max": 2
+                      }
+                    },
+                    {
+                      "stat": {
+                        "ref": "Added Small Passive Skills grant: 6% increased maximum Energy Shield",
+                        "better": 0,
+                        "matchers": [
+                          {
+                            "string": "Added Small Passive Skills grant: 6% increased maximum Energy Shield"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "enchant": [
+                              "enchant.stat_3948993189|40"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Added Small Passive Skills grant: 6% increased maximum Energy Shield"
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Added Small Passive Skills grant: 6% increased maximum Energy Shield",
+                    "better": 0,
+                    "matchers": [
+                      {
+                        "string": "Added Small Passive Skills grant: 6% increased maximum Energy Shield"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "enchant": [
+                          "enchant.stat_3948993189|40"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Added Small Passive Skills grant: 6% increased maximum Energy Shield"
+                  }
+                }
+              }
+            ],
+            "disabled": false
+          }
+        ]
+      }
+    ]
+  },
+  "tradeMode": "trade",
+  "tradeQuery": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "and",
+          "filters": [
+            {
+              "id": "enchant.stat_3086156145",
+              "value": {
+                "max": 2
+              },
+              "disabled": false
+            },
+            {
+              "id": "enchant.stat_3948993189|40",
+              "value": {},
+              "disabled": false
+            },
+            {
+              "id": "explicit.stat_3025453294",
+              "value": {},
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2554466725",
+              "value": {
+                "min": 22
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2250780084",
+              "value": {
+                "min": 2
+              },
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_2709692542",
+              "value": {
+                "min": 8
+              },
+              "disabled": true
+            }
+          ]
+        }
+      ],
+      "filters": {
+        "type_filters": {
+          "filters": {
+            "rarity": {
+              "option": "nonunique"
+            }
+          }
+        },
+        "misc_filters": {
+          "filters": {
+            "corrupted": {
+              "option": "false"
+            },
+            "fractured_item": {
+              "option": "false"
+            },
+            "mirrored": {
+              "option": "false"
+            }
+          }
+        }
+      },
+      "type": "Small Cluster Jewel"
+    },
+    "sort": {
+      "price": "asc"
+    }
+  }
+}

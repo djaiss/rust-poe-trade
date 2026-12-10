@@ -1,0 +1,35 @@
+Item Class: Gloves
+Rarity: Rare
+Onslaught Hold
+Ancient Gauntlets
+--------
+Quality: +20% (augmented)
+Armour: 371 (augmented)
+--------
+Requirements:
+Level: 67
+Str: 68
+--------
+Sockets: W-B-W-W 
+--------
+Item Level: 84
+--------
+{ Searing Exarch Implicit Modifier (Lesser) — Damage, Minion }
+Minions deal 14(14-16)% increased Damage
+{ Eater of Worlds Implicit Modifier (Greater) }
+37(36-38)% increased Evasion Rating from Equipped Helmet and Boots
+--------
+{ Prefix Modifier "Girded" (Tier: 2) — Defences, Armour }
+81(80-91)% increased Armour
+{ Prefix Modifier "Freezing" (Tier: 2) — Damage, Elemental, Cold, Attack }
+Adds 11(8-11) to 19(16-19) Cold Damage to Attacks
+{ Master Crafted Prefix Modifier "Upgraded" (Rank: 4) — Life }
++68(56-70) to maximum Life
+{ Suffix Modifier "of Haast" (Tier: 1) — Elemental, Cold, Resistance }
++47(46-48)% to Cold Resistance
+{ Suffix Modifier "of Ephij" (Tier: 1) — Elemental, Lightning, Resistance }
++46(46-48)% to Lightning Resistance
+{ Suffix Modifier "of the Volcano" (Tier: 3) — Elemental, Fire, Resistance }
++41(36-41)% to Fire Resistance
+Searing Exarch Item
+Eater of Worlds Item

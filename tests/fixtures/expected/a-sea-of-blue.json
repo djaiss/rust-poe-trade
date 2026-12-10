@@ -1,0 +1,93 @@
+{
+  "parsed": {
+    "ok": {
+      "category": "Divination Card",
+      "name": "A Sea of Blue",
+      "isUnidentified": false,
+      "newMods": [],
+      "statsByType": [],
+      "unknownModifiers": [],
+      "influences": [],
+      "info": {
+        "name": "A Sea of Blue",
+        "refName": "A Sea of Blue",
+        "namespace": "DIVINATION_CARD",
+        "exchangeable": true,
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvRGl2aW5hdGlvbi9JbnZlbnRvcnlJY29uIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/f34bf8cbb5/InventoryIcon.png"
+      },
+      "infoVariants": [
+        {
+          "name": "A Sea of Blue",
+          "refName": "A Sea of Blue",
+          "namespace": "DIVINATION_CARD",
+          "exchangeable": true,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvRGl2aW5hdGlvbi9JbnZlbnRvcnlJY29uIiwidyI6MSwiaCI6MSwic2NhbGUiOjF9XQ/f34bf8cbb5/InventoryIcon.png"
+        }
+      ],
+      "rawText": "Item Class: Divination Cards\nRarity: Divination Card\nA Sea of Blue\n--------\nStack Size: 1/3\n--------\n13x Orb of Alteration\n--------\nThe harvest ended, the floods began.\n",
+      "stackSize": {
+        "value": 1,
+        "max": 3
+      }
+    }
+  },
+  "presets": {
+    "active": "filters.preset_exact",
+    "presets": [
+      {
+        "id": "filters.preset_exact",
+        "filters": {
+          "searchExact": {
+            "baseType": "A Sea of Blue",
+            "baseTypeTrade": "A Sea of Blue"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": false,
+            "listed": null,
+            "currency": "chaos_divine",
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": true
+          },
+          "stackSize": {
+            "value": 1,
+            "disabled": true
+          }
+        },
+        "stats": []
+      }
+    ]
+  },
+  "tradeMode": "trade",
+  "tradeQuery": {
+    "query": {
+      "status": {
+        "option": "available"
+      },
+      "stats": [
+        {
+          "type": "and",
+          "filters": []
+        }
+      ],
+      "filters": {
+        "trade_filters": {
+          "filters": {
+            "price": {
+              "option": "chaos_divine"
+            },
+            "collapse": {
+              "option": "true"
+            }
+          }
+        }
+      },
+      "type": "A Sea of Blue"
+    },
+    "sort": {
+      "price": "asc"
+    }
+  }
+}

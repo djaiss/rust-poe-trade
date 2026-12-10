@@ -1,0 +1,400 @@
+{
+  "parsed": {
+    "ok": {
+      "category": "Torso Viscera",
+      "name": "Viscera",
+      "isUnidentified": false,
+      "newMods": [
+        {
+          "info": {
+            "type": "implicit",
+            "tags": []
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% chance to inflict Fire Exposure on Hit",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% chance to inflict Fire Exposure on Hit"
+                  },
+                  {
+                    "string": "Inflict Fire Exposure on Hit",
+                    "value": 100
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_3602667353"
+                    ],
+                    "implicit": [
+                      "implicit.stat_3602667353"
+                    ],
+                    "fractured": [
+                      "fractured.stat_3602667353"
+                    ],
+                    "enchant": [
+                      "enchant.stat_3602667353"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% chance to inflict Fire Exposure on Hit"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 12,
+                "min": 8,
+                "max": 12
+              }
+            }
+          ]
+        }
+      ],
+      "statsByType": [
+        {
+          "stat": {
+            "ref": "#% chance to inflict Fire Exposure on Hit",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% chance to inflict Fire Exposure on Hit"
+              },
+              {
+                "string": "Inflict Fire Exposure on Hit",
+                "value": 100
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_3602667353"
+                ],
+                "implicit": [
+                  "implicit.stat_3602667353"
+                ],
+                "fractured": [
+                  "fractured.stat_3602667353"
+                ],
+                "enchant": [
+                  "enchant.stat_3602667353"
+                ]
+              }
+            }
+          },
+          "type": "implicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "implicit",
+                  "tags": []
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% chance to inflict Fire Exposure on Hit",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% chance to inflict Fire Exposure on Hit"
+                        },
+                        {
+                          "string": "Inflict Fire Exposure on Hit",
+                          "value": 100
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_3602667353"
+                          ],
+                          "implicit": [
+                            "implicit.stat_3602667353"
+                          ],
+                          "fractured": [
+                            "fractured.stat_3602667353"
+                          ],
+                          "enchant": [
+                            "enchant.stat_3602667353"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% chance to inflict Fire Exposure on Hit"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 12,
+                      "min": 8,
+                      "max": 12
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% chance to inflict Fire Exposure on Hit",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% chance to inflict Fire Exposure on Hit"
+                    },
+                    {
+                      "string": "Inflict Fire Exposure on Hit",
+                      "value": 100
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_3602667353"
+                      ],
+                      "implicit": [
+                        "implicit.stat_3602667353"
+                      ],
+                      "fractured": [
+                        "fractured.stat_3602667353"
+                      ],
+                      "enchant": [
+                        "enchant.stat_3602667353"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% chance to inflict Fire Exposure on Hit"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 12,
+                  "min": 8,
+                  "max": 12
+                }
+              },
+              "contributes": {
+                "value": 12,
+                "min": 8,
+                "max": 12
+              }
+            }
+          ]
+        }
+      ],
+      "unknownModifiers": [],
+      "influences": [],
+      "info": {
+        "name": "Viscera",
+        "refName": "Viscera",
+        "namespace": "ITEM",
+        "icon": ""
+      },
+      "infoVariants": [
+        {
+          "name": "Viscera",
+          "refName": "Viscera",
+          "namespace": "ITEM",
+          "icon": ""
+        }
+      ],
+      "rawText": "Item Class: Viscera\nLesser Flaming Furnace\n--------\nTorso\n--------\nItem Level: 42\n--------\n{ Implicit Modifier }\n12(8-12)% chance to inflict Fire Exposure on Hit\n(Fire Exposure applies -10% to Fire Resistance for 4 seconds)\n--------\nTake this to the Wickerman in a town or hideout to attach it.\n",
+      "itemLevel": 42
+    }
+  },
+  "presets": {
+    "active": "filters.preset_exact",
+    "presets": [
+      {
+        "id": "filters.preset_exact",
+        "filters": {
+          "searchExact": {
+            "category": "Torso Viscera"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": "chaos_divine",
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": false
+          }
+        },
+        "stats": [
+          {
+            "tradeId": [
+              "implicit.stat_3602667353"
+            ],
+            "statRef": "#% chance to inflict Fire Exposure on Hit",
+            "text": "#% chance to inflict Fire Exposure on Hit",
+            "tag": "implicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "implicit",
+                    "tags": []
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% chance to inflict Fire Exposure on Hit",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% chance to inflict Fire Exposure on Hit"
+                          },
+                          {
+                            "string": "Inflict Fire Exposure on Hit",
+                            "value": 100
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_3602667353"
+                            ],
+                            "implicit": [
+                              "implicit.stat_3602667353"
+                            ],
+                            "fractured": [
+                              "fractured.stat_3602667353"
+                            ],
+                            "enchant": [
+                              "enchant.stat_3602667353"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% chance to inflict Fire Exposure on Hit"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 12,
+                        "min": 8,
+                        "max": 12
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% chance to inflict Fire Exposure on Hit",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% chance to inflict Fire Exposure on Hit"
+                      },
+                      {
+                        "string": "Inflict Fire Exposure on Hit",
+                        "value": 100
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_3602667353"
+                        ],
+                        "implicit": [
+                          "implicit.stat_3602667353"
+                        ],
+                        "fractured": [
+                          "fractured.stat_3602667353"
+                        ],
+                        "enchant": [
+                          "enchant.stat_3602667353"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% chance to inflict Fire Exposure on Hit"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 12,
+                    "min": 8,
+                    "max": 12
+                  }
+                },
+                "contributes": {
+                  "value": 12,
+                  "min": 8,
+                  "max": 12
+                }
+              }
+            ],
+            "roll": {
+              "value": 12,
+              "min": 12,
+              "default": {
+                "min": 12,
+                "max": 12
+              },
+              "bounds": {
+                "min": 8,
+                "max": 12
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": false
+          }
+        ]
+      }
+    ]
+  },
+  "tradeMode": "trade",
+  "tradeQuery": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "and",
+          "filters": [
+            {
+              "id": "implicit.stat_3602667353",
+              "value": {
+                "min": 12
+              },
+              "disabled": false
+            }
+          ]
+        }
+      ],
+      "filters": {
+        "trade_filters": {
+          "filters": {
+            "price": {
+              "option": "chaos_divine"
+            }
+          }
+        },
+        "type_filters": {
+          "filters": {
+            "category": {
+              "option": "viscera.body"
+            }
+          }
+        }
+      }
+    },
+    "sort": {
+      "price": "asc"
+    }
+  }
+}

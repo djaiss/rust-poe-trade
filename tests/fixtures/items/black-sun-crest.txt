@@ -1,0 +1,32 @@
+Item Class: Helmets
+Rarity: Unique
+Black Sun Crest
+Lacquered Helmet
+--------
+Armour: 300 (augmented)
+Evasion Rating: 150
+--------
+Requirements:
+Level: 51
+Str: 57
+Dex: 57 (unmet)
+--------
+Sockets: W 
+--------
+Item Level: 73
+--------
+{ Unique Modifier — Attribute }
+7(5-15)% increased Strength
+{ Unique Modifier — Attribute }
+13(5-15)% increased Intelligence
+{ Unique Modifier — Attribute }
+8(5-15)% increased Dexterity
+{ Unique Modifier — Gem }
++1 to Level of Socketed Gems
+{ Unique Modifier — Defences, Armour }
+100(100-150)% increased Armour
+{ Unique Modifier }
+40% reduced Light Radius
+--------
+The beasts we fear the most
+are the ones who dwell in total darkness.

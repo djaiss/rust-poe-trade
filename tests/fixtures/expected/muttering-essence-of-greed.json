@@ -1,0 +1,84 @@
+{
+  "parsed": {
+    "ok": {
+      "category": "Currency",
+      "name": "Muttering Essence of Greed",
+      "isUnidentified": false,
+      "newMods": [],
+      "statsByType": [],
+      "unknownModifiers": [],
+      "influences": [],
+      "info": {
+        "name": "Muttering Essence of Greed",
+        "refName": "Muttering Essence of Greed",
+        "namespace": "ITEM",
+        "tradeTag": "muttering-essence-of-greed",
+        "exchangeable": true,
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXNzZW5jZS9HcmVlZDIiLCJzY2FsZSI6MX1d/66dcbcfe6c/Greed2.png"
+      },
+      "infoVariants": [
+        {
+          "name": "Muttering Essence of Greed",
+          "refName": "Muttering Essence of Greed",
+          "namespace": "ITEM",
+          "tradeTag": "muttering-essence-of-greed",
+          "exchangeable": true,
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXNzZW5jZS9HcmVlZDIiLCJzY2FsZSI6MX1d/66dcbcfe6c/Greed2.png"
+        }
+      ],
+      "rawText": "Item Class: Stackable Currency\nRarity: Currency\nMuttering Essence of Greed\n--------\nStack Size: 1/10\n--------\nUpgrades a normal item to rare with one guaranteed property\nProperties restricted to level 45 and below\n\nQuiver: (0.6-0.8)% of Physical Attack Damage Leeched as Life\nWeapon: (2.3-2.4)% of Physical Attack Damage Leeched as Life\n\nGloves: (15-30) to maximum Life\nBoots: (15-30) to maximum Life\nHelmet: (15-30) to maximum Life\nOther Armour: (40-54) to maximum Life\n\nBelt: (12-15)% increased Flask Life Recovery rate\nOther Jewellery: Regenerate (2.1-8) Life per second\n--------\nRight click this item then left click a normal item to apply it.\n",
+      "stackSize": {
+        "value": 1,
+        "max": 10
+      }
+    }
+  },
+  "presets": {
+    "active": "filters.preset_exact",
+    "presets": [
+      {
+        "id": "filters.preset_exact",
+        "filters": {
+          "searchExact": {
+            "baseType": "Muttering Essence of Greed",
+            "baseTypeTrade": "Muttering Essence of Greed"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": "chaos_divine",
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": true
+          },
+          "stackSize": {
+            "value": 1,
+            "disabled": true
+          }
+        },
+        "stats": []
+      }
+    ]
+  },
+  "tradeMode": "bulk",
+  "tradeQuery": {
+    "engine": "new",
+    "query": {
+      "have": [
+        "divine",
+        "chaos"
+      ],
+      "want": [
+        "muttering-essence-of-greed"
+      ],
+      "status": {
+        "option": "online"
+      }
+    },
+    "sort": {
+      "have": "asc"
+    }
+  }
+}

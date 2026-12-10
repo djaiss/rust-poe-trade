@@ -1,0 +1,1873 @@
+{
+  "parsed": {
+    "ok": {
+      "rarity": "Unique",
+      "category": "Helmet",
+      "name": "Alpha's Howl",
+      "baseType": "Sinner Tricorne",
+      "isUnidentified": false,
+      "newMods": [
+        {
+          "info": {
+            "type": "explicit",
+            "tags": [
+              "Defences",
+              "Evasion"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% increased Evasion Rating",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% increased Evasion Rating"
+                  },
+                  {
+                    "string": "#% reduced Evasion Rating",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_124859000"
+                    ],
+                    "implicit": [
+                      "implicit.stat_124859000"
+                    ],
+                    "fractured": [
+                      "fractured.stat_124859000"
+                    ],
+                    "crafted": [
+                      "crafted.stat_124859000"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% increased Evasion Rating"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 89,
+                "min": 80,
+                "max": 100
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": [
+              "Aura",
+              "Gem"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "+# to Level of Socketed Aura Gems",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "# to Level of Socketed Aura Gems"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_2452998583"
+                    ],
+                    "implicit": [
+                      "implicit.stat_2452998583"
+                    ],
+                    "fractured": [
+                      "fractured.stat_2452998583"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "# to Level of Socketed Aura Gems"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 2,
+                "min": 2,
+                "max": 2
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": [
+              "Mana"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% increased Mana Reservation Efficiency of Skills",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% increased Mana Reservation Efficiency of Skills"
+                  },
+                  {
+                    "string": "#% reduced Mana Reservation Efficiency of Skills",
+                    "negate": true
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_4237190083"
+                    ],
+                    "implicit": [
+                      "implicit.stat_4237190083"
+                    ],
+                    "fractured": [
+                      "fractured.stat_4237190083"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% increased Mana Reservation Efficiency of Skills"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 16,
+                "min": 16,
+                "max": 16
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": [
+              "Elemental",
+              "Cold",
+              "Ailment"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "Cannot be Frozen",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "Cannot be Frozen"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_876831634"
+                    ],
+                    "implicit": [
+                      "implicit.stat_876831634"
+                    ],
+                    "fractured": [
+                      "fractured.stat_876831634"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "Cannot be Frozen"
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": [
+              "Elemental",
+              "Cold",
+              "Ailment"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "#% chance to Avoid being Chilled",
+                "better": 1,
+                "matchers": [
+                  {
+                    "string": "#% chance to Avoid being Chilled"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_3483999943"
+                    ],
+                    "implicit": [
+                      "implicit.stat_3483999943"
+                    ],
+                    "fractured": [
+                      "fractured.stat_3483999943"
+                    ],
+                    "enchant": [
+                      "enchant.stat_3483999943"
+                    ],
+                    "crafted": [
+                      "crafted.stat_3483999943"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% chance to Avoid being Chilled"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 25,
+                "min": 25,
+                "max": 25
+              }
+            }
+          ]
+        },
+        {
+          "info": {
+            "type": "explicit",
+            "tags": [
+              "Elemental",
+              "Cold",
+              "Resistance"
+            ]
+          },
+          "stats": [
+            {
+              "stat": {
+                "ref": "+#% to Cold Resistance",
+                "better": 1,
+                "fromAreaMods": "yes",
+                "matchers": [
+                  {
+                    "string": "#% to Cold Resistance"
+                  }
+                ],
+                "trade": {
+                  "ids": {
+                    "explicit": [
+                      "explicit.stat_4220027924"
+                    ],
+                    "implicit": [
+                      "implicit.stat_4220027924"
+                    ],
+                    "fractured": [
+                      "fractured.stat_4220027924"
+                    ],
+                    "crafted": [
+                      "crafted.stat_4220027924"
+                    ]
+                  }
+                }
+              },
+              "translation": {
+                "string": "#% to Cold Resistance"
+              },
+              "roll": {
+                "unscalable": false,
+                "dp": false,
+                "value": 22,
+                "min": 20,
+                "max": 30
+              }
+            }
+          ]
+        }
+      ],
+      "statsByType": [
+        {
+          "stat": {
+            "ref": "#% increased Evasion Rating",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% increased Evasion Rating"
+              },
+              {
+                "string": "#% reduced Evasion Rating",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_124859000"
+                ],
+                "implicit": [
+                  "implicit.stat_124859000"
+                ],
+                "fractured": [
+                  "fractured.stat_124859000"
+                ],
+                "crafted": [
+                  "crafted.stat_124859000"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": [
+                    "Defences",
+                    "Evasion"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% increased Evasion Rating",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Evasion Rating"
+                        },
+                        {
+                          "string": "#% reduced Evasion Rating",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_124859000"
+                          ],
+                          "implicit": [
+                            "implicit.stat_124859000"
+                          ],
+                          "fractured": [
+                            "fractured.stat_124859000"
+                          ],
+                          "crafted": [
+                            "crafted.stat_124859000"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased Evasion Rating"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 89,
+                      "min": 80,
+                      "max": 100
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% increased Evasion Rating",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% increased Evasion Rating"
+                    },
+                    {
+                      "string": "#% reduced Evasion Rating",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_124859000"
+                      ],
+                      "implicit": [
+                        "implicit.stat_124859000"
+                      ],
+                      "fractured": [
+                        "fractured.stat_124859000"
+                      ],
+                      "crafted": [
+                        "crafted.stat_124859000"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% increased Evasion Rating"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 89,
+                  "min": 80,
+                  "max": 100
+                }
+              },
+              "contributes": {
+                "value": 89,
+                "min": 80,
+                "max": 100
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "+# to Level of Socketed Aura Gems",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "# to Level of Socketed Aura Gems"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_2452998583"
+                ],
+                "implicit": [
+                  "implicit.stat_2452998583"
+                ],
+                "fractured": [
+                  "fractured.stat_2452998583"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": [
+                    "Aura",
+                    "Gem"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "+# to Level of Socketed Aura Gems",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "# to Level of Socketed Aura Gems"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_2452998583"
+                          ],
+                          "implicit": [
+                            "implicit.stat_2452998583"
+                          ],
+                          "fractured": [
+                            "fractured.stat_2452998583"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "# to Level of Socketed Aura Gems"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 2,
+                      "min": 2,
+                      "max": 2
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "+# to Level of Socketed Aura Gems",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "# to Level of Socketed Aura Gems"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_2452998583"
+                      ],
+                      "implicit": [
+                        "implicit.stat_2452998583"
+                      ],
+                      "fractured": [
+                        "fractured.stat_2452998583"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "# to Level of Socketed Aura Gems"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 2,
+                  "min": 2,
+                  "max": 2
+                }
+              },
+              "contributes": {
+                "value": 2,
+                "min": 2,
+                "max": 2
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "#% increased Mana Reservation Efficiency of Skills",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% increased Mana Reservation Efficiency of Skills"
+              },
+              {
+                "string": "#% reduced Mana Reservation Efficiency of Skills",
+                "negate": true
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_4237190083"
+                ],
+                "implicit": [
+                  "implicit.stat_4237190083"
+                ],
+                "fractured": [
+                  "fractured.stat_4237190083"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": [
+                    "Mana"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% increased Mana Reservation Efficiency of Skills",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% increased Mana Reservation Efficiency of Skills"
+                        },
+                        {
+                          "string": "#% reduced Mana Reservation Efficiency of Skills",
+                          "negate": true
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_4237190083"
+                          ],
+                          "implicit": [
+                            "implicit.stat_4237190083"
+                          ],
+                          "fractured": [
+                            "fractured.stat_4237190083"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% increased Mana Reservation Efficiency of Skills"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 16,
+                      "min": 16,
+                      "max": 16
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% increased Mana Reservation Efficiency of Skills",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% increased Mana Reservation Efficiency of Skills"
+                    },
+                    {
+                      "string": "#% reduced Mana Reservation Efficiency of Skills",
+                      "negate": true
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_4237190083"
+                      ],
+                      "implicit": [
+                        "implicit.stat_4237190083"
+                      ],
+                      "fractured": [
+                        "fractured.stat_4237190083"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% increased Mana Reservation Efficiency of Skills"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 16,
+                  "min": 16,
+                  "max": 16
+                }
+              },
+              "contributes": {
+                "value": 16,
+                "min": 16,
+                "max": 16
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "Cannot be Frozen",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "Cannot be Frozen"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_876831634"
+                ],
+                "implicit": [
+                  "implicit.stat_876831634"
+                ],
+                "fractured": [
+                  "fractured.stat_876831634"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": [
+                    "Elemental",
+                    "Cold",
+                    "Ailment"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "Cannot be Frozen",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "Cannot be Frozen"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_876831634"
+                          ],
+                          "implicit": [
+                            "implicit.stat_876831634"
+                          ],
+                          "fractured": [
+                            "fractured.stat_876831634"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "Cannot be Frozen"
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "Cannot be Frozen",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "Cannot be Frozen"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_876831634"
+                      ],
+                      "implicit": [
+                        "implicit.stat_876831634"
+                      ],
+                      "fractured": [
+                        "fractured.stat_876831634"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "Cannot be Frozen"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "#% chance to Avoid being Chilled",
+            "better": 1,
+            "matchers": [
+              {
+                "string": "#% chance to Avoid being Chilled"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_3483999943"
+                ],
+                "implicit": [
+                  "implicit.stat_3483999943"
+                ],
+                "fractured": [
+                  "fractured.stat_3483999943"
+                ],
+                "enchant": [
+                  "enchant.stat_3483999943"
+                ],
+                "crafted": [
+                  "crafted.stat_3483999943"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": [
+                    "Elemental",
+                    "Cold",
+                    "Ailment"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "#% chance to Avoid being Chilled",
+                      "better": 1,
+                      "matchers": [
+                        {
+                          "string": "#% chance to Avoid being Chilled"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_3483999943"
+                          ],
+                          "implicit": [
+                            "implicit.stat_3483999943"
+                          ],
+                          "fractured": [
+                            "fractured.stat_3483999943"
+                          ],
+                          "enchant": [
+                            "enchant.stat_3483999943"
+                          ],
+                          "crafted": [
+                            "crafted.stat_3483999943"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% chance to Avoid being Chilled"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 25,
+                      "min": 25,
+                      "max": 25
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "#% chance to Avoid being Chilled",
+                  "better": 1,
+                  "matchers": [
+                    {
+                      "string": "#% chance to Avoid being Chilled"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_3483999943"
+                      ],
+                      "implicit": [
+                        "implicit.stat_3483999943"
+                      ],
+                      "fractured": [
+                        "fractured.stat_3483999943"
+                      ],
+                      "enchant": [
+                        "enchant.stat_3483999943"
+                      ],
+                      "crafted": [
+                        "crafted.stat_3483999943"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% chance to Avoid being Chilled"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 25,
+                  "min": 25,
+                  "max": 25
+                }
+              },
+              "contributes": {
+                "value": 25,
+                "min": 25,
+                "max": 25
+              }
+            }
+          ]
+        },
+        {
+          "stat": {
+            "ref": "+#% to Cold Resistance",
+            "better": 1,
+            "fromAreaMods": "yes",
+            "matchers": [
+              {
+                "string": "#% to Cold Resistance"
+              }
+            ],
+            "trade": {
+              "ids": {
+                "explicit": [
+                  "explicit.stat_4220027924"
+                ],
+                "implicit": [
+                  "implicit.stat_4220027924"
+                ],
+                "fractured": [
+                  "fractured.stat_4220027924"
+                ],
+                "crafted": [
+                  "crafted.stat_4220027924"
+                ]
+              }
+            }
+          },
+          "type": "explicit",
+          "sources": [
+            {
+              "modifier": {
+                "info": {
+                  "type": "explicit",
+                  "tags": [
+                    "Elemental",
+                    "Cold",
+                    "Resistance"
+                  ]
+                },
+                "stats": [
+                  {
+                    "stat": {
+                      "ref": "+#% to Cold Resistance",
+                      "better": 1,
+                      "fromAreaMods": "yes",
+                      "matchers": [
+                        {
+                          "string": "#% to Cold Resistance"
+                        }
+                      ],
+                      "trade": {
+                        "ids": {
+                          "explicit": [
+                            "explicit.stat_4220027924"
+                          ],
+                          "implicit": [
+                            "implicit.stat_4220027924"
+                          ],
+                          "fractured": [
+                            "fractured.stat_4220027924"
+                          ],
+                          "crafted": [
+                            "crafted.stat_4220027924"
+                          ]
+                        }
+                      }
+                    },
+                    "translation": {
+                      "string": "#% to Cold Resistance"
+                    },
+                    "roll": {
+                      "unscalable": false,
+                      "dp": false,
+                      "value": 22,
+                      "min": 20,
+                      "max": 30
+                    }
+                  }
+                ]
+              },
+              "stat": {
+                "stat": {
+                  "ref": "+#% to Cold Resistance",
+                  "better": 1,
+                  "fromAreaMods": "yes",
+                  "matchers": [
+                    {
+                      "string": "#% to Cold Resistance"
+                    }
+                  ],
+                  "trade": {
+                    "ids": {
+                      "explicit": [
+                        "explicit.stat_4220027924"
+                      ],
+                      "implicit": [
+                        "implicit.stat_4220027924"
+                      ],
+                      "fractured": [
+                        "fractured.stat_4220027924"
+                      ],
+                      "crafted": [
+                        "crafted.stat_4220027924"
+                      ]
+                    }
+                  }
+                },
+                "translation": {
+                  "string": "#% to Cold Resistance"
+                },
+                "roll": {
+                  "unscalable": false,
+                  "dp": false,
+                  "value": 22,
+                  "min": 20,
+                  "max": 30
+                }
+              },
+              "contributes": {
+                "value": 22,
+                "min": 20,
+                "max": 30
+              }
+            }
+          ]
+        }
+      ],
+      "unknownModifiers": [],
+      "influences": [],
+      "info": {
+        "name": "Alpha's Howl",
+        "refName": "Alpha's Howl",
+        "namespace": "UNIQUE",
+        "unique": {
+          "base": "Sinner Tricorne",
+          "disenchantValue": 12.88
+        },
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL1dvbGZoZWFkIiwidyI6MiwiaCI6Miwic2NhbGUiOjF9XQ/2acc10e593/Wolfhead.png"
+      },
+      "infoVariants": [
+        {
+          "name": "Alpha's Howl",
+          "refName": "Alpha's Howl",
+          "namespace": "UNIQUE",
+          "unique": {
+            "base": "Sinner Tricorne",
+            "disenchantValue": 12.88
+          },
+          "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL1dvbGZoZWFkIiwidyI6MiwiaCI6Miwic2NhbGUiOjF9XQ/2acc10e593/Wolfhead.png"
+        }
+      ],
+      "rawText": "Item Class: Helmets\nRarity: Unique\nAlpha's Howl\nSinner Tricorne\n--------\nEvasion Rating: 735 (augmented)\n--------\nRequirements:\nLevel: 64\nDex: 138 (unmet)\n--------\nSockets: W \n--------\nItem Level: 75\n--------\n{ Unique Modifier — Defences, Evasion }\n89(80-100)% increased Evasion Rating\n{ Unique Modifier — Aura, Gem }\n+2 to Level of Socketed Aura Gems\n{ Unique Modifier — Mana }\n16% increased Mana Reservation Efficiency of Skills\n{ Unique Modifier — Elemental, Cold, Ailment }\nCannot be Frozen — Unscalable Value\n{ Unique Modifier — Elemental, Cold, Ailment }\n25% chance to Avoid being Chilled\n{ Unique Modifier — Elemental, Cold, Resistance }\n+22(20-30)% to Cold Resistance\n--------\nNature respects the strong\nAnd paints the snow red\nWith the blood of the weak\n",
+      "itemLevel": 75,
+      "armourEV": 735,
+      "sockets": {
+        "white": 1
+      },
+      "uniqueBase": {
+        "name": "Sinner Tricorne",
+        "refName": "Sinner Tricorne",
+        "namespace": "ITEM",
+        "craftable": {
+          "category": "Helmet"
+        },
+        "armour": {
+          "ev": [
+            369,
+            425
+          ]
+        },
+        "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9IZWxtZXRzL0hlbG1ldERleDkiLCJ3IjoyLCJoIjoyLCJzY2FsZSI6MX1d/f348f6138b/HelmetDex9.png",
+        "w": 2,
+        "h": 2
+      },
+      "dustEquivalent": 17710,
+      "basePercentile": 36
+    }
+  },
+  "presets": {
+    "active": "filters.preset_pseudo",
+    "presets": [
+      {
+        "id": "filters.preset_pseudo",
+        "filters": {
+          "searchExact": {
+            "name": "Alpha's Howl",
+            "nameTrade": "Alpha's Howl",
+            "baseTypeTrade": "Sinner Tricorne"
+          },
+          "trade": {
+            "offline": false,
+            "onlineInLeague": false,
+            "merchantOnly": true,
+            "listed": null,
+            "currency": null,
+            "league": "Standard",
+            "collapseListings": "api",
+            "collapseMerchant": false
+          },
+          "corrupted": {
+            "value": false,
+            "twice": false,
+            "exact": false
+          },
+          "foulborn": {
+            "value": false
+          },
+          "vestigial": {
+            "value": false
+          }
+        },
+        "stats": [
+          {
+            "tradeId": [
+              "item.evasion_rating"
+            ],
+            "statRef": "Evasion Rating: #",
+            "text": "Evasion Rating: #",
+            "tag": "property",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": [
+                      "Defences",
+                      "Evasion"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% increased Evasion Rating",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Evasion Rating"
+                          },
+                          {
+                            "string": "#% reduced Evasion Rating",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_124859000"
+                            ],
+                            "implicit": [
+                              "implicit.stat_124859000"
+                            ],
+                            "fractured": [
+                              "fractured.stat_124859000"
+                            ],
+                            "crafted": [
+                              "crafted.stat_124859000"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Evasion Rating"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 89,
+                        "min": 80,
+                        "max": 100
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% increased Evasion Rating",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% increased Evasion Rating"
+                      },
+                      {
+                        "string": "#% reduced Evasion Rating",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_124859000"
+                        ],
+                        "implicit": [
+                          "implicit.stat_124859000"
+                        ],
+                        "fractured": [
+                          "fractured.stat_124859000"
+                        ],
+                        "crafted": [
+                          "crafted.stat_124859000"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% increased Evasion Rating"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 89,
+                    "min": 80,
+                    "max": 100
+                  }
+                }
+              }
+            ],
+            "roll": {
+              "value": 882,
+              "min": 859,
+              "default": {
+                "min": 859,
+                "max": 905
+              },
+              "bounds": {
+                "min": 797,
+                "max": 1020
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.3810548977395046
+            },
+            "disabled": false
+          },
+          {
+            "tradeId": [
+              "item.base_percentile"
+            ],
+            "statRef": "Base Percentile: #%",
+            "text": "Base Percentile: #%",
+            "tag": "property",
+            "sources": [],
+            "roll": {
+              "value": 36,
+              "min": 26,
+              "default": {
+                "min": 26,
+                "max": 46
+              },
+              "bounds": {
+                "min": 0,
+                "max": 100
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.36
+            },
+            "disabled": true,
+            "hidden": "hide_redundant"
+          },
+          {
+            "tradeId": [
+              "explicit.stat_2452998583"
+            ],
+            "statRef": "+# to Level of Socketed Aura Gems",
+            "text": "# to Level of Socketed Aura Gems",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": [
+                      "Aura",
+                      "Gem"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "+# to Level of Socketed Aura Gems",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "# to Level of Socketed Aura Gems"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_2452998583"
+                            ],
+                            "implicit": [
+                              "implicit.stat_2452998583"
+                            ],
+                            "fractured": [
+                              "fractured.stat_2452998583"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "# to Level of Socketed Aura Gems"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 2,
+                        "min": 2,
+                        "max": 2
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "+# to Level of Socketed Aura Gems",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "# to Level of Socketed Aura Gems"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_2452998583"
+                        ],
+                        "implicit": [
+                          "implicit.stat_2452998583"
+                        ],
+                        "fractured": [
+                          "fractured.stat_2452998583"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "# to Level of Socketed Aura Gems"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 2,
+                    "min": 2,
+                    "max": 2
+                  }
+                },
+                "contributes": {
+                  "value": 2,
+                  "min": 2,
+                  "max": 2
+                }
+              }
+            ],
+            "roll": {
+              "value": 2,
+              "default": {
+                "min": 2,
+                "max": 2
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true,
+            "hidden": "filters.hide_const_roll"
+          },
+          {
+            "tradeId": [
+              "explicit.stat_4237190083"
+            ],
+            "statRef": "#% increased Mana Reservation Efficiency of Skills",
+            "text": "#% increased Mana Reservation Efficiency of Skills",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": [
+                      "Mana"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% increased Mana Reservation Efficiency of Skills",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% increased Mana Reservation Efficiency of Skills"
+                          },
+                          {
+                            "string": "#% reduced Mana Reservation Efficiency of Skills",
+                            "negate": true
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_4237190083"
+                            ],
+                            "implicit": [
+                              "implicit.stat_4237190083"
+                            ],
+                            "fractured": [
+                              "fractured.stat_4237190083"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% increased Mana Reservation Efficiency of Skills"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 16,
+                        "min": 16,
+                        "max": 16
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% increased Mana Reservation Efficiency of Skills",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% increased Mana Reservation Efficiency of Skills"
+                      },
+                      {
+                        "string": "#% reduced Mana Reservation Efficiency of Skills",
+                        "negate": true
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_4237190083"
+                        ],
+                        "implicit": [
+                          "implicit.stat_4237190083"
+                        ],
+                        "fractured": [
+                          "fractured.stat_4237190083"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% increased Mana Reservation Efficiency of Skills"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 16,
+                    "min": 16,
+                    "max": 16
+                  }
+                },
+                "contributes": {
+                  "value": 16,
+                  "min": 16,
+                  "max": 16
+                }
+              }
+            ],
+            "roll": {
+              "value": 16,
+              "default": {
+                "min": 16,
+                "max": 16
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true,
+            "hidden": "filters.hide_const_roll"
+          },
+          {
+            "tradeId": [
+              "explicit.stat_876831634"
+            ],
+            "statRef": "Cannot be Frozen",
+            "text": "Cannot be Frozen",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": [
+                      "Elemental",
+                      "Cold",
+                      "Ailment"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "Cannot be Frozen",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "Cannot be Frozen"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_876831634"
+                            ],
+                            "implicit": [
+                              "implicit.stat_876831634"
+                            ],
+                            "fractured": [
+                              "fractured.stat_876831634"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "Cannot be Frozen"
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "Cannot be Frozen",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "Cannot be Frozen"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_876831634"
+                        ],
+                        "implicit": [
+                          "implicit.stat_876831634"
+                        ],
+                        "fractured": [
+                          "fractured.stat_876831634"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "Cannot be Frozen"
+                  }
+                }
+              }
+            ],
+            "disabled": true,
+            "hidden": "filters.hide_const_roll"
+          },
+          {
+            "tradeId": [
+              "explicit.stat_3483999943"
+            ],
+            "statRef": "#% chance to Avoid being Chilled",
+            "text": "#% chance to Avoid being Chilled",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": [
+                      "Elemental",
+                      "Cold",
+                      "Ailment"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "#% chance to Avoid being Chilled",
+                        "better": 1,
+                        "matchers": [
+                          {
+                            "string": "#% chance to Avoid being Chilled"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_3483999943"
+                            ],
+                            "implicit": [
+                              "implicit.stat_3483999943"
+                            ],
+                            "fractured": [
+                              "fractured.stat_3483999943"
+                            ],
+                            "enchant": [
+                              "enchant.stat_3483999943"
+                            ],
+                            "crafted": [
+                              "crafted.stat_3483999943"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% chance to Avoid being Chilled"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 25,
+                        "min": 25,
+                        "max": 25
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "#% chance to Avoid being Chilled",
+                    "better": 1,
+                    "matchers": [
+                      {
+                        "string": "#% chance to Avoid being Chilled"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_3483999943"
+                        ],
+                        "implicit": [
+                          "implicit.stat_3483999943"
+                        ],
+                        "fractured": [
+                          "fractured.stat_3483999943"
+                        ],
+                        "enchant": [
+                          "enchant.stat_3483999943"
+                        ],
+                        "crafted": [
+                          "crafted.stat_3483999943"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% chance to Avoid being Chilled"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 25,
+                    "min": 25,
+                    "max": 25
+                  }
+                },
+                "contributes": {
+                  "value": 25,
+                  "min": 25,
+                  "max": 25
+                }
+              }
+            ],
+            "roll": {
+              "value": 25,
+              "default": {
+                "min": 25,
+                "max": 25
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 1
+            },
+            "disabled": true,
+            "hidden": "filters.hide_const_roll"
+          },
+          {
+            "tradeId": [
+              "explicit.stat_4220027924"
+            ],
+            "statRef": "+#% to Cold Resistance",
+            "text": "#% to Cold Resistance",
+            "tag": "explicit",
+            "sources": [
+              {
+                "modifier": {
+                  "info": {
+                    "type": "explicit",
+                    "tags": [
+                      "Elemental",
+                      "Cold",
+                      "Resistance"
+                    ]
+                  },
+                  "stats": [
+                    {
+                      "stat": {
+                        "ref": "+#% to Cold Resistance",
+                        "better": 1,
+                        "fromAreaMods": "yes",
+                        "matchers": [
+                          {
+                            "string": "#% to Cold Resistance"
+                          }
+                        ],
+                        "trade": {
+                          "ids": {
+                            "explicit": [
+                              "explicit.stat_4220027924"
+                            ],
+                            "implicit": [
+                              "implicit.stat_4220027924"
+                            ],
+                            "fractured": [
+                              "fractured.stat_4220027924"
+                            ],
+                            "crafted": [
+                              "crafted.stat_4220027924"
+                            ]
+                          }
+                        }
+                      },
+                      "translation": {
+                        "string": "#% to Cold Resistance"
+                      },
+                      "roll": {
+                        "unscalable": false,
+                        "dp": false,
+                        "value": 22,
+                        "min": 20,
+                        "max": 30
+                      }
+                    }
+                  ]
+                },
+                "stat": {
+                  "stat": {
+                    "ref": "+#% to Cold Resistance",
+                    "better": 1,
+                    "fromAreaMods": "yes",
+                    "matchers": [
+                      {
+                        "string": "#% to Cold Resistance"
+                      }
+                    ],
+                    "trade": {
+                      "ids": {
+                        "explicit": [
+                          "explicit.stat_4220027924"
+                        ],
+                        "implicit": [
+                          "implicit.stat_4220027924"
+                        ],
+                        "fractured": [
+                          "fractured.stat_4220027924"
+                        ],
+                        "crafted": [
+                          "crafted.stat_4220027924"
+                        ]
+                      }
+                    }
+                  },
+                  "translation": {
+                    "string": "#% to Cold Resistance"
+                  },
+                  "roll": {
+                    "unscalable": false,
+                    "dp": false,
+                    "value": 22,
+                    "min": 20,
+                    "max": 30
+                  }
+                },
+                "contributes": {
+                  "value": 22,
+                  "min": 20,
+                  "max": 30
+                }
+              }
+            ],
+            "roll": {
+              "value": 22,
+              "min": 21,
+              "default": {
+                "min": 21,
+                "max": 23
+              },
+              "bounds": {
+                "min": 20,
+                "max": 30
+              },
+              "dp": false,
+              "isNegated": false,
+              "goodness": 0.2
+            },
+            "disabled": false
+          }
+        ]
+      }
+    ]
+  },
+  "tradeMode": "trade",
+  "tradeQuery": {
+    "query": {
+      "status": {
+        "option": "securable"
+      },
+      "stats": [
+        {
+          "type": "and",
+          "filters": [
+            {
+              "id": "explicit.stat_2452998583",
+              "value": {},
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_4237190083",
+              "value": {},
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_876831634",
+              "value": {},
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_3483999943",
+              "value": {},
+              "disabled": true
+            },
+            {
+              "id": "explicit.stat_4220027924",
+              "value": {
+                "min": 21
+              },
+              "disabled": false
+            }
+          ]
+        }
+      ],
+      "filters": {
+        "misc_filters": {
+          "filters": {
+            "corrupted": {
+              "option": "false"
+            },
+            "foulborn_item": {
+              "option": "false"
+            },
+            "vestigial": {
+              "option": "false"
+            }
+          }
+        },
+        "armour_filters": {
+          "filters": {
+            "ev": {
+              "min": 859
+            }
+          }
+        }
+      },
+      "name": "Alpha's Howl",
+      "type": "Sinner Tricorne"
+    },
+    "sort": {
+      "price": "asc"
+    }
+  }
+}

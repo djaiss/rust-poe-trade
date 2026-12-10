@@ -1,0 +1,24 @@
+Item Class: Support Gems
+Rarity: Gem
+Melee Physical Damage Support
+--------
+Melee, Physical, Support, Attack
+Level: 19
+Cost & Reservation Multiplier: 130%
+--------
+Requirements:
+Level: 68
+Str: 108 (unmet)
+--------
+Supports melee attack skills.
+--------
+Supported Skills deal 48% more Melee Physical Damage
+Supported Skills deal 48% more Damage with Bleeding and Poison caused by Melee Hits
+Supported Skills have 10% less Attack Speed
+
+Additional Effects From Quality:
+Supported Skills deal 0(0-10)% increased Melee Physical Damage
+--------
+Experience: 21,478,365/212,002,638
+--------
+This is a Support Gem. It does not grant a bonus to your character, but to skills in sockets connected to it. Place into an item socket connected to a socket containing the Skill Gem you wish to augment. Right click to remove from a socket.

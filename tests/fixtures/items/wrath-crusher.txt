@@ -1,0 +1,39 @@
+Item Class: Two Hand Maces
+Rarity: Rare
+Wrath Crusher
+Imperial Maul
+--------
+Two Handed Mace
+Physical Damage: 320-513 (augmented)
+Elemental Damage: 90-192 (augmented)
+Critical Strike Chance: 5.00%
+Attacks per Second: 1.33 (augmented)
+Weapon Range: 1.3 metres
+--------
+Requirements:
+Level: 65
+Str: 212 (unmet)
+--------
+Sockets: W R W 
+--------
+Item Level: 83
+--------
+{ Implicit Modifier — Attribute }
+10% increased Strength
+--------
+{ Prefix Modifier "Chosen" (Tier: 1) — Damage, Physical, Chaos, Attack, Ailment }
+127(120-139)% increased Physical Damage
+22(21-25)% chance to Poison on Hit
+(Poison deals Chaos Damage over time, based on the base Physical and Chaos Damage of the Skill. Multiple instances of Poison stack)
+{ Prefix Modifier "Incinerating" (Tier: 4) — Damage, Elemental, Fire, Attack }
+Adds 90(85-115) to 192(172-200) Fire Damage
+{ Prefix Modifier "Tempered" (Tier: 2) — Damage, Physical, Attack }
+Adds 39(30-40) to 73(63-73) Physical Damage
+{ Suffix Modifier "of the Order" (Tier: 1) — Attack, Speed }
+15% chance to Trigger Level 1 ​Blood Rage when you Kill an Enemy — Unscalable Value
+21(18-22)% increased Attack Speed
+{ Suffix Modifier "of Slamming" (Tier: 2) }
+26(26-30)% increased Stun Duration on Enemies
+{ Suffix Modifier "of the Remora" (Tier: 3) — Life, Physical, Attack }
+2.36(2-2.4)% of Physical Attack Damage Leeched as Life
+(Leeched Life is recovered over time. Multiple Leeches can occur simultaneously, up to a maximum rate)
